@@ -1,0 +1,673 @@
+{
+  "metadata": {
+    "epoch": 2,
+    "checkpoint": "D:\\intern-exercise\\v3_implementation_20261003\\official_assets\\extracted_checkpoints\\outputs\\pusht\\checkpoints\\model_latest.pth",
+    "encoder_in_checkpoint": false,
+    "release_entry_size": 377929744,
+    "release_entry_compressed_size": 321091695,
+    "configuration_matches_official_download": true,
+    "python": "3.10.15 / camera environment",
+    "torch": "2.1.1+cu121",
+    "torchvision": "0.16.1+cu121; native Resize antialias=None"
+  },
+  "protocol": {
+    "scope": "released weights, fixed deterministic native-interface diagnostic; no training",
+    "episodes": 8,
+    "scene_seed": 611150,
+    "initial_scene": "x,y uniform [185,235]x[190,245], angle uniform [-.15,.15]; agent at x-40,y+48; velocity zero",
+    "source_frames": [
+      0,
+      5,
+      10
+    ],
+    "arrival_frame": 15,
+    "prefix_relative_actions": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0.2,
+        0
+      ]
+    ],
+    "future_relative_actions": [
+      [
+        0,
+        -0.2
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "primitive_steps_per_block": 5,
+    "future_horizons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "comparisons": [
+      "zero",
+      "full",
+      "deleted_pairing",
+      "direct_arrival"
+    ],
+    "update": "same-depth value(actual successor)-value(issued successor); frozen issued attention column-average pullback; all visible source frames",
+    "future_protocol": "both action futures physically executed from identically replayed factual prefixes; no future observations admitted during model rollout",
+    "acceptance": "zero-state native recovery, zero innovation, source/frame identities, write and next-action read; endpoint and action-effect errors reported without tuning",
+    "limitations": "small constructed contact panel, no hidden condition/history pair, no Gamma truth, no offline response learning, no long-horizon task claim"
+  },
+  "native_zero_anchor_max_abs": 0.0,
+  "zero_innovation_max_abs": 0.0,
+  "zero_official_raw_recurrence_max_abs_by_action_h": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "zero_innovation_next_memory_max_abs": 0.0,
+  "source_attention_row_sum_max_error": 2.384185791015625e-07,
+  "source_frame_attention_mass_mean": [
+    0.001492106355726719,
+    0.05035920441150665,
+    0.9481486678123474
+  ],
+  "source_min_column_mass": 7.296373496501474e-06,
+  "source_innovation_rms": 0.1643873155117035,
+  "source_actual_mse": 0.30096301436424255,
+  "full_contrast_sse_gain_over_zero_by_h": [
+    -36.2990056645358,
+    -3920.9044740248937,
+    -10971.385455010313,
+    -19814.753419947287
+  ],
+  "full_contrast_sse_gain_over_deleted_pairing_by_h": [
+    127.80309115286218,
+    552.1571883668075,
+    -1467.8631864445924,
+    -2181.080710142298
+  ],
+  "full_response_decomposition": {
+    "residual_norm": [
+      379.14097491152273,
+      411.80926315509026,
+      444.6811981318795,
+      474.46854407036903
+    ],
+    "response_norm": [
+      15.21236909972119,
+      36.45661176507811,
+      70.32579724406312,
+      97.88362587753205
+    ],
+    "residual_dot_response": [
+      97.55858398080593,
+      -1295.909966317643,
+      -3012.8338484985916,
+      -5116.774602507313
+    ],
+    "direction_cosine": [
+      0.01691484067449703,
+      -0.08631820790440171,
+      -0.0963411332452353,
+      -0.11017392274405041
+    ],
+    "gain_identity_2dot_minus_norm_sq": [
+      -36.2990056645402,
+      -3920.9044740249174,
+      -10971.385455010259,
+      -19814.753419947287
+    ],
+    "innovation_rms": 0.1643873155117035,
+    "BE_source_delta_rms": 0.07438397407531738,
+    "ABE_newborn_rms": 0.0679028332233429
+  },
+  "arms": {
+    "zero": {
+      "endpoint_mse_by_h": [
+        0.12266840849145308,
+        0.13896501843932585,
+        0.17199307074099687,
+        0.18778868699414916
+      ],
+      "visual_endpoint_mse_by_h": [
+        0.12581904232501984,
+        0.14254456758499146,
+        0.17641077935695648,
+        0.19258645176887512
+      ],
+      "proprio_endpoint_mse_by_h": [
+        0.0016842399490997195,
+        0.0015101567842066288,
+        0.002352672629058361,
+        0.0035540470853447914
+      ],
+      "true_contrast_sse_by_h": [
+        475742.307018037,
+        692489.9676891263,
+        890350.3783150066,
+        1010924.853022901
+      ],
+      "contrast_error_sse_by_h": [
+        143747.87885685993,
+        169586.86922033838,
+        197741.3679720039,
+        225120.39931225573
+      ],
+      "contrast_error_sse_per_episode": [
+        [
+          14650.262224254653,
+          21501.598849342452,
+          24374.469565507505,
+          30237.259138977224
+        ],
+        [
+          21089.27600630051,
+          20563.89976536557,
+          23734.38510101325,
+          25083.799447838093
+        ],
+        [
+          10151.024760078537,
+          15318.34258677684,
+          19819.010003454587,
+          20469.145846918917
+        ],
+        [
+          26921.492739648813,
+          31022.509659231357,
+          33589.452506994465,
+          37337.23634410593
+        ],
+        [
+          24153.181293807145,
+          26420.16560154626,
+          22287.98512556649,
+          25834.6082325469
+        ],
+        [
+          14268.769047006284,
+          13580.146770430412,
+          26237.9254725655,
+          24868.747281087406
+        ],
+        [
+          13449.08054129879,
+          18618.97138115747,
+          23327.850573370477,
+          24830.00633653572
+        ],
+        [
+          19064.792244465192,
+          22561.234606488015,
+          24370.289623531666,
+          36459.59668424552
+        ]
+      ],
+      "next_action_read": [
+        [
+          {
+            "value_rms": 0.0,
+            "key_displacement_rms": 0.0,
+            "key_change_rms": 0.0
+          },
+          {
+            "value_rms": 0.0,
+            "key_displacement_rms": 0.0,
+            "key_change_rms": 0.0
+          },
+          {
+            "value_rms": 0.0,
+            "key_displacement_rms": 0.0,
+            "key_change_rms": 0.0
+          },
+          {
+            "value_rms": 0.0,
+            "key_displacement_rms": 0.0,
+            "key_change_rms": 0.0
+          }
+        ],
+        [
+          {
+            "value_rms": 0.0,
+            "key_displacement_rms": 0.0,
+            "key_change_rms": 0.0
+          },
+          {
+            "value_rms": 0.0,
+            "key_displacement_rms": 0.0,
+            "key_change_rms": 0.0
+          },
+          {
+            "value_rms": 0.0,
+            "key_displacement_rms": 0.0,
+            "key_change_rms": 0.0
+          },
+          {
+            "value_rms": 0.0,
+            "key_displacement_rms": 0.0,
+            "key_change_rms": 0.0
+          }
+        ]
+      ]
+    },
+    "full": {
+      "endpoint_mse_by_h": [
+        0.12611476613889955,
+        0.14415821791524247,
+        0.18211763306908782,
+        0.20515348327964497
+      ],
+      "visual_endpoint_mse_by_h": [
+        0.12933067977428436,
+        0.14784714579582214,
+        0.18674743175506592,
+        0.21031732857227325
+      ],
+      "proprio_endpoint_mse_by_h": [
+        0.002623738022521138,
+        0.0025037683080881834,
+        0.004333088174462318,
+        0.006862040609121323
+      ],
+      "true_contrast_sse_by_h": [
+        475742.307018037,
+        692489.9676891263,
+        890350.3783150066,
+        1010924.853022901
+      ],
+      "contrast_error_sse_by_h": [
+        143784.17786252446,
+        173507.77369436328,
+        208712.75342701422,
+        244935.15273220302
+      ],
+      "contrast_error_sse_per_episode": [
+        [
+          14633.8147535713,
+          21491.70706536723,
+          24358.119083990423,
+          30619.42316982871
+        ],
+        [
+          21165.588941618294,
+          20968.187643512065,
+          24896.100626819432,
+          28556.632498791158
+        ],
+        [
+          10155.31868357422,
+          15704.80521550967,
+          20838.700666344215,
+          21943.691858222744
+        ],
+        [
+          26675.571677860946,
+          32047.276635155853,
+          33884.77627285921,
+          36601.474623857546
+        ],
+        [
+          24212.24953627903,
+          26691.210759646954,
+          21620.755009454213,
+          26829.72504565338
+        ],
+        [
+          14302.062007322536,
+          14536.240460853733,
+          32463.82155165013,
+          32977.833194929626
+        ],
+        [
+          13557.494961019533,
+          18939.991326710468,
+          24786.044598828936,
+          27791.32932702477
+        ],
+        [
+          19082.077301278623,
+          23128.354587607326,
+          25864.435617067633,
+          39615.04301389509
+        ]
+      ],
+      "next_action_read": [
+        [
+          {
+            "value_rms": 0.06599883735179901,
+            "key_displacement_rms": 0.2939433157444,
+            "key_change_rms": 0.1262640506029129
+          },
+          {
+            "value_rms": 0.06541553884744644,
+            "key_displacement_rms": 0.2901817262172699,
+            "key_change_rms": 0.1293020397424698
+          },
+          {
+            "value_rms": 0.06524579226970673,
+            "key_displacement_rms": 0.28809309005737305,
+            "key_change_rms": 0.12943531572818756
+          },
+          {
+            "value_rms": 0.06521351635456085,
+            "key_displacement_rms": 0.2894585132598877,
+            "key_change_rms": 0.12517696619033813
+          }
+        ],
+        [
+          {
+            "value_rms": 0.06596148014068604,
+            "key_displacement_rms": 0.2939433157444,
+            "key_change_rms": 0.12591345608234406
+          },
+          {
+            "value_rms": 0.06549093872308731,
+            "key_displacement_rms": 0.2903444170951843,
+            "key_change_rms": 0.1285165548324585
+          },
+          {
+            "value_rms": 0.06552164256572723,
+            "key_displacement_rms": 0.2885437309741974,
+            "key_change_rms": 0.12801127135753632
+          },
+          {
+            "value_rms": 0.06562944501638412,
+            "key_displacement_rms": 0.29076457023620605,
+            "key_change_rms": 0.12828989326953888
+          }
+        ]
+      ]
+    },
+    "deleted_pairing": {
+      "endpoint_mse_by_h": [
+        0.12593192289969898,
+        0.14381726015011256,
+        0.18115924965307972,
+        0.20351560651996092
+      ],
+      "visual_endpoint_mse_by_h": [
+        0.12914441525936127,
+        0.14750272035598755,
+        0.1857759803533554,
+        0.2086513191461563
+      ],
+      "proprio_endpoint_mse_by_h": [
+        0.002572006545960903,
+        0.002296036807820201,
+        0.0038769938983023167,
+        0.006303928326815367
+      ],
+      "true_contrast_sse_by_h": [
+        475742.307018037,
+        692489.9676891263,
+        890350.3783150066,
+        1010924.853022901
+      ],
+      "contrast_error_sse_by_h": [
+        143911.98095367732,
+        174059.93088273008,
+        207244.89024056963,
+        242754.07202206072
+      ],
+      "contrast_error_sse_per_episode": [
+        [
+          14669.1554167009,
+          21444.84369398267,
+          24299.47143938222,
+          30514.413998420445
+        ],
+        [
+          21099.246286431622,
+          21262.721836499823,
+          24322.862746426505,
+          27274.481626189267
+        ],
+        [
+          10153.873242643795,
+          15587.683847355154,
+          20534.823182659944,
+          21616.355162234235
+        ],
+        [
+          26888.966680008532,
+          32591.659455102672,
+          33683.076500774994,
+          36469.351417148224
+        ],
+        [
+          24218.37875752393,
+          26686.554693333972,
+          21521.376633264677,
+          27010.74482598401
+        ],
+        [
+          14273.225873468778,
+          14523.448163785059,
+          32799.76437641287,
+          33975.52790978238
+        ],
+        [
+          13513.002327382706,
+          18932.22311228673,
+          24495.63015240002,
+          26974.447969374232
+        ],
+        [
+          19096.132369517072,
+          23030.796080384003,
+          25587.885209248376,
+          38918.74911292791
+        ]
+      ],
+      "next_action_read": [
+        [
+          {
+            "value_rms": 0.0650479793548584,
+            "key_displacement_rms": 0.27710142731666565,
+            "key_change_rms": 0.12474526464939117
+          },
+          {
+            "value_rms": 0.0650479793548584,
+            "key_displacement_rms": 0.27710142731666565,
+            "key_change_rms": 0.12636223435401917
+          },
+          {
+            "value_rms": 0.0650479793548584,
+            "key_displacement_rms": 0.27710142731666565,
+            "key_change_rms": 0.12670445442199707
+          },
+          {
+            "value_rms": 0.0650479793548584,
+            "key_displacement_rms": 0.27710142731666565,
+            "key_change_rms": 0.12465693056583405
+          }
+        ],
+        [
+          {
+            "value_rms": 0.0650479793548584,
+            "key_displacement_rms": 0.27710142731666565,
+            "key_change_rms": 0.12446216493844986
+          },
+          {
+            "value_rms": 0.0650479793548584,
+            "key_displacement_rms": 0.27710142731666565,
+            "key_change_rms": 0.12458325922489166
+          },
+          {
+            "value_rms": 0.0650479793548584,
+            "key_displacement_rms": 0.27710142731666565,
+            "key_change_rms": 0.12253982573747635
+          },
+          {
+            "value_rms": 0.0650479793548584,
+            "key_displacement_rms": 0.27710142731666565,
+            "key_change_rms": 0.12247742712497711
+          }
+        ]
+      ]
+    },
+    "direct_arrival": {
+      "endpoint_mse_by_h": [
+        0.13156887124362757,
+        0.15578782082439796,
+        0.18504546818633652,
+        0.20823520476950796
+      ],
+      "visual_endpoint_mse_by_h": [
+        0.13485907018184662,
+        0.15976548194885254,
+        0.18974769115447998,
+        0.21348372101783752
+      ],
+      "proprio_endpoint_mse_by_h": [
+        0.005225061438977718,
+        0.003045559860765934,
+        0.00447979336604476,
+        0.006691964343190193
+      ],
+      "true_contrast_sse_by_h": [
+        475742.307018037,
+        692489.9676891263,
+        890350.3783150066,
+        1010924.853022901
+      ],
+      "contrast_error_sse_by_h": [
+        148274.83820989184,
+        195777.1332623423,
+        209803.56302747293,
+        244925.32219237468
+      ],
+      "contrast_error_sse_per_episode": [
+        [
+          15337.921424679824,
+          23680.24456197041,
+          26869.938444621803,
+          32724.719868265696
+        ],
+        [
+          21553.60145532228,
+          31078.569823786733,
+          26116.07310883836,
+          27678.015628472524
+        ],
+        [
+          10199.280713445423,
+          15137.101687500231,
+          19807.42032958872,
+          21236.204702024796
+        ],
+        [
+          28364.219507962167,
+          39654.09267401979,
+          33199.92352325583,
+          37658.109597612456
+        ],
+        [
+          24810.008645786726,
+          26453.882337822004,
+          21877.20778236952,
+          26613.849190158
+        ],
+        [
+          14563.943191999038,
+          14155.109218258232,
+          26498.691952490466,
+          25781.984742449487
+        ],
+        [
+          13980.03142837512,
+          19532.457220387507,
+          24504.667695291442,
+          28946.02192528918
+        ],
+        [
+          19465.831842321248,
+          26085.675738597412,
+          30929.640191016784,
+          44286.41653810257
+        ]
+      ],
+      "next_action_read": [
+        [
+          {
+            "value_rms": 0.08844655752182007,
+            "key_displacement_rms": 0.33547601103782654,
+            "key_change_rms": 0.18700926005840302
+          },
+          {
+            "value_rms": 0.08341317623853683,
+            "key_displacement_rms": 0.39904141426086426,
+            "key_change_rms": 0.22033555805683136
+          },
+          {
+            "value_rms": 0.0838995948433876,
+            "key_displacement_rms": 0.453754723072052,
+            "key_change_rms": 0.2547382116317749
+          },
+          {
+            "value_rms": 0.08432940393686295,
+            "key_displacement_rms": 0.3774400055408478,
+            "key_change_rms": 0.23336400091648102
+          }
+        ],
+        [
+          {
+            "value_rms": 0.08485360443592072,
+            "key_displacement_rms": 0.33547601103782654,
+            "key_change_rms": 0.18246155977249146
+          },
+          {
+            "value_rms": 0.07881473004817963,
+            "key_displacement_rms": 0.39628034830093384,
+            "key_change_rms": 0.20947521924972534
+          },
+          {
+            "value_rms": 0.0799546018242836,
+            "key_displacement_rms": 0.4470796287059784,
+            "key_change_rms": 0.24086850881576538
+          },
+          {
+            "value_rms": 0.08057255297899246,
+            "key_displacement_rms": 0.3651912808418274,
+            "key_change_rms": 0.22429963946342468
+          }
+        ]
+      ]
+    }
+  },
+  "elapsed_seconds": 5.030999999959022,
+  "weight_updates": 0,
+  "exclusions": 0,
+  "source_contacts_per_episode": [
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "arithmetic_check": {
+    "double_contrast_gain_identity_max_abs": 5.4569682106375694e-11,
+    "double_source_pullback_max_abs": 9.83927844089294e-07,
+    "double_newborn_pushforward_max_abs": 5.301685402914202e-07,
+    "retained_source_frame_max_abs": 0.0
+  },
+  "superseded_artifact": "superseded_canonical_recurrence_* incorrectly broadcast predicted proprio during imagination; excluded from final results"
+}

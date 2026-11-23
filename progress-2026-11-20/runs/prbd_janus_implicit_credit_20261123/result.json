@@ -1,0 +1,81 @@
+{
+  "episode": "official PushT train 000",
+  "read": "frame15 -> actual frame25",
+  "parameter_direction": "ff.net.0.weight scaled jointly by 1+t",
+  "training_updates": 0,
+  "forward_dtype": "float32",
+  "reductions": "float64",
+  "baseline_loss": 0.0921877380711867,
+  "source": {
+    "iterations": 53,
+    "true_rel_res": 8.709296243521136e-06
+  },
+  "adjoint": {
+    "iterations": 87,
+    "true_rel_res": 6.893527986323694e-05
+  },
+  "direct": -0.13830673375216604,
+  "implicit": 0.15850308986918052,
+  "total": 0.02019635611701448,
+  "finite": [
+    {
+      "width": 0.002,
+      "observations": [
+        {
+          "sign": -1,
+          "fresh_state_loss": 0.0921500712717993,
+          "frozen_state_loss": 0.09246643220453192,
+          "solve": {
+            "iterations": 53,
+            "true_rel_res": 8.71393148051388e-06
+          }
+        },
+        {
+          "sign": 1,
+          "fresh_state_loss": 0.09221676454686696,
+          "frozen_state_loss": 0.0919131749213054,
+          "solve": {
+            "iterations": 55,
+            "true_rel_res": 4.7776660014043945e-06
+          }
+        }
+      ],
+      "total_fd": 0.01667331876691394,
+      "direct_fd": -0.13831432080663175,
+      "implicit_by_subtraction": 0.1549876395735457,
+      "total_rel_difference": 0.17443925674951558,
+      "direct_rel_difference": 5.485371595266717e-05,
+      "implicit_rel_difference": 0.022179064764833792
+    },
+    {
+      "width": 0.001,
+      "observations": [
+        {
+          "sign": -1,
+          "fresh_state_loss": 0.0921653983857959,
+          "frozen_state_loss": 0.0923265756553839,
+          "solve": {
+            "iterations": 51,
+            "true_rel_res": 9.859982603123955e-06
+          }
+        },
+        {
+          "sign": 1,
+          "fresh_state_loss": 0.09220549092201766,
+          "frozen_state_loss": 0.09204998076716807,
+          "solve": {
+            "iterations": 53,
+            "true_rel_res": 8.220931730155032e-06
+          }
+        }
+      ],
+      "total_fd": 0.02004626811087651,
+      "direct_fd": -0.13829744410791267,
+      "implicit_by_subtraction": 0.15834371221878918,
+      "total_rel_difference": 0.007431439873033809,
+      "direct_rel_difference": 6.716697012030368e-05,
+      "implicit_rel_difference": 0.0010055176244379938
+    }
+  ],
+  "GPU_peak_allocated_MiB": 1631.4248046875
+}

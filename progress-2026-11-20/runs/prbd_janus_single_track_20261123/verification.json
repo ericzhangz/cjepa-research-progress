@@ -1,0 +1,25 @@
+{
+  "split_distinct_executed_actions": {
+    "checked_train_ids": [
+      0,
+      1000,
+      2000,
+      3000
+    ],
+    "checked_val_ids": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "all_50_raw_actions_equal_pairs": [],
+    "min_cross_split_max_component_gap_in_stored_action_units": 48.455068611298216
+  },
+  "max_mse_recomposition_error": 3.3306690738754696e-16,
+  "MSE_records_checked": 96,
+  "arithmetic_verification_scope": "does not establish heldout from other projects or eliminate perceptually similar scenes"
+}

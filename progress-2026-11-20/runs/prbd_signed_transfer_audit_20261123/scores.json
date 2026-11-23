@@ -1,0 +1,340 @@
+{
+  "source": "../prbd_dino_arrival_native_probe/native_tensors.pt",
+  "unit": "archived zero-based root index; H in action blocks; SSE in 196x394 host observation coordinates",
+  "summary": [
+    {
+      "H": 1,
+      "positive_dots": 2,
+      "actual_improvements": 2,
+      "total_sse_without_write": 143747.87885685993,
+      "total_gain_archived": -36.29900566454023,
+      "cosine_pooled": 0.016914840674497028,
+      "max_fraction_common_nonnegative": 0.000286111835043619,
+      "max_fraction_per_root_nonnegative": 0.002068025127852492,
+      "max_fraction_per_root_signed": 0.003194766648272065
+    },
+    {
+      "H": 2,
+      "positive_dots": 2,
+      "actual_improvements": 1,
+      "total_sse_without_write": 169586.86922033838,
+      "total_gain_archived": -3920.9044740249174,
+      "cosine_pooled": -0.08631820790440173,
+      "max_fraction_common_nonnegative": 0.0,
+      "max_fraction_per_root_nonnegative": 9.328480774901905e-05,
+      "max_fraction_per_root_signed": 0.024745125629047824
+    },
+    {
+      "H": 3,
+      "positive_dots": 3,
+      "actual_improvements": 2,
+      "total_sse_without_write": 197741.36797200397,
+      "total_gain_archived": -10971.385455010259,
+      "cosine_pooled": -0.09634113324523527,
+      "max_fraction_common_nonnegative": 0.0,
+      "max_fraction_per_root_nonnegative": 0.004412968373455871,
+      "max_fraction_per_root_signed": 0.08485071951554339
+    },
+    {
+      "H": 4,
+      "positive_dots": 2,
+      "actual_improvements": 1,
+      "total_sse_without_write": 225120.3993122557,
+      "total_gain_archived": -19814.753419947294,
+      "cosine_pooled": -0.11017392274405041,
+      "max_fraction_common_nonnegative": 0.0,
+      "max_fraction_per_root_nonnegative": 0.004609825491530405,
+      "max_fraction_per_root_signed": 0.0760093141714998
+    }
+  ],
+  "per_root": [
+    {
+      "root_archive_index": 0,
+      "H": 1,
+      "required_sse": 14650.262224254653,
+      "dot": 13.68982397002668,
+      "correction_sse": 10.932177256698914,
+      "cosine": 0.03420753912163843,
+      "sse_gain_at_archived_amplitude": 16.447470683354446
+    },
+    {
+      "root_archive_index": 0,
+      "H": 2,
+      "required_sse": 21501.598849342452,
+      "dot": 25.188326454166813,
+      "correction_sse": 40.484868933112374,
+      "cosine": 0.02699712808572079,
+      "sse_gain_at_archived_amplitude": 9.891783975221252
+    },
+    {
+      "root_archive_index": 0,
+      "H": 3,
+      "required_sse": 24374.469565507505,
+      "dot": 42.305285281546574,
+      "correction_sse": 68.26008904601869,
+      "cosine": 0.032797717143394446,
+      "sse_gain_at_archived_amplitude": 16.350481517074456
+    },
+    {
+      "root_archive_index": 0,
+      "H": 4,
+      "required_sse": 30237.259138977224,
+      "dot": -118.61848017110907,
+      "correction_sse": 144.9270705092679,
+      "cosine": -0.05666389022530258,
+      "sse_gain_at_archived_amplitude": -382.164030851486
+    },
+    {
+      "root_archive_index": 1,
+      "H": 1,
+      "required_sse": 21089.27600630051,
+      "dot": -17.658329487454274,
+      "correction_sse": 40.99627634286757,
+      "cosine": -0.018990944946062755,
+      "sse_gain_at_archived_amplitude": -76.31293531777612
+    },
+    {
+      "root_archive_index": 1,
+      "H": 2,
+      "required_sse": 20563.89976536557,
+      "dot": -83.13321181614768,
+      "correction_sse": 238.02145451419798,
+      "cosine": -0.03757627867830852,
+      "sse_gain_at_archived_amplitude": -404.2878781464933
+    },
+    {
+      "root_archive_index": 1,
+      "H": 3,
+      "required_sse": 23734.38510101325,
+      "dot": -120.91482340974746,
+      "correction_sse": 919.8858789866836,
+      "cosine": -0.025877575093324195,
+      "sse_gain_at_archived_amplitude": -1161.7155258061784
+    },
+    {
+      "root_archive_index": 1,
+      "H": 4,
+      "required_sse": 25083.799447838093,
+      "dot": -956.8709380560986,
+      "correction_sse": 1559.091174840861,
+      "cosine": -0.1530103990985545,
+      "sse_gain_at_archived_amplitude": -3472.833050953058
+    },
+    {
+      "root_archive_index": 2,
+      "H": 1,
+      "required_sse": 10151.024760078537,
+      "dot": -1.5339660287854524,
+      "correction_sse": 1.2259914381137897,
+      "cosine": -0.013750455333718912,
+      "sse_gain_at_archived_amplitude": -4.293923495684695
+    },
+    {
+      "root_archive_index": 2,
+      "H": 2,
+      "required_sse": 15318.34258677684,
+      "dot": -156.496489498728,
+      "correction_sse": 73.46964973537666,
+      "cosine": -0.1475179016755981,
+      "sse_gain_at_archived_amplitude": -386.4626287328327
+    },
+    {
+      "root_archive_index": 2,
+      "H": 3,
+      "required_sse": 19819.010003454587,
+      "dot": -195.08581477116329,
+      "correction_sse": 629.5190333473005,
+      "cosine": -0.055230666055826855,
+      "sse_gain_at_archived_amplitude": -1019.690662889627
+    },
+    {
+      "root_archive_index": 2,
+      "H": 4,
+      "required_sse": 20469.145846918917,
+      "dot": -121.836588437211,
+      "correction_sse": 1230.8728344294036,
+      "cosine": -0.024272878171154557,
+      "sse_gain_at_archived_amplitude": -1474.5460113038257
+    },
+    {
+      "root_archive_index": 3,
+      "H": 1,
+      "required_sse": 26921.492739648813,
+      "dot": 182.2367689673586,
+      "correction_sse": 118.5524761468518,
+      "cosine": 0.10200726974687074,
+      "sse_gain_at_archived_amplitude": 245.92106178786543
+    },
+    {
+      "root_archive_index": 3,
+      "H": 2,
+      "required_sse": 31022.509659231357,
+      "dot": -357.460134013862,
+      "correction_sse": 309.84670789677125,
+      "cosine": -0.11529638921893391,
+      "sse_gain_at_archived_amplitude": -1024.7669759244952
+    },
+    {
+      "root_archive_index": 3,
+      "H": 3,
+      "required_sse": 33589.452506994465,
+      "dot": 467.64366588279034,
+      "correction_sse": 1230.6110976303335,
+      "cosine": 0.07273663075287194,
+      "sse_gain_at_archived_amplitude": -295.3237658647528
+    },
+    {
+      "root_archive_index": 3,
+      "H": 4,
+      "required_sse": 37337.23634410593,
+      "dot": 1456.6225737786208,
+      "correction_sse": 2177.483427308849,
+      "cosine": 0.16154686055034462,
+      "sse_gain_at_archived_amplitude": 735.7617202483925
+    },
+    {
+      "root_archive_index": 4,
+      "H": 1,
+      "required_sse": 24153.181293807145,
+      "dot": -16.1069162873826,
+      "correction_sse": 26.854409897114294,
+      "cosine": -0.019999421068764955,
+      "sse_gain_at_archived_amplitude": -59.06824247187949
+    },
+    {
+      "root_archive_index": 4,
+      "H": 2,
+      "required_sse": 26420.16560154626,
+      "dot": -66.21672148580686,
+      "correction_sse": 138.6117151290788,
+      "cosine": -0.034601899293756115,
+      "sse_gain_at_archived_amplitude": -271.0451581006925
+    },
+    {
+      "root_archive_index": 4,
+      "H": 3,
+      "required_sse": 22287.98512556649,
+      "dot": 700.0289700108244,
+      "correction_sse": 732.8278239093698,
+      "cosine": 0.17321266094524612,
+      "sse_gain_at_archived_amplitude": 667.230116112279
+    },
+    {
+      "root_archive_index": 4,
+      "H": 4,
+      "required_sse": 25834.6082325469,
+      "dot": 322.3337367810251,
+      "correction_sse": 1639.7842866685312,
+      "cosine": 0.049523515104724886,
+      "sse_gain_at_archived_amplitude": -995.116813106481
+    },
+    {
+      "root_archive_index": 5,
+      "H": 1,
+      "required_sse": 14268.769047006284,
+      "dot": -14.702524644863427,
+      "correction_sse": 3.8879110265245798,
+      "cosine": -0.06242240584074327,
+      "sse_gain_at_archived_amplitude": -33.29296031625143
+    },
+    {
+      "root_archive_index": 5,
+      "H": 2,
+      "required_sse": 13580.146770430412,
+      "dot": -396.2278732857301,
+      "correction_sse": 163.63794385185906,
+      "cosine": -0.2657974344165094,
+      "sse_gain_at_archived_amplitude": -956.0936904233192
+    },
+    {
+      "root_archive_index": 5,
+      "H": 3,
+      "required_sse": 26237.9254725655,
+      "dot": -2786.023510352302,
+      "correction_sse": 653.8490583800252,
+      "cosine": -0.672637813970098,
+      "sse_gain_at_archived_amplitude": -6225.896079084629
+    },
+    {
+      "root_archive_index": 5,
+      "H": 4,
+      "required_sse": 24868.747281087406,
+      "dot": -3318.653048758917,
+      "correction_sse": 1471.7798163243795,
+      "cosine": -0.5485465338772529,
+      "sse_gain_at_archived_amplitude": -8109.085913842214
+    },
+    {
+      "root_archive_index": 6,
+      "H": 1,
+      "required_sse": 13449.08054129879,
+      "dot": -40.86755560687417,
+      "correction_sse": 26.679308506992925,
+      "cosine": -0.06822524132080468,
+      "sse_gain_at_archived_amplitude": -108.41441972074126
+    },
+    {
+      "root_archive_index": 6,
+      "H": 2,
+      "required_sse": 18618.97138115747,
+      "dot": 7.055696524755785,
+      "correction_sse": 335.1313386025088,
+      "cosine": 0.0028245842303287238,
+      "sse_gain_at_archived_amplitude": -321.0199455529972
+    },
+    {
+      "root_archive_index": 6,
+      "H": 3,
+      "required_sse": 23327.850573370477,
+      "dot": -437.95559608117367,
+      "correction_sse": 582.2828332961117,
+      "cosine": -0.11882989800465055,
+      "sse_gain_at_archived_amplitude": -1458.194025458459
+    },
+    {
+      "root_archive_index": 6,
+      "H": 4,
+      "required_sse": 24830.00633653572,
+      "dot": -947.4749625058281,
+      "correction_sse": 1066.3730654773929,
+      "cosine": -0.18413008074229395,
+      "sse_gain_at_archived_amplitude": -2961.322990489049
+    },
+    {
+      "root_archive_index": 7,
+      "H": 1,
+      "required_sse": 19064.792244465192,
+      "dot": -7.498716901219445,
+      "correction_sse": 2.287623010988211,
+      "cosine": -0.03590696441539309,
+      "sse_gain_at_archived_amplitude": -17.2850568134271
+    },
+    {
+      "root_archive_index": 7,
+      "H": 2,
+      "required_sse": 22561.234606488015,
+      "dot": -268.619559196291,
+      "correction_sse": 29.8808627267266,
+      "cosine": -0.32715957481096597,
+      "sse_gain_at_archived_amplitude": -567.1199811193086
+    },
+    {
+      "root_archive_index": 7,
+      "H": 3,
+      "required_sse": 24370.289623531666,
+      "dot": -682.8320250593665,
+      "correction_sse": 128.48194341723368,
+      "cosine": -0.38588907886180485,
+      "sse_gain_at_archived_amplitude": -1494.1459935359667
+    },
+    {
+      "root_archive_index": 7,
+      "H": 4,
+      "required_sse": 36459.59668424552,
+      "dot": -1432.2768951377952,
+      "correction_sse": 290.89253937397825,
+      "cosine": -0.4397995337378402,
+      "sse_gain_at_archived_amplitude": -3155.4463296495687
+    }
+  ]
+}

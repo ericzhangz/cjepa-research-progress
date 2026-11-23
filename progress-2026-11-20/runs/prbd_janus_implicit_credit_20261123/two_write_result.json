@@ -1,0 +1,90 @@
+{
+  "inputs": "train 000, writes frame15/frame30, actual H2 frame40",
+  "baseline_loss": 0.08553217219616806,
+  "source_relative_residuals": [
+    0.0008389497277538728,
+    0.0008284208169581547
+  ],
+  "dual_first": {
+    "dual_iterations": 57,
+    "dual_relative_residual": 0.0010051437090678934
+  },
+  "dual_second": {
+    "dual_iterations": 46,
+    "dual_relative_residual": 0.0009512162030077372
+  },
+  "direct": -0.0006656870257475238,
+  "w1_including_its_effect_on_next_receive": 0.006738807358343719,
+  "w2": 0.07885629142968933,
+  "total": 0.08492941176228552,
+  "widths": [
+    {
+      "width": 0.002,
+      "calls": [
+        {
+          "both": 0.08530504072021171,
+          "second_only": 0.08531006177319878,
+          "neither": 0.08553475429120592,
+          "both_forward_relative_residuals": [
+            0.0008513648978424498,
+            0.0007381562536144636
+          ],
+          "second_only_relative_residual": 0.0007383918492425932
+        },
+        {
+          "both": 0.0856690931045398,
+          "second_only": 0.08571916176480131,
+          "neither": 0.08553209304391936,
+          "both_forward_relative_residuals": [
+            0.0008530159681705934,
+            0.0009151321057013239
+          ],
+          "second_only_relative_residual": 0.0009361754440071352
+        }
+      ],
+      "slopes": {
+        "both": 0.09101309608202171,
+        "second_only": 0.10227499790063307,
+        "neither": -0.0006653118216418119
+      },
+      "w1_with_its_effect_on_w2": -0.011261901818611364,
+      "w2_given_fixed_w1": 0.10294030972227489,
+      "total_absolute_discrepancy": 0.006083684319736188,
+      "total_relative_discrepancy": 0.06684405411561348
+    },
+    {
+      "width": 0.001,
+      "calls": [
+        {
+          "both": 0.08543973551769302,
+          "second_only": 0.08545278508833569,
+          "neither": 0.08553314771612434,
+          "both_forward_relative_residuals": [
+            0.000832302006950083,
+            0.0009110138778417641
+          ],
+          "second_only_relative_residual": 0.0009577297350087829
+        },
+        {
+          "both": 0.08559631726139658,
+          "second_only": 0.08559149971556707,
+          "neither": 0.08553182978283103,
+          "both_forward_relative_residuals": [
+            0.0008489029812693829,
+            0.0007448748022129086
+          ],
+          "second_only_relative_residual": 0.0008433029311594511
+        }
+      ],
+      "slopes": {
+        "both": 0.07829087185177996,
+        "second_only": 0.06935731361568803,
+        "neither": -0.0006589666466591537
+      },
+      "w1_with_its_effect_on_w2": 0.008933558236091932,
+      "w2_given_fixed_w1": 0.07001628026234719,
+      "total_absolute_discrepancy": 0.006638539910505559,
+      "total_relative_discrepancy": 0.0781653819655151
+    }
+  ]
+}

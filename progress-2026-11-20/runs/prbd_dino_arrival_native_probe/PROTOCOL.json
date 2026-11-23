@@ -1,0 +1,53 @@
+{
+  "scope": "released weights, fixed deterministic native-interface diagnostic; no training",
+  "episodes": 8,
+  "scene_seed": 611150,
+  "initial_scene": "x,y uniform [185,235]x[190,245], angle uniform [-.15,.15]; agent at x-40,y+48; velocity zero",
+  "source_frames": [
+    0,
+    5,
+    10
+  ],
+  "arrival_frame": 15,
+  "prefix_relative_actions": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0.2,
+      0
+    ]
+  ],
+  "future_relative_actions": [
+    [
+      0,
+      -0.2
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "primitive_steps_per_block": 5,
+  "future_horizons": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "comparisons": [
+    "zero",
+    "full",
+    "deleted_pairing",
+    "direct_arrival"
+  ],
+  "update": "same-depth value(actual successor)-value(issued successor); frozen issued attention column-average pullback; all visible source frames",
+  "future_protocol": "both action futures physically executed from identically replayed factual prefixes; no future observations admitted during model rollout",
+  "acceptance": "zero-state native recovery, zero innovation, source/frame identities, write and next-action read; endpoint and action-effect errors reported without tuning",
+  "limitations": "small constructed contact panel, no hidden condition/history pair, no Gamma truth, no offline response learning, no long-horizon task claim"
+}

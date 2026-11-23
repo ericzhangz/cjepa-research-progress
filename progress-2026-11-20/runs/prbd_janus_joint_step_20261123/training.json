@@ -1,0 +1,189 @@
+{
+  "step_count": 1,
+  "total_loss_before": 0.12872144812718034,
+  "direct_norm": 0.044853828847408295,
+  "credit_first_norm": 0.1356024146080017,
+  "credit_second_norm": 0.06468204408884048,
+  "credit_sum_norm": 0.15194295346736908,
+  "complete_norm": 0.1555255949497223,
+  "cosine_direct_complete": 0.22315439581871033,
+  "reader_reference_max_difference": 1.862645149230957e-09,
+  "training": [
+    {
+      "episode": 0,
+      "loss": [
+        0.010712880641222,
+        0.012898819521069527
+      ],
+      "state_credit_norm_excluding_direct": 0.04196640104055405,
+      "first": {
+        "cg_steps": 18,
+        "normal_relative_residual": 0.0008389497277538728,
+        "recursive_normal_relative_residual": 0.000839048103549163,
+        "write_rms": 0.1255251378845466,
+        "rhs_norm": 4828.261654312621,
+        "recoded_mse_before": 0.006816431234468066,
+        "recoded_mse_linear_after": 0.0008858662793453624,
+        "recoded_mse_finite_after": 0.000836795761367538,
+        "public_mse_before": 0.03392568637781063,
+        "public_mse_finite_after": 0.0447413169572314,
+        "nonlinearity_rms": 0.024053041492824005,
+        "write_seconds": 1.7739254999905825
+      },
+      "second": {
+        "cg_steps": 34,
+        "normal_relative_residual": 0.0008284208169581547,
+        "recursive_normal_relative_residual": 0.0008285299859255174,
+        "write_rms": 0.2148381536999695,
+        "rhs_norm": 403.9161432789402,
+        "recoded_mse_before": 0.005031016208426713,
+        "recoded_mse_linear_after": 0.002631107143469563,
+        "recoded_mse_finite_after": 0.002732830621723975,
+        "public_mse_before": 0.0728300590774716,
+        "public_mse_finite_after": 0.07252530866885676,
+        "nonlinearity_rms": 0.013041038873205513,
+        "write_seconds": 2.919956799945794
+      },
+      "first_dual": {
+        "dual_iterations": 52,
+        "dual_relative_residual": 0.0006877167525504683
+      },
+      "second_dual": {
+        "dual_iterations": 42,
+        "dual_relative_residual": 0.0009435894949133448
+      }
+    },
+    {
+      "episode": 1000,
+      "loss": [
+        0.009763745591044426,
+        0.019635530188679695
+      ],
+      "state_credit_norm_excluding_direct": 0.025315888226032257,
+      "first": {
+        "cg_steps": 22,
+        "normal_relative_residual": 0.0006732384020950279,
+        "recursive_normal_relative_residual": 0.0006732591740264468,
+        "write_rms": 0.14414761541336762,
+        "rhs_norm": 1525.919109050425,
+        "recoded_mse_before": 0.0029643985336324243,
+        "recoded_mse_linear_after": 0.0014925792848488472,
+        "recoded_mse_finite_after": 0.0015108257633737274,
+        "public_mse_before": 0.03113571592766478,
+        "public_mse_finite_after": 0.03708174971672461,
+        "nonlinearity_rms": 0.010332821494885371,
+        "write_seconds": 1.9909649000037462
+      },
+      "second": {
+        "cg_steps": 19,
+        "normal_relative_residual": 0.0006504492209457903,
+        "recursive_normal_relative_residual": 0.000650317718339237,
+        "write_rms": 0.1942472342891815,
+        "rhs_norm": 6257.680022499471,
+        "recoded_mse_before": 0.009785074797645685,
+        "recoded_mse_linear_after": 0.0016531720434628263,
+        "recoded_mse_finite_after": 0.001696831862043712,
+        "public_mse_before": 0.08337303372856729,
+        "public_mse_finite_after": 0.09741444626417473,
+        "nonlinearity_rms": 0.021205012224434314,
+        "write_seconds": 1.7171078999526799
+      },
+      "first_dual": {
+        "dual_iterations": 47,
+        "dual_relative_residual": 0.00078032071476235
+      },
+      "second_dual": {
+        "dual_iterations": 52,
+        "dual_relative_residual": 0.000856964597804776
+      }
+    },
+    {
+      "episode": 2000,
+      "loss": [
+        0.02465178072452545,
+        0.026393713429570198
+      ],
+      "state_credit_norm_excluding_direct": 0.04870344698429108,
+      "first": {
+        "cg_steps": 25,
+        "normal_relative_residual": 0.0009160131884011417,
+        "recursive_normal_relative_residual": 0.0009159710077868377,
+        "write_rms": 0.15575810693410522,
+        "rhs_norm": 139.21525381372481,
+        "recoded_mse_before": 0.002537599098319334,
+        "recoded_mse_linear_after": 0.001337187674594757,
+        "recoded_mse_finite_after": 0.0014011207698558506,
+        "public_mse_before": 0.05291917657490737,
+        "public_mse_finite_after": 0.05741787817377022,
+        "nonlinearity_rms": 0.01291594076191597,
+        "write_seconds": 2.2422676000278443
+      },
+      "second": {
+        "cg_steps": 22,
+        "normal_relative_residual": 0.0008089237015914461,
+        "recursive_normal_relative_residual": 0.0008089228966758611,
+        "write_rms": 0.27277268000725235,
+        "rhs_norm": 7848.946502853916,
+        "recoded_mse_before": 0.018394017519476776,
+        "recoded_mse_linear_after": 0.005346043365022215,
+        "recoded_mse_finite_after": 0.004082114198677425,
+        "public_mse_before": 0.07671716592033889,
+        "public_mse_finite_after": 0.138838288198781,
+        "nonlinearity_rms": 0.048922633834136434,
+        "write_seconds": 1.964450699975714
+      },
+      "first_dual": {
+        "dual_iterations": 28,
+        "dual_relative_residual": 0.0008163604346761002
+      },
+      "second_dual": {
+        "dual_iterations": 57,
+        "dual_relative_residual": 0.00080169338370157
+      }
+    },
+    {
+      "episode": 3000,
+      "loss": [
+        0.007087186444550753,
+        0.017577791586518288
+      ],
+      "state_credit_norm_excluding_direct": 0.059682007879018784,
+      "first": {
+        "cg_steps": 22,
+        "normal_relative_residual": 0.0009711573240155944,
+        "recursive_normal_relative_residual": 0.0009716637027757775,
+        "write_rms": 0.11951671821448948,
+        "rhs_norm": 1004.0843452592987,
+        "recoded_mse_before": 0.002035270449260186,
+        "recoded_mse_linear_after": 0.0013304556427778135,
+        "recoded_mse_finite_after": 0.001349091744673236,
+        "public_mse_before": 0.036683025316035824,
+        "public_mse_finite_after": 0.03759381357930104,
+        "nonlinearity_rms": 0.004430365982686279,
+        "write_seconds": 1.9373694999376312
+      },
+      "second": {
+        "cg_steps": 16,
+        "normal_relative_residual": 0.0006392015622628414,
+        "recursive_normal_relative_residual": 0.0006391706469291776,
+        "write_rms": 0.10977811223541369,
+        "rhs_norm": 2815.5924483460717,
+        "recoded_mse_before": 0.0028054722123259566,
+        "recoded_mse_linear_after": 0.0012868740922273786,
+        "recoded_mse_finite_after": 0.0012927290469468607,
+        "public_mse_before": 0.03501091194094055,
+        "public_mse_finite_after": 0.033780429620621694,
+        "nonlinearity_rms": 0.010085102971358405,
+        "write_seconds": 1.497547599952668
+      },
+      "first_dual": {
+        "dual_iterations": 45,
+        "dual_relative_residual": 0.0008036788678338508
+      },
+      "second_dual": {
+        "dual_iterations": 40,
+        "dual_relative_residual": 0.0009613811584661259
+      }
+    }
+  ]
+}

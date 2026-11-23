@@ -1,0 +1,22 @@
+{
+  "root_index_zero_based": 0,
+  "future_horizon": 2,
+  "parameter_updates": 0,
+  "chart": "one persistent shift per native head/channel, tied over all visible sources; passed through the existing K and V inputs each imagined step",
+  "units": "sum over archived 196 x 394 public encoded coordinates; not pixels",
+  "finite_difference_chart_rms": 0.001,
+  "zero_contrast_vs_archived_max_abs": 5.9604644775390625e-06,
+  "source_east": {
+    "adjoint_dot": 44450.44661679336,
+    "centered_difference_dot": 44449.562356284354,
+    "relative_discrepancy": 1.989317490162173e-05,
+    "cosine_of_output_direction_and_required_residual": 0.48685611997217265
+  },
+  "future_north_minus_hold": {
+    "adjoint_dot": 6845.439977632464,
+    "centered_difference_dot": 6845.862758096806,
+    "relative_discrepancy": 6.176088983658093e-05,
+    "cosine_of_output_direction_and_required_residual": 0.08109039081109261
+  },
+  "cosine_of_source_and_future_state_gradients": 0.022041119646997055
+}
