@@ -1,331 +1,374 @@
-"""Locked R1/R2 learning pilot on the existing ordinary public PushT clips.
+"""One frozen-protocol, full-native ordinary PushT response-learning pilot.
 
-This implements the empty-future-event native response subpath, not the complete
-Q4 conditional response family. There are no counterfactual future labels.
+The former PCA experiment is response_learning_archived_pca.py. This entry
+extends the existing actual visual receipt and author rollout; no synthetic
+future, mode label, endpoint-coordinate probe, or test-set fit is used.
 """
 import argparse
+from dataclasses import replace
+import itertools
 import json
 from pathlib import Path
 import time
-import types
 
 import numpy as np
 import torch
-from torch.utils.checkpoint import checkpoint
 
-import public_pusht_visual_arrival as wiring
-import public_visual_gain_learning as data
-from predictive_relation_learning import goal_mask
-from response_write import write, self_check
+import public_pusht_host as public
+from public_pusht_visual_arrival import PublicVisualArrival, forecast_from_committed
+from conditional_response import NativeConditionalResponse, prepend_actual_event
+from amortized_reception import AmortizedReceiver
+from native_response_data import load_cases
 
 HERE = Path(__file__).resolve().parent
-PREFIX = "response_learning"
-PROTOCOL = dict(
-    fit_ids=[0, 1, 2, 3, 101, 102, 103, 104],
-    confirmation_ids=[405, 406, 407, 409, 410, 411, 412, 413],
-    arrivals_raw=[15, 20, 25, 30], future_raw=[35, 40, 45, 50],
-    response_dimension=2, response_query="five absolute controls at public goal centre (256,256)",
-    response="tanh of two fit-only PCA coordinates of native H1 goal-region visual mean",
-    event_condition="empty v only; not full Q4", write_linearizations=1,
-    numerator_features="1,s(2),tanh(executed action)(10),fixed y(4),s*y(8)",
-    denominator="1+c.r; c=v/(1+L1(v)); bounded r; no epsilon or clipping",
-    initialization="fit-only minimum-norm least squares to bare-native next responses, d=1",
-    optimizer="Adam", learning_rate=.001, updates=16, seed=0,
-    batch="all 8 episodes, sequential microbatches, no prefix detach",
-    loss="mean actual H1-H4 fixed-goal-region visual latent MSE at raw30",
-    host_trainable_parameters=0, rank_rule="dimension times native precision epsilon",
-    scope="receiver-held-out official host training shard; no matched-history truth; no closed loop",
-)
+PROTOCOL = HERE / 'native_response_protocol.json'
+ARMS = ('full', 'zero_all', 'erase_old_before_current', 'skip_current', 'skip_first_write')
 
 
-def save(value, suffix):
-    (HERE / (PREFIX + suffix)).write_text(json.dumps(value, indent=2, allow_nan=False) + "\n", encoding="utf8")
+def write_json(path, value):
+    path.write_text(json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False), encoding='utf8')
 
 
-def checkpoint_native_blocks(model):
-    # Same native operations and weights; recomputation is only a memory policy.
-    transformer = model.predictor.transformer
-    original = transformer.forward
-
-    def forward(this, x):
-        if not torch.is_grad_enabled():
-            return original(x)
-        for attention, feedforward in this.layers:
-            def block(value, attn=attention, ff=feedforward):
-                value = attn(value) + value
-                return ff(value) + value
-            x = checkpoint(block, x, use_reentrant=False)
-        return this.norm(x)
-
-    transformer.forward = types.MethodType(forward, transformer)
-    return original
+def scalar(value):
+    result = float(value.detach()) if torch.is_tensor(value) else float(value)
+    if not np.isfinite(result):
+        raise FloatingPointError('Nonfinite scalar; fixed protocol requires abort')
+    return result
 
 
-def load_panel(model, op, bound, name, indices, expected):
-    binding = json.loads((HERE / (name + ".json")).read_text(encoding="utf8"))
-    old = data.PANEL
-    try:
-        data.PANEL = HERE / (name + ".npz")
-        inputs, commands, ids, _ = data.read_split(indices, binding, bound)
-    finally:
-        data.PANEL = old
-    if ids != expected:
-        raise ValueError("Locked episode split changed")
-    cases = []
+def labels(frame):
+    if frame.ndim == 3:
+        frame = frame[:, None]
+    return dict(visual=frame[..., :384], proprio=frame[:, :, 0, 384:])
+
+
+def actual_cost(frame, goal, alpha):
+    target, reference = labels(frame), labels(goal)
+    return ((target['visual'] - reference['visual']).square().mean((-2, -1))
+            + alpha * (target['proprio'] - reference['proprio']).square().mean(-1))
+
+
+def terminal(pred):
+    return replace(pred, mean={k: v[:, -1:] for k, v in pred.mean.items()},
+                   moments={k: v[:, -1:] for k, v in pred.moments.items()})
+
+
+def replay(receiver, case, goal, root, arm='full'):
+    """Only causal real arrivals; tests/targets are absent from this function."""
+    if arm not in ARMS or root not in (4, 6):
+        raise ValueError((arm, root))
+    state = case.facts[:, :3]
+    receipts = []
+    for j in range(3, root + 1):
+        if arm == 'erase_old_before_current' and j == root:
+            state = case.facts[:, j-3:j]
+        before = state
+        command = case.commands[:, j-1:j]
+        skip = (arm == 'zero_all' or arm == 'skip_current' and j == root
+                or arm == 'skip_first_write' and j == 3)
+        if skip:
+            gain = state.new_zeros(1, 6, 1, 64)
+            state = torch.cat((before, case.facts[:, j:j+1]), 1)[:, -3:]
+        else:
+            prepared = receiver.prepare(before, case.commands[:, j-3:j-1], goal,
+                                        command, 15 - (j - 1), False)
+            state, gain, _ = receiver.receive(prepared, case.visual_caches[j],
+                                              case.facts[:, j], command)
+        receipts.append(dict(index=j, old=before, new=state, gain=gain))
+    return state, receipts
+
+
+def response_calls(case, state, receipts, root, horizon):
+    """Source H+1 and destination H end at exactly the same real observation."""
+    future = case.commands[:, root:root+horizon]
+    conditions_list = [()]
+    if horizon == 4:
+        conditions_list.append(((2, case.facts[:, root+2]),))
+    for conditions in conditions_list:
+        role = 'empty' if not conditions else 'actual_lag2'
+        source_actions, source_conditions = prepend_actual_event(
+            case.commands[:, root-1:root], case.facts[:, root], future, conditions)
+        yield role, 'source', receipts[-1]['old'], case.commands[:, root-3:root-1], source_actions, source_conditions
+        yield role, 'destination', state, case.commands[:, root-2:root], future, conditions
+
+
+def forward(response, call):
+    _, _, frames, history, future, conditions = call
+    return response(frames, history, future, conditions=conditions)
+
+
+def grad_norm(parameters):
+    squares = [p.grad.detach().square().sum() for p in parameters if p.grad is not None]
+    return scalar(torch.stack(squares).sum().sqrt()) if squares else 0.0
+
+
+def set_grad(parameters, enabled):
+    for parameter in parameters:
+        parameter.requires_grad_(enabled)
+
+
+def checks(response, receiver, case, goal, alpha):
     with torch.no_grad():
-        for i, row in enumerate(inputs):
-            frames, prepared = [], []
-            for t in range(11):
-                encoded = model.encode_obs({key: value[:, t:t+1] for key, value in row.items()})
-                frames.append(torch.cat((encoded["visual"][:, 0],
-                                         encoded["proprio"][:, 0, None].expand(-1, 196, -1)), -1))
-                if 3 <= t <= 6:
-                    pixels = model.encoder_transform(row["visual"][:, t].contiguous()).contiguous()
-                    prepared.append(op.prepare_visual(model.encoder.base_model, pixels))
-            cases.append(dict(episode=ids[i], frames=torch.stack(frames, 1),
-                              prepared=prepared, commands=commands[i:i+1],
-                              public_proprio=row["proprio"]))
-            print("encoded", ids[i], flush=True)
-    return cases
+        state, receipts = replay(receiver, case, goal, 6)
+        fullfact = case.facts[:, 4:7]
+        anchor = scalar((state - fullfact).abs().max())
+        snapshot = state.clone()
+        native, native_tokens = forecast_from_committed(
+            response.host, state, case.commands[:, 4:6], case.commands[:, 6:10])
+        empty = response(state, case.commands[:, 4:6], case.commands[:, 6:10])
+        token_parity = torch.equal(empty.tokens, native_tokens)
+        if anchor > 3e-5 or not token_parity or not torch.equal(snapshot, state):
+            raise AssertionError(('zero/native/isolation', anchor, token_parity))
+        calls = list(response_calls(case, state, receipts, 6, 4))
+        for _, side, _, history, future, cond in calls:
+            if history.shape[1] != 2 or future.shape[1] != (5 if side == 'source' else 4):
+                raise AssertionError('source/destination actual action alignment')
+            if any(not 0 < lag < future.shape[1] for lag, _ in cond):
+                raise AssertionError('Condition cannot be its own endpoint')
+    theta = [p for p in response.parameters() if p.requires_grad]
+    set_grad(theta, False)
+    state, receipts = replay(receiver, case, goal, 6)
+    pred = response(state, case.commands[:, 4:6], case.commands[:, 6:10])
+    risk = (pred.expected_goal_cost(labels(goal), alpha)['total'][:, -1]
+            - actual_cost(case.facts[:, 10], goal, alpha)[:, 0]).square().mean()
+    gradient = torch.autograd.grad(risk, receiver.W_u.weight)[0]
+    norm = scalar(gradient.norm())
+    if norm <= 0:
+        raise AssertionError('Real endpoint loss has no native write gradient')
+    set_grad(theta, True)
+    return dict(zero_write_max_abs=anchor, empty_native_tokens_equal=token_parity,
+                public_state_not_mutated=True, endpoint_action_alignment=True,
+                receiver_future_arguments=False, initial_write_gradient_norm=norm,
+                frame_shape=list(state.shape), factual_input_shape=list(case.facts[:, 6].shape))
 
 
-class NativeResponses:
-    """No learned answer head: the same native predictor produces every chi."""
-    def __init__(self, model, op, fit_cases, probe):
-        self.model, self.op, self.probe = model, op, probe
-        self.mask = goal_mask(probe.device)
-        samples = torch.cat([case["frames"][:, 2:11, self.mask, :384].mean(2).reshape(-1, 384)
-                             for case in fit_cases]).double()
-        self.mean = samples.mean(0).float()
-        _, singular, vh = torch.linalg.svd(samples - samples.mean(0), full_matrices=False)
-        self.axes = vh[:2].T.float()
-        self.scale = (singular[:2] / np.sqrt(len(samples) - 1)).float()
-        if not bool((self.scale > 0).all()):
-            raise ArithmeticError("Rank-two empirical observable basis does not exist")
-        self.explained_fraction = float(singular[:2].square().sum() / singular.square().sum())
-
-    def read(self, visual):
-        pooled = visual[..., self.mask, :384].mean(-2)
-        return torch.tanh(((pooled - self.mean) @ self.axes) / self.scale)
-
-    def forecast(self, frames, past_commands, future_commands):
-        commands = torch.cat((past_commands, future_commands[:, :1]), 1)
-        act = self.model.encode_act(commands)[:, :, None].expand(-1, -1, 196, -1)
-        window = torch.cat((frames, act), -1)
-        result = []
-        for h in range(future_commands.shape[1]):
-            output = self.model.predict(window)[:, -1:]
-            result.append(output[:, 0])
-            if h + 1 < future_commands.shape[1]:
-                next_frame = self.model.replace_actions_from_z(output.clone(), future_commands[:, h+1:h+2])
-                window = torch.cat((window, next_frame), 1)[:, -3:]
-        return torch.stack(result, 1)
-
-    def chi(self, frames, past_commands):
-        return self.read(self.forecast(frames, past_commands, self.probe)[:, 0]).flatten()
-
-    def fact(self, case, t):
-        # These are independently encoded factual features, never revised z+.
-        return torch.cat((self.read(case["frames"][:, t]).flatten(),
-                          case["public_proprio"][:, t, :2].tanh().flatten()))
-
-    def arrival(self, old_frames, case, t, u):
-        visual, _ = self.op.read_visual(case["prepared"][t-3], u)
-        current = torch.cat((visual, case["frames"][:, t, :, 384:]), -1)
-        return torch.cat((old_frames[:, 1:], current[:, None]), 1)
-
-    def state_dict(self):
-        return dict(mean=self.mean.cpu(), axes=self.axes.cpu(), scale=self.scale.cpu(),
-                    probe=self.probe.cpu(), explained_fraction=self.explained_fraction)
+def save_checkpoint(response, receiver, step, optimizer_theta=None, optimizer_psi=None):
+    state = dict(step=step, predictor=response.host.predictor.state_dict(),
+                 response_extra={k: v for k, v in response.state_dict().items() if not k.startswith('host.')},
+                 receiver=receiver.state_dict())
+    if optimizer_theta is not None:
+        state.update(optimizer_theta=optimizer_theta.state_dict(), optimizer_psi=optimizer_psi.state_dict())
+    torch.save(state, HERE / ('native_response_initial_checkpoint.pt' if step == 0 else 'native_response_checkpoint.pt'))
 
 
-class RationalLaw(torch.nn.Module):
-    """One globally nonzero local rational chart; not inferred physical K."""
-    def __init__(self):
-        super().__init__()
-        self.numerator = torch.nn.Parameter(torch.zeros(2, 25))
-        self.denominator = torch.nn.Parameter(torch.zeros(2, 16))
+def fit(response, receiver, cases, goals, protocol):
+    learning = protocol['learning']
+    theta = [p for p in response.parameters() if p.requires_grad]
+    psi = list(receiver.parameters())
+    theta_opt = torch.optim.Adam(theta, lr=learning['theta_learning_rate'])
+    psi_opt = torch.optim.Adam(psi, lr=learning['psi_learning_rate'])
+    schedule = list(itertools.product(range(2), range(8), range(2), (1, 4)))
+    if len(schedule) != learning['joint_updates']:
+        raise AssertionError('Frozen schedule changed')
+    trace = HERE / 'native_response_training.jsonl'
+    if trace.exists():
+        raise FileExistsError('Do not rerun or overwrite the fixed training trace')
+    alpha = learning['alpha']
+    started = time.monotonic()
+    with trace.open('x', encoding='utf8') as stream:
+        for step, (cycle, index, goal_index, horizon) in enumerate(schedule, 1):
+            case, goal = cases[index].case_to('cuda'), goals[goal_index].cuda()
+            target = labels(case.facts[:, 6+horizon])
+            truth = actual_cost(case.facts[:, 6+horizon], goal, alpha)[:, 0]
+            theta_opt.zero_grad(set_to_none=True)
+            psi_opt.zero_grad(set_to_none=True)
+            set_grad(theta, True)
+            with torch.no_grad():
+                state, receipts = replay(receiver, case, goal, 6)
+            calls = list(response_calls(case, state, receipts, 6, horizon))
+            physical = []
+            for call in calls:
+                pred = forward(response, call)
+                terms = response.calibration_loss(terminal(pred), target)
+                physical.append({name: scalar(value) for name, value in terms.items()})
+                (terms['total'] / len(calls)).backward()
+                del pred, terms
+            theta_gradient = grad_norm(theta)
+            torch.nn.utils.clip_grad_norm_(theta, learning['gradient_clip_L2'], error_if_nonfinite=True)
+            theta_opt.step()
+            theta_opt.zero_grad(set_to_none=True)
+            set_grad(theta, False)
+            state, receipts = replay(receiver, case, goal, 6)
+            calls = list(response_calls(case, state, receipts, 6, horizon))
+            task = []
+            for call_index, call in enumerate(calls):
+                pred = forward(response, call)
+                score = pred.expected_goal_cost(labels(goal), alpha)['total'][:, -1]
+                loss = (score - truth).square().mean()
+                task.append(dict(condition=call[0], side=call[1], prediction=scalar(score[0]),
+                                 truth=scalar(truth[0]), risk=scalar(loss)))
+                (loss / len(calls)).backward(retain_graph=call_index < len(calls)-1)
+                del pred, score, loss
+            psi_gradient = grad_norm(psi)
+            torch.nn.utils.clip_grad_norm_(psi, learning['gradient_clip_L2'], error_if_nonfinite=True)
+            psi_opt.step()
+            set_grad(theta, True)
+            row = dict(step=step, cycle=cycle, episode=case.episode, goal=goal_index, horizon=horizon,
+                       physical=physical, task=task, theta_gradient_norm=theta_gradient,
+                       psi_gradient_norm=psi_gradient,
+                       receipt_gain_norms=[scalar(r['gain'].norm()) for r in receipts],
+                       elapsed_seconds=time.monotonic()-started,
+                       cuda_peak_allocated_bytes=torch.cuda.max_memory_allocated())
+            stream.write(json.dumps(row, allow_nan=False) + '\n')
+            stream.flush()
+            print('update', step, 'episode', case.episode, 'H', horizon,
+                  'physical', np.mean([p['total'] for p in physical]),
+                  'task', np.mean([p['risk'] for p in task]),
+                  'elapsed', round(row['elapsed_seconds'], 1), flush=True)
+            del state, receipts, calls, case, goal, target, truth
+    save_checkpoint(response, receiver, len(schedule), theta_opt, psi_opt)
 
-    @staticmethod
-    def features(s, a, y):
-        r = torch.cat((s, a.flatten().tanh(), y))
-        return r, torch.cat((r.new_ones(1), r, (s[:, None] * y[None]).flatten()))
 
-    def forward(self, s, a, y):
-        r, phi = self.features(s, a, y)
-        c = self.denominator / (1 + self.denominator.abs().sum(1, keepdim=True))
-        p = self.numerator @ phi
-        d = 1 + c @ r
-        if not bool(torch.isfinite(d).all()) or not bool((d > 0).all()):
-            raise ArithmeticError("The fixed rational chart lost its positive denominator")
-        return p / d, p, d
-
-
-def initialize(law, reader, cases):
-    features, targets, rows = [], [], []
+def evaluate(response, receiver, cases, goals, alpha, *, initialization=False):
+    rows, continuations, tensors = [], [], []
+    arms = ('full',) if initialization else ARMS
     with torch.no_grad():
-        for case in cases:
-            for t in range(3, 7):
-                s = reader.chi(case["frames"][:, t-3:t], case["commands"][:, t-3:t-1])
-                target = reader.chi(case["frames"][:, t-2:t+1], case["commands"][:, t-2:t])
-                _, phi = law.features(s, case["commands"][:, t-1], reader.fact(case, t))
-                features.append(phi.cpu().double())
-                targets.append(target.cpu().double())
-                rows.append(dict(episode=case["episode"], arrival_raw=5*t,
-                                 before=s.cpu().tolist(), bare_after=target.cpu().tolist()))
-        x, y = torch.stack(features), torch.stack(targets)
-        solution = torch.linalg.lstsq(x, y, driver="gelsd")
-        law.numerator.copy_(solution.solution.T.to(law.numerator))
-    return dict(samples=len(x), design_rank=int(solution.rank),
-                singular_values=solution.singular_values.tolist(),
-                native_initialization_response_MSE=float((x @ solution.solution-y).square().mean()),
-                rows=rows)
+        for cpu_case in cases:
+            case = cpu_case.case_to('cuda')
+            for goal_index, cpu_goal in enumerate(goals):
+                goal = cpu_goal.cuda()
+                for root in (4, 6):
+                    for arm in arms:
+                        state, receipts = replay(receiver, case, goal, root, arm)
+                        pred = response(state, case.commands[:, root-2:root], case.commands[:, root:root+4])
+                        score = pred.expected_goal_cost(labels(goal), alpha)['total']
+                        mean, actual = pred.mean, case.public_labels(slice(root+1, root+5))
+                        truth = actual_cost(case.facts[:, root+1:root+5], goal, alpha)
+                        point = ((mean['visual'] - labels(goal)['visual']).square().mean((-2,-1))
+                                 + alpha * (mean['proprio'] - labels(goal)['proprio']).square().mean(-1))
+                        for h in range(4):
+                            saved_score, saved_truth = scalar(score[0,h]), scalar(truth[0,h])
+                            saved_point = scalar(point[0,h])
+                            rows.append(dict(episode=case.episode, goal=goal_index, root=root, arm=arm,
+                                             horizon=h+1, prediction=saved_score, truth=saved_truth,
+                                             risk=(saved_score-saved_truth)**2,
+                                             original_point_cost=saved_point,
+                                             original_point_risk=(saved_point-saved_truth)**2,
+                                             visual_mse=scalar((mean['visual'][:,h]-actual['visual'][:,h]).square().mean()),
+                                             proprio_mse=scalar((mean['proprio'][:,h]-actual['proprio'][:,h]).square().mean()),
+                                             visual_moment_mse=scalar((pred.moments['visual'][:,h]-actual['visual'][:,h].square().mean(-1)).square().mean()),
+                                             proprio_moment_mse=scalar((pred.moments['proprio'][:,h]-actual['proprio'][:,h].square().mean(-1)).square().mean()),
+                                             gain_norm=scalar(receipts[-1]['gain'].norm())))
+                        tensors.append(dict(episode=case.episode, goal=goal_index, root=root, arm=arm,
+                                            arrived_public=state[:,-1].cpu(), gain=receipts[-1]['gain'].cpu(),
+                                            future_visual=pred.mean['visual'].cpu(), future_proprio=pred.mean['proprio'].cpu()))
+                        if arm == 'full':
+                            for horizon in (1,4):
+                                paired = {}
+                                calibration = {}
+                                for call in response_calls(case,state,receipts,root,horizon):
+                                    conditional = forward(response,call)
+                                    value = scalar(conditional.expected_goal_cost(labels(goal),alpha)['total'][0,-1])
+                                    target = scalar(actual_cost(case.facts[:,root+horizon],goal,alpha)[0,0])
+                                    paired.setdefault(call[0],{})[call[1]] = value
+                                    calibration.setdefault(call[0],{})[call[1]] = {
+                                        key:scalar(val) for key,val in response.calibration_loss(
+                                            terminal(conditional),labels(case.facts[:,root+horizon])).items()}
+                                for condition, values in paired.items():
+                                    continuations.append(dict(episode=case.episode,goal=goal_index,root=root,
+                                                              horizon=horizon,condition=condition,truth=target,
+                                                              **values,shift_squared=(values['destination']-values['source'])**2,
+                                                              calibration=calibration[condition],
+                                                              source_risk=(values['source']-target)**2,
+                                                              destination_risk=(values['destination']-target)**2))
+                        del pred, state, receipts
+            print('evaluated', 'initial' if initialization else 'final', case.episode, flush=True)
+    differences = []
+    if not initialization:
+        by_key = {(r['episode'],r['goal'],r['root'],r['horizon'],r['arm']):r for r in rows}
+        for row in rows:
+            if row['arm'] != 'full':
+                continue
+            key = (row['episode'],row['goal'],row['root'],row['horizon'])
+            for arm in ARMS[1:]:
+                control = by_key[key+(arm,)]
+                delta = row['prediction'] - control['prediction']
+                gain = control['risk'] - row['risk']
+                identity = 2*delta*(row['truth']-control['prediction']) - delta**2
+                if abs(gain-identity)>1e-7:
+                    raise AssertionError('Directed actual-risk identity')
+                differences.append(dict(episode=row['episode'],goal=row['goal'],root=row['root'],
+                                        horizon=row['horizon'],control=arm,delta=delta,risk_gain=gain,
+                                        directed_term=2*delta*(row['truth']-control['prediction']),
+                                        magnitude_cost=delta**2))
+    summary = {}
+    for arm in arms:
+        summary[arm] = {str(h):{field:float(np.mean([r[field] for r in rows if r['arm']==arm and r['horizon']==h]))
+                              for field in ('risk','visual_mse','proprio_mse','visual_moment_mse','proprio_moment_mse','original_point_risk')}
+                        for h in (1,4)}
+    result = dict(status='initialization' if initialization else 'final_fixed_update64',summary=summary,
+                  rows=rows,continuations=continuations,differences=differences)
+    return result,tensors
 
 
-def replay(reader, law, case, *, learn=False, reset=False, audit=False):
-    frames = case["frames"][:, :3]
-    s = reader.chi(frames, case["commands"][:, :2])
-    receipts, retained = [], []
-    for t in range(3, 7):
-        if reset:
-            s = reader.chi(case["frames"][:, t-3:t], case["commands"][:, t-3:t-1])
-        y = reader.fact(case, t)
-        target, p, d = law(s, case["commands"][:, t-1], y)
-        # Capture the old factual window once: the callback must not use a later commit.
-        old_frames = frames
-        def response(u, old=old_frames, index=t):
-            return reader.chi(reader.arrival(old, case, index, u), case["commands"][:, index-2:index])
-        zero = frames.new_zeros(1, 6, 1, 64)
-        u, receipt = write(response, target, zero, steps=PROTOCOL["write_linearizations"], create_graph=learn)
-        frames = reader.arrival(old_frames, case, t, u)
-        s_after = reader.chi(frames, case["commands"][:, t-2:t])
-        receipts.append(dict(arrival_raw=t*5, old_response=s.detach().cpu().tolist(),
-                             fixed_fact=y.cpu().tolist(), target=target.detach().cpu().tolist(),
-                             numerator=p.detach().cpu().tolist(), denominator=d.detach().cpu().tolist(),
-                             submitted_response=s_after.detach().cpu().tolist(), solver=receipt))
-        if audit:
-            retained.append(dict(old_frames=old_frames.detach(), old_response=s.detach(),
-                                 submitted_frames=frames.detach(), write=u.detach(), fact=y.detach()))
-        s = s_after  # The response actually realized by the shared host, not the target.
-        if not learn:
-            s, frames = s.detach(), frames.detach()
-    prediction = reader.forecast(frames, case["commands"][:, 4:6], case["commands"][:, 6:10])
-    error = (prediction[..., :384] - case["frames"][:, 7:11, :, :384]).square()
-    loss = error[:, :, reader.mask].mean()
-    metrics = dict(goal_visual_MSE_by_H=error[:, :, reader.mask].detach().double().mean((0, 2, 3)).cpu().tolist(),
-                   visual_MSE_by_H=error.detach().double().mean((0, 2, 3)).cpu().tolist())
-    return loss, metrics, receipts, prediction, retained
-
-
-def baseline(reader, case):
-    with torch.no_grad():
-        prediction = reader.forecast(case["frames"][:, 4:7], case["commands"][:, 4:6], case["commands"][:, 6:10])
-        error = (prediction[..., :384] - case["frames"][:, 7:11, :, :384]).double().square()
-        return prediction, dict(goal_visual_MSE_by_H=error[:, :, reader.mask].mean((0, 2, 3)).cpu().tolist(),
-                                visual_MSE_by_H=error.mean((0, 2, 3)).cpu().tolist())
+def sequential_gradient_check(response,receiver,case,goal,alpha):
+    theta = [p for p in response.parameters() if p.requires_grad]
+    set_grad(theta,False)
+    state,receipts = replay(receiver,case,goal,6)
+    pred = response(state,case.commands[:,4:6],case.commands[:,6:10])
+    score = pred.expected_goal_cost(labels(goal),alpha)['total'][0,-1]
+    loss = (score-actual_cost(case.facts[:,10],goal,alpha)[0,0]).square()
+    grads = torch.autograd.grad(loss,[r['gain'] for r in receipts],allow_unused=True)
+    result = dict(episode=case.episode,root=6,horizon=4,condition='empty',
+                  risk=scalar(loss),gradient_norms={str(r['index']):None if g is None else scalar(g.norm())
+                                                  for r,g in zip(receipts,grads)},
+                  first_receipt_frame_outside_current_window=True)
+    set_grad(theta,True)
+    return result
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--run", action="store_true")
+    parser.add_argument('mode',choices=('check','run','evaluate','evaluate-initial'))
     args = parser.parse_args()
-    if not args.run:
-        print(json.dumps(PROTOCOL, indent=2)); return
-    if (HERE / (PREFIX + "_result.json")).exists():
-        raise FileExistsError("A completed locked experiment cannot be overwritten")
-    protocol_file = HERE / (PREFIX + "_protocol.json")
-    if protocol_file.exists() and json.loads(protocol_file.read_text(encoding="utf8")) != PROTOCOL:
-        raise ValueError("Frozen protocol changed")
-    save(PROTOCOL, "_protocol.json")
-    save(self_check(), "_solver_check.json")
-    torch.manual_seed(0)
+    protocol = json.loads(PROTOCOL.read_text(encoding='utf8'))
     torch.set_num_threads(2)
-    torch.use_deterministic_algorithms(True)
-    torch.backends.cuda.matmul.allow_tf32 = False
-    torch.backends.cudnn.allow_tf32 = False
-    start = time.perf_counter()
-    with wiring.public.offline_author_imports():
-        from datasets.pusht import PushTManifest, pusht_normalization
-        from datasets.common import normalize
-        model, bound, metadata = wiring.public.load_public_host()
-        op = wiring.PublicVisualArrival(model)
-        fit = load_panel(model, op, bound, "public_prefix_panel", list(range(8)), PROTOCOL["fit_ids"])
-        test = load_panel(model, op, bound, "fresh_prefix_panel", list(range(8)), PROTOCOL["confirmation_ids"])
-        normal = pusht_normalization(PushTManifest(wiring.public.ASSETS / "pusht_manifest.json"))
-        probe = normalize(torch.full((1, 5, 2), 256.), normal["action_mean"], normal["action_std"]).reshape(1, 1, 10).cuda()
-        reader = NativeResponses(model, op, fit, probe)
-        original_forward = model.predictor.transformer.forward
-        with torch.no_grad():
-            check_before = reader.chi(fit[0]["frames"][:, :3], fit[0]["commands"][:, :2])
-        checkpoint_native_blocks(model)
-        parity_input = fit[0]["frames"][:, :3].detach().requires_grad_(True)
-        check_after = reader.chi(parity_input, fit[0]["commands"][:, :2])
-        torch.testing.assert_close(check_before, check_after, rtol=0, atol=0)
-        parity_error = float((check_before-check_after).detach().abs().max())
-        del check_after, parity_input
-        law = RationalLaw().cuda()
-        initialization = initialize(law, reader, fit)
-        save(initialization, "_initialization.json")
-        torch.save(dict(protocol=PROTOCOL, reader=reader.state_dict(), law=law.state_dict()), HERE / (PREFIX + "_initial.pt"))
-        # Anchor the actual encoded arrival and native query at the same interface.
-        with torch.no_grad():
-            zero_visual, _ = op.read_visual(fit[0]["prepared"][0], torch.zeros(1,6,1,64,device="cuda"))
-            zero_error = float((zero_visual-fit[0]["frames"][:,3,:,:384]).abs().max())
-            # Existing selective_expression_probe.json declares 3e-5 for this
-            # explicit-softmax vs author attention path, before this experiment.
-            torch.testing.assert_close(zero_visual, fit[0]["frames"][:,3,:,:384], rtol=0, atol=3e-5)
-        save(dict(zero_visual_max_error=zero_error, checkpoint_forward_max_error=parity_error,
-                  empirical_basis_variance=reader.explained_fraction, metadata=metadata), "_host_check.json")
-        trace = []
-        optimizer = torch.optim.Adam(law.parameters(), lr=PROTOCOL["learning_rate"])
-        for step in range(PROTOCOL["updates"] + 1):
-            begun = time.perf_counter()
-            optimizer.zero_grad(set_to_none=True)
-            losses, summaries = [], []
-            for case in fit:
-                loss, metrics, receipts, prediction, _ = replay(reader, law, case, learn=step < PROTOCOL["updates"])
-                if not torch.isfinite(loss):
-                    raise ArithmeticError("Nonfinite real-future loss; no coefficient or solver retry")
-                losses.append(float(loss.detach()))
-                summaries.append(dict(episode=case["episode"], metrics=metrics, receipts=receipts))
-                if step < PROTOCOL["updates"]:
-                    (loss / len(fit)).backward()
-                del prediction, loss
-            grad = {name: float(p.grad.norm()) if p.grad is not None else None for name,p in law.named_parameters()}
-            record = dict(step=step, loss=float(np.mean(losses)), per_episode_loss=losses, gradient_norm=grad,
-                          elapsed=time.perf_counter()-begun, max_gpu_allocated=torch.cuda.max_memory_allocated())
-            trace.append(record); save(trace, "_trace.json")
-            save(summaries, "_latest_fit.json")
-            print("fit", record, flush=True)
-            if step < PROTOCOL["updates"]:
-                optimizer.step()
-            torch.save(dict(protocol=PROTOCOL, reader=reader.state_dict(), law=law.state_dict(),
-                            updates_completed=min(step+1, PROTOCOL["updates"])), HERE/(PREFIX+"_checkpoint.pt"))
-        rows, tensors = [], []
-        for case in test:
-            bare, bare_score = baseline(reader, case)
-            loss, score, receipts, prediction, retained = replay(reader, law, case, audit=True)
-            _, reset_score, _, reset_prediction, _ = replay(reader, law, case, reset=True)
-            rows.append(dict(episode=case["episode"], bare=bare_score, real=score,
-                             reset_old_response=reset_score, receipts=receipts,
-                             final_native_input_RMS=float((retained[-1]["submitted_frames"]-case["frames"][:,4:7]).square().mean().sqrt()),
-                             final_output_change_by_H=(prediction.detach()-bare).double().square().mean((0,2,3)).sqrt().cpu().tolist()))
-            tensors.append(dict(episode=case["episode"], real=prediction.detach().cpu(), bare=bare.cpu(),
-                                reset=reset_prediction.detach().cpu(), target=case["frames"][:,7:11].cpu(),
-                                retained=[{k:v.cpu() for k,v in item.items()} for item in retained]))
-            print("confirm", case["episode"], score, flush=True)
-            del loss, prediction, reset_prediction, retained
-        result = dict(protocol=PROTOCOL, initialization=initialization, trace=trace, confirmation=rows,
-                      seconds=time.perf_counter()-start,
-                      limitations=["empty-v native responses only; future evidence closure not implemented",
-                                   "fixed q probe lacks matched physical counterfactual supervision",
-                                   "no paired same-input historical truth; history intervention is not correctness",
-                                   "one local solve; realized response residual must be reported, not assumed zero"])
-        save(result, "_result.json")
-        torch.save(tensors, HERE/(PREFIX+"_confirmation.pt"))
-        model.predictor.transformer.forward = original_forward
-        print("complete", result["seconds"], flush=True)
+    torch.backends.cuda.matmul.allow_tf32=False
+    torch.backends.cudnn.allow_tf32=False
+    torch.manual_seed(protocol['learning']['seed'])
+    np.random.seed(protocol['learning']['seed'])
+    with public.offline_author_imports():
+        model,bound,host_metadata=public.load_public_host()
+        op=PublicVisualArrival(model)
+        response=NativeConditionalResponse(model,checkpoint_blocks=True).cuda().eval()
+        receiver=AmortizedReceiver(model,op).cuda().eval()
+        fit_cases,eval_cases,goals,data_metadata=load_cases(model,op,bound,protocol)
+        alpha=protocol['learning']['alpha']
+        if args.mode in ('check','run'):
+            check=checks(response,receiver,fit_cases[0].case_to('cuda'),goals[0].cuda(),alpha)
+            write_json(HERE/'native_response_checks.json',dict(**check,host=host_metadata,data=data_metadata,
+                       theta_parameters=sum(p.numel() for p in response.parameters() if p.requires_grad),
+                       psi_parameters=sum(p.numel() for p in receiver.parameters()),
+                       train_eval_mode='eval; dropout disabled, parameter gradients enabled as specified'))
+            print('checks passed',check,flush=True)
+        if args.mode=='check':
+            return
+        if args.mode=='run':
+            if (HERE/'native_response_training.jsonl').exists():
+                raise FileExistsError('Fixed pilot already started; do not repeat fitting')
+            save_checkpoint(response,receiver,0)
+            initial,_=evaluate(response,receiver,eval_cases,goals,alpha,initialization=True)
+            write_json(HERE/'native_response_initial.json',initial)
+            fit(response,receiver,fit_cases,goals,protocol)
+        else:
+            initial_mode=args.mode=='evaluate-initial'
+            checkpoint=torch.load(HERE/('native_response_initial_checkpoint.pt' if initial_mode else 'native_response_checkpoint.pt'),map_location='cuda')
+            if checkpoint['step']!=(0 if initial_mode else protocol['learning']['joint_updates']):
+                raise ValueError('Evaluation requires the locked final checkpoint')
+            model.predictor.load_state_dict(checkpoint['predictor'])
+            response.load_state_dict(checkpoint['response_extra'],strict=False)
+            receiver.load_state_dict(checkpoint['receiver'])
+            del checkpoint
+            if initial_mode:
+                initial,_=evaluate(response,receiver,eval_cases,goals,alpha,initialization=True)
+                write_json(HERE/'native_response_initial.json',initial)
+                return
+        result,tensors=evaluate(response,receiver,eval_cases,goals,alpha)
+        result['sequential_gradient']=sequential_gradient_check(response,receiver,eval_cases[0].case_to('cuda'),goals[0].cuda(),alpha)
+        write_json(HERE/'native_response_evaluation.json',result)
+        torch.save(tensors,HERE/'native_response_tensors.pt')
+        print(json.dumps(result['summary'],indent=2),flush=True)
 
 
-if __name__ == "__main__":
+if __name__=='__main__':
     main()

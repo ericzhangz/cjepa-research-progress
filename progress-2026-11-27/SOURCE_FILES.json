@@ -3,7 +3,7 @@
   "copied_files": [
     {
       "path": "runs/prbd_current_frame_read_20261124/response_learning.py",
-      "bytes": 18091,
+      "bytes": 21238,
       "identical_to_local_source": true
     },
     {
@@ -13,12 +13,12 @@
     },
     {
       "path": "runs/prbd_current_frame_read_20261124/response_audit.py",
-      "bytes": 16778,
+      "bytes": 16791,
       "identical_to_local_source": true
     },
     {
       "path": "runs/prbd_current_frame_read_20261124/response_native_gradient_check.py",
-      "bytes": 11429,
+      "bytes": 11442,
       "identical_to_local_source": true
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "path": "runs/prbd_current_frame_read_20261124/public_pusht_visual_arrival.py",
-      "bytes": 20418,
+      "bytes": 27165,
       "identical_to_local_source": true
     },
     {
@@ -171,6 +171,112 @@
       "bytes": 1099,
       "identical_to_local_source": true,
       "source_filename": "LICENSE"
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/amortized_reception.py",
+      "bytes": 12302,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/conditional_response.py",
+      "bytes": 18964,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_response_data.py",
+      "bytes": 11432,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_response_consumption_audit.py",
+      "bytes": 5230,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/summarize_native_response.py",
+      "bytes": 3151,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/test_amortized_reception.py",
+      "bytes": 11103,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/test_conditional_response.py",
+      "bytes": 15828,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_learning_archived_pca.py",
+      "bytes": 18173,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_task_path_check.py",
+      "bytes": 9446,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_response_protocol.json",
+      "bytes": 13324,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_response_checks.json",
+      "bytes": 3628,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_response_execution.json",
+      "bytes": 3259,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_response_initial.json",
+      "bytes": 160493,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_response_evaluation.json",
+      "bytes": 610623,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_response_consumption.json",
+      "bytes": 109707,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_response_summary.json",
+      "bytes": 21887,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_response_trace_checks.json",
+      "bytes": 1951,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/native_response_training.jsonl",
+      "bytes": 84188,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/official_pusht_history.json",
+      "bytes": 5004,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_assets/pusht_manifest.json",
+      "bytes": 7805,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/NATIVE_RESPONSE_REPORT.md",
+      "bytes": 19455,
+      "identical_to_local_source": false,
+      "publication_edits": "Relative method link, portable command examples, functional heading, explicit omitted-asset notice; numerical contents retained."
     }
   ],
   "parameter_exports": [
@@ -191,8 +297,16 @@
     "DINO encoder weights",
     "public world-model checkpoint",
     "response_learning_confirmation.pt",
-    "response_learning_audit.pt"
+    "response_learning_audit.pt",
+    "official_pusht_history.npz",
+    "native_response_initial_checkpoint.pt",
+    "native_response_checkpoint.pt",
+    "native_response_tensors.pt",
+    "native_response_consumption_tensors.pt"
   ],
   "source_proposals_modified": false,
-  "experiments_during_publication": 0
+  "experiments_during_publication": 0,
+  "updated": "2026-11-28",
+  "native_response_training_joint_updates": 64,
+  "native_response_optimizer_steps": 128
 }

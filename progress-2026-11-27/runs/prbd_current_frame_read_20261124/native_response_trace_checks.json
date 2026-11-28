@@ -1,0 +1,83 @@
+{
+  "scope": "Implementation check on original real public clip with fixed final update64 weights; no scientific fitting",
+  "checkpoint_step": 64,
+  "parameter_updates": 0,
+  "torch": "2.1.1+cu121",
+  "H1_public_equal": {
+    "visual": true,
+    "proprio": true
+  },
+  "H1_public_max_abs_difference": {
+    "visual": 0.0,
+    "proprio": 0.0
+  },
+  "H1_moments_equal": {
+    "visual": false,
+    "proprio": false
+  },
+  "H1_moments_max_abs_difference": {
+    "visual": 4.76837158203125e-07,
+    "proprio": 1.4901161193847656e-08
+  },
+  "H1_cost_equal": {
+    "visual": true,
+    "proprio": false,
+    "total": true
+  },
+  "H1_cost_max_abs_difference": {
+    "visual": 0.0,
+    "proprio": 2.9802322387695312e-08,
+    "total": 0.0
+  },
+  "mutable_action_difference": 4.982562065124512,
+  "terminal_checks": {
+    "empty": {
+      "cost_equal": true,
+      "cost_max_abs_difference": 0.0,
+      "risk_equal": true,
+      "risk_max_abs_difference": 0.0,
+      "gradient_parameters": [
+        "committed_frames",
+        "visual_moment.weight",
+        "proprio_moment.weight",
+        "predictor_first_QKV.weight"
+      ],
+      "gradients_equal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "max_gradient_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "conditioned": {
+      "cost_equal": true,
+      "cost_max_abs_difference": 0.0,
+      "risk_equal": true,
+      "risk_max_abs_difference": 0.0,
+      "gradient_parameters": [
+        "committed_frames",
+        "visual_moment.weight",
+        "proprio_moment.weight",
+        "predictor_first_QKV.weight"
+      ],
+      "gradients_equal": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "max_gradient_difference": [
+        3.4924596548080444e-10,
+        0.0,
+        0.0,
+        2.7939677238464355e-09
+      ]
+    }
+  }
+}

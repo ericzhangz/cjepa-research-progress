@@ -1,5 +1,7 @@
 # 已执行实现与信息流
 
+> 本文件保留11月27日首次发布的16步PCA子路径。11月28日完整原生响应实现及数据见 [本轮报告](runs/prbd_current_frame_read_20261124/NATIVE_RESPONSE_REPORT.md)。
+
 本文件描述本目录源码执行的运算。有限 Q4 参考与 DINO 学习脚本是两项不同的实现；后者只使用空后继事件 `v=∅`。
 
 ## 1. 宿主与张量
@@ -90,7 +92,7 @@ u=J^\dagger\,[T-R(0)].
 ## 6. 发布代码的调用关系
 
 ```text
-response_learning.py
+response_learning_archived_pca.py
   ├─ public_visual_gain_learning.read_split       原公开输入与归一化
   ├─ predictive_relation_learning.goal_mask       固定六patch掩码
   ├─ NativeResponses.chi / RationalLaw            原生响应与p/d

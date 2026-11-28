@@ -1,42 +1,43 @@
 # PRBD 代码与实测记录 · 2026-11-27
 
-本目录发布有限响应核验、DINO 原生接续子路径、一次16步离线学习、固定输入干预、原生梯度核验和配对计分实现。源代码与本地对应文件逐字节相同；小型参数由已有检查点转换为 JSON，转换后逐元素复原一致。此次发布未运行新训练或规划实验。
+**本目录于2026-11-28更新，沿用11月27日发布位置。** 新增完整原生响应接续、真实PushT单轨64次联合更新、同事实输入介入与逐样本结果。此前16步PCA子路径的代码、结果和有限核验仍保留，未以新结果覆盖旧数据。此次发布没有运行新训练或规划。
 
-## 内容与范围
+## 本次更新
 
-| 内容 | 文件 | 已执行范围 |
-|---|---|---|
-| 有限模型 Q1–Q4、有理接续核验 | [代码](research_probes/prbd_observation_equivalence.py) · [结果](research_probes/results/prbd_observation_equivalence_rational_audit.json) | 已知有限核下的代数、响应坐标及接续核验；非神经模型实验 |
-| DINO 接续学习 | [代码](runs/prbd_current_frame_read_20261124/response_learning.py) · [结果](runs/prbd_current_frame_read_20261124/response_learning_result.json) | 空后继事件 v=∅，2维响应，8回合拟合、8回合确认 |
-| 原生约束写入 | [代码](runs/prbd_current_frame_read_20261124/response_write.py) · [数值检查](runs/prbd_current_frame_read_20261124/response_learning_solver_check.json) | 实验每次到达使用1次局部线性化 |
-| 固定同一输入的旧响应干预 | [代码](runs/prbd_current_frame_read_20261124/response_audit.py) · [结果](runs/prbd_current_frame_read_20261124/response_learning_audit.json) | 固定当前事实和原生窗口，只替换 R1 的旧响应 |
-| 原生梯度 | [代码](runs/prbd_current_frame_read_20261124/response_native_gradient_check.py) · [结果](runs/prbd_current_frame_read_20261124/response_native_gradient_check.json) | 1个拟合回合、2个参数坐标、2个有限差分步长 |
-| 固定候选配对计分 | [代码](runs/prbd_current_frame_read_20261124/planning_pair_metrics.py) | 布尔成功标签上的数值单元检查；未运行模拟器候选评估 |
+[完整事实报告](runs/prbd_current_frame_read_20261124/NATIVE_RESPONSE_REPORT.md) · [实际计算与信息流](NATIVE_RESPONSE_IMPLEMENTATION.md) · [数值汇总](runs/prbd_current_frame_read_20261124/native_response_summary.json) · [执行协议](runs/prbd_current_frame_read_20261124/native_response_protocol.json)
 
-[完整计算与输入流](IMPLEMENTATION.md) · [实验数据表](RESULTS.md) · [有限核验说明](FINITE_REFERENCE.md) · [文件清单](SOURCE_FILES.json) · [JSON汇总](SUMMARY.json)
+| 内容 | 文件 |
+|---|---|
+| 原生接收：旧准备、当前事实、完整视觉写入 | [amortized_reception.py](runs/prbd_current_frame_read_20261124/amortized_reception.py) |
+| 同一predictor的条件响应、二阶矩和实际评分 | [conditional_response.py](runs/prbd_current_frame_read_20261124/conditional_response.py) |
+| 真实单轨序贯学习与固定删除对照 | [response_learning.py](runs/prbd_current_frame_read_20261124/response_learning.py) |
+| 64次联合更新完整记录 | [JSONL](runs/prbd_current_frame_read_20261124/native_response_training.jsonl) |
+| 初始／最终逐样本测量 | [初始](runs/prbd_current_frame_read_20261124/native_response_initial.json) · [最终](runs/prbd_current_frame_read_20261124/native_response_evaluation.json) |
+| 固定旧预测帧，仅改变当前线索接收 | [代码](runs/prbd_current_frame_read_20261124/native_response_consumption_audit.py) · [JSON](runs/prbd_current_frame_read_20261124/native_response_consumption.json) |
+| 零写入与终点激活读取核查 | [原生检查](runs/prbd_current_frame_read_20261124/native_response_checks.json) · [trace检查](runs/prbd_current_frame_read_20261124/native_response_trace_checks.json) |
 
-## 实测摘要
+8条拟合轨迹、8条本次接收器训练外但曾用于开发的评估轨迹，均来自宿主公开训练数据。两个目标取自排除回合的记录观察。64次联合更新包含θ、ψ各64步，不是64个总优化器步。
 
-| 度量 | 数值 |
+| H4测量 | 数值 |
 |---|---:|
-| 拟合损失，更新前 | 0.26150888 |
-| 拟合损失，第16次更新后 | 0.20389344 |
-| 确认集固定目标区域 H1–H4 平均 MSE，裸宿主 | 0.22542153 |
-| 同上，初始化接收器 | 0.67278100 |
-| 同上，学习后接收器 | 0.60027974 |
-| 目标至少一维超出 tanh 响应范围的接收 | 17/32 |
-| 确认集写入 Jacobian 的秩 | 32次均为2 |
-| 写后响应残差 L2 均值 | 0.78930925 |
-| 精确兑现目标的接收 | 0/32 |
+| 原冻结宿主原点评分，对真实目标代价的平方风险 | 0.00994220 |
+| 训练后同predictor／M7评分，全部零写入 | 0.04090353 |
+| 训练后同predictor／M7评分，完整写入 | 0.03735964 |
+| 完整写入相对零写入风险降低的回合数 | 3/8 |
+| 完整视觉MSE，原冻结宿主／最终完整写入 | 0.09352694 / 0.29090639 |
+| 空条件χ两端接续平方差，初始化／最终 | 0.03732364 / 0.00286217 |
+| 首次写入帧已出窗时，仅经当前接收的风险收益 | −2.37105e-6（4/8回合为正） |
 
-固定目标区域由公开 T 形几何选出6个视觉 patch，不是官方目标图比较。两组回合均来自宿主的公开训练 shard；确认组未用于本轮接收器拟合，不标为预训练宿主未见数据。完整非空后继事件响应族、匹配真实历史的不同未来、官方第二次规划、整回合成功率及 LeWM 迁移均没有本版实测结果。
+H1同评分器完整写入风险为0.03004510，零写入为0.05156329，8/8回合均值降低。21项CPU接口测试通过；原生空条件tokens与原调用相等。上述统计不包含官方候选排序、MPC成功率、物理孪生历史、活动反转／解除或LeWM验证。
 
-## 发布文件与运行条件
+## 保留的11月27日首次发布
 
-本包包含 `.py`、`.json`、`.md`；未加入 RGB/NPZ、宿主权重或大体积预测张量。原始结果 JSON 保留了执行时的本地路径。两个 proposal 和研究日志未复制进本目录。
+原16步实现入口已明确命名为 [response_learning_archived_pca.py](runs/prbd_current_frame_read_20261124/response_learning_archived_pca.py)。历史审计显式引用该文件。
 
-原实验环境为 Windows、Python 3.10.15、PyTorch 2.1.1+cu121、RTX4060 Laptop GPU。原生前向还依赖外部 DINO 源码、编码器权重、世界模型检查点、配置及两份 NPZ 数据；这些资产不在本包内。`public_assets/physical-world-release` 中仅收录被核对的宿主与数据接口源码和原许可文本，不是该外部仓库的完整副本。
+[原实现记录](IMPLEMENTATION.md) · [原实验数据](RESULTS.md) · [原数值汇总](SUMMARY.json) · [有限核验](FINITE_REFERENCE.md) · [完整文件清单](SOURCE_FILES.json)
 
-已发布的小型参数见 [初始化参数](runs/prbd_current_frame_read_20261124/response_learning_initial_parameters.json) 和 [最终参数](runs/prbd_current_frame_read_20261124/response_learning_checkpoint_parameters.json)。每个张量包含 dtype、shape 和 values；原实验脚本仍按原路径读取 `.pt`，未为发布修改实验代码。
+## 复算与资产范围
 
-在本目录运行 `python recompute_summary.py` 可从发布的 JSON 复算摘要，不加载模型、不训练、不写入原始结果。源码中的 `--run` 是原实验入口，其检查点、数据和拒绝覆盖规则保持原样。
+本次加入 `.py`、`.json`、`.jsonl`、`.md`，保留源码原执行逻辑。原始JSON中的本地路径描述执行机器；本包未加入RGB/NPZ、模型权重、训练检查点或大体积预测张量。旧JSON小型参数属于16步PCA实验，不属于本轮64次联合更新。
+
+从本目录执行 `python runs/prbd_current_frame_read_20261124/summarize_native_response.py`，可只用已发布JSON重算本轮摘要；`python recompute_summary.py` 核对旧16步摘要。两者均不加载模型或训练。GPU复演还需报告列明的外部资产及环境；本目录所收录作者宿主源码为相关文件集合，不是完整依赖分发。两份proposal和研究日志不在本次上传范围。

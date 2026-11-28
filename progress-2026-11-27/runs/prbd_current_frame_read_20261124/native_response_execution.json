@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-28",
+  "protocol": "native_response_protocol.json",
+  "runtime": "C:/Users/ASUS/anaconda3/envs/camera/python.exe; Python 3.10.15; torch 2.1.1+cu121; CUDA RTX4060 laptop",
+  "joint_updates": 64,
+  "theta_optimizer_steps": 64,
+  "psi_optimizer_steps": 64,
+  "training_elapsed_seconds": 75.375,
+  "peak_training_cuda_allocated_bytes": 865483776,
+  "fit_runs": 1,
+  "additional_parameter_updates_after_final_checkpoint": 0,
+  "unit_tests_passed": 21,
+  "training_mode": "All modules eval for deterministic dropout behavior; designated parameter gradients enabled. TF32 disabled. No claim of bitwise deterministic CUDA attention backward.",
+  "squared_risk_convention": "Protocol and implementation use mean squared task risk, without the optional one-half notation in M10. This convention was fixed before the run and was not changed using results.",
+  "functional_rechecks": [
+    "Before implementing the runner: frozen attachment and construction M1-M9 reread.",
+    "Before training: frozen attachment and log 2026-11-28 M1-M2 entry reread; source/destination endpoints and true-label separation checked.",
+    "Before interpreting results: frozen attachment functional table and construction learning/limits reread. Nonzero propagation and lower conditional agreement not treated as correct activity preparation."
+  ],
+  "implementation_correction": {
+    "failure": "Author rollout replaces nonterminal outgoing action slots with next requested actions. Moment heads initially read those mutable bookkeeping slots, making H1-in-H4 score differ from a direct H1 call despite identical public means.",
+    "repair": "Capture raw native prediction tokens before action-slot replacement through an optional trace in the existing committed rollout. Use those same endpoint activations for moments. Original returned private rollout tokens, parameters and target definitions are unchanged.",
+    "why_training_retained": "All training losses were terminal-only. Final tokens are never action-replaced. Saved-checkpoint original-vs-trace terminal costs and risks are exactly equal; CPU gradients equal; CUDA conditional gradient discrepancy at most 2.7939677238464355e-9.",
+    "evidence": "native_response_trace_checks.json",
+    "reporting": "Initial and final evaluation and consumption audit recomputed from the unchanged saved checkpoints after this correction. No fit rerun."
+  },
+  "additional_causal_measurement": {
+    "name": "current-reception-only old-preparation intervention",
+    "reason": "Original erase-old control changes both old frames seen by the predictor and the current receipt. To isolate current reception, keep FULL old predictor frames and substitute only the current frame formed with erased preparation.",
+    "fits": 0,
+    "data_changes": 0,
+    "boundary": "Controlled model-state intervention, not an alternative physical history or a new benchmark."
+  },
+  "proposals": {
+    "research/RESEARCH_PROPOSAL.md": {"length": 31538, "last_write_utc": "2026-11-27T04:37:14.4379807Z", "modified": false},
+    "research/RESEARCH_GOAL.md": {"length": 7440, "last_write_utc": "2026-11-27T04:36:03.0355768Z", "modified": false}
+  },
+  "closed_loop_runs": 0,
+  "lewm_runs": 0,
+  "github_pushes": 0,
+  "hash_checks": 0
+}

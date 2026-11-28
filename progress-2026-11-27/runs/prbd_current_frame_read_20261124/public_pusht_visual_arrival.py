@@ -1,7 +1,8 @@
-"""One unchanged visual GN receipt on the official 468-wide PushT host.
+"""Native visual arrival and committed-state use on the 468-wide PushT host.
 
-Fixed public training root 1079 only. No fitting, scale search, simulator,
-validation, candidate fabrication, or author-source edits.
+The historical main remains the fixed root1079 diagnostic. CommittedDINO and
+the full task/future readouts bind the same visual path to the author rollout;
+they do not define or train a new preparation law. No author source is edited.
 """
 import json
 from pathlib import Path
@@ -50,6 +51,120 @@ class PublicVisualArrival(NativeArrival):
 
     def issue(self, *args, **kwargs):
         raise RuntimeError("This check uses only the visual state; predictor-state issue is retired here")
+
+
+class CommittedDINO:
+    """Bind factual public tokens to the author's unchanged rollout computation.
+
+    This is an input binding, not a second world model or a learned receiver.
+    The author candidate scorer can use this object in place of ``model``.
+    Goals still use the author's independent encoder. Imagined branches replace
+    only action channels and never commit to ``frames``. The original host is
+    neither monkey-patched nor copied; its actual rollout function is reused.
+    """
+
+    def __init__(self, model, frames, *, prediction_trace=None):
+        # Prefix-context/privileged variants have additional factual inputs.
+        # Refuse those interfaces rather than silently discard their context.
+        if type(model).__name__ != "VWorldModel" or model.condition_dim != 0:
+            raise TypeError("This binding implements the released Vanilla DINO host only")
+        public_dim = model.encoder.emb_dim + model.proprio_dim
+        patches = model.predictor.pos_embedding.shape[1] // model.num_hist
+        if (frames.ndim != 4 or not 1 <= frames.shape[1] <= model.num_hist
+                or frames.shape[2:] != (patches, public_dim)
+                or not torch.isfinite(frames).all()):
+            raise ValueError("Require finite committed [batch,history,patch,visual+proprio] tokens")
+        self.host = model
+        self.frames = frames.clone()  # Preserve learning gradients and isolate callers.
+        if prediction_trace is not None and not isinstance(prediction_trace, list):
+            raise TypeError("prediction_trace must be a per-call list of raw native predictions")
+        self.prediction_trace = prediction_trace
+
+    def __getattr__(self, name):
+        return getattr(self.host, name)
+
+    def _rollout_encode(self, observation, actions, condition):
+        if condition is not None or observation["visual"].shape[1] != self.frames.shape[1]:
+            raise ValueError("The requested history differs from the committed history")
+        count = actions.shape[0]
+        if self.frames.shape[0] not in (1, count) or actions.shape[1] != self.frames.shape[1]:
+            raise ValueError("Candidate batches must share the same complete factual history")
+        frames = self.frames.expand(count, -1, -1, -1)
+        encoded = self.host.encode_act(actions)[:, :, None].expand(-1, -1, frames.shape[2], -1)
+        return torch.cat((frames, encoded), -1)
+
+    def rollout(self, observation, actions, rollout_history_size=None):
+        if actions.ndim != 3 or actions.shape[1] < self.frames.shape[1]:
+            raise ValueError("Supply H-1 factual connecting actions and at least one future action")
+        # Use the author's function, including private predicted proprio at every
+        # patch, action replacement, final prediction and output separation.
+        return type(self.host).rollout(self, observation, actions, rollout_history_size)
+
+    def _rollout_prediction(self, window, condition):
+        # The author clones nonterminal predictions before replacing their
+        # outgoing action slots. Retain the actual predictor activation first.
+        prediction = self.host._rollout_prediction(window, condition)
+        if self.prediction_trace is not None:
+            self.prediction_trace.append(prediction)
+        return prediction
+
+
+def forecast_from_committed(model, frames, history_actions, future_actions, *, prediction_trace=None):
+    """Same native rollout for offline future supervision and planner queries."""
+    history = frames.shape[1]
+    if (history_actions.ndim != 3 or history_actions.shape[1] != history - 1
+            or future_actions.ndim != 3 or not future_actions.shape[1]
+            or history_actions.shape[-1] != future_actions.shape[-1]):
+        raise ValueError("Real history must have exactly H-1 connecting action blocks")
+    count = future_actions.shape[0]
+    if history_actions.shape[0] not in (1, count):
+        raise ValueError("History actions must match or broadcast over future candidates")
+    actions = torch.cat((history_actions.expand(count, -1, -1), future_actions), 1)
+    # rollout reads only time shape before _rollout_encode; this is intentionally
+    # latent data, never presented as a fresh RGB observation to an encoder.
+    observation = {"visual": frames[..., :model.encoder.emb_dim]}
+    return CommittedDINO(model, frames, prediction_trace=prediction_trace).rollout(observation, actions)
+
+
+def task_responses(model, frames, history_actions, future_actions, goal, alpha):
+    """Native goal responses at each horizon, using all official modalities.
+
+    ``goal`` is the episode's provided observation, not a hand-written region.
+    These are empty-event native scores, not a learned conditional-response
+    closure or proof that a fixed menu suffices for future evidence. Goal only
+    changes the readout: the factual input and physical rollout are unchanged.
+    """
+    from planning.candidates import latent_goal_cost
+    if goal["visual"].shape[:2] != (1, 1):
+        raise ValueError("Provide one episode goal observation, known before the query")
+    with torch.no_grad():
+        encoded_goal = model.encode_obs(goal)
+    trajectory, tokens = forecast_from_committed(model, frames, history_actions, future_actions)
+    start = frames.shape[1]
+    by_horizon = [latent_goal_cost({key: value[:, start+h:start+h+1]
+                                   for key, value in trajectory.items()}, encoded_goal, alpha)
+                  for h in range(future_actions.shape[1])]
+    scores = {key: torch.stack([row[key] for row in by_horizon], 1) for key in by_horizon[0]}
+    return scores, trajectory, tokens
+
+
+def actual_future_loss(model, frames, history_actions, future_actions, actual_future):
+    """Author full visual/proprio objective through the same committed rollout.
+
+    Actual future observations are detached labels. They are never passed to
+    the predictor or substituted into its private recurrence. No task mask/PCA.
+    This supplies supervision, not a new definition of what prepares reception.
+    """
+    if actual_future["visual"].shape[:2] != future_actions.shape[:2]:
+        raise ValueError("Actual labels must align with every executed future block")
+    _, tokens = forecast_from_committed(model, frames, history_actions, future_actions)
+    with torch.no_grad():
+        target = model.encode_obs(actual_future)
+        pieces = [target["visual"]]
+        if model.proprio_dim:
+            pieces.append(target["proprio"][:, :, None].expand(-1, -1, tokens.shape[2], -1))
+        target = torch.cat(pieces, -1)
+    return model.latent_loss(tokens[:, frames.shape[1]:], target)
 
 
 class PublicVisualSource:

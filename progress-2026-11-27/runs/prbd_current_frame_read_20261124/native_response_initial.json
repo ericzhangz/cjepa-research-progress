@@ -1,0 +1,4988 @@
+{
+  "status": "initialization",
+  "summary": {
+    "full": {
+      "1": {
+        "risk": 0.9272223790785281,
+        "visual_mse": 0.0729923479957506,
+        "proprio_mse": 0.0001039767490738086,
+        "visual_moment_mse": 0.44053565338253975,
+        "proprio_moment_mse": 0.4790974371135235,
+        "original_point_risk": 0.00981169013664318
+      },
+      "4": {
+        "risk": 0.9654596682183166,
+        "visual_mse": 0.09352693613618612,
+        "proprio_mse": 8.466921872241073e-05,
+        "visual_moment_mse": 0.4927389044314623,
+        "proprio_moment_mse": 0.47646176256239414,
+        "original_point_risk": 0.009942200641323118
+      }
+    }
+  },
+  "rows": [
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 1.7773973941802979,
+      "truth": 0.7821915149688721,
+      "risk": 0.990434742016987,
+      "original_point_cost": 0.737676203250885,
+      "original_point_risk": 0.001981612977349556,
+      "visual_mse": 0.054671235382556915,
+      "proprio_mse": 8.257960871560499e-05,
+      "visual_moment_mse": 0.45007386803627014,
+      "proprio_moment_mse": 0.47174951434135437,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 1.694646954536438,
+      "truth": 0.9611912369728088,
+      "risk": 0.5379572896267781,
+      "original_point_cost": 0.6549254655838013,
+      "original_point_risk": 0.09379872272450385,
+      "visual_mse": 0.4054054021835327,
+      "proprio_mse": 0.00012805422011297196,
+      "visual_moment_mse": 0.2648901343345642,
+      "proprio_moment_mse": 0.4745970666408539,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.726452112197876,
+      "truth": 0.8071222305297852,
+      "risk": 0.8451674313278659,
+      "original_point_cost": 0.6867308020591736,
+      "original_point_risk": 0.014494096049194383,
+      "visual_mse": 0.08948370069265366,
+      "proprio_mse": 6.278635555645451e-05,
+      "visual_moment_mse": 0.5329894423484802,
+      "proprio_moment_mse": 0.4768977761268616,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.0520517826080322,
+      "truth": 1.1083461046218872,
+      "risk": 0.8905804066632896,
+      "original_point_cost": 1.0123310089111328,
+      "original_point_risk": 0.009218898604345327,
+      "visual_mse": 0.09643884003162384,
+      "proprio_mse": 4.2872568883467466e-05,
+      "visual_moment_mse": 0.4539783298969269,
+      "proprio_moment_mse": 0.4787045121192932,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 1.7577877044677734,
+      "truth": 0.8071222305297852,
+      "risk": 0.9037648433377399,
+      "original_point_cost": 0.7180670499801636,
+      "original_point_risk": 0.007930825182725698,
+      "visual_mse": 0.06473241746425629,
+      "proprio_mse": 7.683315925532952e-05,
+      "visual_moment_mse": 0.4873443841934204,
+      "proprio_moment_mse": 0.476993203163147,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.067068099975586,
+      "truth": 1.1083461046218872,
+      "risk": 0.9191478643749775,
+      "original_point_cost": 1.0273479223251343,
+      "original_point_risk": 0.00656070553537802,
+      "visual_mse": 0.06162607669830322,
+      "proprio_mse": 3.4809210774255916e-05,
+      "visual_moment_mse": 0.43501031398773193,
+      "proprio_moment_mse": 0.4792163670063019,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.9416046142578125,
+      "truth": 1.009216070175171,
+      "risk": 0.8693483971365481,
+      "original_point_cost": 0.9018834233283997,
+      "original_point_risk": 0.011520297079133712,
+      "visual_mse": 0.1022152379155159,
+      "proprio_mse": 6.0259051679167897e-05,
+      "visual_moment_mse": 0.5187159180641174,
+      "proprio_moment_mse": 0.4788622260093689,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.1723473072052,
+      "truth": 1.1024351119995117,
+      "risk": 1.1447121054498552,
+      "original_point_cost": 1.1326262950897217,
+      "original_point_risk": 0.0009115075363865799,
+      "visual_mse": 0.05412161722779274,
+      "proprio_mse": 7.980532245710492e-05,
+      "visual_moment_mse": 0.5188075304031372,
+      "proprio_moment_mse": 0.4775505065917969,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.1555838584899902,
+      "truth": 1.178894281387329,
+      "risk": 0.953922530020975,
+      "original_point_cost": 1.1158640384674072,
+      "original_point_risk": 0.003972811522544362,
+      "visual_mse": 0.054671235382556915,
+      "proprio_mse": 8.257960871560499e-05,
+      "visual_moment_mse": 0.45007386803627014,
+      "proprio_moment_mse": 0.47174951434135437,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.1630747318267822,
+      "truth": 0.8444477915763855,
+      "risk": 1.7387770075541233,
+      "original_point_cost": 1.1233543157577515,
+      "original_point_risk": 0.07778884923093088,
+      "visual_mse": 0.4054054021835327,
+      "proprio_mse": 0.00012805422011297196,
+      "visual_moment_mse": 0.2648901343345642,
+      "proprio_moment_mse": 0.4745970666408539,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.343841791152954,
+      "truth": 1.4616233110427856,
+      "risk": 0.7783094466478957,
+      "original_point_cost": 1.304120421409607,
+      "original_point_risk": 0.024807160242801274,
+      "visual_mse": 0.08948370069265366,
+      "proprio_mse": 6.278635555645451e-05,
+      "visual_moment_mse": 0.5329894423484802,
+      "proprio_moment_mse": 0.4768977761268616,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.0280449390411377,
+      "truth": 1.1130470037460327,
+      "risk": 0.8372212215943051,
+      "original_point_cost": 0.9883233308792114,
+      "original_point_risk": 0.015555994573389853,
+      "visual_mse": 0.09643884003162384,
+      "proprio_mse": 4.2872568883467466e-05,
+      "visual_moment_mse": 0.4539783298969269,
+      "proprio_moment_mse": 0.4787045121192932,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.4053752422332764,
+      "truth": 1.4616233110427856,
+      "risk": 0.8906677076257807,
+      "original_point_cost": 1.3656539916992188,
+      "original_point_risk": 0.009210110255267523,
+      "visual_mse": 0.06473241746425629,
+      "proprio_mse": 7.683315925532952e-05,
+      "visual_moment_mse": 0.4873443841934204,
+      "proprio_moment_mse": 0.476993203163147,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.0564401149749756,
+      "truth": 1.1130470037460327,
+      "risk": 0.8899905623142246,
+      "original_point_cost": 1.0167196989059448,
+      "original_point_risk": 0.00927894965775522,
+      "visual_mse": 0.06162607669830322,
+      "proprio_mse": 3.4809210774255916e-05,
+      "visual_moment_mse": 0.43501031398773193,
+      "proprio_moment_mse": 0.4792163670063019,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.226943016052246,
+      "truth": 1.4565335512161255,
+      "risk": 0.5935307435090778,
+      "original_point_cost": 1.1872222423553467,
+      "original_point_risk": 0.0725285810803058,
+      "visual_mse": 0.1022152379155159,
+      "proprio_mse": 6.0259051679167897e-05,
+      "visual_moment_mse": 0.5187159180641174,
+      "proprio_moment_mse": 0.4788622260093689,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 1.8502731323242188,
+      "truth": 0.9162548184394836,
+      "risk": 0.8723902106720836,
+      "original_point_cost": 0.8105517029762268,
+      "original_point_risk": 0.011173148618638606,
+      "visual_mse": 0.05412161722779274,
+      "proprio_mse": 7.980532245710492e-05,
+      "visual_moment_mse": 0.5188075304031372,
+      "proprio_moment_mse": 0.4775505065917969,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.929570436477661,
+      "truth": 1.9889259338378906,
+      "risk": 0.8848120803464212,
+      "original_point_cost": 1.8898504972457886,
+      "original_point_risk": 0.009815942135915634,
+      "visual_mse": 0.043850600719451904,
+      "proprio_mse": 0.00011309458204777911,
+      "visual_moment_mse": 0.42897599935531616,
+      "proprio_moment_mse": 0.4753507971763611,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.788865804672241,
+      "truth": 1.7736256122589111,
+      "risk": 1.0307126482914555,
+      "original_point_cost": 1.7491446733474731,
+      "original_point_risk": 0.0005993163699855586,
+      "visual_mse": 0.07855727523565292,
+      "proprio_mse": 0.00015354237984865904,
+      "visual_moment_mse": 0.5085166096687317,
+      "proprio_moment_mse": 0.47980955243110657,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.9577113389968872,
+      "truth": 0.99961918592453,
+      "risk": 0.9179405737788251,
+      "original_point_cost": 0.9179900884628296,
+      "original_point_risk": 0.006663309552411789,
+      "visual_mse": 0.10600695013999939,
+      "proprio_mse": 2.429971209494397e-05,
+      "visual_moment_mse": 0.541137158870697,
+      "proprio_moment_mse": 0.4801764190196991,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 1.9020419120788574,
+      "truth": 1.0109951496124268,
+      "risk": 0.7939643329019077,
+      "original_point_cost": 0.8623210787773132,
+      "original_point_risk": 0.022103979338684354,
+      "visual_mse": 0.08279038965702057,
+      "proprio_mse": 5.313062501954846e-05,
+      "visual_moment_mse": 0.4412674605846405,
+      "proprio_moment_mse": 0.48043137788772583,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 1.9363712072372437,
+      "truth": 0.99961918592453,
+      "risk": 0.8775043494334547,
+      "original_point_cost": 0.8966507911682129,
+      "original_point_risk": 0.010602490318692759,
+      "visual_mse": 0.0967310294508934,
+      "proprio_mse": 2.51000437856419e-05,
+      "visual_moment_mse": 0.5263307690620422,
+      "proprio_moment_mse": 0.48011067509651184,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 1.9125134944915771,
+      "truth": 1.0109951496124268,
+      "risk": 0.8127353261536427,
+      "original_point_cost": 0.8727928400039673,
+      "original_point_risk": 0.01909987838111249,
+      "visual_mse": 0.07959817349910736,
+      "proprio_mse": 4.9077640142058954e-05,
+      "visual_moment_mse": 0.43609508872032166,
+      "proprio_moment_mse": 0.4800071716308594,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.7025482654571533,
+      "truth": 0.7051181793212891,
+      "risk": 0.9948667767289976,
+      "original_point_cost": 0.6628277897834778,
+      "original_point_risk": 0.0017884770472598177,
+      "visual_mse": 0.059056635946035385,
+      "proprio_mse": 2.796637090796139e-05,
+      "visual_moment_mse": 0.5727499723434448,
+      "proprio_moment_mse": 0.48096248507499695,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 1.7039730548858643,
+      "truth": 0.6939798593521118,
+      "risk": 1.0200862550244807,
+      "original_point_cost": 0.664251983165741,
+      "original_point_risk": 0.000883746622552195,
+      "visual_mse": 0.053787242621183395,
+      "proprio_mse": 4.525761687546037e-05,
+      "visual_moment_mse": 0.5640348792076111,
+      "proprio_moment_mse": 0.4775555431842804,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.688295364379883,
+      "truth": 1.6986565589904785,
+      "risk": 0.9793849651325672,
+      "original_point_cost": 1.6485753059387207,
+      "original_point_risk": 0.002508131907234201,
+      "visual_mse": 0.043850600719451904,
+      "proprio_mse": 0.00011309458204777911,
+      "visual_moment_mse": 0.42897599935531616,
+      "proprio_moment_mse": 0.4753507971763611,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.2442150115966797,
+      "truth": 1.3242710828781128,
+      "risk": 0.8462968319861517,
+      "original_point_cost": 1.2044944763183594,
+      "original_point_risk": 0.014346435478969966,
+      "visual_mse": 0.07855727523565292,
+      "proprio_mse": 0.00015354237984865904,
+      "visual_moment_mse": 0.5085166096687317,
+      "proprio_moment_mse": 0.47980955243110657,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.2438478469848633,
+      "truth": 1.3583945035934448,
+      "risk": 0.7840276233230412,
+      "original_point_cost": 1.2041264772415161,
+      "original_point_risk": 0.02379862395451937,
+      "visual_mse": 0.10600695013999939,
+      "proprio_mse": 2.429971209494397e-05,
+      "visual_moment_mse": 0.541137158870697,
+      "proprio_moment_mse": 0.4801764190196991,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.389613389968872,
+      "truth": 1.6005537509918213,
+      "risk": 0.6226151138625937,
+      "original_point_cost": 1.3498927354812622,
+      "original_point_risk": 0.06283094469678474,
+      "visual_mse": 0.08279038965702057,
+      "proprio_mse": 5.313062501954846e-05,
+      "visual_moment_mse": 0.4412674605846405,
+      "proprio_moment_mse": 0.48043137788772583,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.2392077445983887,
+      "truth": 1.3583945035934448,
+      "risk": 0.7758319655296333,
+      "original_point_cost": 1.1994876861572266,
+      "original_point_risk": 0.0252513766277076,
+      "visual_mse": 0.0967310294508934,
+      "proprio_mse": 2.51000437856419e-05,
+      "visual_moment_mse": 0.5263307690620422,
+      "proprio_moment_mse": 0.48011067509651184,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.4213550090789795,
+      "truth": 1.6005537509918213,
+      "risk": 0.6737147052774617,
+      "original_point_cost": 1.3816338777542114,
+      "original_point_risk": 0.04792591089837117,
+      "visual_mse": 0.07959817349910736,
+      "proprio_mse": 4.9077640142058954e-05,
+      "visual_moment_mse": 0.43609508872032166,
+      "proprio_moment_mse": 0.4800071716308594,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.8553224802017212,
+      "truth": 0.8999573588371277,
+      "risk": 0.9127225151199845,
+      "original_point_cost": 0.8156015276908875,
+      "original_point_risk": 0.007115906248372994,
+      "visual_mse": 0.059056635946035385,
+      "proprio_mse": 2.796637090796139e-05,
+      "visual_moment_mse": 0.5727499723434448,
+      "proprio_moment_mse": 0.48096248507499695,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 1.7944620847702026,
+      "truth": 0.8510729670524597,
+      "risk": 0.8899830274282614,
+      "original_point_cost": 0.7547420263290405,
+      "original_point_risk": 0.009279650140658902,
+      "visual_mse": 0.053787242621183395,
+      "proprio_mse": 4.525761687546037e-05,
+      "visual_moment_mse": 0.5640348792076111,
+      "proprio_moment_mse": 0.4775555431842804,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.2762949466705322,
+      "truth": 1.2890076637268066,
+      "risk": 0.9747361790624041,
+      "original_point_cost": 1.2365732192993164,
+      "original_point_risk": 0.0027493709624195617,
+      "visual_mse": 0.04089978337287903,
+      "proprio_mse": 4.221837662043981e-05,
+      "visual_moment_mse": 0.4524012804031372,
+      "proprio_moment_mse": 0.4777299463748932,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 1.9231998920440674,
+      "truth": 0.9249370098114014,
+      "risk": 0.9965287820434696,
+      "original_point_cost": 0.8834788799285889,
+      "original_point_risk": 0.0017187765333801508,
+      "visual_mse": 0.09452641010284424,
+      "proprio_mse": 3.199851926183328e-05,
+      "visual_moment_mse": 0.36014214158058167,
+      "proprio_moment_mse": 0.4819670021533966,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.85993230342865,
+      "truth": 0.8298118114471436,
+      "risk": 1.0611482280002207,
+      "original_point_cost": 0.8202111124992371,
+      "original_point_risk": 9.217342028833286e-05,
+      "visual_mse": 0.07637288421392441,
+      "proprio_mse": 5.1795832405332476e-05,
+      "visual_moment_mse": 0.48680588603019714,
+      "proprio_moment_mse": 0.4826878607273102,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 1.8080534934997559,
+      "truth": 0.7555739283561707,
+      "risk": 1.1077132350448302,
+      "original_point_cost": 0.76833176612854,
+      "original_point_risk": 0.00016276242462609503,
+      "visual_mse": 0.07617168873548508,
+      "proprio_mse": 7.943824311951175e-05,
+      "visual_moment_mse": 0.5812165141105652,
+      "proprio_moment_mse": 0.47524845600128174,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 1.830712080001831,
+      "truth": 0.8298118114471436,
+      "risk": 1.0018013475928456,
+      "original_point_cost": 0.7909917831420898,
+      "original_point_risk": 0.0015069945976051713,
+      "visual_mse": 0.08066428452730179,
+      "proprio_mse": 4.6241457312135026e-05,
+      "visual_moment_mse": 0.5088655352592468,
+      "proprio_moment_mse": 0.48212334513664246,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 1.7703208923339844,
+      "truth": 0.7555739283561707,
+      "risk": 1.0297114009021904,
+      "original_point_cost": 0.7305989861488342,
+      "original_point_risk": 0.0006237477382597945,
+      "visual_mse": 0.07838757336139679,
+      "proprio_mse": 7.428979006363079e-05,
+      "visual_moment_mse": 0.6018673777580261,
+      "proprio_moment_mse": 0.47554436326026917,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.8189313411712646,
+      "truth": 0.8052039742469788,
+      "risk": 1.0276431744512458,
+      "original_point_cost": 0.7792103886604309,
+      "original_point_risk": 0.0006756664916451882,
+      "visual_mse": 0.08491000533103943,
+      "proprio_mse": 0.00013497799227479845,
+      "visual_moment_mse": 0.5975008606910706,
+      "proprio_moment_mse": 0.4710790812969208,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 1.9645838737487793,
+      "truth": 0.9382160305976868,
+      "risk": 1.0534309494546257,
+      "original_point_cost": 0.9248629808425903,
+      "original_point_risk": 0.00017830393776208098,
+      "visual_mse": 0.09030646830797195,
+      "proprio_mse": 6.836754619143903e-05,
+      "visual_moment_mse": 0.6368345618247986,
+      "proprio_moment_mse": 0.4741654396057129,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.4574923515319824,
+      "truth": 1.4564558267593384,
+      "risk": 1.0020741239288924,
+      "original_point_cost": 1.4177709817886353,
+      "original_point_risk": 0.0014965172304073349,
+      "visual_mse": 0.04089978337287903,
+      "proprio_mse": 4.221837662043981e-05,
+      "visual_moment_mse": 0.4524012804031372,
+      "proprio_moment_mse": 0.4777299463748932,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.2881834506988525,
+      "truth": 1.2206106185913086,
+      "risk": 1.1397117518541222,
+      "original_point_cost": 1.2484623193740845,
+      "original_point_risk": 0.0007757172364932785,
+      "visual_mse": 0.09452641010284424,
+      "proprio_mse": 3.199851926183328e-05,
+      "visual_moment_mse": 0.36014214158058167,
+      "proprio_moment_mse": 0.4819670021533966,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.96645188331604,
+      "truth": 0.9942126274108887,
+      "risk": 0.9452491707230024,
+      "original_point_cost": 0.9267305731773376,
+      "original_point_risk": 0.004553827643579922,
+      "visual_mse": 0.07637288421392441,
+      "proprio_mse": 5.1795832405332476e-05,
+      "visual_moment_mse": 0.48680588603019714,
+      "proprio_moment_mse": 0.4826878607273102,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.060610294342041,
+      "truth": 1.0871683359146118,
+      "risk": 0.9475892464270288,
+      "original_point_cost": 1.0208896398544312,
+      "original_point_risk": 0.004392865551437808,
+      "visual_mse": 0.07617168873548508,
+      "proprio_mse": 7.943824311951175e-05,
+      "visual_moment_mse": 0.5812165141105652,
+      "proprio_moment_mse": 0.47524845600128174,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 1.8948893547058105,
+      "truth": 0.9942126274108887,
+      "risk": 0.8112185670906911,
+      "original_point_cost": 0.855168879032135,
+      "original_point_risk": 0.01933316396321416,
+      "visual_mse": 0.08066428452730179,
+      "proprio_mse": 4.6241457312135026e-05,
+      "visual_moment_mse": 0.5088655352592468,
+      "proprio_moment_mse": 0.48212334513664246,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 1.9886335134506226,
+      "truth": 1.0871683359146118,
+      "risk": 0.8126394663100314,
+      "original_point_cost": 0.9489127993583679,
+      "original_point_risk": 0.019114593388454892,
+      "visual_mse": 0.07838757336139679,
+      "proprio_mse": 7.428979006363079e-05,
+      "visual_moment_mse": 0.6018673777580261,
+      "proprio_moment_mse": 0.47554436326026917,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.194016456604004,
+      "truth": 1.3403993844985962,
+      "risk": 0.7286621057898088,
+      "original_point_cost": 1.1542952060699463,
+      "original_point_risk": 0.03463476522860276,
+      "visual_mse": 0.08491000533103943,
+      "proprio_mse": 0.00013497799227479845,
+      "visual_moment_mse": 0.5975008606910706,
+      "proprio_moment_mse": 0.4710790812969208,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.1981375217437744,
+      "truth": 1.3440542221069336,
+      "risk": 0.7294582827185536,
+      "original_point_cost": 1.158416986465454,
+      "original_point_risk": 0.034461183256610184,
+      "visual_mse": 0.09030646830797195,
+      "proprio_mse": 6.836754619143903e-05,
+      "visual_moment_mse": 0.6368345618247986,
+      "proprio_moment_mse": 0.4741654396057129,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.420553684234619,
+      "truth": 1.4314149618148804,
+      "risk": 0.978395412190153,
+      "original_point_cost": 1.3808327913284302,
+      "original_point_risk": 0.002558555971120313,
+      "visual_mse": 0.031205711886286736,
+      "proprio_mse": 0.00019485536904539913,
+      "visual_moment_mse": 0.4805861711502075,
+      "proprio_moment_mse": 0.46694061160087585,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.333436965942383,
+      "truth": 1.335263967514038,
+      "risk": 0.9963493347914323,
+      "original_point_cost": 1.293715476989746,
+      "original_point_risk": 0.0017262770648471815,
+      "visual_mse": 0.04709863290190697,
+      "proprio_mse": 8.4253704699222e-05,
+      "visual_moment_mse": 0.42280420660972595,
+      "proprio_moment_mse": 0.4810407757759094,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.2740721702575684,
+      "truth": 1.2539575099945068,
+      "risk": 1.0406339200836214,
+      "original_point_cost": 1.2343515157699585,
+      "original_point_risk": 0.00038439500953302286,
+      "visual_mse": 0.059261806309223175,
+      "proprio_mse": 9.12554023670964e-05,
+      "visual_moment_mse": 0.45532727241516113,
+      "proprio_moment_mse": 0.47778093814849854,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.208401679992676,
+      "truth": 1.1732360124588013,
+      "risk": 1.071567959240852,
+      "original_point_cost": 1.1686806678771973,
+      "original_point_risk": 2.0751164257148957e-05,
+      "visual_mse": 0.05997684225440025,
+      "proprio_mse": 0.00016570903244428337,
+      "visual_moment_mse": 0.4346384108066559,
+      "proprio_moment_mse": 0.46748360991477966,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.2769832611083984,
+      "truth": 1.2539575099945068,
+      "risk": 1.046581687442142,
+      "original_point_cost": 1.23726224899292,
+      "original_point_risk": 0.0002787317399111089,
+      "visual_mse": 0.0449354462325573,
+      "proprio_mse": 9.613628208171576e-05,
+      "visual_moment_mse": 0.47761115431785583,
+      "proprio_moment_mse": 0.4818752110004425,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.2050392627716064,
+      "truth": 1.1732360124588013,
+      "risk": 1.0646179473560693,
+      "original_point_cost": 1.1653178930282593,
+      "original_point_risk": 6.269661531632664e-05,
+      "visual_mse": 0.052302759140729904,
+      "proprio_mse": 0.0001548256550449878,
+      "visual_moment_mse": 0.4537084102630615,
+      "proprio_moment_mse": 0.4677979648113251,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.2384564876556396,
+      "truth": 1.1964735984802246,
+      "risk": 1.0857283413343453,
+      "original_point_cost": 1.198735237121582,
+      "original_point_risk": 5.115009344081045e-06,
+      "visual_mse": 0.03686666861176491,
+      "proprio_mse": 0.00011033419286832213,
+      "visual_moment_mse": 0.5081207156181335,
+      "proprio_moment_mse": 0.47042182087898254,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.0340077877044678,
+      "truth": 0.9760591983795166,
+      "risk": 1.1192552176546542,
+      "original_point_cost": 0.9942857027053833,
+      "original_point_risk": 0.0003322054599408375,
+      "visual_mse": 0.04556894674897194,
+      "proprio_mse": 6.038667561369948e-05,
+      "visual_moment_mse": 0.548089861869812,
+      "proprio_moment_mse": 0.48160862922668457,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.4358177185058594,
+      "truth": 1.4420270919799805,
+      "risk": 0.9876198093706989,
+      "original_point_cost": 1.3960975408554077,
+      "original_point_risk": 0.0021095236665047423,
+      "visual_mse": 0.031205711886286736,
+      "proprio_mse": 0.00019485536904539913,
+      "visual_moment_mse": 0.4805861711502075,
+      "proprio_moment_mse": 0.46694061160087585,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.5322659015655518,
+      "truth": 1.5317140817642212,
+      "risk": 1.0011039441077543,
+      "original_point_cost": 1.4925442934036255,
+      "original_point_risk": 0.0015342723202138586,
+      "visual_mse": 0.04709863290190697,
+      "proprio_mse": 8.4253704699222e-05,
+      "visual_moment_mse": 0.42280420660972595,
+      "proprio_moment_mse": 0.4810407757759094,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.4691946506500244,
+      "truth": 1.4234763383865356,
+      "risk": 1.0935267886031994,
+      "original_point_cost": 1.4294737577438354,
+      "original_point_risk": 3.59690389473144e-05,
+      "visual_mse": 0.059261806309223175,
+      "proprio_mse": 9.12554023670964e-05,
+      "visual_moment_mse": 0.45532727241516113,
+      "proprio_moment_mse": 0.47778093814849854,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.352721691131592,
+      "truth": 1.321029543876648,
+      "risk": 1.0643886867075167,
+      "original_point_cost": 1.3130003213882446,
+      "original_point_risk": 6.446841376828161e-05,
+      "visual_mse": 0.05997684225440025,
+      "proprio_mse": 0.00016570903244428337,
+      "visual_moment_mse": 0.4346384108066559,
+      "proprio_moment_mse": 0.46748360991477966,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.4592342376708984,
+      "truth": 1.4234763383865356,
+      "risk": 1.0727944259299562,
+      "original_point_cost": 1.4195139408111572,
+      "original_point_risk": 1.5700594545364766e-05,
+      "visual_mse": 0.0449354462325573,
+      "proprio_mse": 9.613628208171576e-05,
+      "visual_moment_mse": 0.47761115431785583,
+      "proprio_moment_mse": 0.4818752110004425,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.3301939964294434,
+      "truth": 1.321029543876648,
+      "risk": 1.0184128922961833,
+      "original_point_cost": 1.290472149848938,
+      "original_point_risk": 0.0009337543297647244,
+      "visual_mse": 0.052302759140729904,
+      "proprio_mse": 0.0001548256550449878,
+      "visual_moment_mse": 0.4537084102630615,
+      "proprio_moment_mse": 0.4677979648113251,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.349475860595703,
+      "truth": 1.352973461151123,
+      "risk": 0.9930170320988054,
+      "original_point_cost": 1.3097550868988037,
+      "original_point_risk": 0.001867827873013539,
+      "visual_mse": 0.03686666861176491,
+      "proprio_mse": 0.00011033419286832213,
+      "visual_moment_mse": 0.5081207156181335,
+      "proprio_moment_mse": 0.47042182087898254,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.2370858192443848,
+      "truth": 1.2764616012573242,
+      "risk": 0.9227988881832516,
+      "original_point_cost": 1.1973634958267212,
+      "original_point_risk": 0.006256510282710792,
+      "visual_mse": 0.04556894674897194,
+      "proprio_mse": 6.038667561369948e-05,
+      "visual_moment_mse": 0.548089861869812,
+      "proprio_moment_mse": 0.48160862922668457,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 1.9647247791290283,
+      "truth": 1.0454365015029907,
+      "risk": 0.8450909373806468,
+      "original_point_cost": 0.9250034093856812,
+      "original_point_risk": 0.014504129676936373,
+      "visual_mse": 0.09674100577831268,
+      "proprio_mse": 6.340184336295351e-05,
+      "visual_moment_mse": 0.39204639196395874,
+      "proprio_moment_mse": 0.4784489572048187,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 1.9138188362121582,
+      "truth": 1.141244649887085,
+      "risk": 0.596870873375849,
+      "original_point_cost": 0.8740982413291931,
+      "original_point_risk": 0.07136720360538007,
+      "visual_mse": 0.33533892035484314,
+      "proprio_mse": 0.0002559043059591204,
+      "visual_moment_mse": 0.23504291474819183,
+      "proprio_moment_mse": 0.4803788959980011,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.811674952507019,
+      "truth": 0.996938169002533,
+      "risk": 0.6637960263952358,
+      "original_point_cost": 0.7719526290893555,
+      "original_point_risk": 0.05061849317002398,
+      "visual_mse": 0.31836020946502686,
+      "proprio_mse": 4.654335498344153e-05,
+      "visual_moment_mse": 0.21944208443164825,
+      "proprio_moment_mse": 0.4807839095592499,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 1.7254462242126465,
+      "truth": 0.727965772151947,
+      "risk": 0.9949672522432174,
+      "original_point_cost": 0.685725212097168,
+      "original_point_risk": 0.0017842649137413957,
+      "visual_mse": 0.10720814764499664,
+      "proprio_mse": 7.43121127015911e-05,
+      "visual_moment_mse": 0.46017420291900635,
+      "proprio_moment_mse": 0.4784150719642639,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 1.9983524084091187,
+      "truth": 0.996938169002533,
+      "risk": 1.0028304788862705,
+      "original_point_cost": 0.9586317539215088,
+      "original_point_risk": 0.001467381436359716,
+      "visual_mse": 0.08159168064594269,
+      "proprio_mse": 0.00012456548574846238,
+      "visual_moment_mse": 0.38043245673179626,
+      "proprio_moment_mse": 0.4813316762447357,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 1.7329144477844238,
+      "truth": 0.727965772151947,
+      "risk": 1.009921840655469,
+      "original_point_cost": 0.6931931972503662,
+      "original_point_risk": 0.0012091319652860477,
+      "visual_mse": 0.08333326876163483,
+      "proprio_mse": 6.977247539907694e-05,
+      "visual_moment_mse": 0.45174339413642883,
+      "proprio_moment_mse": 0.4811333119869232,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.5650215148925781,
+      "truth": 0.6139134764671326,
+      "risk": 0.9046065007574988,
+      "original_point_cost": 0.5253002047538757,
+      "original_point_risk": 0.007852311923727484,
+      "visual_mse": 0.07898294180631638,
+      "proprio_mse": 5.454243000713177e-05,
+      "visual_moment_mse": 0.447041392326355,
+      "proprio_moment_mse": 0.47641170024871826,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 1.6012184619903564,
+      "truth": 0.6331012845039368,
+      "risk": 0.9372508693442718,
+      "original_point_cost": 0.5614965558052063,
+      "original_point_risk": 0.005127237172018795,
+      "visual_mse": 0.06609106063842773,
+      "proprio_mse": 0.00016249062900897115,
+      "visual_moment_mse": 0.46842777729034424,
+      "proprio_moment_mse": 0.47287508845329285,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.230769157409668,
+      "truth": 1.3140804767608643,
+      "risk": 0.8403181372296444,
+      "original_point_cost": 1.1910475492477417,
+      "original_point_risk": 0.01513710125244927,
+      "visual_mse": 0.09674100577831268,
+      "proprio_mse": 6.340184336295351e-05,
+      "visual_moment_mse": 0.39204639196395874,
+      "proprio_moment_mse": 0.4784489572048187,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.137507438659668,
+      "truth": 1.000877022743225,
+      "risk": 1.291928702386386,
+      "original_point_cost": 1.097786784172058,
+      "original_point_risk": 0.00939150186019333,
+      "visual_mse": 0.33533892035484314,
+      "proprio_mse": 0.0002559043059591204,
+      "visual_moment_mse": 0.23504291474819183,
+      "proprio_moment_mse": 0.4803788959980011,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.049262523651123,
+      "truth": 0.8280920386314392,
+      "risk": 1.4912573534832099,
+      "original_point_cost": 1.0095404386520386,
+      "original_point_risk": 0.032923521870035444,
+      "visual_mse": 0.31836020946502686,
+      "proprio_mse": 4.654335498344153e-05,
+      "visual_moment_mse": 0.21944208443164825,
+      "proprio_moment_mse": 0.4807839095592499,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.2564663887023926,
+      "truth": 1.2970736026763916,
+      "risk": 0.9204345178787321,
+      "original_point_cost": 1.216745138168335,
+      "original_point_risk": 0.006452662210222115,
+      "visual_mse": 0.10720814764499664,
+      "proprio_mse": 7.43121127015911e-05,
+      "visual_moment_mse": 0.46017420291900635,
+      "proprio_moment_mse": 0.4784150719642639,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 1.8227765560150146,
+      "truth": 0.8280920386314392,
+      "risk": 0.9893972891225964,
+      "original_point_cost": 0.7830555438995361,
+      "original_point_risk": 0.0020282858577367335,
+      "visual_mse": 0.08159168064594269,
+      "proprio_mse": 0.00012456548574846238,
+      "visual_moment_mse": 0.38043245673179626,
+      "proprio_moment_mse": 0.4813316762447357,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.267524480819702,
+      "truth": 1.2970736026763916,
+      "risk": 0.9417749068891226,
+      "original_point_cost": 1.2278037071228027,
+      "original_point_risk": 0.004798318430005111,
+      "visual_mse": 0.08333326876163483,
+      "proprio_mse": 6.977247539907694e-05,
+      "visual_moment_mse": 0.45174339413642883,
+      "proprio_moment_mse": 0.4811333119869232,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.25612735748291,
+      "truth": 1.2506369352340698,
+      "risk": 1.0110109892341512,
+      "original_point_cost": 1.2164064645767212,
+      "original_point_risk": 0.0011717251214236057,
+      "visual_mse": 0.07898294180631638,
+      "proprio_mse": 5.454243000713177e-05,
+      "visual_moment_mse": 0.447041392326355,
+      "proprio_moment_mse": 0.47641170024871826,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.1019630432128906,
+      "truth": 1.1580512523651123,
+      "risk": 0.89096946890146,
+      "original_point_cost": 1.0622419118881226,
+      "original_point_risk": 0.009179429722635746,
+      "visual_mse": 0.06609106063842773,
+      "proprio_mse": 0.00016249062900897115,
+      "visual_moment_mse": 0.46842777729034424,
+      "proprio_moment_mse": 0.47287508845329285,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 1.7633483409881592,
+      "truth": 0.71442049741745,
+      "risk": 1.1002496210178982,
+      "original_point_cost": 0.7236278057098389,
+      "original_point_risk": 8.47745259910937e-05,
+      "visual_mse": 0.09456795454025269,
+      "proprio_mse": 0.00010016808664659038,
+      "visual_moment_mse": 0.43083056807518005,
+      "proprio_moment_mse": 0.4709234833717346,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 1.726568579673767,
+      "truth": 0.969720721244812,
+      "risk": 0.5728186808084956,
+      "original_point_cost": 0.6868473887443542,
+      "original_point_risk": 0.08001732223991453,
+      "visual_mse": 0.17670853435993195,
+      "proprio_mse": 0.0001642112765694037,
+      "visual_moment_mse": 0.4410858750343323,
+      "proprio_moment_mse": 0.47335001826286316,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.7985310554504395,
+      "truth": 0.8609980344772339,
+      "risk": 0.8789681654151451,
+      "original_point_cost": 0.7588111758232117,
+      "original_point_risk": 0.010442154081577115,
+      "visual_mse": 0.08442378044128418,
+      "proprio_mse": 6.596784078283235e-05,
+      "visual_moment_mse": 0.43040648102760315,
+      "proprio_moment_mse": 0.4744938611984253,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.0362091064453125,
+      "truth": 1.1382336616516113,
+      "risk": 0.8063598994524455,
+      "original_point_cost": 0.9964879751205444,
+      "original_point_risk": 0.02009183965016348,
+      "visual_mse": 0.20568156242370605,
+      "proprio_mse": 6.577983003808185e-05,
+      "visual_moment_mse": 0.4747139513492584,
+      "proprio_moment_mse": 0.4763910472393036,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 1.8342177867889404,
+      "truth": 0.8609980344772339,
+      "risk": 0.9471566862896594,
+      "original_point_cost": 0.7944967746734619,
+      "original_point_risk": 0.004422417555488778,
+      "visual_mse": 0.06697381287813187,
+      "proprio_mse": 0.00010341526649426669,
+      "visual_moment_mse": 0.44386500120162964,
+      "proprio_moment_mse": 0.47720861434936523,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.161850929260254,
+      "truth": 1.1382336616516113,
+      "risk": 1.0477923105465834,
+      "original_point_cost": 1.1221294403076172,
+      "original_point_risk": 0.00025934594509635644,
+      "visual_mse": 0.12009206414222717,
+      "proprio_mse": 8.004931441973895e-05,
+      "visual_moment_mse": 0.6443368196487427,
+      "proprio_moment_mse": 0.4745060205459595,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.9208850860595703,
+      "truth": 0.9434357285499573,
+      "risk": 0.9554072464959553,
+      "original_point_cost": 0.8811648488044739,
+      "original_point_risk": 0.0038776624642764546,
+      "visual_mse": 0.14489848911762238,
+      "proprio_mse": 5.637334834318608e-05,
+      "visual_moment_mse": 0.6325304508209229,
+      "proprio_moment_mse": 0.47682979702949524,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.2379350662231445,
+      "truth": 1.0956093072891235,
+      "risk": 1.304908139524187,
+      "original_point_cost": 1.1982142925262451,
+      "original_point_risk": 0.010527782995509938,
+      "visual_mse": 0.16081273555755615,
+      "proprio_mse": 5.9703317674575374e-05,
+      "visual_moment_mse": 0.6440085172653198,
+      "proprio_moment_mse": 0.47811925411224365,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.120006561279297,
+      "truth": 1.05717933177948,
+      "risk": 1.1296017197662565,
+      "original_point_cost": 1.0802855491638184,
+      "original_point_risk": 0.0005338972818123011,
+      "visual_mse": 0.09456795454025269,
+      "proprio_mse": 0.00010016808664659038,
+      "visual_moment_mse": 0.43083056807518005,
+      "proprio_moment_mse": 0.4709234833717346,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.2994980812072754,
+      "truth": 1.5243926048278809,
+      "risk": 0.6007884995133281,
+      "original_point_cost": 1.2597787380218506,
+      "original_point_risk": 0.07002049850603953,
+      "visual_mse": 0.17670853435993195,
+      "proprio_mse": 0.0001642112765694037,
+      "visual_moment_mse": 0.4410858750343323,
+      "proprio_moment_mse": 0.47335001826286316,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.3416309356689453,
+      "truth": 1.3369097709655762,
+      "risk": 1.0094646188028946,
+      "original_point_cost": 1.3019105195999146,
+      "original_point_risk": 0.0012249475961567668,
+      "visual_mse": 0.08442378044128418,
+      "proprio_mse": 6.596784078283235e-05,
+      "visual_moment_mse": 0.43040648102760315,
+      "proprio_moment_mse": 0.4744938611984253,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.3010501861572266,
+      "truth": 1.1502692699432373,
+      "risk": 1.3242967171223086,
+      "original_point_cost": 1.2613297700881958,
+      "original_point_risk": 0.012334434692448326,
+      "visual_mse": 0.20568156242370605,
+      "proprio_mse": 6.577983003808185e-05,
+      "visual_moment_mse": 0.4747139513492584,
+      "proprio_moment_mse": 0.4763910472393036,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.3452439308166504,
+      "truth": 1.3369097709655762,
+      "risk": 1.0167377779225717,
+      "original_point_cost": 1.3055223226547241,
+      "original_point_risk": 0.0009851719114664093,
+      "visual_mse": 0.06697381287813187,
+      "proprio_mse": 0.00010341526649426669,
+      "visual_moment_mse": 0.44386500120162964,
+      "proprio_moment_mse": 0.47720861434936523,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.075092315673828,
+      "truth": 1.1502692699432373,
+      "risk": 0.8552976659144065,
+      "original_point_cost": 1.035370945930481,
+      "original_point_risk": 0.013201624860940342,
+      "visual_mse": 0.12009206414222717,
+      "proprio_mse": 8.004931441973895e-05,
+      "visual_moment_mse": 0.6443368196487427,
+      "proprio_moment_mse": 0.4745060205459595,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 1.9476022720336914,
+      "truth": 1.1837798357009888,
+      "risk": 0.5834247142452256,
+      "original_point_cost": 0.907881498336792,
+      "original_point_risk": 0.07611989256032814,
+      "visual_mse": 0.14489848911762238,
+      "proprio_mse": 5.637334834318608e-05,
+      "visual_moment_mse": 0.6325304508209229,
+      "proprio_moment_mse": 0.47682979702949524,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 1.7353264093399048,
+      "truth": 0.9107027053833008,
+      "risk": 0.6800042531271089,
+      "original_point_cost": 0.6956053972244263,
+      "original_point_risk": 0.046266851977193824,
+      "visual_mse": 0.16081273555755615,
+      "proprio_mse": 5.9703317674575374e-05,
+      "visual_moment_mse": 0.6440085172653198,
+      "proprio_moment_mse": 0.47811925411224365,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 3.548436164855957,
+      "truth": 2.698317289352417,
+      "risk": 0.7227021024874034,
+      "original_point_cost": 2.5087156295776367,
+      "original_point_risk": 0.03594878938935153,
+      "visual_mse": 0.2092515081167221,
+      "proprio_mse": 0.000261964974924922,
+      "visual_moment_mse": 0.29212257266044617,
+      "proprio_moment_mse": 0.49047115445137024,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 3.1640024185180664,
+      "truth": 2.2371129989624023,
+      "risk": 0.8591239960842358,
+      "original_point_cost": 2.1242804527282715,
+      "original_point_risk": 0.012731183489677278,
+      "visual_mse": 0.09782883524894714,
+      "proprio_mse": 0.0004848605312872678,
+      "visual_moment_mse": 0.3310825526714325,
+      "proprio_moment_mse": 0.49607717990875244,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 3.001967430114746,
+      "truth": 2.0214688777923584,
+      "risk": 0.961377411106298,
+      "original_point_cost": 1.9622459411621094,
+      "original_point_risk": 0.0035073562231104916,
+      "visual_mse": 0.06744422018527985,
+      "proprio_mse": 0.00011720015027094632,
+      "visual_moment_mse": 0.41871705651283264,
+      "proprio_moment_mse": 0.49250397086143494,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.8458242416381836,
+      "truth": 1.8756945133209229,
+      "risk": 0.9411516897649221,
+      "original_point_cost": 1.8061031103134155,
+      "original_point_risk": 0.0048429633725532995,
+      "visual_mse": 0.07244715839624405,
+      "proprio_mse": 5.54419748368673e-05,
+      "visual_moment_mse": 0.4699890613555908,
+      "proprio_moment_mse": 0.48022863268852234,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.959773063659668,
+      "truth": 2.0214688777923584,
+      "risk": 0.8804147452161146,
+      "original_point_cost": 1.9200530052185059,
+      "original_point_risk": 0.010285179209915896,
+      "visual_mse": 0.04847917705774307,
+      "proprio_mse": 0.00015011616051197052,
+      "visual_moment_mse": 0.39952582120895386,
+      "proprio_moment_mse": 0.4966852366924286,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.822465658187866,
+      "truth": 1.8756945133209229,
+      "risk": 0.8963756007526626,
+      "original_point_cost": 1.7827441692352295,
+      "original_point_risk": 0.00863976646564879,
+      "visual_mse": 0.05233133211731911,
+      "proprio_mse": 6.525687058456242e-05,
+      "visual_moment_mse": 0.4263792037963867,
+      "proprio_moment_mse": 0.4838859438896179,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.4027915000915527,
+      "truth": 1.4902931451797485,
+      "risk": 0.832653247716749,
+      "original_point_cost": 1.3630709648132324,
+      "original_point_risk": 0.016185483177210358,
+      "visual_mse": 0.10974664241075516,
+      "proprio_mse": 6.1027531046420336e-05,
+      "visual_moment_mse": 0.3643440306186676,
+      "proprio_moment_mse": 0.48282361030578613,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 1.7305560111999512,
+      "truth": 0.758118212223053,
+      "risk": 0.9456352728790343,
+      "original_point_cost": 0.6908344030380249,
+      "original_point_risk": 0.0045271109784472685,
+      "visual_mse": 0.10977523028850555,
+      "proprio_mse": 8.137049007927999e-05,
+      "visual_moment_mse": 0.3770439624786377,
+      "proprio_moment_mse": 0.4782637655735016,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.931368589401245,
+      "truth": 2.179022789001465,
+      "risk": 0.566024203379186,
+      "original_point_cost": 1.8916492462158203,
+      "original_point_risk": 0.08258355309317267,
+      "visual_mse": 0.2092515081167221,
+      "proprio_mse": 0.000261964974924922,
+      "visual_moment_mse": 0.29212257266044617,
+      "proprio_moment_mse": 0.49047115445137024,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.5661449432373047,
+      "truth": 1.651685357093811,
+      "risk": 0.8362363346897297,
+      "original_point_cost": 1.5264233350753784,
+      "original_point_risk": 0.015690574160146298,
+      "visual_mse": 0.09782883524894714,
+      "proprio_mse": 0.0004848605312872678,
+      "visual_moment_mse": 0.3310825526714325,
+      "proprio_moment_mse": 0.49607717990875244,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.5022494792938232,
+      "truth": 1.5150456428527832,
+      "risk": 0.9745714146839077,
+      "original_point_cost": 1.4625288248062134,
+      "original_point_risk": 0.002758016177736522,
+      "visual_mse": 0.06744422018527985,
+      "proprio_mse": 0.00011720015027094632,
+      "visual_moment_mse": 0.41871705651283264,
+      "proprio_moment_mse": 0.49250397086143494,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.3426132202148438,
+      "truth": 1.3622814416885376,
+      "risk": 0.9610503959885506,
+      "original_point_cost": 1.3028924465179443,
+      "original_point_risk": 0.0035270527473727498,
+      "visual_mse": 0.07244715839624405,
+      "proprio_mse": 5.54419748368673e-05,
+      "visual_moment_mse": 0.4699890613555908,
+      "proprio_moment_mse": 0.48022863268852234,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.500566005706787,
+      "truth": 1.5150456428527832,
+      "risk": 0.9712503855998875,
+      "original_point_cost": 1.460844874382019,
+      "original_point_risk": 0.0029377233028213823,
+      "visual_mse": 0.04847917705774307,
+      "proprio_mse": 0.00015011616051197052,
+      "visual_moment_mse": 0.39952582120895386,
+      "proprio_moment_mse": 0.4966852366924286,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.33644962310791,
+      "truth": 1.3622814416885376,
+      "risk": 0.9490036456899276,
+      "original_point_cost": 1.2967288494110107,
+      "original_point_risk": 0.0042971423543036735,
+      "visual_mse": 0.05233133211731911,
+      "proprio_mse": 6.525687058456242e-05,
+      "visual_moment_mse": 0.4263792037963867,
+      "proprio_moment_mse": 0.4838859438896179,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.1021790504455566,
+      "truth": 1.0909315347671509,
+      "risk": 1.0226215379657475,
+      "original_point_cost": 1.0624572038650513,
+      "original_point_risk": 0.0008107875203222648,
+      "visual_mse": 0.10974664241075516,
+      "proprio_mse": 6.1027531046420336e-05,
+      "visual_moment_mse": 0.3643440306186676,
+      "proprio_moment_mse": 0.48282361030578613,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.1007657051086426,
+      "truth": 1.0898404121398926,
+      "risk": 1.021969947963953,
+      "original_point_cost": 1.0610438585281372,
+      "original_point_risk": 0.0008292414999147013,
+      "visual_mse": 0.10977523028850555,
+      "proprio_mse": 8.137049007927999e-05,
+      "visual_moment_mse": 0.3770439624786377,
+      "proprio_moment_mse": 0.4782637655735016,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 3.038034439086914,
+      "truth": 2.0751142501831055,
+      "risk": 0.9272152901985464,
+      "original_point_cost": 1.9983137845993042,
+      "original_point_risk": 0.005898311513888643,
+      "visual_mse": 0.052597738802433014,
+      "proprio_mse": 0.0001346528879366815,
+      "visual_moment_mse": 0.5013422966003418,
+      "proprio_moment_mse": 0.4754348695278168,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 3.003803253173828,
+      "truth": 2.0872154235839844,
+      "risk": 0.8401332493522204,
+      "original_point_cost": 1.9640814065933228,
+      "original_point_risk": 0.015161986140256545,
+      "visual_mse": 0.37777698040008545,
+      "proprio_mse": 0.00016468482499476522,
+      "visual_moment_mse": 0.527361273765564,
+      "proprio_moment_mse": 0.4811754822731018,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.720576524734497,
+      "truth": 1.7816344499588013,
+      "risk": 0.8816122197840883,
+      "original_point_cost": 1.6808555126190186,
+      "original_point_risk": 0.01015639421133585,
+      "visual_mse": 0.15907172858715057,
+      "proprio_mse": 0.000139830241096206,
+      "visual_moment_mse": 0.32272905111312866,
+      "proprio_moment_mse": 0.4848824441432953,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.8474700450897217,
+      "truth": 1.8322088718414307,
+      "risk": 1.0307552499054964,
+      "original_point_cost": 1.8077501058578491,
+      "original_point_risk": 0.0005982312334396056,
+      "visual_mse": 0.14877067506313324,
+      "proprio_mse": 5.087249883217737e-05,
+      "visual_moment_mse": 0.37308889627456665,
+      "proprio_moment_mse": 0.48042359948158264,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.7165021896362305,
+      "truth": 1.7816344499588013,
+      "risk": 0.8739776906895855,
+      "original_point_cost": 1.676781177520752,
+      "original_point_risk": 0.010994208740967792,
+      "visual_mse": 0.05998418107628822,
+      "proprio_mse": 4.828440069104545e-05,
+      "visual_moment_mse": 0.39621618390083313,
+      "proprio_moment_mse": 0.48218169808387756,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.8202991485595703,
+      "truth": 1.8322088718414307,
+      "risk": 0.9763223949449298,
+      "original_point_cost": 1.7805795669555664,
+      "original_point_risk": 0.002665585122997527,
+      "visual_mse": 0.05331501364707947,
+      "proprio_mse": 5.514886652235873e-05,
+      "visual_moment_mse": 0.45801836252212524,
+      "proprio_moment_mse": 0.47935929894447327,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 3.050546169281006,
+      "truth": 2.095438241958618,
+      "risk": 0.9122311528340674,
+      "original_point_cost": 2.0108251571655273,
+      "original_point_risk": 0.007159374118202777,
+      "visual_mse": 0.05619741976261139,
+      "proprio_mse": 0.00020121093257330358,
+      "visual_moment_mse": 0.4271088242530823,
+      "proprio_moment_mse": 0.4685780704021454,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 3.0147087574005127,
+      "truth": 2.0143425464630127,
+      "risk": 1.0007325559854507,
+      "original_point_cost": 1.9749878644943237,
+      "original_point_risk": 0.0015487909928566523,
+      "visual_mse": 0.06648237258195877,
+      "proprio_mse": 0.00020976901578251272,
+      "visual_moment_mse": 0.43750855326652527,
+      "proprio_moment_mse": 0.4659236669540405,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.7707042694091797,
+      "truth": 1.828538179397583,
+      "risk": 0.8876769411677401,
+      "original_point_cost": 1.7309834957122803,
+      "original_point_risk": 0.009516916308939471,
+      "visual_mse": 0.052597738802433014,
+      "proprio_mse": 0.0001346528879366815,
+      "visual_moment_mse": 0.5013422966003418,
+      "proprio_moment_mse": 0.4754348695278168,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.6756229400634766,
+      "truth": 2.1304526329040527,
+      "risk": 0.2972106638083005,
+      "original_point_cost": 1.6359013319015503,
+      "original_point_risk": 0.24458098932326777,
+      "visual_mse": 0.37777698040008545,
+      "proprio_mse": 0.00016468482499476522,
+      "visual_moment_mse": 0.527361273765564,
+      "proprio_moment_mse": 0.4811754822731018,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.7226152420043945,
+      "truth": 1.7450973987579346,
+      "risk": 0.9555411338652107,
+      "original_point_cost": 1.68289315700531,
+      "original_point_risk": 0.0038693676920189546,
+      "visual_mse": 0.15907172858715057,
+      "proprio_mse": 0.000139830241096206,
+      "visual_moment_mse": 0.32272905111312866,
+      "proprio_moment_mse": 0.4848824441432953,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 4,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.7770111560821533,
+      "truth": 1.6947009563446045,
+      "risk": 1.1713953684559328,
+      "original_point_cost": 1.7372902631759644,
+      "original_point_risk": 0.001813849056375716,
+      "visual_mse": 0.14877067506313324,
+      "proprio_mse": 5.087249883217737e-05,
+      "visual_moment_mse": 0.37308889627456665,
+      "proprio_moment_mse": 0.48042359948158264,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 1,
+      "prediction": 2.661027193069458,
+      "truth": 1.7450973987579346,
+      "risk": 0.8389273881075496,
+      "original_point_cost": 1.6213057041168213,
+      "original_point_risk": 0.015324383662118635,
+      "visual_mse": 0.05998418107628822,
+      "proprio_mse": 4.828440069104545e-05,
+      "visual_moment_mse": 0.39621618390083313,
+      "proprio_moment_mse": 0.48218169808387756,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 2,
+      "prediction": 2.6735026836395264,
+      "truth": 1.6947009563446045,
+      "risk": 0.9580528213555226,
+      "original_point_cost": 1.6337813138961792,
+      "original_point_risk": 0.003711202836043981,
+      "visual_mse": 0.05331501364707947,
+      "proprio_mse": 5.514886652235873e-05,
+      "visual_moment_mse": 0.45801836252212524,
+      "proprio_moment_mse": 0.47935929894447327,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 3,
+      "prediction": 2.8819527626037598,
+      "truth": 1.9105957746505737,
+      "risk": 0.943534398045486,
+      "original_point_cost": 1.8422316312789917,
+      "original_point_risk": 0.004673656098930223,
+      "visual_mse": 0.05619741976261139,
+      "proprio_mse": 0.00020121093257330358,
+      "visual_moment_mse": 0.4271088242530823,
+      "proprio_moment_mse": 0.4685780704021454,
+      "gain_norm": 0.0
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 6,
+      "arm": "full",
+      "horizon": 4,
+      "prediction": 2.8030736446380615,
+      "truth": 1.8676204681396484,
+      "risk": 0.8750726454209712,
+      "original_point_cost": 1.7633527517318726,
+      "original_point_risk": 0.010871756684892375,
+      "visual_mse": 0.06648237258195877,
+      "proprio_mse": 0.00020976901578251272,
+      "visual_moment_mse": 0.43750855326652527,
+      "proprio_moment_mse": 0.4659236669540405,
+      "gain_norm": 0.0
+    }
+  ],
+  "continuations": [
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 0.7821915149688721,
+      "source": 1.7088896036148071,
+      "destination": 1.7773973941802979,
+      "shift_squared": 0.00469331736816514,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.08549399673938751,
+          "visual_moment": 0.37122178077697754,
+          "proprio_mean": 0.0009659231873229146,
+          "proprio_moment": 0.46097108721733093,
+          "total": 0.6876842975616455
+        },
+        "destination": {
+          "visual_mean": 0.054671235382556915,
+          "visual_moment": 0.45007386803627014,
+          "proprio_mean": 8.257960871560499e-05,
+          "proprio_moment": 0.47174951434135437,
+          "total": 0.7406611442565918
+        }
+      },
+      "source_risk": 0.8587693475000293,
+      "destination_risk": 0.990434742016987
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.1083461046218872,
+      "source": 2.1048593521118164,
+      "destination": 2.0520517826080322,
+      "shift_squared": 0.002788639396896997,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.0950818657875061,
+          "visual_moment": 0.3551381826400757,
+          "proprio_mean": 0.001729280804283917,
+          "proprio_moment": 0.4453369975090027,
+          "total": 0.6737532019615173
+        },
+        "destination": {
+          "visual_mean": 0.09643884003162384,
+          "visual_moment": 0.4539783298969269,
+          "proprio_mean": 4.2872568883467466e-05,
+          "proprio_moment": 0.4787045121192932,
+          "total": 0.7897908687591553
+        }
+      },
+      "source_risk": 0.9930386524229249,
+      "destination_risk": 0.8905804066632896
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.1083461046218872,
+      "source": 2.086408853530884,
+      "destination": 1.911816120147705,
+      "shift_squared": 0.030482622550209726,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.08490574359893799,
+          "visual_moment": 0.36774489283561707,
+          "proprio_mean": 0.0019476399756968021,
+          "proprio_moment": 0.4419862926006317,
+          "total": 0.67461758852005
+        },
+        "destination": {
+          "visual_mean": 0.24861876666545868,
+          "visual_moment": 0.3113691806793213,
+          "proprio_mean": 0.0005820707883685827,
+          "proprio_moment": 0.463407039642334,
+          "total": 0.7919825315475464
+        }
+      },
+      "source_risk": 0.9566067408034229,
+      "destination_risk": 0.645564065849058
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 0.8071222305297852,
+      "source": 1.7566356658935547,
+      "destination": 1.7577877044677734,
+      "shift_squared": 1.3271928764879704e-06,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.07100903987884521,
+          "visual_moment": 0.4781525135040283,
+          "proprio_mean": 0.00028745472081936896,
+          "proprio_moment": 0.47266435623168945,
+          "total": 0.7856374382972717
+        },
+        "destination": {
+          "visual_mean": 0.06473241746425629,
+          "visual_moment": 0.4873443841934204,
+          "proprio_mean": 7.683315925532952e-05,
+          "proprio_moment": 0.476993203163147,
+          "total": 0.7906118631362915
+        }
+      },
+      "source_risk": 0.9015757639363073,
+      "destination_risk": 0.9037648433377399
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.1024351119995117,
+      "source": 2.0474581718444824,
+      "destination": 2.1723473072052,
+      "shift_squared": 0.015597296131147687,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.46717604994773865,
+          "visual_moment": 0.364594429731369,
+          "proprio_mean": 0.0010367111535742879,
+          "proprio_moment": 0.46866533160209656,
+          "total": 1.0666215419769287
+        },
+        "destination": {
+          "visual_mean": 0.05412161722779274,
+          "visual_moment": 0.5188075304031372,
+          "proprio_mean": 7.980532245710492e-05,
+          "proprio_moment": 0.4775505065917969,
+          "total": 0.8117443323135376
+        }
+      },
+      "source_risk": 0.8930685836387511,
+      "destination_risk": 1.1447121054498552
+    },
+    {
+      "episode": 405,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.1024351119995117,
+      "source": 2.0514516830444336,
+      "destination": 2.0240821838378906,
+      "shift_squared": 0.0007490894868169562,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.36336129903793335,
+          "visual_moment": 0.4000190198421478,
+          "proprio_mean": 0.0011577559635043144,
+          "proprio_moment": 0.46890586614608765,
+          "total": 0.9984121322631836
+        },
+        "destination": {
+          "visual_mean": 0.4464525282382965,
+          "visual_moment": 0.4002313017845154,
+          "proprio_mean": 0.0004647461755666882,
+          "proprio_moment": 0.4747377634048462,
+          "total": 1.0842851400375366
+        }
+      },
+      "source_risk": 0.9006324521178612,
+      "destination_risk": 0.849433325028258
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.178894281387329,
+      "source": 2.1096553802490234,
+      "destination": 2.1555838584899902,
+      "shift_squared": 0.0021094251135309605,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.08549399673938751,
+          "visual_moment": 0.37122178077697754,
+          "proprio_mean": 0.0009659231873229146,
+          "proprio_moment": 0.46097108721733093,
+          "total": 0.6876842975616455
+        },
+        "destination": {
+          "visual_mean": 0.054671235382556915,
+          "visual_moment": 0.45007386803627014,
+          "proprio_mean": 8.257960871560499e-05,
+          "proprio_moment": 0.47174951434135437,
+          "total": 0.7406611442565918
+        }
+      },
+      "source_risk": 0.8663162231542287,
+      "destination_risk": 0.953922530020975
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.1130470037460327,
+      "source": 2.1190786361694336,
+      "destination": 2.0280449390411377,
+      "shift_squared": 0.008287134012846309,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.0950818657875061,
+          "visual_moment": 0.3551381826400757,
+          "proprio_mean": 0.001729280804283917,
+          "proprio_moment": 0.4453369975090027,
+          "total": 0.6737532019615173
+        },
+        "destination": {
+          "visual_mean": 0.09643884003162384,
+          "visual_moment": 0.4539783298969269,
+          "proprio_mean": 4.2872568883467466e-05,
+          "proprio_moment": 0.4787045121192932,
+          "total": 0.7897908687591553
+        }
+      },
+      "source_risk": 1.0120996454364928,
+      "destination_risk": 0.8372212215943051
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.1130470037460327,
+      "source": 2.108604669570923,
+      "destination": 2.085521936416626,
+      "shift_squared": 0.0005328125698724762,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.08490574359893799,
+          "visual_moment": 0.36774489283561707,
+          "proprio_mean": 0.0019476399756968021,
+          "proprio_moment": 0.4419862926006317,
+          "total": 0.67461758852005
+        },
+        "destination": {
+          "visual_mean": 0.24861876666545868,
+          "visual_moment": 0.3113691806793213,
+          "proprio_mean": 0.0005820707883685827,
+          "proprio_moment": 0.463407039642334,
+          "total": 0.7919825315475464
+        }
+      },
+      "source_risk": 0.9911350659827036,
+      "destination_risk": 0.9457074946726749
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.4616233110427856,
+      "source": 2.372046947479248,
+      "destination": 2.4053752422332764,
+      "shift_squared": 0.0011107752312113917,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.07100903987884521,
+          "visual_moment": 0.4781525135040283,
+          "proprio_mean": 0.00028745472081936896,
+          "proprio_moment": 0.47266435623168945,
+          "total": 0.7856374382972717
+        },
+        "destination": {
+          "visual_mean": 0.06473241746425629,
+          "visual_moment": 0.4873443841934204,
+          "proprio_mean": 7.683315925532952e-05,
+          "proprio_moment": 0.476993203163147,
+          "total": 0.7906118631362915
+        }
+      },
+      "source_risk": 0.8288711977821919,
+      "destination_risk": 0.8906677076257807
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 0.9162548184394836,
+      "source": 2.1543538570404053,
+      "destination": 1.8502731323242188,
+      "shift_squared": 0.09246508714392121,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.46717604994773865,
+          "visual_moment": 0.364594429731369,
+          "proprio_mean": 0.0010367111535742879,
+          "proprio_moment": 0.46866533160209656,
+          "total": 1.0666215419769287
+        },
+        "destination": {
+          "visual_mean": 0.05412161722779274,
+          "visual_moment": 0.5188075304031372,
+          "proprio_mean": 7.980532245710492e-05,
+          "proprio_moment": 0.4775505065917969,
+          "total": 0.8117443323135376
+        }
+      },
+      "source_risk": 1.5328892293845264,
+      "destination_risk": 0.8723902106720836
+    },
+    {
+      "episode": 405,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 0.9162548184394836,
+      "source": 2.0597450733184814,
+      "destination": 2.098374605178833,
+      "shift_squared": 0.0014922407317499164,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.36336129903793335,
+          "visual_moment": 0.4000190198421478,
+          "proprio_mean": 0.0011577559635043144,
+          "proprio_moment": 0.46890586614608765,
+          "total": 0.9984121322631836
+        },
+        "destination": {
+          "visual_mean": 0.4464525282382965,
+          "visual_moment": 0.4002313017845154,
+          "proprio_mean": 0.0004647461755666882,
+          "proprio_moment": 0.4747377634048462,
+          "total": 1.0842851400375366
+        }
+      },
+      "source_risk": 1.3075699630032354,
+      "destination_risk": 1.3974071902006848
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.9889259338378906,
+      "source": 2.9243555068969727,
+      "destination": 2.929570436477661,
+      "shift_squared": 2.719549053153969e-05,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.0659225583076477,
+          "visual_moment": 0.4174076020717621,
+          "proprio_mean": 0.0018429019255563617,
+          "proprio_moment": 0.47632572054862976,
+          "total": 0.722414493560791
+        },
+        "destination": {
+          "visual_mean": 0.043850600719451904,
+          "visual_moment": 0.42897599935531616,
+          "proprio_mean": 0.00011309458204777911,
+          "proprio_moment": 0.4753507971763611,
+          "total": 0.7105585336685181
+        }
+      },
+      "source_risk": 0.8750284861534965,
+      "destination_risk": 0.8848120803464212
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.0109951496124268,
+      "source": 1.8951952457427979,
+      "destination": 1.9020419120788574,
+      "shift_squared": 4.687683991733138e-05,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.6865620613098145,
+          "visual_moment": 0.7259159088134766,
+          "proprio_mean": 0.00018262918456457555,
+          "proprio_moment": 0.4777386784553528,
+          "total": 1.651438593864441
+        },
+        "destination": {
+          "visual_mean": 0.08279038965702057,
+          "visual_moment": 0.4412674605846405,
+          "proprio_mean": 5.313062501954846e-05,
+          "proprio_moment": 0.48043137788772583,
+          "total": 0.7643001079559326
+        }
+      },
+      "source_risk": 0.7818098099969575,
+      "destination_risk": 0.7939643329019077
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.0109951496124268,
+      "source": 1.9010038375854492,
+      "destination": 1.829756736755371,
+      "shift_squared": 0.005076149376691319,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.6996651291847229,
+          "visual_moment": 0.7434878349304199,
+          "proprio_mean": 5.751735079684295e-05,
+          "proprio_moment": 0.4793650805950165,
+          "total": 1.6828641891479492
+        },
+        "destination": {
+          "visual_mean": 0.5648648738861084,
+          "visual_moment": 0.6856964826583862,
+          "proprio_mean": 3.550352266756818e-05,
+          "proprio_moment": 0.47996991872787476,
+          "total": 1.4905641078948975
+        }
+      },
+      "source_risk": 0.7921154646674609,
+      "destination_risk": 0.6703705365808332
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 0.99961918592453,
+      "source": 1.9943475723266602,
+      "destination": 1.9363712072372437,
+      "shift_squared": 0.0033612589089813127,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.20070698857307434,
+          "visual_moment": 0.5631316900253296,
+          "proprio_mean": 0.0005723946960642934,
+          "proprio_moment": 0.4831203520298004,
+          "total": 1.0056849718093872
+        },
+        "destination": {
+          "visual_mean": 0.0967310294508934,
+          "visual_moment": 0.5263307690620422,
+          "proprio_mean": 2.51000437856419e-05,
+          "proprio_moment": 0.48011067509651184,
+          "total": 0.8631296753883362
+        }
+      },
+      "source_risk": 0.9894845627141855,
+      "destination_risk": 0.8775043494334547
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 0.6939798593521118,
+      "source": 1.8489218950271606,
+      "destination": 1.7039730548858643,
+      "shift_squared": 0.021010166258307095,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.8418160080909729,
+          "visual_moment": 0.8223291635513306,
+          "proprio_mean": 0.0026261135935783386,
+          "proprio_moment": 0.44452276825904846,
+          "total": 1.8877196311950684
+        },
+        "destination": {
+          "visual_mean": 0.053787242621183395,
+          "visual_moment": 0.5640348792076111,
+          "proprio_mean": 4.525761687546037e-05,
+          "proprio_moment": 0.4775555431842804,
+          "total": 0.8566225171089172
+        }
+      },
+      "source_risk": 1.3338911057692258,
+      "destination_risk": 1.0200862550244807
+    },
+    {
+      "episode": 406,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 0.6939798593521118,
+      "source": 1.8141915798187256,
+      "destination": 1.7637345790863037,
+      "shift_squared": 0.0025459089229116216,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.7427900433540344,
+          "visual_moment": 0.8630443811416626,
+          "proprio_mean": 0.0018569837557151914,
+          "proprio_moment": 0.45049571990966797,
+          "total": 1.8320108652114868
+        },
+        "destination": {
+          "visual_mean": 0.4657536745071411,
+          "visual_moment": 0.9294894337654114,
+          "proprio_mean": 0.0009252180461771786,
+          "proprio_moment": 0.46262067556381226,
+          "total": 1.6270160675048828
+        }
+      },
+      "source_risk": 1.2548742986707708,
+      "destination_risk": 1.1443751603935794
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.6986565589904785,
+      "source": 2.648509979248047,
+      "destination": 2.688295364379883,
+      "shift_squared": 0.001582876870088512,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.0659225583076477,
+          "visual_moment": 0.4174076020717621,
+          "proprio_mean": 0.0018429019255563617,
+          "proprio_moment": 0.47632572054862976,
+          "total": 0.722414493560791
+        },
+        "destination": {
+          "visual_mean": 0.043850600719451904,
+          "visual_moment": 0.42897599935531616,
+          "proprio_mean": 0.00011309458204777911,
+          "proprio_moment": 0.4753507971763611,
+          "total": 0.7105585336685181
+        }
+      },
+      "source_risk": 0.9022215199750008,
+      "destination_risk": 0.9793849651325672
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.6005537509918213,
+      "source": 2.1722075939178467,
+      "destination": 2.389613389968872,
+      "shift_squared": 0.04726528015658005,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.6865620613098145,
+          "visual_moment": 0.7259159088134766,
+          "proprio_mean": 0.00018262918456457555,
+          "proprio_moment": 0.4777386784553528,
+          "total": 1.651438593864441
+        },
+        "destination": {
+          "visual_mean": 0.08279038965702057,
+          "visual_moment": 0.4412674605846405,
+          "proprio_mean": 5.313062501954846e-05,
+          "proprio_moment": 0.48043137788772583,
+          "total": 0.7643001079559326
+        }
+      },
+      "source_risk": 0.3267881161320929,
+      "destination_risk": 0.6226151138625937
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.6005537509918213,
+      "source": 2.196068286895752,
+      "destination": 2.25864577293396,
+      "shift_squared": 0.003915941758862118,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.6996651291847229,
+          "visual_moment": 0.7434878349304199,
+          "proprio_mean": 5.751735079684295e-05,
+          "proprio_moment": 0.4793650805950165,
+          "total": 1.6828641891479492
+        },
+        "destination": {
+          "visual_mean": 0.5648648738861084,
+          "visual_moment": 0.6856964826583862,
+          "proprio_mean": 3.550352266756818e-05,
+          "proprio_moment": 0.47996991872787476,
+          "total": 1.4905641078948975
+        }
+      },
+      "source_risk": 0.3546375624728739,
+      "destination_risk": 0.4330851093438923
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.3583945035934448,
+      "source": 2.277559757232666,
+      "destination": 2.2392077445983887,
+      "shift_squared": 0.001470876873099769,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.20070698857307434,
+          "visual_moment": 0.5631316900253296,
+          "proprio_mean": 0.0005723946960642934,
+          "proprio_moment": 0.4831203520298004,
+          "total": 1.0056849718093872
+        },
+        "destination": {
+          "visual_mean": 0.0967310294508934,
+          "visual_moment": 0.5263307690620422,
+          "proprio_mean": 2.51000437856419e-05,
+          "proprio_moment": 0.48011067509651184,
+          "total": 0.8631296753883362
+        }
+      },
+      "source_risk": 0.8448647634976538,
+      "destination_risk": 0.7758319655296333
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 0.8510729670524597,
+      "source": 1.9380764961242676,
+      "destination": 1.7944620847702026,
+      "shift_squared": 0.020625099148574577,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.8418160080909729,
+          "visual_moment": 0.8223291635513306,
+          "proprio_mean": 0.0026261135935783386,
+          "proprio_moment": 0.44452276825904846,
+          "total": 1.8877196311950684
+        },
+        "destination": {
+          "visual_mean": 0.053787242621183395,
+          "visual_moment": 0.5640348792076111,
+          "proprio_mean": 4.525761687546037e-05,
+          "proprio_moment": 0.4775555431842804,
+          "total": 0.8566225171089172
+        }
+      },
+      "source_risk": 1.1815766722145646,
+      "destination_risk": 0.8899830274282614
+    },
+    {
+      "episode": 406,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 0.8510729670524597,
+      "source": 1.750820517539978,
+      "destination": 1.473696231842041,
+      "shift_squared": 0.07679786972359182,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.7427900433540344,
+          "visual_moment": 0.8630443811416626,
+          "proprio_mean": 0.0018569837557151914,
+          "proprio_moment": 0.45049571990966797,
+          "total": 1.8320108652114868
+        },
+        "destination": {
+          "visual_mean": 0.4657536745071411,
+          "visual_moment": 0.9294894337654114,
+          "proprio_mean": 0.0009252180461771786,
+          "proprio_moment": 0.46262067556381226,
+          "total": 1.6270160675048828
+        }
+      },
+      "source_risk": 0.8095456546082893,
+      "destination_risk": 0.38765972985723707
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.2890076637268066,
+      "source": 2.292475700378418,
+      "destination": 2.2762949466705322,
+      "shift_squared": 0.0002618167905552582,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.05128125101327896,
+          "visual_moment": 0.38150855898857117,
+          "proprio_mean": 7.496175385313109e-05,
+          "proprio_moment": 0.47887954115867615,
+          "total": 0.6722670793533325
+        },
+        "destination": {
+          "visual_mean": 0.04089978337287903,
+          "visual_moment": 0.4524012804031372,
+          "proprio_mean": 4.221837662043981e-05,
+          "proprio_moment": 0.4777299463748932,
+          "total": 0.7321871519088745
+        }
+      },
+      "source_risk": 1.0069481005814396,
+      "destination_risk": 0.9747361790624041
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 0.7555739283561707,
+      "source": 1.6351253986358643,
+      "destination": 1.8080534934997559,
+      "shift_squared": 0.029904125993255093,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.22670714557170868,
+          "visual_moment": 0.615935206413269,
+          "proprio_mean": 0.0020093924831598997,
+          "proprio_moment": 0.4466429352760315,
+          "total": 1.066968560218811
+        },
+        "destination": {
+          "visual_mean": 0.07617168873548508,
+          "visual_moment": 0.5812165141105652,
+          "proprio_mean": 7.943824311951175e-05,
+          "proprio_moment": 0.47524845600128174,
+          "total": 0.8950521945953369
+        }
+      },
+      "source_risk": 0.7736107888711707,
+      "destination_risk": 1.1077132350448302
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 0.7555739283561707,
+      "source": 1.6689131259918213,
+      "destination": 1.6876851320266724,
+      "shift_squared": 0.00035238821057248515,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.21387967467308044,
+          "visual_moment": 0.5999188423156738,
+          "proprio_mean": 0.0015690348809584975,
+          "proprio_moment": 0.44959524273872375,
+          "total": 1.039380669593811
+        },
+        "destination": {
+          "visual_mean": 0.17164252698421478,
+          "visual_moment": 0.60149085521698,
+          "proprio_mean": 0.0012962816981598735,
+          "proprio_moment": 0.4529572129249573,
+          "total": 1.0002601146697998
+        }
+      },
+      "source_risk": 0.8341884899377341,
+      "destination_risk": 0.8688312960080715
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 0.8298118114471436,
+      "source": 1.8388527631759644,
+      "destination": 1.830712080001831,
+      "shift_squared": 6.627072254161703e-05,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.10754536837339401,
+          "visual_moment": 0.5194328427314758,
+          "proprio_mean": 0.00011652192188194022,
+          "proprio_moment": 0.48457810282707214,
+          "total": 0.8693255186080933
+        },
+        "destination": {
+          "visual_mean": 0.08066428452730179,
+          "visual_moment": 0.5088655352592468,
+          "proprio_mean": 4.6241457312135026e-05,
+          "proprio_moment": 0.48212334513664246,
+          "total": 0.8306146264076233
+        }
+      },
+      "source_risk": 1.0181636422658045,
+      "destination_risk": 1.0018013475928456
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 0.9382160305976868,
+      "source": 1.8972103595733643,
+      "destination": 1.9645838737487793,
+      "shift_squared": 0.004539190412344851,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.38141825795173645,
+          "visual_moment": 0.5852867960929871,
+          "proprio_mean": 0.003997943829745054,
+          "proprio_moment": 0.43132975697517395,
+          "total": 1.1843689680099487
+        },
+        "destination": {
+          "visual_mean": 0.09030646830797195,
+          "visual_moment": 0.6368345618247986,
+          "proprio_mean": 6.836754619143903e-05,
+          "proprio_moment": 0.4741654396057129,
+          "total": 0.9642579555511475
+        }
+      },
+      "source_risk": 0.9196701230075099,
+      "destination_risk": 1.0534309494546257
+    },
+    {
+      "episode": 407,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 0.9382160305976868,
+      "source": 1.9132554531097412,
+      "destination": 1.943091869354248,
+      "shift_squared": 0.0008902117343154714,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.3606618046760559,
+          "visual_moment": 0.6072014570236206,
+          "proprio_mean": 0.0026712832041084766,
+          "proprio_moment": 0.44229385256767273,
+          "total": 1.1903457641601562
+        },
+        "destination": {
+          "visual_mean": 0.1103314459323883,
+          "visual_moment": 0.5742895603179932,
+          "proprio_mean": 0.0015121238538995385,
+          "proprio_moment": 0.45929914712905884,
+          "total": 0.9150266051292419
+        }
+      },
+      "source_risk": 0.9507018754526406,
+      "destination_risk": 1.0097754513167025
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.4564558267593384,
+      "source": 2.5159475803375244,
+      "destination": 2.4574923515319824,
+      "shift_squared": 0.0034170137747082663,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.05128125101327896,
+          "visual_moment": 0.38150855898857117,
+          "proprio_mean": 7.496175385313109e-05,
+          "proprio_moment": 0.47887954115867615,
+          "total": 0.6722670793533325
+        },
+        "destination": {
+          "visual_mean": 0.04089978337287903,
+          "visual_moment": 0.4524012804031372,
+          "proprio_mean": 4.221837662043981e-05,
+          "proprio_moment": 0.4777299463748932,
+          "total": 0.7321871519088745
+        }
+      },
+      "source_risk": 1.1225227759001797,
+      "destination_risk": 1.0020741239288924
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.0871683359146118,
+      "source": 1.6842591762542725,
+      "destination": 2.060610294342041,
+      "shift_squared": 0.1416401640859135,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.22670714557170868,
+          "visual_moment": 0.615935206413269,
+          "proprio_mean": 0.0020093924831598997,
+          "proprio_moment": 0.4466429352760315,
+          "total": 1.066968560218811
+        },
+        "destination": {
+          "visual_mean": 0.07617168873548508,
+          "visual_moment": 0.5812165141105652,
+          "proprio_mean": 7.943824311951175e-05,
+          "proprio_moment": 0.47524845600128174,
+          "total": 0.8950521945953369
+        }
+      },
+      "source_risk": 0.3565174716175221,
+      "destination_risk": 0.9475892464270288
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.0871683359146118,
+      "source": 1.7381850481033325,
+      "destination": 1.8443667888641357,
+      "shift_squared": 0.01127456207099442,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.21387967467308044,
+          "visual_moment": 0.5999188423156738,
+          "proprio_mean": 0.0015690348809584975,
+          "proprio_moment": 0.44959524273872375,
+          "total": 1.039380669593811
+        },
+        "destination": {
+          "visual_mean": 0.17164252698421478,
+          "visual_moment": 0.60149085521698,
+          "proprio_mean": 0.0012962816981598735,
+          "proprio_moment": 0.4529572129249573,
+          "total": 1.0002601146697998
+        }
+      },
+      "source_risk": 0.4238227595490116,
+      "destination_risk": 0.5733494971491524
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 0.9942126274108887,
+      "source": 1.813551425933838,
+      "destination": 1.8948893547058105,
+      "shift_squared": 0.006615858656914497,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.10754536837339401,
+          "visual_moment": 0.5194328427314758,
+          "proprio_mean": 0.00011652192188194022,
+          "proprio_moment": 0.48457810282707214,
+          "total": 0.8693255186080933
+        },
+        "destination": {
+          "visual_mean": 0.08066428452730179,
+          "visual_moment": 0.5088655352592468,
+          "proprio_mean": 4.6241457312135026e-05,
+          "proprio_moment": 0.48212334513664246,
+          "total": 0.8306146264076233
+        }
+      },
+      "source_risk": 0.67131606676503,
+      "destination_risk": 0.8112185670906911
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.3440542221069336,
+      "source": 1.7813845872879028,
+      "destination": 2.1981375217437744,
+      "shift_squared": 0.17368300837758,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.38141825795173645,
+          "visual_moment": 0.5852867960929871,
+          "proprio_mean": 0.003997943829745054,
+          "proprio_moment": 0.43132975697517395,
+          "total": 1.1843689680099487
+        },
+        "destination": {
+          "visual_mean": 0.09030646830797195,
+          "visual_moment": 0.6368345618247986,
+          "proprio_mean": 6.836754619143903e-05,
+          "proprio_moment": 0.4741654396057129,
+          "total": 0.9642579555511475
+        }
+      },
+      "source_risk": 0.1912578483093199,
+      "destination_risk": 0.7294582827185536
+    },
+    {
+      "episode": 407,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.3440542221069336,
+      "source": 1.808408498764038,
+      "destination": 2.213895082473755,
+      "shift_squared": 0.16441936956857717,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.3606618046760559,
+          "visual_moment": 0.6072014570236206,
+          "proprio_mean": 0.0026712832041084766,
+          "proprio_moment": 0.44229385256767273,
+          "total": 1.1903457641601562
+        },
+        "destination": {
+          "visual_mean": 0.1103314459323883,
+          "visual_moment": 0.5742895603179932,
+          "proprio_mean": 0.0015121238538995385,
+          "proprio_moment": 0.45929914712905884,
+          "total": 0.9150266051292419
+        }
+      },
+      "source_risk": 0.21562489424974274,
+      "destination_risk": 0.7566231223636919
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.4314149618148804,
+      "source": 2.419743299484253,
+      "destination": 2.420553684234619,
+      "shift_squared": 6.56723443626106e-07,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.044146522879600525,
+          "visual_moment": 0.4608941674232483,
+          "proprio_mean": 0.0011454398045316339,
+          "proprio_moment": 0.4399352967739105,
+          "total": 0.7255810499191284
+        },
+        "destination": {
+          "visual_mean": 0.031205711886286736,
+          "visual_moment": 0.4805861711502075,
+          "proprio_mean": 0.00019485536904539913,
+          "proprio_moment": 0.46694061160087585,
+          "total": 0.7453595995903015
+        }
+      },
+      "source_risk": 0.9767929030403053,
+      "destination_risk": 0.978395412190153
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.1732360124588013,
+      "source": 2.2310757637023926,
+      "destination": 2.208401679992676,
+      "shift_squared": 0.0005141140720752446,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.18423543870449066,
+          "visual_moment": 0.42859742045402527,
+          "proprio_mean": 0.00836886651813984,
+          "proprio_moment": 0.36731410026550293,
+          "total": 0.800674319267273
+        },
+        "destination": {
+          "visual_mean": 0.05997684225440025,
+          "visual_moment": 0.4346384108066559,
+          "proprio_mean": 0.00016570903244428337,
+          "proprio_moment": 0.46748360991477966,
+          "total": 0.7284399271011353
+        }
+      },
+      "source_risk": 1.1190249393111031,
+      "destination_risk": 1.071567959240852
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.1732360124588013,
+      "source": 2.219815731048584,
+      "destination": 2.2364189624786377,
+      "shift_squared": 0.0002756672939199234,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.15846344828605652,
+          "visual_moment": 0.4294382929801941,
+          "proprio_mean": 0.008158482611179352,
+          "proprio_moment": 0.36761531233787537,
+          "total": 0.7757886052131653
+        },
+        "destination": {
+          "visual_mean": 0.1539868265390396,
+          "visual_moment": 0.3483431339263916,
+          "proprio_mean": 0.0018491506343707442,
+          "proprio_moment": 0.44343820214271545,
+          "total": 0.7249736189842224
+        }
+      },
+      "source_risk": 1.0953291073634688,
+      "destination_risk": 1.130357985212882
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.2539575099945068,
+      "source": 2.2930688858032227,
+      "destination": 2.2769832611083984,
+      "shift_squared": 0.00025874732182273874,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.07787322998046875,
+          "visual_moment": 0.4127805829048157,
+          "proprio_mean": 0.0013575307093560696,
+          "proprio_moment": 0.45903122425079346,
+          "total": 0.7208482027053833
+        },
+        "destination": {
+          "visual_mean": 0.0449354462325573,
+          "visual_moment": 0.47761115431785583,
+          "proprio_mean": 9.613628208171576e-05,
+          "proprio_moment": 0.4818752110004425,
+          "total": 0.763532280921936
+        }
+      },
+      "source_risk": 1.0797524513350822,
+      "destination_risk": 1.046581687442142
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 0.9760591983795166,
+      "source": 2.0602493286132812,
+      "destination": 2.0340077877044678,
+      "shift_squared": 0.0006886184692689312,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.1387268602848053,
+          "visual_moment": 0.3793475925922394,
+          "proprio_mean": 0.003080353606492281,
+          "proprio_moment": 0.4736059308052063,
+          "total": 0.7564176321029663
+        },
+        "destination": {
+          "visual_mean": 0.04556894674897194,
+          "visual_moment": 0.548089861869812,
+          "proprio_mean": 6.038667561369948e-05,
+          "proprio_moment": 0.48160862922668457,
+          "total": 0.8344932794570923
+        }
+      },
+      "source_risk": 1.1754682384963075,
+      "destination_risk": 1.1192552176546542
+    },
+    {
+      "episode": 409,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 0.9760591983795166,
+      "source": 2.0589046478271484,
+      "destination": 2.0373001098632812,
+      "shift_squared": 0.00046675606063217856,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.12897713482379913,
+          "visual_moment": 0.3800581991672516,
+          "proprio_mean": 0.002545535797253251,
+          "proprio_moment": 0.4683879613876343,
+          "total": 0.744502067565918
+        },
+        "destination": {
+          "visual_mean": 0.10356029868125916,
+          "visual_moment": 0.3918822109699249,
+          "proprio_mean": 0.002832764759659767,
+          "proprio_moment": 0.47776439785957336,
+          "total": 0.7357410788536072
+        }
+      },
+      "source_risk": 1.1725542673894438,
+      "destination_risk": 1.1262322722068916
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.4420270919799805,
+      "source": 2.4300663471221924,
+      "destination": 2.4358177185058594,
+      "shift_squared": 3.307827279286357e-05,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.044146522879600525,
+          "visual_moment": 0.4608941674232483,
+          "proprio_mean": 0.0011454398045316339,
+          "proprio_moment": 0.4399352967739105,
+          "total": 0.7255810499191284
+        },
+        "destination": {
+          "visual_mean": 0.031205711886286736,
+          "visual_moment": 0.4805861711502075,
+          "proprio_mean": 0.00019485536904539913,
+          "proprio_moment": 0.46694061160087585,
+          "total": 0.7453595995903015
+        }
+      },
+      "source_risk": 0.9762215697019769,
+      "destination_risk": 0.9876198093706989
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.321029543876648,
+      "source": 2.378147602081299,
+      "destination": 2.352721691131592,
+      "shift_squared": 0.0006464769476224319,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.18423543870449066,
+          "visual_moment": 0.42859742045402527,
+          "proprio_mean": 0.00836886651813984,
+          "proprio_moment": 0.36731410026550293,
+          "total": 0.800674319267273
+        },
+        "destination": {
+          "visual_mean": 0.05997684225440025,
+          "visual_moment": 0.4346384108066559,
+          "proprio_mean": 0.00016570903244428337,
+          "proprio_moment": 0.46748360991477966,
+          "total": 0.7284399271011353
+        }
+      },
+      "source_risk": 1.1174985889823716,
+      "destination_risk": 1.0643886867075167
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.321029543876648,
+      "source": 2.3498878479003906,
+      "destination": 2.4033942222595215,
+      "shift_squared": 0.0028629320970594563,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.15846344828605652,
+          "visual_moment": 0.4294382929801941,
+          "proprio_mean": 0.008158482611179352,
+          "proprio_moment": 0.36761531233787537,
+          "total": 0.7757886052131653
+        },
+        "destination": {
+          "visual_mean": 0.1539868265390396,
+          "visual_moment": 0.3483431339263916,
+          "proprio_mean": 0.0018491506343707442,
+          "proprio_moment": 0.44343820214271545,
+          "total": 0.7249736189842224
+        }
+      },
+      "source_risk": 1.0585494097586121,
+      "destination_risk": 1.1715132970108613
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.4234763383865356,
+      "source": 2.508749485015869,
+      "destination": 2.4592342376708984,
+      "shift_squared": 0.0024517597196336283,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.07787322998046875,
+          "visual_moment": 0.4127805829048157,
+          "proprio_mean": 0.0013575307093560696,
+          "proprio_moment": 0.45903122425079346,
+          "total": 0.7208482027053833
+        },
+        "destination": {
+          "visual_mean": 0.0449354462325573,
+          "visual_moment": 0.47761115431785583,
+          "proprio_mean": 9.613628208171576e-05,
+          "proprio_moment": 0.4818752110004425,
+          "total": 0.763532280921936
+        }
+      },
+      "source_risk": 1.1778178027947348,
+      "destination_risk": 1.0727944259299562
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.2764616012573242,
+      "source": 2.288607120513916,
+      "destination": 2.2370858192443848,
+      "shift_squared": 0.0026544444845058024,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.1387268602848053,
+          "visual_moment": 0.3793475925922394,
+          "proprio_mean": 0.003080353606492281,
+          "proprio_moment": 0.4736059308052063,
+          "total": 0.7564176321029663
+        },
+        "destination": {
+          "visual_mean": 0.04556894674897194,
+          "visual_moment": 0.548089861869812,
+          "proprio_mean": 6.038667561369948e-05,
+          "proprio_moment": 0.48160862922668457,
+          "total": 0.8344932794570923
+        }
+      },
+      "source_risk": 1.0244385521511958,
+      "destination_risk": 0.9227988881832516
+    },
+    {
+      "episode": 409,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.2764616012573242,
+      "source": 2.279902219772339,
+      "destination": 2.274425983428955,
+      "shift_squared": 2.9989164488597453e-05,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.12897713482379913,
+          "visual_moment": 0.3800581991672516,
+          "proprio_mean": 0.002545535797253251,
+          "proprio_moment": 0.4683879613876343,
+          "total": 0.744502067565918
+        },
+        "destination": {
+          "visual_mean": 0.10356029868125916,
+          "visual_moment": 0.3918822109699249,
+          "proprio_mean": 0.002832764759659767,
+          "proprio_moment": 0.47776439785957336,
+          "total": 0.7357410788536072
+        }
+      },
+      "source_risk": 1.0068930748857952,
+      "destination_risk": 0.9959329080832049
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.0454365015029907,
+      "source": 1.9905567169189453,
+      "destination": 1.9647247791290283,
+      "shift_squared": 0.0006672890099821416,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.18900908529758453,
+          "visual_moment": 0.4167311191558838,
+          "proprio_mean": 0.00022610370069742203,
+          "proprio_moment": 0.4787540137767792,
+          "total": 0.845230221748352
+        },
+        "destination": {
+          "visual_mean": 0.09674100577831268,
+          "visual_moment": 0.39204639196395874,
+          "proprio_mean": 6.340184336295351e-05,
+          "proprio_moment": 0.4784489572048187,
+          "total": 0.7280435562133789
+        }
+      },
+      "source_risk": 0.8932522215879004,
+      "destination_risk": 0.8450909373806468
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 0.727965772151947,
+      "source": 1.8786944150924683,
+      "destination": 1.7254462242126465,
+      "shift_squared": 0.02348500800793829,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.7663487195968628,
+          "visual_moment": 0.9792516231536865,
+          "proprio_mean": 0.0013028171379119158,
+          "proprio_moment": 0.45866572856903076,
+          "total": 1.975584626197815
+        },
+        "destination": {
+          "visual_mean": 0.10720814764499664,
+          "visual_moment": 0.46017420291900635,
+          "proprio_mean": 7.43121127015911e-05,
+          "proprio_moment": 0.4784150719642639,
+          "total": 0.8066270351409912
+        }
+      },
+      "source_risk": 1.3241764096837336,
+      "destination_risk": 0.9949672522432174
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 0.727965772151947,
+      "source": 1.8043596744537354,
+      "destination": 1.6703612804412842,
+      "shift_squared": 0.01795556959791611,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.2809169590473175,
+          "visual_moment": 0.5325145721435547,
+          "proprio_mean": 0.0011594437528401613,
+          "proprio_moment": 0.46158358454704285,
+          "total": 1.0448030233383179
+        },
+        "destination": {
+          "visual_mean": 0.1255127489566803,
+          "visual_moment": 0.4887988269329071,
+          "proprio_mean": 0.0005358458729460835,
+          "proprio_moment": 0.4676041901111603,
+          "total": 0.8483815789222717
+        }
+      },
+      "source_risk": 1.1586238329124718,
+      "destination_risk": 0.8881092940439181
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 0.996938169002533,
+      "source": 1.9129836559295654,
+      "destination": 1.9983524084091187,
+      "shift_squared": 0.0072878238999152245,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.1901576817035675,
+          "visual_moment": 0.24038302898406982,
+          "proprio_mean": 0.00012624335067812353,
+          "proprio_moment": 0.4808269739151001,
+          "total": 0.6710172891616821
+        },
+        "destination": {
+          "visual_mean": 0.08159168064594269,
+          "visual_moment": 0.38043245673179626,
+          "proprio_mean": 0.00012456548574846238,
+          "proprio_moment": 0.4813316762447357,
+          "total": 0.7027522921562195
+        }
+      },
+      "source_risk": 0.839139334119384,
+      "destination_risk": 1.0028304788862705
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 0.6331012845039368,
+      "source": 1.7327829599380493,
+      "destination": 1.6012184619903564,
+      "shift_squared": 0.01730921712022848,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.23353002965450287,
+          "visual_moment": 0.47623056173324585,
+          "proprio_mean": 0.004974984098225832,
+          "proprio_moment": 0.4235992729663849,
+          "total": 0.9240477085113525
+        },
+        "destination": {
+          "visual_mean": 0.06609106063842773,
+          "visual_moment": 0.46842777729034424,
+          "proprio_mean": 0.00016249062900897115,
+          "proprio_moment": 0.47287508845329285,
+          "total": 0.7710376381874084
+        }
+      },
+      "source_risk": 1.2092997872855769,
+      "destination_risk": 0.9372508693442718
+    },
+    {
+      "episode": 410,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 0.6331012845039368,
+      "source": 1.7277123928070068,
+      "destination": 1.7274680137634277,
+      "shift_squared": 5.972111694063642e-08,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.2172929346561432,
+          "visual_moment": 0.4927949905395508,
+          "proprio_mean": 0.004115494899451733,
+          "proprio_moment": 0.4285849928855896,
+          "total": 0.9264381527900696
+        },
+        "destination": {
+          "visual_mean": 0.13098478317260742,
+          "visual_moment": 0.45513615012168884,
+          "proprio_mean": 0.0019297344842925668,
+          "proprio_moment": 0.4523213803768158,
+          "total": 0.813246488571167
+        }
+      },
+      "source_risk": 1.1981734784204754,
+      "destination_risk": 1.197638538110116
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.3140804767608643,
+      "source": 2.2113239765167236,
+      "destination": 2.230769157409668,
+      "shift_squared": 0.0003781150599593275,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.18900908529758453,
+          "visual_moment": 0.4167311191558838,
+          "proprio_mean": 0.00022610370069742203,
+          "proprio_moment": 0.4787540137767792,
+          "total": 0.845230221748352
+        },
+        "destination": {
+          "visual_mean": 0.09674100577831268,
+          "visual_moment": 0.39204639196395874,
+          "proprio_mean": 6.340184336295351e-05,
+          "proprio_moment": 0.4784489572048187,
+          "total": 0.7280435562133789
+        }
+      },
+      "source_risk": 0.8050458978541428,
+      "destination_risk": 0.8403181372296444
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.2970736026763916,
+      "source": 1.8847496509552002,
+      "destination": 2.2564663887023926,
+      "shift_squared": 0.138173333121415,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.7663487195968628,
+          "visual_moment": 0.9792516231536865,
+          "proprio_mean": 0.0013028171379119158,
+          "proprio_moment": 0.45866572856903076,
+          "total": 1.975584626197815
+        },
+        "destination": {
+          "visual_mean": 0.10720814764499664,
+          "visual_moment": 0.46017420291900635,
+          "proprio_mean": 7.43121127015911e-05,
+          "proprio_moment": 0.4784150719642639,
+          "total": 0.8066270351409912
+        }
+      },
+      "source_risk": 0.34536313772059657,
+      "destination_risk": 0.9204345178787321
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.2970736026763916,
+      "source": 2.128927230834961,
+      "destination": 2.2391910552978516,
+      "shift_squared": 0.012158110985183157,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.2809169590473175,
+          "visual_moment": 0.5325145721435547,
+          "proprio_mean": 0.0011594437528401613,
+          "proprio_moment": 0.46158358454704285,
+          "total": 1.0448030233383179
+        },
+        "destination": {
+          "visual_mean": 0.1255127489566803,
+          "visual_moment": 0.4887988269329071,
+          "proprio_mean": 0.0005358458729460835,
+          "proprio_moment": 0.4676041901111603,
+          "total": 0.8483815789222717
+        }
+      },
+      "source_risk": 0.6919804586805753,
+      "destination_risk": 0.8875852945339489
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 0.8280920386314392,
+      "source": 1.8427979946136475,
+      "destination": 1.8227765560150146,
+      "shift_squared": 0.00040085800355882384,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.1901576817035675,
+          "visual_moment": 0.24038302898406982,
+          "proprio_mean": 0.00012624335067812353,
+          "proprio_moment": 0.4808269739151001,
+          "total": 0.6710172891616821
+        },
+        "destination": {
+          "visual_mean": 0.08159168064594269,
+          "visual_moment": 0.38043245673179626,
+          "proprio_mean": 0.00012456548574846238,
+          "proprio_moment": 0.4813316762447357,
+          "total": 0.7027522921562195
+        }
+      },
+      "source_risk": 1.0296281771057672,
+      "destination_risk": 0.9893972891225964
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.1580512523651123,
+      "source": 2.154116153717041,
+      "destination": 2.1019630432128906,
+      "shift_squared": 0.002719946935258122,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.23353002965450287,
+          "visual_moment": 0.47623056173324585,
+          "proprio_mean": 0.004974984098225832,
+          "proprio_moment": 0.4235992729663849,
+          "total": 0.9240477085113525
+        },
+        "destination": {
+          "visual_mean": 0.06609106063842773,
+          "visual_moment": 0.46842777729034424,
+          "proprio_mean": 0.00016249062900897115,
+          "proprio_moment": 0.47287508845329285,
+          "total": 0.7710376381874084
+        }
+      },
+      "source_risk": 0.9921452877052275,
+      "destination_risk": 0.89096946890146
+    },
+    {
+      "episode": 410,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.1580512523651123,
+      "source": 2.14880633354187,
+      "destination": 2.140004873275757,
+      "shift_squared": 7.746570281597087e-05,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.2172929346561432,
+          "visual_moment": 0.4927949905395508,
+          "proprio_mean": 0.004115494899451733,
+          "proprio_moment": 0.4285849928855896,
+          "total": 0.9264381527900696
+        },
+        "destination": {
+          "visual_mean": 0.13098478317260742,
+          "visual_moment": 0.45513615012168884,
+          "proprio_mean": 0.0019297344842925668,
+          "proprio_moment": 0.4523213803768158,
+          "total": 0.813246488571167
+        }
+      },
+      "source_risk": 0.981595630877564,
+      "destination_risk": 0.9642329136195258
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 0.71442049741745,
+      "source": 1.6842894554138184,
+      "destination": 1.7633483409881592,
+      "shift_squared": 0.006250307388256715,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.11996248364448547,
+          "visual_moment": 0.396119624376297,
+          "proprio_mean": 0.0015486350748687983,
+          "proprio_moment": 0.4543587267398834,
+          "total": 0.7440357804298401
+        },
+        "destination": {
+          "visual_mean": 0.09456795454025269,
+          "visual_moment": 0.43083056807518005,
+          "proprio_mean": 0.00010016808664659038,
+          "proprio_moment": 0.4709234833717346,
+          "total": 0.7609103322029114
+        }
+      },
+      "source_risk": 0.9406457956849614,
+      "destination_risk": 1.1002496210178982
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.1382336616516113,
+      "source": 1.8029708862304688,
+      "destination": 2.0362091064453125,
+      "shift_squared": 0.05440006736898795,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.6185216903686523,
+          "visual_moment": 0.4285311698913574,
+          "proprio_mean": 0.0035820684861391783,
+          "proprio_moment": 0.43275630474090576,
+          "total": 1.2652220726013184
+        },
+        "destination": {
+          "visual_mean": 0.20568156242370605,
+          "visual_moment": 0.4747139513492584,
+          "proprio_mean": 6.577983003808185e-05,
+          "proprio_moment": 0.4763910472393036,
+          "total": 0.9186239242553711
+        }
+      },
+      "source_risk": 0.4418755777408023,
+      "destination_risk": 0.8063598994524455
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.1382336616516113,
+      "source": 1.820310354232788,
+      "destination": 1.8912670612335205,
+      "shift_squared": 0.0050348542683877895,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.5132982730865479,
+          "visual_moment": 0.4035918116569519,
+          "proprio_mean": 0.004657275043427944,
+          "proprio_moment": 0.42428186535835266,
+          "total": 1.1313596963882446
+        },
+        "destination": {
+          "visual_mean": 0.7968876361846924,
+          "visual_moment": 0.47028645873069763,
+          "proprio_mean": 0.0015544912312179804,
+          "proprio_moment": 0.4513368010520935,
+          "total": 1.4936197996139526
+        }
+      },
+      "source_risk": 0.4652286145624771,
+      "destination_risk": 0.5670593008858873
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 0.8609980344772339,
+      "source": 1.850071907043457,
+      "destination": 1.8342177867889404,
+      "shift_squared": 0.00025135312904467355,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.1520853191614151,
+          "visual_moment": 0.33336472511291504,
+          "proprio_mean": 0.00023787599639035761,
+          "proprio_moment": 0.46964889764785767,
+          "total": 0.7203934192657471
+        },
+        "destination": {
+          "visual_mean": 0.06697381287813187,
+          "visual_moment": 0.44386500120162964,
+          "proprio_mean": 0.00010341526649426669,
+          "proprio_moment": 0.47720861434936523,
+          "total": 0.7494947910308838
+        }
+      },
+      "source_risk": 0.9782671253931454,
+      "destination_risk": 0.9471566862896594
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.0956093072891235,
+      "source": 1.9983967542648315,
+      "destination": 2.2379350662231445,
+      "shift_squared": 0.05737860289583807,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.5709109306335449,
+          "visual_moment": 0.3899831771850586,
+          "proprio_mean": 0.0012659429339691997,
+          "proprio_moment": 0.46925798058509827,
+          "total": 1.1961560249328613
+        },
+        "destination": {
+          "visual_mean": 0.16081273555755615,
+          "visual_moment": 0.6440085172653198,
+          "proprio_mean": 5.9703317674575374e-05,
+          "proprio_moment": 0.47811925411224365,
+          "total": 1.0439107418060303
+        }
+      },
+      "source_risk": 0.8150251744169168,
+      "destination_risk": 1.304908139524187
+    },
+    {
+      "episode": 411,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.0956093072891235,
+      "source": 1.9952154159545898,
+      "destination": 1.9945659637451172,
+      "shift_squared": 4.2178817238891497e-07,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.4597112238407135,
+          "visual_moment": 0.42395469546318054,
+          "proprio_mean": 0.0011213802499696612,
+          "proprio_moment": 0.4702085256576538,
+          "total": 1.119330883026123
+        },
+        "destination": {
+          "visual_mean": 0.6121411323547363,
+          "visual_moment": 0.4174708425998688,
+          "proprio_mean": 0.0004880882625002414,
+          "proprio_moment": 0.474698930978775,
+          "total": 1.2672054767608643
+        }
+      },
+      "source_risk": 0.8092911507482228,
+      "destination_risk": 0.8081230701865394
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.05717933177948,
+      "source": 2.0781748294830322,
+      "destination": 2.120006561279297,
+      "shift_squared": 0.0017498937850746188,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.11996248364448547,
+          "visual_moment": 0.396119624376297,
+          "proprio_mean": 0.0015486350748687983,
+          "proprio_moment": 0.4543587267398834,
+          "total": 0.7440357804298401
+        },
+        "destination": {
+          "visual_mean": 0.09456795454025269,
+          "visual_moment": 0.43083056807518005,
+          "proprio_mean": 0.00010016808664659038,
+          "proprio_moment": 0.4709234833717346,
+          "total": 0.7609103322029114
+        }
+      },
+      "source_risk": 1.0424318063309244,
+      "destination_risk": 1.1296017197662565
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.1502692699432373,
+      "source": 2.1554596424102783,
+      "destination": 2.3010501861572266,
+      "shift_squared": 0.02119660642853205,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.6185216903686523,
+          "visual_moment": 0.4285311698913574,
+          "proprio_mean": 0.0035820684861391783,
+          "proprio_moment": 0.43275630474090576,
+          "total": 1.2652220726013184
+        },
+        "destination": {
+          "visual_mean": 0.20568156242370605,
+          "visual_moment": 0.4747139513492584,
+          "proprio_mean": 6.577983003808185e-05,
+          "proprio_moment": 0.4763910472393036,
+          "total": 0.9186239242553711
+        }
+      },
+      "source_risk": 1.0104076849004286,
+      "destination_risk": 1.3242967171223086
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.1502692699432373,
+      "source": 2.186300277709961,
+      "destination": 2.1659560203552246,
+      "shift_squared": 0.0004138888073157432,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.5132982730865479,
+          "visual_moment": 0.4035918116569519,
+          "proprio_mean": 0.004657275043427944,
+          "proprio_moment": 0.42428186535835266,
+          "total": 1.1313596963882446
+        },
+        "destination": {
+          "visual_mean": 0.7968876361846924,
+          "visual_moment": 0.47028645873069763,
+          "proprio_mean": 0.0015544912312179804,
+          "proprio_moment": 0.4513368010520935,
+          "total": 1.4936197996139526
+        }
+      },
+      "source_risk": 1.073360249054133,
+      "destination_risk": 1.0316195749624626
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.3369097709655762,
+      "source": 2.4830145835876465,
+      "destination": 2.3452439308166504,
+      "shift_squared": 0.018980752764946374,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.1520853191614151,
+          "visual_moment": 0.33336472511291504,
+          "proprio_mean": 0.00023787599639035761,
+          "proprio_moment": 0.46964889764785767,
+          "total": 0.7203934192657471
+        },
+        "destination": {
+          "visual_mean": 0.06697381287813187,
+          "visual_moment": 0.44386500120162964,
+          "proprio_mean": 0.00010341526649426669,
+          "proprio_moment": 0.47720861434936523,
+          "total": 0.7494947910308838
+        }
+      },
+      "source_risk": 1.313556241515471,
+      "destination_risk": 1.0167377779225717
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 0.9107027053833008,
+      "source": 2.2158589363098145,
+      "destination": 1.7353264093399048,
+      "shift_squared": 0.23091150947608696,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.5709109306335449,
+          "visual_moment": 0.3899831771850586,
+          "proprio_mean": 0.0012659429339691997,
+          "proprio_moment": 0.46925798058509827,
+          "total": 1.1961560249328613
+        },
+        "destination": {
+          "visual_mean": 0.16081273555755615,
+          "visual_moment": 0.6440085172653198,
+          "proprio_mean": 5.9703317674575374e-05,
+          "proprio_moment": 0.47811925411224365,
+          "total": 1.0439107418060303
+        }
+      },
+      "source_risk": 1.703432787126303,
+      "destination_risk": 0.6800042531271089
+    },
+    {
+      "episode": 411,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 0.9107027053833008,
+      "source": 2.13716983795166,
+      "destination": 2.2629165649414062,
+      "shift_squared": 0.01581223934863374,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.4597112238407135,
+          "visual_moment": 0.42395469546318054,
+          "proprio_mean": 0.0011213802499696612,
+          "proprio_moment": 0.4702085256576538,
+          "total": 1.119330883026123
+        },
+        "destination": {
+          "visual_mean": 0.6121411323547363,
+          "visual_moment": 0.4174708425998688,
+          "proprio_mean": 0.0004880882625002414,
+          "proprio_moment": 0.474698930978775,
+          "total": 1.2672054767608643
+        }
+      },
+      "source_risk": 1.5042216272704536,
+      "destination_risk": 1.8284823219810278
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 2.698317289352417,
+      "source": 3.263108968734741,
+      "destination": 3.548436164855957,
+      "shift_squared": 0.08141160884639476,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.4732401371002197,
+          "visual_moment": 0.28144460916519165,
+          "proprio_mean": 0.004437096416950226,
+          "proprio_moment": 0.4408893883228302,
+          "total": 0.9773479700088501
+        },
+        "destination": {
+          "visual_mean": 0.2092515081167221,
+          "visual_moment": 0.29212257266044617,
+          "proprio_mean": 0.000261964974924922,
+          "proprio_moment": 0.49047115445137024,
+          "total": 0.7467406392097473
+        }
+      },
+      "source_risk": 0.3189896410995061,
+      "destination_risk": 0.7227021024874034
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.8756945133209229,
+      "source": 2.7578999996185303,
+      "destination": 2.8458242416381836,
+      "shift_squared": 0.007730672334730571,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.2121877372264862,
+          "visual_moment": 0.37022385001182556,
+          "proprio_mean": 0.0016239532269537449,
+          "proprio_moment": 0.43750280141830444,
+          "total": 0.8019749522209167
+        },
+        "destination": {
+          "visual_mean": 0.07244715839624405,
+          "visual_moment": 0.4699890613555908,
+          "proprio_mean": 5.54419748368673e-05,
+          "proprio_moment": 0.48022863268852234,
+          "total": 0.7825782895088196
+        }
+      },
+      "source_risk": 0.778286520053598,
+      "destination_risk": 0.9411516897649221
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.8756945133209229,
+      "source": 2.7459428310394287,
+      "destination": 2.7261946201324463,
+      "shift_squared": 0.0003899918340266595,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.23328453302383423,
+          "visual_moment": 0.34527528285980225,
+          "proprio_mean": 0.001420800806954503,
+          "proprio_moment": 0.43374472856521606,
+          "total": 0.796142578125
+        },
+        "destination": {
+          "visual_mean": 0.2065902054309845,
+          "visual_moment": 0.2889273464679718,
+          "proprio_mean": 0.00020457654318306595,
+          "proprio_moment": 0.48583829402923584,
+          "total": 0.7385389804840088
+        }
+      },
+      "source_risk": 0.7573321344918895,
+      "destination_risk": 0.7233504316864128
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 2.0214688777923584,
+      "source": 2.936394691467285,
+      "destination": 2.959773063659668,
+      "shift_squared": 0.000546548286365578,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.12334836274385452,
+          "visual_moment": 0.3332247734069824,
+          "proprio_mean": 0.0021717455238103867,
+          "proprio_moment": 0.47458288073539734,
+          "total": 0.6949504613876343
+        },
+        "destination": {
+          "visual_mean": 0.04847917705774307,
+          "visual_moment": 0.39952582120895386,
+          "proprio_mean": 0.00015011616051197052,
+          "proprio_moment": 0.4966852366924286,
+          "total": 0.6964226961135864
+        }
+      },
+      "source_risk": 0.8370892445287268,
+      "destination_risk": 0.8804147452161146
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 0.758118212223053,
+      "source": 1.7010900974273682,
+      "destination": 1.7305560111999512,
+      "shift_squared": 0.000868240074453297,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.6259956359863281,
+          "visual_moment": 0.3929629325866699,
+          "proprio_mean": 0.0003281582612544298,
+          "proprio_moment": 0.48331135511398315,
+          "total": 1.2607783079147339
+        },
+        "destination": {
+          "visual_mean": 0.10977523028850555,
+          "visual_moment": 0.3770439624786377,
+          "proprio_mean": 8.137049007927999e-05,
+          "proprio_moment": 0.4782637655735016,
+          "total": 0.7259917855262756
+        }
+      },
+      "source_risk": 0.8891959762857802,
+      "destination_risk": 0.9456352728790343
+    },
+    {
+      "episode": 412,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 0.758118212223053,
+      "source": 1.652356505393982,
+      "destination": 1.6440956592559814,
+      "shift_squared": 6.824157891571758e-05,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.5301297307014465,
+          "visual_moment": 0.3759029805660248,
+          "proprio_mean": 0.00036782867391593754,
+          "proprio_moment": 0.4845738708972931,
+          "total": 1.1485035419464111
+        },
+        "destination": {
+          "visual_mean": 0.16177593171596527,
+          "visual_moment": 0.33734217286109924,
+          "proprio_mean": 0.0001326306228293106,
+          "proprio_moment": 0.47885942459106445,
+          "total": 0.7386140823364258
+        }
+      },
+      "source_risk": 0.7996621249732563,
+      "destination_risk": 0.7849560366509856
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 2.179022789001465,
+      "source": 2.928213596343994,
+      "destination": 2.931368589401245,
+      "shift_squared": 9.953981191301864e-06,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.4732401371002197,
+          "visual_moment": 0.28144460916519165,
+          "proprio_mean": 0.004437096416950226,
+          "proprio_moment": 0.4408893883228302,
+          "total": 0.9773479700088501
+        },
+        "destination": {
+          "visual_mean": 0.2092515081167221,
+          "visual_moment": 0.29212257266044617,
+          "proprio_mean": 0.000261964974924922,
+          "proprio_moment": 0.49047115445137024,
+          "total": 0.7467406392097473
+        }
+      },
+      "source_risk": 0.5612868658065508,
+      "destination_risk": 0.566024203379186
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.3622814416885376,
+      "source": 2.4595937728881836,
+      "destination": 2.3426132202148438,
+      "shift_squared": 0.013684449703760038,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.2121877372264862,
+          "visual_moment": 0.37022385001182556,
+          "proprio_mean": 0.0016239532269537449,
+          "proprio_moment": 0.43750280141830444,
+          "total": 0.8019749522209167
+        },
+        "destination": {
+          "visual_mean": 0.07244715839624405,
+          "visual_moment": 0.4699890613555908,
+          "proprio_mean": 5.54419748368673e-05,
+          "proprio_moment": 0.48022863268852234,
+          "total": 0.7825782895088196
+        }
+      },
+      "source_risk": 1.2040943522028016,
+      "destination_risk": 0.9610503959885506
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.3622814416885376,
+      "source": 2.4252374172210693,
+      "destination": 2.4391257762908936,
+      "shift_squared": 0.00019288651765236864,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.23328453302383423,
+          "visual_moment": 0.34527528285980225,
+          "proprio_mean": 0.001420800806954503,
+          "proprio_moment": 0.43374472856521606,
+          "total": 0.796142578125
+        },
+        "destination": {
+          "visual_mean": 0.2065902054309845,
+          "visual_moment": 0.2889273464679718,
+          "proprio_mean": 0.00020457654318306595,
+          "proprio_moment": 0.48583829402923584,
+          "total": 0.7385389804840088
+        }
+      },
+      "source_risk": 1.1298754059203162,
+      "destination_risk": 1.1595937209651908
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.5150456428527832,
+      "source": 2.5169148445129395,
+      "destination": 2.500566005706787,
+      "shift_squared": 0.0002672845303095528,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.12334836274385452,
+          "visual_moment": 0.3332247734069824,
+          "proprio_mean": 0.0021717455238103867,
+          "proprio_moment": 0.47458288073539734,
+          "total": 0.6949504613876343
+        },
+        "destination": {
+          "visual_mean": 0.04847917705774307,
+          "visual_moment": 0.39952582120895386,
+          "proprio_mean": 0.00015011616051197052,
+          "proprio_moment": 0.4966852366924286,
+          "total": 0.6964226961135864
+        }
+      },
+      "source_risk": 1.0037418972351588,
+      "destination_risk": 0.9712503855998875
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.0898404121398926,
+      "source": 1.879531741142273,
+      "destination": 2.1007657051086426,
+      "shift_squared": 0.048944466812272935,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.6259956359863281,
+          "visual_moment": 0.3929629325866699,
+          "proprio_mean": 0.0003281582612544298,
+          "proprio_moment": 0.48331135511398315,
+          "total": 1.2607783079147339
+        },
+        "destination": {
+          "visual_mean": 0.10977523028850555,
+          "visual_moment": 0.3770439624786377,
+          "proprio_mean": 8.137049007927999e-05,
+          "proprio_moment": 0.4782637655735016,
+          "total": 0.7259917855262756
+        }
+      },
+      "source_risk": 0.6236123951015458,
+      "destination_risk": 1.021969947963953
+    },
+    {
+      "episode": 412,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.0898404121398926,
+      "source": 1.934518575668335,
+      "destination": 1.8197944164276123,
+      "shift_squared": 0.01316163271349069,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.5301297307014465,
+          "visual_moment": 0.3759029805660248,
+          "proprio_mean": 0.00036782867391593754,
+          "proprio_moment": 0.4845738708972931,
+          "total": 1.1485035419464111
+        },
+        "destination": {
+          "visual_mean": 0.16177593171596527,
+          "visual_moment": 0.33734217286109924,
+          "proprio_mean": 0.0001326306228293106,
+          "proprio_moment": 0.47885942459106445,
+          "total": 0.7386140823364258
+        }
+      },
+      "source_risk": 0.713481199941782,
+      "destination_risk": 0.5328328483756763
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 2.0751142501831055,
+      "source": 3.0596165657043457,
+      "destination": 3.038034439086914,
+      "shift_squared": 0.0004657881893308513,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.05996054410934448,
+          "visual_moment": 0.537202000617981,
+          "proprio_mean": 0.00033754840842448175,
+          "proprio_moment": 0.4940834939479828,
+          "total": 0.8443730473518372
+        },
+        "destination": {
+          "visual_mean": 0.052597738802433014,
+          "visual_moment": 0.5013422966003418,
+          "proprio_mean": 0.0001346528879366815,
+          "proprio_moment": 0.4754348695278168,
+          "total": 0.7917248010635376
+        }
+      },
+      "source_risk": 0.9692448092666837,
+      "destination_risk": 0.9272152901985464
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.8322088718414307,
+      "source": 2.931689500808716,
+      "destination": 2.8474700450897217,
+      "shift_squared": 0.007092916721603615,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.29674285650253296,
+          "visual_moment": 0.3446955680847168,
+          "proprio_mean": 0.00012744376726914197,
+          "proprio_moment": 0.48036453127861023,
+          "total": 0.881684422492981
+        },
+        "destination": {
+          "visual_mean": 0.14877067506313324,
+          "visual_moment": 0.37308889627456665,
+          "proprio_mean": 5.087249883217737e-05,
+          "proprio_moment": 0.48042359948158264,
+          "total": 0.7620968222618103
+        }
+      },
+      "source_risk": 1.208857653474297,
+      "destination_risk": 1.0307552499054964
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.8322088718414307,
+      "source": 3.0495753288269043,
+      "destination": 3.1103315353393555,
+      "shift_squared": 0.003691316629783614,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.4162973463535309,
+          "visual_moment": 0.38501325249671936,
+          "proprio_mean": 0.0001604622375452891,
+          "proprio_moment": 0.47769978642463684,
+          "total": 1.04024076461792
+        },
+        "destination": {
+          "visual_mean": 0.5382048487663269,
+          "visual_moment": 0.45173537731170654,
+          "proprio_mean": 0.00015231491124723107,
+          "proprio_moment": 0.4787195324897766,
+          "total": 1.229376196861267
+        }
+      },
+      "source_risk": 1.481981090593365,
+      "destination_risk": 1.6335975429470295
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.7816344499588013,
+      "source": 2.6860694885253906,
+      "destination": 2.7165021896362305,
+      "shift_squared": 0.0009261492969017127,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.09281923621892929,
+          "visual_moment": 0.33854222297668457,
+          "proprio_mean": 6.749400199623778e-05,
+          "proprio_moment": 0.4827260375022888,
+          "total": 0.6727582216262817
+        },
+        "destination": {
+          "visual_mean": 0.05998418107628822,
+          "visual_moment": 0.39621618390083313,
+          "proprio_mean": 4.828440069104545e-05,
+          "proprio_moment": 0.48218169808387756,
+          "total": 0.6973153352737427
+        }
+      },
+      "source_risk": 0.818002738986948,
+      "destination_risk": 0.8739776906895855
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 2.0143425464630127,
+      "source": 3.0336992740631104,
+      "destination": 3.0147087574005127,
+      "shift_squared": 0.0003606397231123992,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.12902629375457764,
+          "visual_moment": 0.375164270401001,
+          "proprio_mean": 0.0009732143953442574,
+          "proprio_moment": 0.4480139911174774,
+          "total": 0.7286841869354248
+        },
+        "destination": {
+          "visual_mean": 0.06648237258195877,
+          "visual_moment": 0.43750855326652527,
+          "proprio_mean": 0.00020976901578251272,
+          "proprio_moment": 0.4659236669540405,
+          "total": 0.7370576858520508
+        }
+      },
+      "source_risk": 1.0390881381035797,
+      "destination_risk": 1.0007325559854507
+    },
+    {
+      "episode": 413,
+      "goal": 0,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 2.0143425464630127,
+      "source": 3.019540786743164,
+      "destination": 3.027757167816162,
+      "shift_squared": 6.750891793672054e-05,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.10737578570842743,
+          "visual_moment": 0.3954516053199768,
+          "proprio_mean": 0.001581023563630879,
+          "proprio_moment": 0.43928030133247375,
+          "total": 0.7232580780982971
+        },
+        "destination": {
+          "visual_mean": 0.07219068706035614,
+          "visual_moment": 0.427006334066391,
+          "proprio_mean": 0.0006285860436037183,
+          "proprio_moment": 0.45509329438209534,
+          "total": 0.727057933807373
+        }
+      },
+      "source_risk": 1.010423502262313,
+      "destination_risk": 1.0270091947723472
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 4,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.828538179397583,
+      "source": 2.779285430908203,
+      "destination": 2.7707042694091797,
+      "shift_squared": 7.363633267232217e-05,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.05996054410934448,
+          "visual_moment": 0.537202000617981,
+          "proprio_mean": 0.00033754840842448175,
+          "proprio_moment": 0.4940834939479828,
+          "total": 0.8443730473518372
+        },
+        "destination": {
+          "visual_mean": 0.052597738802433014,
+          "visual_moment": 0.5013422966003418,
+          "proprio_mean": 0.0001346528879366815,
+          "proprio_moment": 0.4754348695278168,
+          "total": 0.7917248010635376
+        }
+      },
+      "source_risk": 0.9039203362549983,
+      "destination_risk": 0.8876769411677401
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.6947009563446045,
+      "source": 2.7621898651123047,
+      "destination": 2.7770111560821533,
+      "shift_squared": 0.00021967066601291663,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.29674285650253296,
+          "visual_moment": 0.3446955680847168,
+          "proprio_mean": 0.00012744376726914197,
+          "proprio_moment": 0.48036453127861023,
+          "total": 0.881684422492981
+        },
+        "destination": {
+          "visual_mean": 0.14877067506313324,
+          "visual_moment": 0.37308889627456665,
+          "proprio_mean": 5.087249883217737e-05,
+          "proprio_moment": 0.48042359948158264,
+          "total": 0.7620968222618103
+        }
+      },
+      "source_risk": 1.1395325703420554,
+      "destination_risk": 1.1713953684559328
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 4,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.6947009563446045,
+      "source": 2.6773173809051514,
+      "destination": 2.6589090824127197,
+      "shift_squared": 0.000338865453386461,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.4162973463535309,
+          "visual_moment": 0.38501325249671936,
+          "proprio_mean": 0.0001604622375452891,
+          "proprio_moment": 0.47769978642463684,
+          "total": 1.04024076461792
+        },
+        "destination": {
+          "visual_mean": 0.5382048487663269,
+          "visual_moment": 0.45173537731170654,
+          "proprio_mean": 0.00015231491124723107,
+          "proprio_moment": 0.4787195324897766,
+          "total": 1.229376196861267
+        }
+      },
+      "source_risk": 0.9655350378161529,
+      "destination_risk": 0.9296973103757864
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 6,
+      "horizon": 1,
+      "condition": "empty",
+      "truth": 1.7450973987579346,
+      "source": 2.6681222915649414,
+      "destination": 2.661027193069458,
+      "shift_squared": 5.0340422660610784e-05,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.09281923621892929,
+          "visual_moment": 0.33854222297668457,
+          "proprio_mean": 6.749400199623778e-05,
+          "proprio_moment": 0.4827260375022888,
+          "total": 0.6727582216262817
+        },
+        "destination": {
+          "visual_mean": 0.05998418107628822,
+          "visual_moment": 0.39621618390083313,
+          "proprio_mean": 4.828440069104545e-05,
+          "proprio_moment": 0.48218169808387756,
+          "total": 0.6973153352737427
+        }
+      },
+      "source_risk": 0.8519749527413865,
+      "destination_risk": 0.8389273881075496
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "empty",
+      "truth": 1.8676204681396484,
+      "source": 2.8898227214813232,
+      "destination": 2.8030736446380615,
+      "shift_squared": 0.007525402333158127,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.12902629375457764,
+          "visual_moment": 0.375164270401001,
+          "proprio_mean": 0.0009732143953442574,
+          "proprio_moment": 0.4480139911174774,
+          "total": 0.7286841869354248
+        },
+        "destination": {
+          "visual_mean": 0.06648237258195877,
+          "visual_moment": 0.43750855326652527,
+          "proprio_mean": 0.00020976901578251272,
+          "proprio_moment": 0.4659236669540405,
+          "total": 0.7370576858520508
+        }
+      },
+      "source_risk": 1.0448974467367975,
+      "destination_risk": 0.8750726454209712
+    },
+    {
+      "episode": 413,
+      "goal": 1,
+      "root": 6,
+      "horizon": 4,
+      "condition": "actual_lag2",
+      "truth": 1.8676204681396484,
+      "source": 2.8709475994110107,
+      "destination": 2.840301513671875,
+      "shift_squared": 0.0009391825711304591,
+      "calibration": {
+        "source": {
+          "visual_mean": 0.10737578570842743,
+          "visual_moment": 0.3954516053199768,
+          "proprio_mean": 0.001581023563630879,
+          "proprio_moment": 0.43928030133247375,
+          "total": 0.7232580780982971
+        },
+        "destination": {
+          "visual_mean": 0.07219068706035614,
+          "visual_moment": 0.427006334066391,
+          "proprio_mean": 0.0006285860436037183,
+          "proprio_moment": 0.45509329438209534,
+          "total": 0.727057933807373
+        }
+      },
+      "source_risk": 1.0066653323452215,
+      "destination_risk": 0.9461084163376654
+    }
+  ],
+  "differences": []
+}

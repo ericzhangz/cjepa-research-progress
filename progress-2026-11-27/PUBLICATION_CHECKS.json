@@ -1,0 +1,12 @@
+{
+  "updated": "2026-11-28",
+  "core_text_source_copies_equal": 30,
+  "native_json_files_valid": 8,
+  "training_rows": 64,
+  "new_summary_recompute_equal": true,
+  "historical_summary_recompute_equal": true,
+  "released_cpu_tests_passed": 21,
+  "publication_doc_relative_links_valid": true,
+  "experiments_during_publication": 0,
+  "uploaded_binary_assets": 0
+}

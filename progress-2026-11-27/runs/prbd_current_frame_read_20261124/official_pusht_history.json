@@ -1,0 +1,214 @@
+{
+  "source": "https://huggingface.co/datasets/physical-world/physical-world-dataset-release/resolve/main/tar/pusht/rollouts/shard_00.tar",
+  "split": "training shard_00 only",
+  "selection_rule": "earliest global row t strictly after 1078 with same-episode [t-10,t+20]",
+  "selection_inputs": [
+    "frozen global row 1078",
+    "episode boundaries"
+  ],
+  "used_models": false,
+  "used_contact_or_motion_selection": false,
+  "download": {
+    "status": "existing_full_archive",
+    "bytes": 340889600
+  },
+  "status": "complete_public_history",
+  "package": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\official_pusht_history.npz",
+  "episode_id_in_shard": 7,
+  "episode_global_half_open": [
+    921,
+    1106
+  ],
+  "center_global_row": 1079,
+  "center_episode_raw_step": 158,
+  "rgb_global_inclusive": [
+    1064,
+    1099
+  ],
+  "rgb_shape": [
+    36,
+    224,
+    224,
+    3
+  ],
+  "executed_action_shape": [
+    35,
+    2
+  ],
+  "includes_previously_fixed_row_1078": true,
+  "action_unit": "absolute pixel cursor target, before checkpoint normalization",
+  "normalization": {
+    "manifest_source": "https://huggingface.co/datasets/physical-world/physical-world-dataset-release/raw/main/pusht/fresh_iid/manifest.json",
+    "manifest_cache": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_assets\\pusht_manifest.json",
+    "action_absolute": {
+      "count": 2148241,
+      "mean": [
+        218.76562600005224,
+        270.5123378049916
+      ],
+      "std": [
+        97.86474858450333,
+        105.87182795680849
+      ]
+    },
+    "proprio_mean": [
+      236.61549377441406,
+      264.5674133300781,
+      -2.9303202629089355,
+      2.543079137802124
+    ],
+    "proprio_std": [
+      101.12020111083984,
+      87.01119995117188,
+      74.8455581665039,
+      74.14009094238281
+    ],
+    "proprio_velocity": "zero-filled as in official released PushT observation reader"
+  },
+  "horizon_alignment": {
+    "history_global_rows": [
+      1069,
+      1074,
+      1079
+    ],
+    "issued_source_history_global_rows": [
+      1064,
+      1069,
+      1074
+    ],
+    "issued_source_commands_half_open": [
+      1074,
+      1079
+    ],
+    "actual_arrival_global_row": 1079,
+    "H1": {
+      "commands_half_open": [
+        1079,
+        1084
+      ],
+      "target": 1084
+    },
+    "H4": {
+      "commands_half_open": [
+        1079,
+        1099
+      ],
+      "target": 1099
+    }
+  },
+  "terminal_alignment": {
+    "last_rgb_global_row": 1099,
+    "outgoing_action_from_last_rgb_included": false,
+    "consequence_after_last_rgb_included": false,
+    "meaning": "last RGB is a real arrived consequence; no subsequent outcome is claimed"
+  },
+  "released_array_metadata": {
+    "rgb": {
+      "chunks": [
+        14,
+        224,
+        224,
+        3
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "zstd",
+        "id": "blosc",
+        "shuffle": 2
+      },
+      "dtype": "|u1",
+      "fill_value": 0,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        78613,
+        224,
+        224,
+        3
+      ],
+      "zarr_format": 2
+    },
+    "state_source": {
+      "chunks": [
+        98,
+        5
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "zstd",
+        "id": "blosc",
+        "shuffle": 2
+      },
+      "dtype": "<f4",
+      "fill_value": 0.0,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        78613,
+        5
+      ],
+      "zarr_format": 2
+    },
+    "action": {
+      "chunks": [
+        98,
+        2
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "zstd",
+        "id": "blosc",
+        "shuffle": 2
+      },
+      "dtype": "<f4",
+      "fill_value": 0.0,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        78613,
+        2
+      ],
+      "zarr_format": 2
+    }
+  },
+  "public_input_fields": [
+    "rgb",
+    "pusher_xy",
+    "zero_filled_velocity",
+    "executed_absolute_actions"
+  ],
+  "excluded_model_inputs": [
+    "block_pose",
+    "CoM",
+    "n_contacts",
+    "future_observations_before_arrival"
+  ],
+  "validation": {
+    "rgb_shape_dtype": [
+      [
+        36,
+        224,
+        224,
+        3
+      ],
+      "uint8"
+    ],
+    "all_numeric_arrays_finite": true,
+    "source_action_overlap_exact_rows": 21,
+    "source_action_overlap_global_inclusive": [
+      1078,
+      1098
+    ],
+    "source_current_H1_H4_alignment_passed": true,
+    "hidden_state_fields_absent_from_npz": true,
+    "recorded_last_H4_frame_present": true,
+    "last_packet_frame_is_episode_terminal": false,
+    "source_episode_last_global_row": 1105,
+    "outgoing_packet_last_frame_action_omitted": true,
+    "npz_bytes": 85878,
+    "archive_bytes": 340889600
+  }
+}
