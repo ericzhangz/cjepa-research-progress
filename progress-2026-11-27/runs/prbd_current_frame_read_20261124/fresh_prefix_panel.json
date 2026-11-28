@@ -1,0 +1,503 @@
+{
+  "schema": "public_prefix_panel_v1",
+  "selection_frozen_at_utc": "2026-11-25T13:38:09.123774+00:00",
+  "selection_stage": "before reading selected RGB, state, actions, contacts, or model outputs",
+  "active_selection_rule": "ascending group5005 episode IDs >=404; first eight with >=56 raw frames; length only",
+  "source_archive": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\official_pusht_train_shard_00.tar",
+  "source_split": "official training shard_00 only",
+  "source_archive_bytes": 340889600,
+  "source_rows": 78613,
+  "source_episode_count": 505,
+  "source_groups": [
+    {
+      "group_id_for_split_only": 5005,
+      "episode_count": 101,
+      "episode_ids_in_shard": [
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504
+      ],
+      "actual_cog_local_normed_for_split_verification_only": [
+        0.0624050572514534,
+        -0.871038019657135
+      ],
+      "all_episodes_share_recorded_cog": true
+    }
+  ],
+  "physical_metadata_use": "group split verification only; absent from NPZ and model inputs",
+  "fit_source_panel": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_prefix_panel.npz",
+  "fit_source_binding": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_prefix_panel.json",
+  "fit_source_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fit_indices": [],
+  "confirm_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fit_group_ids": [
+    5001,
+    5002
+  ],
+  "confirm_group_ids": [
+    5005
+  ],
+  "group_disjoint": true,
+  "sampled_raw_indices": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55
+  ],
+  "dense_executed_action_raw_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "action_block_alignment": "block j: raw5j..5j+4, consequence raw5j+5; no outgoing action from final raw55",
+  "source_and_query_alignment": {
+    "issue_context_raw": [
+      0,
+      5,
+      10
+    ],
+    "source_commands_raw_half_open": [
+      10,
+      15
+    ],
+    "actual_arrival_raw": 15,
+    "native_only_refresh_raw": [
+      20,
+      25
+    ],
+    "query_read_raw": 30,
+    "future_target_raw": [
+      35,
+      40,
+      45,
+      50
+    ]
+  },
+  "episodes": [
+    {
+      "episode_id_in_shard": 405,
+      "episode_global_half_open": [
+        63778,
+        63874
+      ],
+      "group_id_for_split_only": 5005,
+      "role": "fresh_evaluation",
+      "prefix_raw_inclusive": [
+        0,
+        55
+      ]
+    },
+    {
+      "episode_id_in_shard": 406,
+      "episode_global_half_open": [
+        63874,
+        63980
+      ],
+      "group_id_for_split_only": 5005,
+      "role": "fresh_evaluation",
+      "prefix_raw_inclusive": [
+        0,
+        55
+      ]
+    },
+    {
+      "episode_id_in_shard": 407,
+      "episode_global_half_open": [
+        63980,
+        64109
+      ],
+      "group_id_for_split_only": 5005,
+      "role": "fresh_evaluation",
+      "prefix_raw_inclusive": [
+        0,
+        55
+      ]
+    },
+    {
+      "episode_id_in_shard": 409,
+      "episode_global_half_open": [
+        64164,
+        64264
+      ],
+      "group_id_for_split_only": 5005,
+      "role": "fresh_evaluation",
+      "prefix_raw_inclusive": [
+        0,
+        55
+      ]
+    },
+    {
+      "episode_id_in_shard": 410,
+      "episode_global_half_open": [
+        64264,
+        64360
+      ],
+      "group_id_for_split_only": 5005,
+      "role": "fresh_evaluation",
+      "prefix_raw_inclusive": [
+        0,
+        55
+      ]
+    },
+    {
+      "episode_id_in_shard": 411,
+      "episode_global_half_open": [
+        64360,
+        64429
+      ],
+      "group_id_for_split_only": 5005,
+      "role": "fresh_evaluation",
+      "prefix_raw_inclusive": [
+        0,
+        55
+      ]
+    },
+    {
+      "episode_id_in_shard": 412,
+      "episode_global_half_open": [
+        64429,
+        64531
+      ],
+      "group_id_for_split_only": 5005,
+      "role": "fresh_evaluation",
+      "prefix_raw_inclusive": [
+        0,
+        55
+      ]
+    },
+    {
+      "episode_id_in_shard": 413,
+      "episode_global_half_open": [
+        64531,
+        64716
+      ],
+      "group_id_for_split_only": 5005,
+      "role": "fresh_evaluation",
+      "prefix_raw_inclusive": [
+        0,
+        55
+      ]
+    }
+  ],
+  "package_status": "complete_inputs_only",
+  "normalization": {
+    "official_manifest_cache": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_assets\\pusht_manifest.json",
+    "action_absolute": {
+      "count": 2148241,
+      "mean": [
+        218.76562600005224,
+        270.5123378049916
+      ],
+      "std": [
+        97.86474858450333,
+        105.87182795680849
+      ]
+    },
+    "proprio_mean": [
+      236.61549377441406,
+      264.5674133300781,
+      -2.9303202629089355,
+      2.543079137802124
+    ],
+    "proprio_std": [
+      101.12020111083984,
+      87.01119995117188,
+      74.8455581665039,
+      74.14009094238281
+    ],
+    "velocity_input": "raw zero-filled, then normalized"
+  },
+  "confirmation_scope": "Fresh unused group relative to old fit/confirm panel; official training data, so not unseen by the frozen host",
+  "fitting_on_this_package": false,
+  "model_calls_or_training": 0,
+  "package": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\fresh_prefix_panel.npz",
+  "package_created_at_utc": "2026-11-25T13:38:09.284523+00:00",
+  "package_bytes": 248739,
+  "array_shapes": {
+    "rgb": [
+      8,
+      12,
+      224,
+      224,
+      3
+    ],
+    "public_proprio_raw": [
+      8,
+      12,
+      4
+    ],
+    "public_proprio_normalized": [
+      8,
+      12,
+      4
+    ],
+    "executed_absolute_actions": [
+      8,
+      55,
+      2
+    ],
+    "executed_absolute_actions_normalized": [
+      8,
+      55,
+      2
+    ],
+    "normalized_action_blocks": [
+      8,
+      11,
+      10
+    ],
+    "rgb_global_rows": [
+      8,
+      12
+    ],
+    "executed_action_global_rows": [
+      8,
+      55
+    ],
+    "sampled_raw_indices": [
+      12
+    ],
+    "executed_raw_indices": [
+      55
+    ],
+    "episode_ids": [
+      8
+    ]
+  },
+  "public_input_array_metadata": {
+    "rgb": {
+      "chunks": [
+        14,
+        224,
+        224,
+        3
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "zstd",
+        "id": "blosc",
+        "shuffle": 2
+      },
+      "dtype": "|u1",
+      "fill_value": 0,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        78613,
+        224,
+        224,
+        3
+      ],
+      "zarr_format": 2
+    },
+    "action": {
+      "chunks": [
+        98,
+        2
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "zstd",
+        "id": "blosc",
+        "shuffle": 2
+      },
+      "dtype": "<f4",
+      "fill_value": 0.0,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        78613,
+        2
+      ],
+      "zarr_format": 2
+    }
+  },
+  "validation": {
+    "same_episode_raw0_through55": true,
+    "released_prefix_group_metadata_verified": true,
+    "all_arrays_finite": true,
+    "normalized_command_blocks_chronological": true,
+    "final_raw55_real_observation_present": true,
+    "outgoing_command_raw55_or_its_unobserved_consequence_included": false,
+    "group_contact_block_pose_and_CoM_absent_from_npz": true,
+    "model_calls_or_training": 0
+  }
+}

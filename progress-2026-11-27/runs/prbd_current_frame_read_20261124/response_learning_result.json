@@ -1,0 +1,3782 @@
+{
+  "protocol": {
+    "fit_ids": [
+      0,
+      1,
+      2,
+      3,
+      101,
+      102,
+      103,
+      104
+    ],
+    "confirmation_ids": [
+      405,
+      406,
+      407,
+      409,
+      410,
+      411,
+      412,
+      413
+    ],
+    "arrivals_raw": [
+      15,
+      20,
+      25,
+      30
+    ],
+    "future_raw": [
+      35,
+      40,
+      45,
+      50
+    ],
+    "response_dimension": 2,
+    "response_query": "five absolute controls at public goal centre (256,256)",
+    "response": "tanh of two fit-only PCA coordinates of native H1 goal-region visual mean",
+    "event_condition": "empty v only; not full Q4",
+    "write_linearizations": 1,
+    "numerator_features": "1,s(2),tanh(executed action)(10),fixed y(4),s*y(8)",
+    "denominator": "1+c.r; c=v/(1+L1(v)); bounded r; no epsilon or clipping",
+    "initialization": "fit-only minimum-norm least squares to bare-native next responses, d=1",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "updates": 16,
+    "seed": 0,
+    "batch": "all 8 episodes, sequential microbatches, no prefix detach",
+    "loss": "mean actual H1-H4 fixed-goal-region visual latent MSE at raw30",
+    "host_trainable_parameters": 0,
+    "rank_rule": "dimension times native precision epsilon",
+    "scope": "receiver-held-out official host training shard; no matched-history truth; no closed loop"
+  },
+  "initialization": {
+    "samples": 32,
+    "design_rank": 25,
+    "singular_values": [
+      12.388686472291585,
+      9.168618437779303,
+      6.623119381347508,
+      4.925683070016467,
+      4.116715960124,
+      2.3307392167498495,
+      2.0727759521505775,
+      1.5893114555242973,
+      1.125360177807465,
+      0.9090888298168975,
+      0.723903255567273,
+      0.6483495197705563,
+      0.49438861222052477,
+      0.39668270238652104,
+      0.28685054555396866,
+      0.20898007631200533,
+      0.1853807472293739,
+      0.1293983334254221,
+      0.12178749417134724,
+      0.07812519294213191,
+      0.04830848811983412,
+      0.029995111592215046,
+      0.02134342975659794,
+      0.012558871507916937,
+      0.005054815057834922
+    ],
+    "native_initialization_response_MSE": 0.0024382879350442295,
+    "rows": [
+      {
+        "episode": 0,
+        "arrival_raw": 15,
+        "before": [
+          0.8906366229057312,
+          -0.6059795618057251
+        ],
+        "bare_after": [
+          0.8031414747238159,
+          -0.539352536201477
+        ]
+      },
+      {
+        "episode": 0,
+        "arrival_raw": 20,
+        "before": [
+          0.8031414747238159,
+          -0.539352536201477
+        ],
+        "bare_after": [
+          0.7131487131118774,
+          -0.6868475675582886
+        ]
+      },
+      {
+        "episode": 0,
+        "arrival_raw": 25,
+        "before": [
+          0.7131487131118774,
+          -0.6868475675582886
+        ],
+        "bare_after": [
+          0.8101029396057129,
+          -0.6107462644577026
+        ]
+      },
+      {
+        "episode": 0,
+        "arrival_raw": 30,
+        "before": [
+          0.8101029396057129,
+          -0.6107462644577026
+        ],
+        "bare_after": [
+          0.8403422832489014,
+          -0.44120416045188904
+        ]
+      },
+      {
+        "episode": 1,
+        "arrival_raw": 15,
+        "before": [
+          0.911261796951294,
+          -0.6472904682159424
+        ],
+        "bare_after": [
+          0.9174801111221313,
+          -0.5825004577636719
+        ]
+      },
+      {
+        "episode": 1,
+        "arrival_raw": 20,
+        "before": [
+          0.9174801111221313,
+          -0.5825004577636719
+        ],
+        "bare_after": [
+          0.9199462532997131,
+          -0.3062783181667328
+        ]
+      },
+      {
+        "episode": 1,
+        "arrival_raw": 25,
+        "before": [
+          0.9199462532997131,
+          -0.3062783181667328
+        ],
+        "bare_after": [
+          0.8716241121292114,
+          -0.2937421500682831
+        ]
+      },
+      {
+        "episode": 1,
+        "arrival_raw": 30,
+        "before": [
+          0.8716241121292114,
+          -0.2937421500682831
+        ],
+        "bare_after": [
+          0.7259787321090698,
+          -0.06171901524066925
+        ]
+      },
+      {
+        "episode": 2,
+        "arrival_raw": 15,
+        "before": [
+          0.776574969291687,
+          -0.5625860691070557
+        ],
+        "bare_after": [
+          0.8150614500045776,
+          -0.2971799969673157
+        ]
+      },
+      {
+        "episode": 2,
+        "arrival_raw": 20,
+        "before": [
+          0.8150614500045776,
+          -0.2971799969673157
+        ],
+        "bare_after": [
+          0.704473614692688,
+          0.0045091863721609116
+        ]
+      },
+      {
+        "episode": 2,
+        "arrival_raw": 25,
+        "before": [
+          0.704473614692688,
+          0.0045091863721609116
+        ],
+        "bare_after": [
+          0.804655134677887,
+          0.04994875192642212
+        ]
+      },
+      {
+        "episode": 2,
+        "arrival_raw": 30,
+        "before": [
+          0.804655134677887,
+          0.04994875192642212
+        ],
+        "bare_after": [
+          0.7693811058998108,
+          -0.3386085331439972
+        ]
+      },
+      {
+        "episode": 3,
+        "arrival_raw": 15,
+        "before": [
+          0.6588343977928162,
+          0.14708703756332397
+        ],
+        "bare_after": [
+          0.673000693321228,
+          0.11668694764375687
+        ]
+      },
+      {
+        "episode": 3,
+        "arrival_raw": 20,
+        "before": [
+          0.673000693321228,
+          0.11668694764375687
+        ],
+        "bare_after": [
+          0.6780693531036377,
+          0.09159168601036072
+        ]
+      },
+      {
+        "episode": 3,
+        "arrival_raw": 25,
+        "before": [
+          0.6780693531036377,
+          0.09159168601036072
+        ],
+        "bare_after": [
+          0.4329616129398346,
+          0.6124874353408813
+        ]
+      },
+      {
+        "episode": 3,
+        "arrival_raw": 30,
+        "before": [
+          0.4329616129398346,
+          0.6124874353408813
+        ],
+        "bare_after": [
+          0.07822157442569733,
+          0.42774903774261475
+        ]
+      },
+      {
+        "episode": 101,
+        "arrival_raw": 15,
+        "before": [
+          -0.12876980006694794,
+          -0.4184161126613617
+        ],
+        "bare_after": [
+          -0.18386012315750122,
+          -0.4692409634590149
+        ]
+      },
+      {
+        "episode": 101,
+        "arrival_raw": 20,
+        "before": [
+          -0.18386012315750122,
+          -0.4692409634590149
+        ],
+        "bare_after": [
+          -0.24962154030799866,
+          -0.5229809880256653
+        ]
+      },
+      {
+        "episode": 101,
+        "arrival_raw": 25,
+        "before": [
+          -0.24962154030799866,
+          -0.5229809880256653
+        ],
+        "bare_after": [
+          -0.1882604956626892,
+          -0.5798791646957397
+        ]
+      },
+      {
+        "episode": 101,
+        "arrival_raw": 30,
+        "before": [
+          -0.1882604956626892,
+          -0.5798791646957397
+        ],
+        "bare_after": [
+          0.30245259404182434,
+          -0.6143183708190918
+        ]
+      },
+      {
+        "episode": 102,
+        "arrival_raw": 15,
+        "before": [
+          0.7540197372436523,
+          0.9631310701370239
+        ],
+        "bare_after": [
+          0.773297131061554,
+          0.9688411951065063
+        ]
+      },
+      {
+        "episode": 102,
+        "arrival_raw": 20,
+        "before": [
+          0.773297131061554,
+          0.9688411951065063
+        ],
+        "bare_after": [
+          0.8520656228065491,
+          0.9152619242668152
+        ]
+      },
+      {
+        "episode": 102,
+        "arrival_raw": 25,
+        "before": [
+          0.8520656228065491,
+          0.9152619242668152
+        ],
+        "bare_after": [
+          0.884135365486145,
+          0.877695620059967
+        ]
+      },
+      {
+        "episode": 102,
+        "arrival_raw": 30,
+        "before": [
+          0.884135365486145,
+          0.877695620059967
+        ],
+        "bare_after": [
+          0.8952071666717529,
+          0.9074119925498962
+        ]
+      },
+      {
+        "episode": 103,
+        "arrival_raw": 15,
+        "before": [
+          -0.494878351688385,
+          -0.5393062233924866
+        ],
+        "bare_after": [
+          -0.4054867923259735,
+          -0.541621744632721
+        ]
+      },
+      {
+        "episode": 103,
+        "arrival_raw": 20,
+        "before": [
+          -0.4054867923259735,
+          -0.541621744632721
+        ],
+        "bare_after": [
+          -0.62982577085495,
+          -0.5191349983215332
+        ]
+      },
+      {
+        "episode": 103,
+        "arrival_raw": 25,
+        "before": [
+          -0.62982577085495,
+          -0.5191349983215332
+        ],
+        "bare_after": [
+          -0.6056665182113647,
+          -0.5560566782951355
+        ]
+      },
+      {
+        "episode": 103,
+        "arrival_raw": 30,
+        "before": [
+          -0.6056665182113647,
+          -0.5560566782951355
+        ],
+        "bare_after": [
+          -0.49687978625297546,
+          -0.5341178178787231
+        ]
+      },
+      {
+        "episode": 104,
+        "arrival_raw": 15,
+        "before": [
+          0.4452085494995117,
+          -0.4132348597049713
+        ],
+        "bare_after": [
+          0.36718565225601196,
+          -0.4802705943584442
+        ]
+      },
+      {
+        "episode": 104,
+        "arrival_raw": 20,
+        "before": [
+          0.36718565225601196,
+          -0.4802705943584442
+        ],
+        "bare_after": [
+          0.42396530508995056,
+          -0.5240035653114319
+        ]
+      },
+      {
+        "episode": 104,
+        "arrival_raw": 25,
+        "before": [
+          0.42396530508995056,
+          -0.5240035653114319
+        ],
+        "bare_after": [
+          0.8360670804977417,
+          -0.553801417350769
+        ]
+      },
+      {
+        "episode": 104,
+        "arrival_raw": 30,
+        "before": [
+          0.8360670804977417,
+          -0.553801417350769
+        ],
+        "bare_after": [
+          0.8932512998580933,
+          -0.5536425113677979
+        ]
+      }
+    ]
+  },
+  "trace": [
+    {
+      "step": 0,
+      "loss": 0.26150887948460877,
+      "per_episode_loss": [
+        0.45197105407714844,
+        0.03032899834215641,
+        0.26559603214263916,
+        0.22832618653774261,
+        0.19461536407470703,
+        0.2296587973833084,
+        0.27522051334381104,
+        0.41635408997535706
+      ],
+      "gradient_norm": {
+        "numerator": 8.924285888671875,
+        "denominator": 5.4067912101745605
+      },
+      "elapsed": 8.848985499993432,
+      "max_gpu_allocated": 5108224000
+    },
+    {
+      "step": 1,
+      "loss": 0.24569532019086182,
+      "per_episode_loss": [
+        0.3685274124145508,
+        0.030190343037247658,
+        0.30907875299453735,
+        0.22829024493694305,
+        0.1851087063550949,
+        0.17746011912822723,
+        0.27019229531288147,
+        0.3967146873474121
+      ],
+      "gradient_norm": {
+        "numerator": 5.0118794441223145,
+        "denominator": 3.2577459812164307
+      },
+      "elapsed": 8.69109069998376,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 2,
+      "loss": 0.24122314853593707,
+      "per_episode_loss": [
+        0.356534481048584,
+        0.030153241008520126,
+        0.3549342155456543,
+        0.2294854372739792,
+        0.17937560379505157,
+        0.15285137295722961,
+        0.2624908983707428,
+        0.363959938287735
+      ],
+      "gradient_norm": {
+        "numerator": 3.8282859325408936,
+        "denominator": 2.0264384746551514
+      },
+      "elapsed": 8.69313030000194,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 3,
+      "loss": 0.23344850586727262,
+      "per_episode_loss": [
+        0.3561183214187622,
+        0.030069563537836075,
+        0.36378926038742065,
+        0.22951269149780273,
+        0.18041355907917023,
+        0.1590472012758255,
+        0.25538456439971924,
+        0.2932528853416443
+      ],
+      "gradient_norm": {
+        "numerator": 2.373293161392212,
+        "denominator": 1.10890793800354
+      },
+      "elapsed": 8.759171099984087,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 4,
+      "loss": 0.22961722873151302,
+      "per_episode_loss": [
+        0.3580501675605774,
+        0.029996871948242188,
+        0.36467012763023376,
+        0.22872085869312286,
+        0.18389663100242615,
+        0.17107976973056793,
+        0.2482348531484604,
+        0.2522885501384735
+      ],
+      "gradient_norm": {
+        "numerator": 1.983078956604004,
+        "denominator": 1.2335920333862305
+      },
+      "elapsed": 8.706157000007806,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 5,
+      "loss": 0.2271613720804453,
+      "per_episode_loss": [
+        0.358582079410553,
+        0.030029892921447754,
+        0.35510870814323425,
+        0.22840972244739532,
+        0.18651820719242096,
+        0.1787950098514557,
+        0.24083402752876282,
+        0.23901332914829254
+      ],
+      "gradient_norm": {
+        "numerator": 3.5638370513916016,
+        "denominator": 2.362605333328247
+      },
+      "elapsed": 8.690983799984679,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 6,
+      "loss": 0.21824049204587936,
+      "per_episode_loss": [
+        0.35602155327796936,
+        0.03014814853668213,
+        0.29910221695899963,
+        0.2284926325082779,
+        0.1873559206724167,
+        0.1762472540140152,
+        0.23432180285453796,
+        0.23423440754413605
+      ],
+      "gradient_norm": {
+        "numerator": 6.108367919921875,
+        "denominator": 3.9388911724090576
+      },
+      "elapsed": 8.908691399992676,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 7,
+      "loss": 0.2063321783207357,
+      "per_episode_loss": [
+        0.3525054156780243,
+        0.03020956739783287,
+        0.22339339554309845,
+        0.228680819272995,
+        0.1864902526140213,
+        0.16835451126098633,
+        0.22903932631015778,
+        0.23198413848876953
+      ],
+      "gradient_norm": {
+        "numerator": 3.6898856163024902,
+        "denominator": 2.2334141731262207
+      },
+      "elapsed": 9.126955199986696,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 8,
+      "loss": 0.21017326903529465,
+      "per_episode_loss": [
+        0.3499806225299835,
+        0.03026939369738102,
+        0.2701437175273895,
+        0.22894032299518585,
+        0.1838807314634323,
+        0.16171038150787354,
+        0.2246948629617691,
+        0.23176611959934235
+      ],
+      "gradient_norm": {
+        "numerator": 6.3694257736206055,
+        "denominator": 3.9723241329193115
+      },
+      "elapsed": 8.955673999997089,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 9,
+      "loss": 0.21660460950806737,
+      "per_episode_loss": [
+        0.3496290445327759,
+        0.030317220836877823,
+        0.33092033863067627,
+        0.22944439947605133,
+        0.18069849908351898,
+        0.15890982747077942,
+        0.22141548991203308,
+        0.23150205612182617
+      ],
+      "gradient_norm": {
+        "numerator": 8.926617622375488,
+        "denominator": 5.451833724975586
+      },
+      "elapsed": 8.637618900014786,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 10,
+      "loss": 0.2103855514433235,
+      "per_episode_loss": [
+        0.3512711822986603,
+        0.03030572645366192,
+        0.28639426827430725,
+        0.23013350367546082,
+        0.17718574404716492,
+        0.15807335078716278,
+        0.21912655234336853,
+        0.23059408366680145
+      ],
+      "gradient_norm": {
+        "numerator": 6.18305778503418,
+        "denominator": 3.8223204612731934
+      },
+      "elapsed": 8.412110900011612,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 11,
+      "loss": 0.19884677533991635,
+      "per_episode_loss": [
+        0.3540567457675934,
+        0.030274847522377968,
+        0.19686022400856018,
+        0.2308875173330307,
+        0.17360062897205353,
+        0.1579972356557846,
+        0.21747241914272308,
+        0.22962458431720734
+      ],
+      "gradient_norm": {
+        "numerator": 3.888273000717163,
+        "denominator": 2.4579317569732666
+      },
+      "elapsed": 8.399538400000893,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 12,
+      "loss": 0.20238169585354626,
+      "per_episode_loss": [
+        0.357147216796875,
+        0.030254120007157326,
+        0.22603631019592285,
+        0.23161832988262177,
+        0.17020589113235474,
+        0.1585289090871811,
+        0.21622677147388458,
+        0.22903601825237274
+      ],
+      "gradient_norm": {
+        "numerator": 3.617145299911499,
+        "denominator": 2.1457505226135254
+      },
+      "elapsed": 8.442163300001994,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 13,
+      "loss": 0.20651492360047996,
+      "per_episode_loss": [
+        0.3597182631492615,
+        0.030249616131186485,
+        0.2605051100254059,
+        0.23209291696548462,
+        0.16631855070590973,
+        0.15906010568141937,
+        0.2150028795003891,
+        0.22917194664478302
+      ],
+      "gradient_norm": {
+        "numerator": 3.370884895324707,
+        "denominator": 2.0589513778686523
+      },
+      "elapsed": 8.566495900013251,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 14,
+      "loss": 0.2085065918508917,
+      "per_episode_loss": [
+        0.36139044165611267,
+        0.030247198417782784,
+        0.27899184823036194,
+        0.23232592642307281,
+        0.16286146640777588,
+        0.15920676290988922,
+        0.21376273036003113,
+        0.22926636040210724
+      ],
+      "gradient_norm": {
+        "numerator": 4.823916435241699,
+        "denominator": 3.0056259632110596
+      },
+      "elapsed": 8.534222799993586,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 15,
+      "loss": 0.20721132308244705,
+      "per_episode_loss": [
+        0.36193859577178955,
+        0.030250072479248047,
+        0.2730077803134918,
+        0.2323136329650879,
+        0.16011135280132294,
+        0.15872998535633087,
+        0.21243327856063843,
+        0.22890588641166687
+      ],
+      "gradient_norm": {
+        "numerator": 4.3628315925598145,
+        "denominator": 2.7035436630249023
+      },
+      "elapsed": 8.533339999994496,
+      "max_gpu_allocated": 5108226048
+    },
+    {
+      "step": 16,
+      "loss": 0.20389343914575875,
+      "per_episode_loss": [
+        0.36138156056404114,
+        0.030257323756814003,
+        0.25200119614601135,
+        0.23208284378051758,
+        0.15811721980571747,
+        0.15813109278678894,
+        0.21102023124694824,
+        0.22815604507923126
+      ],
+      "gradient_norm": {
+        "numerator": null,
+        "denominator": null
+      },
+      "elapsed": 3.416637999995146,
+      "max_gpu_allocated": 5108226048
+    }
+  ],
+  "confirmation": [
+    {
+      "episode": 405,
+      "bare": {
+        "goal_visual_MSE_by_H": [
+          0.3119009243743824,
+          0.20054249462919463,
+          0.4614138216536033,
+          0.19505245359247605
+        ],
+        "visual_MSE_by_H": [
+          0.06473239882112178,
+          0.06162605809417537,
+          0.10221521793677424,
+          0.05412169933500865
+        ]
+      },
+      "real": {
+        "goal_visual_MSE_by_H": [
+          0.9668311213410108,
+          1.439209533516365,
+          1.9372051388980394,
+          1.4861238312543281
+        ],
+        "visual_MSE_by_H": [
+          0.4013692590420915,
+          0.49635572428934294,
+          0.5449120625378577,
+          0.49466957400318257
+        ]
+      },
+      "reset_old_response": {
+        "goal_visual_MSE_by_H": [
+          0.8390495190588443,
+          1.2470548889267226,
+          1.6251159999956755,
+          1.339408778498071
+        ],
+        "visual_MSE_by_H": [
+          0.33851682763464785,
+          0.4287353414488297,
+          0.45992858614421867,
+          0.4564676570354354
+        ]
+      },
+      "receipts": [
+        {
+          "arrival_raw": 15,
+          "old_response": [
+            0.3358277678489685,
+            -0.15435779094696045
+          ],
+          "fixed_fact": [
+            -0.7422776818275452,
+            -0.060814421623945236,
+            -0.9761680960655212,
+            0.36470797657966614
+          ],
+          "target": [
+            -0.8115883469581604,
+            -0.28591835498809814
+          ],
+          "numerator": [
+            -0.8234729766845703,
+            -0.29988956451416016
+          ],
+          "denominator": [
+            1.014643669128418,
+            1.0488643646240234
+          ],
+          "submitted_response": [
+            -0.16629521548748016,
+            -0.046702053397893906
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.27488655045766197,
+                  0.11047601099377664
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 1.258330766865518e-05,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  -1.2431756854057312,
+                  -0.20973486453294754
+                ],
+                "actual_residual_before_L2": 1.2607436290478184,
+                "projection_unreachable": [
+                  0.0,
+                  -3.3306690738754696e-16
+                ],
+                "projection_unreachable_L2": 3.3306690738754696e-16,
+                "linear_residual_after_native_cast_L2": 1.1733532670277084e-08,
+                "actual_residual_after": [
+                  -0.645293116569519,
+                  -0.23921629786491394
+                ],
+                "actual_residual_after_L2": 0.6882061053610308,
+                "write_L2": 9.133048220767826,
+                "increment_L2": 9.133048220767826,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 1.2607436290478184,
+            "final_residual_L2": 0.6882061053610308,
+            "final_write_L2": 9.133048220767826,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 20,
+          "old_response": [
+            -0.16629521548748016,
+            -0.046702053397893906
+          ],
+          "fixed_fact": [
+            -0.44200167059898376,
+            -0.11029957979917526,
+            -0.9227359890937805,
+            0.7943556308746338
+          ],
+          "target": [
+            -1.5772041082382202,
+            -0.3004165291786194
+          ],
+          "numerator": [
+            -1.603776216506958,
+            -0.3209505081176758
+          ],
+          "denominator": [
+            1.0168476104736328,
+            1.0683517456054688
+          ],
+          "submitted_response": [
+            0.6395173072814941,
+            -0.02064592018723488
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.10176629221553933,
+                  0.055884367125398245
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 4.658491159768951e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  -1.9984329342842102,
+                  0.016458332538604736
+                ],
+                "actual_residual_before_L2": 1.9985007054143737,
+                "projection_unreachable": [
+                  -1.5543122344752192e-15,
+                  -5.551115123125783e-16
+                ],
+                "projection_unreachable_L2": 1.6504651808933464e-15,
+                "linear_residual_after_native_cast_L2": 2.5321950740411365e-08,
+                "actual_residual_after": [
+                  -2.216721534729004,
+                  -0.2797706127166748
+                ],
+                "actual_residual_after_L2": 2.234306594510067,
+                "write_L2": 34.00749619460022,
+                "increment_L2": 34.00749619460022,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 1.9985007054143737,
+            "final_residual_L2": 2.234306594510067,
+            "final_write_L2": 34.00749619460022,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 25,
+          "old_response": [
+            0.6395173072814941,
+            -0.02064592018723488
+          ],
+          "fixed_fact": [
+            0.09988795965909958,
+            0.4065060019493103,
+            -0.7633107900619507,
+            0.9094685316085815
+          ],
+          "target": [
+            2.0720784664154053,
+            -0.39375314116477966
+          ],
+          "numerator": [
+            2.117224931716919,
+            -0.4192171096801758
+          ],
+          "denominator": [
+            1.0217880010604858,
+            1.0646698474884033
+          ],
+          "submitted_response": [
+            0.8219498991966248,
+            0.08458059281110764
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.14144336602706203,
+                  0.05915903517200399
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 6.474763459490755e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  1.4812740087509155,
+                  -0.7006998062133789
+                ],
+                "actual_residual_before_L2": 1.6386436181880653,
+                "projection_unreachable": [
+                  1.1102230246251565e-15,
+                  -6.661338147750939e-16
+                ],
+                "projection_unreachable_L2": 1.2947314098277875e-15,
+                "linear_residual_after_native_cast_L2": 1.9934812540153912e-08,
+                "actual_residual_after": [
+                  1.2501285076141357,
+                  -0.4783337414264679
+                ],
+                "actual_residual_after_L2": 1.3385157652177988,
+                "write_L2": 20.29109184139826,
+                "increment_L2": 20.29109184139826,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 1.6386436181880653,
+            "final_residual_L2": 1.3385157652177988,
+            "final_write_L2": 20.29109184139826,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 30,
+          "old_response": [
+            0.8219498991966248,
+            0.08458059281110764
+          ],
+          "fixed_fact": [
+            0.13829664885997772,
+            0.78707355260849,
+            -0.38128945231437683,
+            0.8871698379516602
+          ],
+          "target": [
+            1.7746857404708862,
+            -0.3698340952396393
+          ],
+          "numerator": [
+            1.8077569007873535,
+            -0.38741445541381836
+          ],
+          "denominator": [
+            1.0186349153518677,
+            1.04753577709198
+          ],
+          "submitted_response": [
+            0.7924898862838745,
+            -0.03455617278814316
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.16452118036255667,
+                  0.02392807193847969
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 7.531181962397308e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.95029217004776,
+                  -0.1388315111398697
+                ],
+                "actual_residual_before_L2": 0.9603798191025572,
+                "projection_unreachable": [
+                  1.7763568394002505e-15,
+                  -6.106226635438361e-16
+                ],
+                "projection_unreachable_L2": 1.878377932716794e-15,
+                "linear_residual_after_native_cast_L2": 2.0381756660851878e-08,
+                "actual_residual_after": [
+                  0.9821958541870117,
+                  -0.3352779150009155
+                ],
+                "actual_residual_after_L2": 1.0378439074685146,
+                "write_L2": 37.812124396629955,
+                "increment_L2": 37.812124396629955,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.9603798191025572,
+            "final_residual_L2": 1.0378439074685146,
+            "final_write_L2": 37.812124396629955,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        }
+      ],
+      "final_native_input_RMS": 1.6023931503295898,
+      "final_output_change_by_H": [
+        0.5452587502729884,
+        0.594912595522766,
+        0.5830749561080442,
+        0.6353364066057334
+      ]
+    },
+    {
+      "episode": 406,
+      "bare": {
+        "goal_visual_MSE_by_H": [
+          0.3569998207635272,
+          0.289338972357895,
+          0.19470531407896072,
+          0.14301101824107387
+        ],
+        "visual_MSE_by_H": [
+          0.09673090114571674,
+          0.0795980874068376,
+          0.059056661784553384,
+          0.05378730906515562
+        ]
+      },
+      "real": {
+        "goal_visual_MSE_by_H": [
+          0.6455572777984254,
+          0.4956932286556224,
+          0.32925109180961193,
+          0.2632613131206685
+        ],
+        "visual_MSE_by_H": [
+          0.13543099463428723,
+          0.11581968694282879,
+          0.10266544076438665,
+          0.10548105901281254
+        ]
+      },
+      "reset_old_response": {
+        "goal_visual_MSE_by_H": [
+          1.7604914304286208,
+          0.8283845789828629,
+          0.4780849358502037,
+          0.5528567779200202
+        ],
+        "visual_MSE_by_H": [
+          0.5481551613426051,
+          0.2492358711286061,
+          0.17970346770793535,
+          0.19268666849698127
+        ]
+      },
+      "receipts": [
+        {
+          "arrival_raw": 15,
+          "old_response": [
+            -0.13721872866153717,
+            -0.631392240524292
+          ],
+          "fixed_fact": [
+            -0.5673873424530029,
+            -0.5405359268188477,
+            0.8639319539070129,
+            -0.3093952238559723
+          ],
+          "target": [
+            0.18244388699531555,
+            -0.41218316555023193
+          ],
+          "numerator": [
+            0.17997241020202637,
+            -0.39720582962036133
+          ],
+          "denominator": [
+            0.9864534735679626,
+            0.9636633992195129
+          ],
+          "submitted_response": [
+            0.3187893033027649,
+            -0.1467999815940857
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.1453722848468513,
+                  0.023425429185821987
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 6.654615090035308e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.38172636926174164,
+                  0.18582260608673096
+                ],
+                "actual_residual_before_L2": 0.4245527787244077,
+                "projection_unreachable": [
+                  -2.7755575615628914e-16,
+                  -2.7755575615628914e-17
+                ],
+                "projection_unreachable_L2": 2.7894008272968645e-16,
+                "linear_residual_after_native_cast_L2": 7.070066850722023e-10,
+                "actual_residual_after": [
+                  -0.13634541630744934,
+                  -0.26538318395614624
+                ],
+                "actual_residual_after_L2": 0.2983593586176801,
+                "write_L2": 6.135605481698453,
+                "increment_L2": 6.135605481698453,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.4245527787244077,
+            "final_residual_L2": 0.2983593586176801,
+            "final_write_L2": 6.135605481698453,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 20,
+          "old_response": [
+            0.3187893033027649,
+            -0.1467999815940857
+          ],
+          "fixed_fact": [
+            -0.6219967603683472,
+            -0.5221366286277771,
+            0.8863797783851624,
+            -0.7701572775840759
+          ],
+          "target": [
+            0.40759536623954773,
+            -0.020153731107711792
+          ],
+          "numerator": [
+            0.4006538391113281,
+            -0.018906593322753906
+          ],
+          "denominator": [
+            0.9829695820808411,
+            0.9381187558174133
+          ],
+          "submitted_response": [
+            0.5364976525306702,
+            0.06676389276981354
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.3245087252072376,
+                  0.03135057035629509
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 1.4854830560634046e-05,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  -0.39303532242774963,
+                  0.2561066448688507
+                ],
+                "actual_residual_before_L2": 0.4691133959096294,
+                "projection_unreachable": [
+                  1.887379141862766e-15,
+                  -9.769962616701378e-15
+                ],
+                "projection_unreachable_L2": 9.950596442268225e-15,
+                "linear_residual_after_native_cast_L2": 1.8587645469934597e-08,
+                "actual_residual_after": [
+                  -0.12890228629112244,
+                  -0.08691762387752533
+                ],
+                "actual_residual_after_L2": 0.15546855872359996,
+                "write_L2": 14.051558323192092,
+                "increment_L2": 14.051558323192092,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.4691133959096294,
+            "final_residual_L2": 0.15546855872359996,
+            "final_write_L2": 14.051558323192092,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 25,
+          "old_response": [
+            0.5364976525306702,
+            0.06676389276981354
+          ],
+          "fixed_fact": [
+            -0.508807361125946,
+            -0.5900055170059204,
+            0.6642869710922241,
+            -0.9133248329162598
+          ],
+          "target": [
+            0.951339840888977,
+            0.2518966495990753
+          ],
+          "numerator": [
+            0.9352966547012329,
+            0.23485660552978516
+          ],
+          "denominator": [
+            0.9831362366676331,
+            0.9323530197143555
+          ],
+          "submitted_response": [
+            0.9074198603630066,
+            0.18587981164455414
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.09059119401025946,
+                  0.01685344364429634
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 4.146935760967688e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.07946157455444336,
+                  -0.44811907410621643
+                ],
+                "actual_residual_before_L2": 0.4551097081017763,
+                "projection_unreachable": [
+                  -2.7755575615628914e-17,
+                  5.551115123125783e-16
+                ],
+                "projection_unreachable_L2": 5.558049685633556e-16,
+                "linear_residual_after_native_cast_L2": 3.5123908025332575e-09,
+                "actual_residual_after": [
+                  0.04391998052597046,
+                  0.06601683795452118
+                ],
+                "actual_residual_after_L2": 0.0792917876133155,
+                "write_L2": 5.542992245911804,
+                "increment_L2": 5.542992245911804,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.4551097081017763,
+            "final_residual_L2": 0.0792917876133155,
+            "final_write_L2": 5.542992245911804,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 30,
+          "old_response": [
+            0.9074198603630066,
+            0.18587981164455414
+          ],
+          "fixed_fact": [
+            -0.28655457496643066,
+            -0.5971450805664062,
+            0.1937495321035385,
+            -0.878340482711792
+          ],
+          "target": [
+            0.9929662942886353,
+            0.3553246855735779
+          ],
+          "numerator": [
+            0.9818493723869324,
+            0.33531761169433594
+          ],
+          "denominator": [
+            0.9888043403625488,
+            0.9436935186386108
+          ],
+          "submitted_response": [
+            0.9744661450386047,
+            0.41389694809913635
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.13611745995140975,
+                  0.002767192149421949
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 6.230962827365558e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.025143802165985107,
+                  0.20781730115413666
+                ],
+                "actual_residual_before_L2": 0.20933284846471498,
+                "projection_unreachable": [
+                  2.7755575615628914e-17,
+                  -3.0531133177191805e-16
+                ],
+                "projection_unreachable_L2": 3.065703529144609e-16,
+                "linear_residual_after_native_cast_L2": 6.067944286192782e-09,
+                "actual_residual_after": [
+                  0.018500149250030518,
+                  -0.05857226252555847
+                ],
+                "actual_residual_after_L2": 0.06142446955111901,
+                "write_L2": 10.625611213026778,
+                "increment_L2": 10.625611213026778,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.20933284846471498,
+            "final_residual_L2": 0.06142446955111901,
+            "final_write_L2": 10.625611213026778,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        }
+      ],
+      "final_native_input_RMS": 0.7381179332733154,
+      "final_output_change_by_H": [
+        0.1576632595660173,
+        0.14390934719057707,
+        0.17832452035527854,
+        0.18058743496514673
+      ]
+    },
+    {
+      "episode": 407,
+      "bare": {
+        "goal_visual_MSE_by_H": [
+          0.2865811747325658,
+          0.23544572670333547,
+          0.24861484076594786,
+          0.246573320531952
+        ],
+        "visual_MSE_by_H": [
+          0.0806641840816961,
+          0.07838753707430765,
+          0.0849099895514511,
+          0.09030643843184251
+        ]
+      },
+      "real": {
+        "goal_visual_MSE_by_H": [
+          0.2664389966992807,
+          0.22386075771593214,
+          0.23673105422577856,
+          0.23033049252779228
+        ],
+        "visual_MSE_by_H": [
+          0.08592303376707745,
+          0.07979204461524946,
+          0.08135829397118252,
+          0.08701007667453613
+        ]
+      },
+      "reset_old_response": {
+        "goal_visual_MSE_by_H": [
+          0.3305130257562066,
+          0.26964252862473403,
+          0.2662946884872215,
+          0.25112441178675626
+        ],
+        "visual_MSE_by_H": [
+          0.1098869137241483,
+          0.09100483004360543,
+          0.08717673167986004,
+          0.09057089051745448
+        ]
+      },
+      "receipts": [
+        {
+          "arrival_raw": 15,
+          "old_response": [
+            0.8889688849449158,
+            0.3524862825870514
+          ],
+          "fixed_fact": [
+            0.8360663056373596,
+            -0.08221358060836792,
+            -0.9107046723365784,
+            -0.9865548014640808
+          ],
+          "target": [
+            0.9992039203643799,
+            0.5625123381614685
+          ],
+          "numerator": [
+            1.0000722408294678,
+            0.5463748574256897
+          ],
+          "denominator": [
+            1.0008690357208252,
+            0.9713118076324463
+          ],
+          "submitted_response": [
+            0.9090754985809326,
+            0.19995255768299103
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.1945221549095449,
+                  0.03334874580591838
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 8.904517589243083e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.11365216970443726,
+                  0.37263695895671844
+                ],
+                "actual_residual_before_L2": 0.3895832630632857,
+                "projection_unreachable": [
+                  -8.326672684688674e-17,
+                  5.551115123125783e-17
+                ],
+                "projection_unreachable_L2": 1.0007415106216802e-16,
+                "linear_residual_after_native_cast_L2": 5.133493159346863e-09,
+                "actual_residual_after": [
+                  0.09012842178344727,
+                  0.36255979537963867
+                ],
+                "actual_residual_after_L2": 0.3735943490457269,
+                "write_L2": 3.223337323531728,
+                "increment_L2": 3.223337323531728,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.3895832630632857,
+            "final_residual_L2": 0.3735943490457269,
+            "final_write_L2": 3.223337323531728,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 20,
+          "old_response": [
+            0.9090754985809326,
+            0.19995255768299103
+          ],
+          "fixed_fact": [
+            0.8288880586624146,
+            -0.03618228808045387,
+            -0.9484589099884033,
+            -0.9464769959449768
+          ],
+          "target": [
+            1.1477820873260498,
+            0.335110604763031
+          ],
+          "numerator": [
+            1.1508293151855469,
+            0.3274328112602234
+          ],
+          "denominator": [
+            1.0026549100875854,
+            0.9770887494087219
+          ],
+          "submitted_response": [
+            0.8720667958259583,
+            -0.09563656151294708
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.2718284018030901,
+                  0.05138048357111967
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 1.2443316732929539e-05,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.29584169387817383,
+                  0.3990802690386772
+                ],
+                "actual_residual_before_L2": 0.4967769811220022,
+                "projection_unreachable": [
+                  -1.1102230246251565e-16,
+                  0.0
+                ],
+                "projection_unreachable_L2": 1.1102230246251565e-16,
+                "linear_residual_after_native_cast_L2": 9.349614973686146e-09,
+                "actual_residual_after": [
+                  0.27571529150009155,
+                  0.4307471513748169
+                ],
+                "actual_residual_after_L2": 0.5114313545183751,
+                "write_L2": 4.786079412093011,
+                "increment_L2": 4.786079412093011,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.4967769811220022,
+            "final_residual_L2": 0.5114313545183751,
+            "final_write_L2": 4.786079412093011,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 25,
+          "old_response": [
+            0.8720667958259583,
+            -0.09563656151294708
+          ],
+          "fixed_fact": [
+            0.8914463520050049,
+            -0.07870053499937057,
+            -0.8413865566253662,
+            -0.7984403371810913
+          ],
+          "target": [
+            1.1327348947525024,
+            -0.008340658619999886
+          ],
+          "numerator": [
+            1.1362648010253906,
+            -0.008187711238861084
+          ],
+          "denominator": [
+            1.003116250038147,
+            0.981662392616272
+          ],
+          "submitted_response": [
+            0.9225071668624878,
+            0.34863603115081787
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.2883311910840454,
+                  0.050693951083098515
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 1.319875447467249e-05,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.3077501058578491,
+                  0.046622516587376595
+                ],
+                "actual_residual_before_L2": 0.31126160493780397,
+                "projection_unreachable": [
+                  -1.6653345369377348e-16,
+                  -5.551115123125783e-17
+                ],
+                "projection_unreachable_L2": 1.7554167342883506e-16,
+                "linear_residual_after_native_cast_L2": 1.10180675769437e-08,
+                "actual_residual_after": [
+                  0.21022772789001465,
+                  -0.3569766879081726
+                ],
+                "actual_residual_after_L2": 0.41428016279287005,
+                "write_L2": 6.087347749652425,
+                "increment_L2": 6.087347749652425,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.31126160493780397,
+            "final_residual_L2": 0.41428016279287005,
+            "final_write_L2": 6.087347749652425,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 30,
+          "old_response": [
+            0.9225071668624878,
+            0.34863603115081787
+          ],
+          "fixed_fact": [
+            0.9378376603126526,
+            -0.09852597117424011,
+            -0.5523781776428223,
+            -0.37254035472869873
+          ],
+          "target": [
+            1.3154288530349731,
+            0.4204923212528229
+          ],
+          "numerator": [
+            1.3217639923095703,
+            0.4153834581375122
+          ],
+          "denominator": [
+            1.0048160552978516,
+            0.9878502488136292
+          ],
+          "submitted_response": [
+            0.9179744720458984,
+            0.350008487701416
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.16886346929797866,
+                  0.06447875234246839
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 7.729956175139403e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.7559452056884766,
+                  -0.27225497364997864
+                ],
+                "actual_residual_before_L2": 0.8034773952517542,
+                "projection_unreachable": [
+                  -1.6653345369377348e-15,
+                  -1.6653345369377348e-16
+                ],
+                "projection_unreachable_L2": 1.6736404963781187e-15,
+                "linear_residual_after_native_cast_L2": 1.4498174169409212e-09,
+                "actual_residual_after": [
+                  0.3974543809890747,
+                  0.07048383355140686
+                ],
+                "actual_residual_after_L2": 0.4036557391633507,
+                "write_L2": 5.369950689181453,
+                "increment_L2": 5.369950689181453,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.8034773952517542,
+            "final_residual_L2": 0.4036557391633507,
+            "final_write_L2": 5.369950689181453,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        }
+      ],
+      "final_native_input_RMS": 0.7628716826438904,
+      "final_output_change_by_H": [
+        0.12246674743734512,
+        0.08976031295018731,
+        0.07975085827654001,
+        0.07522880122589119
+      ]
+    },
+    {
+      "episode": 409,
+      "bare": {
+        "goal_visual_MSE_by_H": [
+          0.043284771556565786,
+          0.05868709032776425,
+          0.0617249698989014,
+          0.0829092799605759
+        ],
+        "visual_MSE_by_H": [
+          0.04493546786314126,
+          0.052302799018262736,
+          0.036866667404786405,
+          0.0455689489805138
+        ]
+      },
+      "real": {
+        "goal_visual_MSE_by_H": [
+          0.08079972762756628,
+          0.07712171390309078,
+          0.06979062196364369,
+          0.09389990069452804
+        ],
+        "visual_MSE_by_H": [
+          0.05822867220256941,
+          0.05628532168291624,
+          0.04008339769315953,
+          0.04785016960147345
+        ]
+      },
+      "reset_old_response": {
+        "goal_visual_MSE_by_H": [
+          0.3104833890564599,
+          0.23877387351104162,
+          0.17582240169323018,
+          0.1830018348498825
+        ],
+        "visual_MSE_by_H": [
+          0.15246641608705835,
+          0.11715360153123622,
+          0.07602628129516008,
+          0.07584858973416143
+        ]
+      },
+      "receipts": [
+        {
+          "arrival_raw": 15,
+          "old_response": [
+            0.47025325894355774,
+            0.14261697232723236
+          ],
+          "fixed_fact": [
+            0.031280532479286194,
+            0.2547121047973633,
+            -0.6919926404953003,
+            -0.9642630815505981
+          ],
+          "target": [
+            0.6609623432159424,
+            -0.0007821465842425823
+          ],
+          "numerator": [
+            0.6586079597473145,
+            -0.0007582902908325195
+          ],
+          "denominator": [
+            0.9964379668235779,
+            0.9694989323616028
+          ],
+          "submitted_response": [
+            0.6556031703948975,
+            0.01558530144393444
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.055115507060547776,
+                  0.04894198818214155
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 2.522987688928884e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.12743687629699707,
+                  -0.18731154454872012
+                ],
+                "actual_residual_before_L2": 0.22655191935087043,
+                "projection_unreachable": [
+                  5.551115123125783e-17,
+                  -2.7755575615628914e-17
+                ],
+                "projection_unreachable_L2": 6.206335383118183e-17,
+                "linear_residual_after_native_cast_L2": 1.3087920613387644e-09,
+                "actual_residual_after": [
+                  0.005359172821044922,
+                  -0.01636744849383831
+                ],
+                "actual_residual_after_L2": 0.017222488308147477,
+                "write_L2": 4.110498261764904,
+                "increment_L2": 4.110498261764904,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.22655191935087043,
+            "final_residual_L2": 0.017222488308147477,
+            "final_write_L2": 4.110498261764904,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 20,
+          "old_response": [
+            0.6556031703948975,
+            0.01558530144393444
+          ],
+          "fixed_fact": [
+            0.11876940727233887,
+            0.23954443633556366,
+            -0.8969148993492126,
+            -0.9252221584320068
+          ],
+          "target": [
+            0.7946780323982239,
+            0.10110487043857574
+          ],
+          "numerator": [
+            0.7954654693603516,
+            0.0991254448890686
+          ],
+          "denominator": [
+            1.000990867614746,
+            0.9804220199584961
+          ],
+          "submitted_response": [
+            0.7196000218391418,
+            0.09816107898950577
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.05777776846976445,
+                  0.047598114358467065
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 2.6448563447462973e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.2369086742401123,
+                  -0.03193388879299164
+                ],
+                "actual_residual_before_L2": 0.23905123547819368,
+                "projection_unreachable": [
+                  -2.220446049250313e-16,
+                  4.163336342344337e-17
+                ],
+                "projection_unreachable_L2": 2.2591401799415137e-16,
+                "linear_residual_after_native_cast_L2": 6.99836967959954e-10,
+                "actual_residual_after": [
+                  0.07507801055908203,
+                  0.002943791449069977
+                ],
+                "actual_residual_after_L2": 0.07513570108547102,
+                "write_L2": 4.699355738257317,
+                "increment_L2": 4.699355738257317,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.23905123547819368,
+            "final_residual_L2": 0.07513570108547102,
+            "final_write_L2": 4.699355738257317,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 25,
+          "old_response": [
+            0.7196000218391418,
+            0.09816107898950577
+          ],
+          "fixed_fact": [
+            0.008364434354007244,
+            0.24187202751636505,
+            -0.9679908752441406,
+            -0.7273143529891968
+          ],
+          "target": [
+            0.7055308818817139,
+            0.09209880977869034
+          ],
+          "numerator": [
+            0.709113597869873,
+            0.09159505367279053
+          ],
+          "denominator": [
+            1.0050780773162842,
+            0.9945302605628967
+          ],
+          "submitted_response": [
+            0.6698970794677734,
+            0.09508193284273148
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.06529934299699262,
+                  0.0468783601883685
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 2.989166702132841e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.1326124668121338,
+                  -0.00895032286643982
+                ],
+                "actual_residual_before_L2": 0.13291416265173853,
+                "projection_unreachable": [
+                  5.551115123125783e-17,
+                  1.0408340855860843e-17
+                ],
+                "projection_unreachable_L2": 5.647850449853784e-17,
+                "linear_residual_after_native_cast_L2": 2.0022957584649914e-10,
+                "actual_residual_after": [
+                  0.03563380241394043,
+                  -0.0029831230640411377
+                ],
+                "actual_residual_after_L2": 0.03575845211542246,
+                "write_L2": 2.7246028884751303,
+                "increment_L2": 2.7246028884751303,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.13291416265173853,
+            "final_residual_L2": 0.03575845211542246,
+            "final_write_L2": 2.7246028884751303,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 30,
+          "old_response": [
+            0.6698970794677734,
+            0.09508193284273148
+          ],
+          "fixed_fact": [
+            -0.023939231410622597,
+            0.30227071046829224,
+            -0.9811611175537109,
+            -0.21772359311580658
+          ],
+          "target": [
+            0.4529927968978882,
+            0.04778993874788284
+          ],
+          "numerator": [
+            0.45775461196899414,
+            0.04861760139465332
+          ],
+          "denominator": [
+            1.010511875152588,
+            1.0173187255859375
+          ],
+          "submitted_response": [
+            0.4220937192440033,
+            0.04201183095574379
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.06834519813421339,
+                  0.05130990577344254
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 3.128594885294192e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  -0.130631685256958,
+                  -0.008409462869167328
+                ],
+                "actual_residual_before_L2": 0.13090208653348825,
+                "projection_unreachable": [
+                  -5.551115123125783e-17,
+                  1.734723475976807e-17
+                ],
+                "projection_unreachable_L2": 5.815852873680767e-17,
+                "linear_residual_after_native_cast_L2": 5.193131278323902e-10,
+                "actual_residual_after": [
+                  0.030899077653884888,
+                  0.005778107792139053
+                ],
+                "actual_residual_after_L2": 0.03143468672531009,
+                "write_L2": 2.5318389644036428,
+                "increment_L2": 2.5318389644036428,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.13090208653348825,
+            "final_residual_L2": 0.03143468672531009,
+            "final_write_L2": 2.5318389644036428,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        }
+      ],
+      "final_native_input_RMS": 0.3954330086708069,
+      "final_output_change_by_H": [
+        0.1294404146473851,
+        0.08290166717511502,
+        0.06576188609268362,
+        0.05101314391438705
+      ]
+    },
+    {
+      "episode": 410,
+      "bare": {
+        "goal_visual_MSE_by_H": [
+          0.2848199263772176,
+          0.2715723870371138,
+          0.2317193518733695,
+          0.16824162252231958
+        ],
+        "visual_MSE_by_H": [
+          0.08159155799689169,
+          0.08333321536033357,
+          0.07898281518786296,
+          0.06609103320998014
+        ]
+      },
+      "real": {
+        "goal_visual_MSE_by_H": [
+          1.138072673175708,
+          0.26632699115829983,
+          0.24703928412656478,
+          0.1927427462221346
+        ],
+        "visual_MSE_by_H": [
+          0.4602189145900007,
+          0.12449907846979096,
+          0.09257075932052193,
+          0.07506964916745242
+        ]
+      },
+      "reset_old_response": {
+        "goal_visual_MSE_by_H": [
+          0.4788821811104437,
+          0.16826294908120665,
+          0.21622089191124882,
+          0.15470404654360193
+        ],
+        "visual_MSE_by_H": [
+          0.1558218825495579,
+          0.07667902935741412,
+          0.07751368315105142,
+          0.0636465234891363
+        ]
+      },
+      "receipts": [
+        {
+          "arrival_raw": 15,
+          "old_response": [
+            0.27842554450035095,
+            -0.25825363397598267
+          ],
+          "fixed_fact": [
+            0.4198418855667114,
+            -0.1768593043088913,
+            0.7837514877319336,
+            0.9448477625846863
+          ],
+          "target": [
+            1.221200942993164,
+            -0.4688141644001007
+          ],
+          "numerator": [
+            1.2258810997009277,
+            -0.4761712849140167
+          ],
+          "denominator": [
+            1.003832459449768,
+            1.0156930685043335
+          ],
+          "submitted_response": [
+            0.8934566378593445,
+            -0.4905105531215668
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.09051637093651822,
+                  0.0333482325794669
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 4.143510632470012e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.41143476963043213,
+                  -0.0717725157737732
+                ],
+                "actual_residual_before_L2": 0.4176480140996043,
+                "projection_unreachable": [
+                  -1.1102230246251565e-16,
+                  1.6653345369377348e-16
+                ],
+                "projection_unreachable_L2": 2.0014830212433605e-16,
+                "linear_residual_after_native_cast_L2": 1.5067264982522045e-08,
+                "actual_residual_after": [
+                  0.3277443051338196,
+                  0.021696388721466064
+                ],
+                "actual_residual_after_L2": 0.32846166112836245,
+                "write_L2": 12.282353460150802,
+                "increment_L2": 12.282353460150802,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.4176480140996043,
+            "final_residual_L2": 0.32846166112836245,
+            "final_write_L2": 12.282353460150802,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 20,
+          "old_response": [
+            0.8934566378593445,
+            -0.4905105531215668
+          ],
+          "fixed_fact": [
+            0.6153534650802612,
+            -0.27944812178611755,
+            0.8818209171295166,
+            0.7966346144676208
+          ],
+          "target": [
+            0.8893175721168518,
+            -0.6280590295791626
+          ],
+          "numerator": [
+            0.8922133445739746,
+            -0.6285721063613892
+          ],
+          "denominator": [
+            1.0032562017440796,
+            1.0008169412612915
+          ],
+          "submitted_response": [
+            0.8227634429931641,
+            -0.14948756992816925
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.12833288292293332,
+                  0.01893877767319639
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 5.874613170910644e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.04275238513946533,
+                  -0.9300952851772308
+                ],
+                "actual_residual_before_L2": 0.9310773361778427,
+                "projection_unreachable": [
+                  1.0408340855860843e-16,
+                  7.771561172376096e-16
+                ],
+                "projection_unreachable_L2": 7.840950111415168e-16,
+                "linear_residual_after_native_cast_L2": 6.867723966119774e-09,
+                "actual_residual_after": [
+                  0.06655412912368774,
+                  -0.47857147455215454
+                ],
+                "actual_residual_after_L2": 0.4831770983381104,
+                "write_L2": 9.579345645714785,
+                "increment_L2": 9.579345645714785,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.9310773361778427,
+            "final_residual_L2": 0.4831770983381104,
+            "final_write_L2": 9.579345645714785,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 25,
+          "old_response": [
+            0.8227634429931641,
+            -0.14948756992816925
+          ],
+          "fixed_fact": [
+            0.7527922987937927,
+            -0.36809825897216797,
+            0.6896180510520935,
+            0.36982792615890503
+          ],
+          "target": [
+            1.1043344736099243,
+            0.0740014985203743
+          ],
+          "numerator": [
+            1.1030359268188477,
+            0.07273459434509277
+          ],
+          "denominator": [
+            0.9988241195678711,
+            0.9828799962997437
+          ],
+          "submitted_response": [
+            0.8422301411628723,
+            0.042558081448078156
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.11494012736120347,
+                  0.028960839227895427
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 5.261541474664466e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.4126657247543335,
+                  -0.4895665571093559
+                ],
+                "actual_residual_before_L2": 0.6402877589232263,
+                "projection_unreachable": [
+                  2.220446049250313e-16,
+                  1.1102230246251565e-16
+                ],
+                "projection_unreachable_L2": 2.482534153247273e-16,
+                "linear_residual_after_native_cast_L2": 4.087757685159948e-09,
+                "actual_residual_after": [
+                  0.262104332447052,
+                  0.03144341707229614
+                ],
+                "actual_residual_after_L2": 0.2639836539725464,
+                "write_L2": 5.675354255027202,
+                "increment_L2": 5.675354255027202,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.6402877589232263,
+            "final_residual_L2": 0.2639836539725464,
+            "final_write_L2": 5.675354255027202,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 30,
+          "old_response": [
+            0.8422301411628723,
+            0.042558081448078156
+          ],
+          "fixed_fact": [
+            0.659367561340332,
+            0.8985016345977783,
+            0.24024736881256104,
+            -0.30393221974372864
+          ],
+          "target": [
+            1.6188817024230957,
+            0.15347640216350555
+          ],
+          "numerator": [
+            1.6137678623199463,
+            0.14801692962646484
+          ],
+          "denominator": [
+            0.9968411326408386,
+            0.9644278883934021
+          ],
+          "submitted_response": [
+            0.5430770516395569,
+            0.3679436147212982
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.07139157664292328,
+                  0.021688211538047664
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 3.2680470265010047e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  1.1294971704483032,
+                  -0.7310557514429092
+                ],
+                "actual_residual_before_L2": 1.3454390992417606,
+                "projection_unreachable": [
+                  4.440892098500626e-16,
+                  -2.220446049250313e-16
+                ],
+                "projection_unreachable_L2": 4.965068306494546e-16,
+                "linear_residual_after_native_cast_L2": 1.0002133373370792e-08,
+                "actual_residual_after": [
+                  1.0758047103881836,
+                  -0.21446721255779266
+                ],
+                "actual_residual_after_L2": 1.0969740015860507,
+                "write_L2": 40.799652285068476,
+                "increment_L2": 40.799652285068476,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 1.3454390992417606,
+            "final_residual_L2": 1.0969740015860507,
+            "final_write_L2": 40.799652285068476,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        }
+      ],
+      "final_native_input_RMS": 1.3988208770751953,
+      "final_output_change_by_H": [
+        0.573295185571845,
+        0.19477837361190434,
+        0.07232973758967992,
+        0.07888413740563514
+      ]
+    },
+    {
+      "episode": 411,
+      "bare": {
+        "goal_visual_MSE_by_H": [
+          0.26529719569951543,
+          0.35211036803131474,
+          0.6009972431476645,
+          0.5174171366389653
+        ],
+        "visual_MSE_by_H": [
+          0.06697369084205358,
+          0.12009209551014584,
+          0.14489838327361063,
+          0.1608126949768221
+        ]
+      },
+      "real": {
+        "goal_visual_MSE_by_H": [
+          0.708855704114844,
+          1.1180548889723885,
+          1.6761902649480152,
+          1.9809147256546604
+        ],
+        "visual_MSE_by_H": [
+          0.27187142238430956,
+          0.4206978520402139,
+          0.48827555681657486,
+          0.6593827119373441
+        ]
+      },
+      "reset_old_response": {
+        "goal_visual_MSE_by_H": [
+          0.5777037307985717,
+          1.0075640299360153,
+          1.502225228492534,
+          2.0248074723328435
+        ],
+        "visual_MSE_by_H": [
+          0.22190627430510695,
+          0.4344771158557575,
+          0.45243736030561604,
+          0.6532492943293731
+        ]
+      },
+      "receipts": [
+        {
+          "arrival_raw": 15,
+          "old_response": [
+            0.3842225670814514,
+            -0.2954147756099701
+          ],
+          "fixed_fact": [
+            -0.36338356137275696,
+            -0.1397177278995514,
+            -0.9716294407844543,
+            0.3547036051750183
+          ],
+          "target": [
+            -0.5498498678207397,
+            -0.3427210748195648
+          ],
+          "numerator": [
+            -0.557736873626709,
+            -0.3584475517272949
+          ],
+          "denominator": [
+            1.0143439769744873,
+            1.0458871126174927
+          ],
+          "submitted_response": [
+            0.17391778528690338,
+            0.006395554170012474
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.06115705239966509,
+                  0.039032419790676114
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 2.799547686752247e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  -0.9466076195240021,
+                  -0.009529054164886475
+                ],
+                "actual_residual_before_L2": 0.9466555805646398,
+                "projection_unreachable": [
+                  6.661338147750939e-16,
+                  2.3592239273284576e-16
+                ],
+                "projection_unreachable_L2": 7.066778860128639e-16,
+                "linear_residual_after_native_cast_L2": 2.9381413580591326e-09,
+                "actual_residual_after": [
+                  -0.7237676382064819,
+                  -0.34911662340164185
+                ],
+                "actual_residual_after_L2": 0.8035682988087277,
+                "write_L2": 16.215654635807777,
+                "increment_L2": 16.215654635807777,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.9466555805646398,
+            "final_residual_L2": 0.8035682988087277,
+            "final_write_L2": 16.215654635807777,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 20,
+          "old_response": [
+            0.17391778528690338,
+            0.006395554170012474
+          ],
+          "fixed_fact": [
+            -0.426127552986145,
+            -0.1505376249551773,
+            -0.9147056937217712,
+            0.7905654907226562
+          ],
+          "target": [
+            -0.7666618824005127,
+            -0.037618089467287064
+          ],
+          "numerator": [
+            -0.7807621955871582,
+            -0.04012918472290039
+          ],
+          "denominator": [
+            1.0183918476104736,
+            1.066752314567566
+          ],
+          "submitted_response": [
+            0.545248806476593,
+            -0.1735612004995346
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.09832875952819321,
+                  0.044663194498241056
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 4.501133401253962e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  -1.2043959200382233,
+                  0.32641709968447685
+                ],
+                "actual_residual_before_L2": 1.247845204811536,
+                "projection_unreachable": [
+                  -8.881784197001252e-16,
+                  -4.440892098500626e-16
+                ],
+                "projection_unreachable_L2": 9.930136612989092e-16,
+                "linear_residual_after_native_cast_L2": 4.0058208894831525e-09,
+                "actual_residual_after": [
+                  -1.311910629272461,
+                  0.13594311475753784
+                ],
+                "actual_residual_after_L2": 1.318935187811761,
+                "write_L2": 17.498305398636685,
+                "increment_L2": 17.498305398636685,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 1.247845204811536,
+            "final_residual_L2": 1.318935187811761,
+            "final_write_L2": 17.498305398636685,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 25,
+          "old_response": [
+            0.545248806476593,
+            -0.1735612004995346
+          ],
+          "fixed_fact": [
+            0.28210631012916565,
+            0.19930268824100494,
+            -0.7407926917076111,
+            0.9030582308769226
+          ],
+          "target": [
+            1.216948390007019,
+            -0.3537650406360626
+          ],
+          "numerator": [
+            1.2421345710754395,
+            -0.3762550354003906
+          ],
+          "denominator": [
+            1.0206961631774902,
+            1.0635732412338257
+          ],
+          "submitted_response": [
+            0.8780374526977539,
+            -0.20322534441947937
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.11057927458884838,
+                  0.037564306149220655
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 5.061917476906512e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.53388512134552,
+                  -0.6347985863685608
+                ],
+                "actual_residual_before_L2": 0.8294592021610488,
+                "projection_unreachable": [
+                  1.1102230246251565e-16,
+                  -6.661338147750939e-16
+                ],
+                "projection_unreachable_L2": 6.753223014464259e-16,
+                "linear_residual_after_native_cast_L2": 2.390561707073855e-09,
+                "actual_residual_after": [
+                  0.33891093730926514,
+                  -0.15053969621658325
+                ],
+                "actual_residual_after_L2": 0.37084069836632794,
+                "write_L2": 12.391211036678309,
+                "increment_L2": 12.391211036678309,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.8294592021610488,
+            "final_residual_L2": 0.37084069836632794,
+            "final_write_L2": 12.391211036678309,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 30,
+          "old_response": [
+            0.8780374526977539,
+            -0.20322534441947937
+          ],
+          "fixed_fact": [
+            0.5224342942237854,
+            0.8609035015106201,
+            -0.3367449641227722,
+            0.9222391843795776
+          ],
+          "target": [
+            1.6386696100234985,
+            -0.2124345898628235
+          ],
+          "numerator": [
+            1.669887661933899,
+            -0.22242021560668945
+          ],
+          "denominator": [
+            1.0190508365631104,
+            1.0470056533813477
+          ],
+          "submitted_response": [
+            0.7445112466812134,
+            0.6186684370040894
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.19154455669443737,
+                  0.024371021322693594
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 8.768213960011476e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.8371291160583496,
+                  -0.2284014169126749
+                ],
+                "actual_residual_before_L2": 0.8677282778614233,
+                "projection_unreachable": [
+                  -1.4432899320127035e-15,
+                  -1.071365218763276e-14
+                ],
+                "projection_unreachable_L2": 1.0810431491176357e-14,
+                "linear_residual_after_native_cast_L2": 2.6524130036011143e-09,
+                "actual_residual_after": [
+                  0.8941583633422852,
+                  -0.8311030268669128
+                ],
+                "actual_residual_after_L2": 1.220758542875002,
+                "write_L2": 31.76111601408584,
+                "increment_L2": 31.76111601408584,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.8677282778614233,
+            "final_residual_L2": 1.220758542875002,
+            "final_write_L2": 31.76111601408584,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        }
+      ],
+      "final_native_input_RMS": 1.4019381999969482,
+      "final_output_change_by_H": [
+        0.4423378207860375,
+        0.5873778493030873,
+        0.5758200153179328,
+        0.7787063429276957
+      ]
+    },
+    {
+      "episode": 412,
+      "bare": {
+        "goal_visual_MSE_by_H": [
+          0.0351396153104342,
+          0.03340366777627854,
+          0.08066151547996465,
+          0.3925217309923039
+        ],
+        "visual_MSE_by_H": [
+          0.04847916904676428,
+          0.052331238232470725,
+          0.10974646590009006,
+          0.10977498617694033
+        ]
+      },
+      "real": {
+        "goal_visual_MSE_by_H": [
+          0.10539712476905883,
+          0.05537801252997052,
+          0.13624588647944869,
+          1.3996759465452315
+        ],
+        "visual_MSE_by_H": [
+          0.36610224942894093,
+          0.10994232179704719,
+          0.1591059849706086,
+          0.3071193345417378
+        ]
+      },
+      "reset_old_response": {
+        "goal_visual_MSE_by_H": [
+          0.047649308582584364,
+          0.037192856458787685,
+          0.1515685499063171,
+          1.5132514785214835
+        ],
+        "visual_MSE_by_H": [
+          0.08957265848272733,
+          0.06238972866591995,
+          0.16370313982972176,
+          0.33982395070300464
+        ]
+      },
+      "receipts": [
+        {
+          "arrival_raw": 15,
+          "old_response": [
+            -0.6264164447784424,
+            -0.594749927520752
+          ],
+          "fixed_fact": [
+            -0.876105546951294,
+            -0.40059056878089905,
+            -0.2134702205657959,
+            -0.966565728187561
+          ],
+          "target": [
+            -2.3935437202453613,
+            -0.30932727456092834
+          ],
+          "numerator": [
+            -2.3553996086120605,
+            -0.2975764274597168
+          ],
+          "denominator": [
+            0.9840637445449829,
+            0.9620115756988525
+          ],
+          "submitted_response": [
+            -0.6225976943969727,
+            -0.4600336253643036
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.19940539649189623,
+                  0.12553050477381025
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 9.128054648982066e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  -2.236029267311096,
+                  -0.10480152070522308
+                ],
+                "actual_residual_before_L2": 2.238483916183881,
+                "projection_unreachable": [
+                  8.881784197001252e-16,
+                  1.1102230246251565e-16
+                ],
+                "projection_unreachable_L2": 8.95090418262362e-16,
+                "linear_residual_after_native_cast_L2": 2.4624597740930402e-08,
+                "actual_residual_after": [
+                  -1.7709460258483887,
+                  0.15070635080337524
+                ],
+                "actual_residual_after_L2": 1.7773469640564477,
+                "write_L2": 12.186440410788341,
+                "increment_L2": 12.186440410788341,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 2.238483916183881,
+            "final_residual_L2": 1.7773469640564477,
+            "final_write_L2": 12.186440410788341,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 20,
+          "old_response": [
+            -0.6225976943969727,
+            -0.4600336253643036
+          ],
+          "fixed_fact": [
+            -0.8978572487831116,
+            0.15317398309707642,
+            -0.6757931709289551,
+            -0.9916990995407104
+          ],
+          "target": [
+            -2.724396228790283,
+            -1.167576789855957
+          ],
+          "numerator": [
+            -2.697463035583496,
+            -1.1408729553222656
+          ],
+          "denominator": [
+            0.9901140332221985,
+            0.977128803730011
+          ],
+          "submitted_response": [
+            -0.5960491895675659,
+            0.011678444221615791
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.2675694897282771,
+                  0.12437890190328954
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 1.2248359209973622e-05,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  -2.8708020746707916,
+                  -1.3507536500692368
+                ],
+                "actual_residual_before_L2": 3.172702314291318,
+                "projection_unreachable": [
+                  8.881784197001252e-16,
+                  -2.220446049250313e-16
+                ],
+                "projection_unreachable_L2": 9.155133597044475e-16,
+                "linear_residual_after_native_cast_L2": 2.484579728143845e-08,
+                "actual_residual_after": [
+                  -2.1283469200134277,
+                  -1.1792552471160889
+                ],
+                "actual_residual_after_L2": 2.433208488761592,
+                "write_L2": 12.434365007641315,
+                "increment_L2": 12.434365007641315,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 3.172702314291318,
+            "final_residual_L2": 2.433208488761592,
+            "final_write_L2": 12.434365007641315,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 25,
+          "old_response": [
+            -0.5960491895675659,
+            0.011678444221615791
+          ],
+          "fixed_fact": [
+            -0.9322589039802551,
+            0.8659066557884216,
+            -0.8904501795768738,
+            -0.9932747483253479
+          ],
+          "target": [
+            -3.173754930496216,
+            -1.88441002368927
+          ],
+          "numerator": [
+            -3.15659761428833,
+            -1.8559882640838623
+          ],
+          "denominator": [
+            0.9945940375328064,
+            0.984917402267456
+          ],
+          "submitted_response": [
+            -0.2313508242368698,
+            -0.29145216941833496
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.15224441165841715,
+                  0.09362336400158247
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 6.969196090320609e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  -3.6487619280815125,
+                  -1.5038423240184784
+                ],
+                "actual_residual_before_L2": 3.9465181291014506,
+                "projection_unreachable": [
+                  4.440892098500626e-15,
+                  2.886579864025407e-15
+                ],
+                "projection_unreachable_L2": 5.296590029624932e-15,
+                "linear_residual_after_native_cast_L2": 5.852454563852126e-08,
+                "actual_residual_after": [
+                  -2.94240403175354,
+                  -1.592957854270935
+                ],
+                "actual_residual_after_L2": 3.3459312921162843,
+                "write_L2": 41.54835001633903,
+                "increment_L2": 41.54835001633903,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 3.9465181291014506,
+            "final_residual_L2": 3.3459312921162843,
+            "final_write_L2": 41.54835001633903,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 30,
+          "old_response": [
+            -0.2313508242368698,
+            -0.29145216941833496
+          ],
+          "fixed_fact": [
+            -0.8853465914726257,
+            -0.07836691290140152,
+            -0.9659119248390198,
+            -0.9729054570198059
+          ],
+          "target": [
+            -2.37017560005188,
+            -0.5513725280761719
+          ],
+          "numerator": [
+            -2.3628110885620117,
+            -0.5466183423995972
+          ],
+          "denominator": [
+            0.9968928694725037,
+            0.991377592086792
+          ],
+          "submitted_response": [
+            -0.3189547061920166,
+            -0.4846188426017761
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.14969439416187327,
+                  0.09760309747184724
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 6.852465553064268e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  -2.8975834250450134,
+                  -0.2619742453098297
+                ],
+                "actual_residual_before_L2": 2.9094020365534297,
+                "projection_unreachable": [
+                  3.1086244689504383e-15,
+                  0.0
+                ],
+                "projection_unreachable_L2": 3.1086244689504383e-15,
+                "linear_residual_after_native_cast_L2": 9.969632822733201e-09,
+                "actual_residual_after": [
+                  -2.0512208938598633,
+                  -0.06675368547439575
+                ],
+                "actual_residual_after_L2": 2.0523068020965263,
+                "write_L2": 29.68362200681297,
+                "increment_L2": 29.68362200681297,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 2.9094020365534297,
+            "final_residual_L2": 2.0523068020965263,
+            "final_write_L2": 29.68362200681297,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        }
+      ],
+      "final_native_input_RMS": 1.619405746459961,
+      "final_output_change_by_H": [
+        0.515664233708989,
+        0.21531450469503305,
+        0.15473603399564567,
+        0.49903404081526304
+      ]
+    },
+    {
+      "episode": 413,
+      "bare": {
+        "goal_visual_MSE_by_H": [
+          0.1555928144553177,
+          0.12849802443568908,
+          0.12266928175635008,
+          0.1560409575559902
+        ],
+        "visual_MSE_by_H": [
+          0.059984087635653015,
+          0.053314988309772174,
+          0.05619735210882979,
+          0.06648226776047626
+        ]
+      },
+      "real": {
+        "goal_visual_MSE_by_H": [
+          0.4370403119859461,
+          0.30094170164264883,
+          0.2954650186023293,
+          0.30850468892072763
+        ],
+        "visual_MSE_by_H": [
+          0.2198276915470687,
+          0.1734548500168823,
+          0.18577697312423824,
+          0.18101170881367845
+        ]
+      },
+      "reset_old_response": {
+        "goal_visual_MSE_by_H": [
+          0.6834230248931389,
+          0.635318822726253,
+          0.6352705373967803,
+          0.6422242816331099
+        ],
+        "visual_MSE_by_H": [
+          0.4455735956761957,
+          0.41280666661758353,
+          0.4321915280486478,
+          0.4347161610934179
+        ]
+      },
+      "receipts": [
+        {
+          "arrival_raw": 15,
+          "old_response": [
+            0.46683305501937866,
+            -0.03620968014001846
+          ],
+          "fixed_fact": [
+            -0.7354643940925598,
+            -0.34415414929389954,
+            0.9704841375350952,
+            -0.6416918635368347
+          ],
+          "target": [
+            0.9097864627838135,
+            -0.07054165005683899
+          ],
+          "numerator": [
+            0.8963413238525391,
+            -0.06650447845458984
+          ],
+          "denominator": [
+            0.9852216839790344,
+            0.9427689909934998
+          ],
+          "submitted_response": [
+            0.7446339130401611,
+            -0.0688486322760582
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.2864518792456617,
+                  0.13543095804207428
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 1.311272640589882e-05,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.5464697480201721,
+                  0.058770909905433655
+                ],
+                "actual_residual_before_L2": 0.5496209651681265,
+                "projection_unreachable": [
+                  -7.771561172376096e-16,
+                  7.632783294297951e-17
+                ],
+                "projection_unreachable_L2": 7.80895363439692e-16,
+                "linear_residual_after_native_cast_L2": 2.870857730700756e-09,
+                "actual_residual_after": [
+                  0.16515254974365234,
+                  -0.0016930177807807922
+                ],
+                "actual_residual_after_L2": 0.16516122727818294,
+                "write_L2": 2.374426085524518,
+                "increment_L2": 2.374426085524518,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.5496209651681265,
+            "final_residual_L2": 0.16516122727818294,
+            "final_write_L2": 2.374426085524518,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 20,
+          "old_response": [
+            0.7446339130401611,
+            -0.0688486322760582
+          ],
+          "fixed_fact": [
+            -0.7255104780197144,
+            -0.38496920466423035,
+            0.9045679569244385,
+            -0.8862711191177368
+          ],
+          "target": [
+            0.92791748046875,
+            -0.17258520424365997
+          ],
+          "numerator": [
+            0.9126932621002197,
+            -0.16049480438232422
+          ],
+          "denominator": [
+            0.9835931062698364,
+            0.9299452900886536
+          ],
+          "submitted_response": [
+            0.7859353423118591,
+            -0.07078589498996735
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.37789066647838004,
+                  0.11312317273883647
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 1.729846190544342e-05,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.6383892297744751,
+                  0.076972097158432
+                ],
+                "actual_residual_before_L2": 0.6430128400218884,
+                "projection_unreachable": [
+                  1.2212453270876722e-15,
+                  3.885780586188048e-16
+                ],
+                "projection_unreachable_L2": 1.2815744444133687e-15,
+                "linear_residual_after_native_cast_L2": 1.6880092993949044e-09,
+                "actual_residual_after": [
+                  0.14198213815689087,
+                  -0.10179930925369263
+                ],
+                "actual_residual_after_L2": 0.17470554347281428,
+                "write_L2": 2.667068573073958,
+                "increment_L2": 2.667068573073958,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.6430128400218884,
+            "final_residual_L2": 0.17470554347281428,
+            "final_write_L2": 2.667068573073958,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 25,
+          "old_response": [
+            0.7859353423118591,
+            -0.07078589498996735
+          ],
+          "fixed_fact": [
+            -0.7218573093414307,
+            -0.27075254917144775,
+            0.7140561938285828,
+            -0.7217738628387451
+          ],
+          "target": [
+            1.0628821849822998,
+            -0.24749015271663666
+          ],
+          "numerator": [
+            1.0487313270568848,
+            -0.23282241821289062
+          ],
+          "denominator": [
+            0.9866863489151001,
+            0.9407340884208679
+          ],
+          "submitted_response": [
+            0.5242633819580078,
+            -0.2658122479915619
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.12648596195226072,
+                  0.04060713214139496
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 5.790067838390842e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  0.31370973587036133,
+                  -0.8510929197072983
+                ],
+                "actual_residual_before_L2": 0.9070683305880244,
+                "projection_unreachable": [
+                  -2.7755575615628914e-16,
+                  3.3306690738754696e-16
+                ],
+                "projection_unreachable_L2": 4.335559509131367e-16,
+                "linear_residual_after_native_cast_L2": 9.2446330920747e-10,
+                "actual_residual_after": [
+                  0.538618803024292,
+                  0.018322095274925232
+                ],
+                "actual_residual_after_L2": 0.5389303425736803,
+                "write_L2": 7.48888876807447,
+                "increment_L2": 7.48888876807447,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 0.9070683305880244,
+            "final_residual_L2": 0.5389303425736803,
+            "final_write_L2": 7.48888876807447,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        },
+        {
+          "arrival_raw": 30,
+          "old_response": [
+            0.5242633819580078,
+            -0.2658122479915619
+          ],
+          "fixed_fact": [
+            0.5120539665222168,
+            0.5843585729598999,
+            0.2849535346031189,
+            -0.5971509218215942
+          ],
+          "target": [
+            1.734312891960144,
+            0.54212886095047
+          ],
+          "numerator": [
+            1.7183090448379517,
+            0.5156984329223633
+          ],
+          "denominator": [
+            0.9907722473144531,
+            0.951246976852417
+          ],
+          "submitted_response": [
+            0.6158196926116943,
+            0.6857532858848572
+          ],
+          "solver": {
+            "requested_steps": 1,
+            "completed_steps": 1,
+            "create_graph": false,
+            "target_fixed_across_steps": true,
+            "native_dtype": "torch.float32",
+            "linear_algebra_dtype": "torch.float64",
+            "steps": [
+              {
+                "iteration": 1,
+                "jacobian_shape": [
+                  2,
+                  384
+                ],
+                "jacobian_rank": 2,
+                "singular_values": [
+                  0.13447717882264382,
+                  0.04344391077129069
+                ],
+                "rank_relative_tolerance": 4.57763671875e-05,
+                "rank_tolerance": 6.155876716124442e-06,
+                "linear_solver": "full_row_rank_gram_solve",
+                "actual_residual_before": [
+                  1.0665924549102783,
+                  0.36170053482055664
+                ],
+                "actual_residual_before_L2": 1.126253409211715,
+                "projection_unreachable": [
+                  -1.3322676295501878e-15,
+                  -1.6653345369377348e-16
+                ],
+                "projection_unreachable_L2": 1.3426356273935429e-15,
+                "linear_residual_after_native_cast_L2": 4.174863995574841e-09,
+                "actual_residual_after": [
+                  1.1184931993484497,
+                  -0.1436244249343872
+                ],
+                "actual_residual_after_L2": 1.127676820913893,
+                "write_L2": 25.485999846110765,
+                "increment_L2": 25.485999846110765,
+                "exact_target_after": false
+              }
+            ],
+            "initial_residual_L2": 1.126253409211715,
+            "final_residual_L2": 1.127676820913893,
+            "final_write_L2": 25.485999846110765,
+            "exact_target": false,
+            "scope": "finite local affine-constraint solves; not a global minimum-norm nonlinear solution",
+            "projection_scope": "first-order at each iterate only; not finite nonlinear unreachability"
+          }
+        }
+      ],
+      "final_native_input_RMS": 0.9879615902900696,
+      "final_output_change_by_H": [
+        0.36343170680313397,
+        0.31418926632653577,
+        0.31094109643211637,
+        0.313600026584619
+      ]
+    }
+  ],
+  "seconds": 154.84406390000368,
+  "limitations": [
+    "empty-v native responses only; future evidence closure not implemented",
+    "fixed q probe lacks matched physical counterfactual supervision",
+    "no paired same-input historical truth; history intervention is not correctness",
+    "one local solve; realized response residual must be reported, not assumed zero"
+  ]
+}

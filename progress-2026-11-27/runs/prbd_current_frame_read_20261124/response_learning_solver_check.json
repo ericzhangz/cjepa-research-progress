@@ -1,0 +1,9 @@
+{
+  "full_rank_residual_L2": 5.551115123125783e-17,
+  "rank_deficient_residual_L2": 0.8944271909999159,
+  "rank_deficient_projection_L2": 0.8944271909999159,
+  "exact_zero_write": true,
+  "unrolled_gradient": 0.1424382579206369,
+  "finite_difference": 0.1424382579107153,
+  "gradient_absolute_error": 9.921619081865174e-12
+}

@@ -1,0 +1,24 @@
+{
+  "zero_visual_max_error": 1.4543533325195312e-05,
+  "checkpoint_forward_max_error": 0.0,
+  "empirical_basis_variance": 0.495129073945698,
+  "metadata": {
+    "checkpoint": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_assets\\checkpoints\\pusht\\vanilla\\next_frame_model.pth",
+    "config": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_assets\\checkpoints\\pusht\\vanilla\\next_frame_model_config.yaml",
+    "author_source": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_assets\\physical-world-release",
+    "local_bound_dino_source": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_assets\\dinov2-reference",
+    "dino_weights": "C:\\Users\\ASUS\\.cache\\torch\\hub\\checkpoints\\dinov2_vits14_pretrain.pth",
+    "device": "cuda",
+    "torch": "2.1.1+cu121",
+    "network_enabled": false,
+    "host_width": 468,
+    "visual_width": 384,
+    "proprio_width": 74,
+    "packed_action_width": 10,
+    "num_hist": 3,
+    "frameskip": 5,
+    "parameters_frozen": true,
+    "serialized_epoch": 10,
+    "decoder_loaded": false
+  }
+}

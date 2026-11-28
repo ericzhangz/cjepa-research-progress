@@ -1,0 +1,692 @@
+{
+  "status": "complete",
+  "checkpoint": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\response_learning_checkpoint.pt",
+  "episode": 0,
+  "protocol": {
+    "fit_ids": [
+      0,
+      1,
+      2,
+      3,
+      101,
+      102,
+      103,
+      104
+    ],
+    "confirmation_ids": [
+      405,
+      406,
+      407,
+      409,
+      410,
+      411,
+      412,
+      413
+    ],
+    "arrivals_raw": [
+      15,
+      20,
+      25,
+      30
+    ],
+    "future_raw": [
+      35,
+      40,
+      45,
+      50
+    ],
+    "response_dimension": 2,
+    "response_query": "five absolute controls at public goal centre (256,256)",
+    "response": "tanh of two fit-only PCA coordinates of native H1 goal-region visual mean",
+    "event_condition": "empty v only; not full Q4",
+    "write_linearizations": 1,
+    "numerator_features": "1,s(2),tanh(executed action)(10),fixed y(4),s*y(8)",
+    "denominator": "1+c.r; c=v/(1+L1(v)); bounded r; no epsilon or clipping",
+    "initialization": "fit-only minimum-norm least squares to bare-native next responses, d=1",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "updates": 16,
+    "seed": 0,
+    "batch": "all 8 episodes, sequential microbatches, no prefix detach",
+    "loss": "mean actual H1-H4 fixed-goal-region visual latent MSE at raw30",
+    "host_trainable_parameters": 0,
+    "rank_rule": "dimension times native precision epsilon",
+    "scope": "receiver-held-out official host training shard; no matched-history truth; no closed loop"
+  },
+  "host": {
+    "checkpoint": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_assets\\checkpoints\\pusht\\vanilla\\next_frame_model.pth",
+    "config": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_assets\\checkpoints\\pusht\\vanilla\\next_frame_model_config.yaml",
+    "author_source": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_assets\\physical-world-release",
+    "local_bound_dino_source": "D:\\cjepa\\runs\\prbd_current_frame_read_20261124\\public_assets\\dinov2-reference",
+    "dino_weights": "C:\\Users\\ASUS\\.cache\\torch\\hub\\checkpoints\\dinov2_vits14_pretrain.pth",
+    "device": "cuda",
+    "torch": "2.1.1+cu121",
+    "network_enabled": false,
+    "host_width": 468,
+    "visual_width": 384,
+    "proprio_width": 74,
+    "packed_action_width": 10,
+    "num_hist": 3,
+    "frameskip": 5,
+    "parameters_frozen": true,
+    "serialized_epoch": 10,
+    "decoder_loaded": false
+  },
+  "optimizer_steps": 0,
+  "parameters_restored_exact": {
+    "numerator": true,
+    "denominator": true
+  },
+  "host_parameters_frozen": true,
+  "checkpoint_parity": {
+    "root_raw": [
+      0,
+      5,
+      10
+    ],
+    "outgoing_action_raw_half_open": [
+      0,
+      15
+    ],
+    "input_shape": [
+      1,
+      3,
+      196,
+      468
+    ],
+    "output_shape": [
+      1,
+      3,
+      196,
+      468
+    ],
+    "grad_enabled": true,
+    "cotangent": "unit-L2 sin(arange(full native output numel))",
+    "output": {
+      "max_abs": 0.0,
+      "RMS": 0.0,
+      "L2": 0.0,
+      "exactly_equal": true
+    },
+    "input_gradient": {
+      "max_abs": 0.0,
+      "RMS": 0.0,
+      "L2": 0.0,
+      "exactly_equal": true
+    },
+    "original_input_gradient_L2": 0.3998101106469284,
+    "checkpoint_input_gradient_L2": 0.3998101106469236
+  },
+  "differentiable_replay_loss": 0.36138156056404114,
+  "finite_forward_center_loss": 0.36138156056404114,
+  "center_forward_absolute_difference": 0.0,
+  "differentiable_receipts": [
+    {
+      "arrival_raw": 15,
+      "denominator": [
+        1.0067942142486572,
+        1.010421872138977
+      ],
+      "jacobian_ranks": [
+        2
+      ],
+      "response_realization_residual_L2": 0.009333395879046611
+    },
+    {
+      "arrival_raw": 20,
+      "denominator": [
+        1.00371515750885,
+        1.0070182085037231
+      ],
+      "jacobian_ranks": [
+        2
+      ],
+      "response_realization_residual_L2": 0.01518661061135407
+    },
+    {
+      "arrival_raw": 25,
+      "denominator": [
+        0.9942360520362854,
+        0.9735018610954285
+      ],
+      "jacobian_ranks": [
+        2
+      ],
+      "response_realization_residual_L2": 0.07005659388497244
+    },
+    {
+      "arrival_raw": 30,
+      "denominator": [
+        0.988115131855011,
+        0.9452042579650879
+      ],
+      "jacobian_ranks": [
+        2
+      ],
+      "response_realization_residual_L2": 0.06284307609868167
+    }
+  ],
+  "finite_forward_center_receipts": [
+    {
+      "arrival_raw": 15,
+      "denominator": [
+        1.0067942142486572,
+        1.010421872138977
+      ],
+      "jacobian_ranks": [
+        2
+      ],
+      "response_realization_residual_L2": 0.009333395879046611
+    },
+    {
+      "arrival_raw": 20,
+      "denominator": [
+        1.00371515750885,
+        1.0070182085037231
+      ],
+      "jacobian_ranks": [
+        2
+      ],
+      "response_realization_residual_L2": 0.01518661061135407
+    },
+    {
+      "arrival_raw": 25,
+      "denominator": [
+        0.9942360520362854,
+        0.9735018610954285
+      ],
+      "jacobian_ranks": [
+        2
+      ],
+      "response_realization_residual_L2": 0.07005659388497244
+    },
+    {
+      "arrival_raw": 30,
+      "denominator": [
+        0.988115131855011,
+        0.9452042579650879
+      ],
+      "jacobian_ranks": [
+        2
+      ],
+      "response_realization_residual_L2": 0.06284307609868167
+    }
+  ],
+  "gradients": {
+    "numerator": {
+      "value": 0.82792067527771,
+      "full_parameter_gradient_L2": 3.595290422439575
+    },
+    "denominator": {
+      "value": -0.5010673403739929,
+      "full_parameter_gradient_L2": 1.9664276838302612
+    }
+  },
+  "finite_difference_checks": [
+    {
+      "parameter": "numerator",
+      "index": [
+        0,
+        0
+      ],
+      "epsilon": 0.001,
+      "original_parameter": 0.12875458598136902,
+      "plus_parameter": 0.12975458800792694,
+      "minus_parameter": 0.1277545839548111,
+      "plus_loss": 0.3622129261493683,
+      "minus_loss": 0.3605577051639557,
+      "analytic_gradient": 0.82792067527771,
+      "central_finite_difference": 0.8276104927062988,
+      "finite_difference_using_actual_float_parameter_gap": 0.8276088155090972,
+      "absolute_error": 0.0003101825714111328,
+      "relative_error": 0.0003746525249017221,
+      "sign_matches": true,
+      "plus_receipts": [
+        {
+          "arrival_raw": 15,
+          "denominator": [
+            1.0067942142486572,
+            1.010421872138977
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.009081726236062139
+        },
+        {
+          "arrival_raw": 20,
+          "denominator": [
+            1.0037211179733276,
+            1.0070158243179321
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.015233513616983892
+        },
+        {
+          "arrival_raw": 25,
+          "denominator": [
+            0.9942411184310913,
+            0.9735007882118225
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.06934726877326387
+        },
+        {
+          "arrival_raw": 30,
+          "denominator": [
+            0.9881154298782349,
+            0.9452090859413147
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.06400819837806704
+        }
+      ],
+      "minus_receipts": [
+        {
+          "arrival_raw": 15,
+          "denominator": [
+            1.0067942142486572,
+            1.010421872138977
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.009586851829212619
+        },
+        {
+          "arrival_raw": 20,
+          "denominator": [
+            1.0037091970443726,
+            1.0070204734802246
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.015140991014220336
+        },
+        {
+          "arrival_raw": 25,
+          "denominator": [
+            0.9942311644554138,
+            0.9735028743743896
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.07077781318615033
+        },
+        {
+          "arrival_raw": 30,
+          "denominator": [
+            0.9881147742271423,
+            0.9451994895935059
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.06168837906238164
+        }
+      ],
+      "parameter_reset_exact": true,
+      "seconds": 0.8528839999926277
+    },
+    {
+      "parameter": "numerator",
+      "index": [
+        0,
+        0
+      ],
+      "epsilon": 0.0001,
+      "original_parameter": 0.12875458598136902,
+      "plus_parameter": 0.12885458767414093,
+      "minus_parameter": 0.1286545842885971,
+      "plus_loss": 0.36146435141563416,
+      "minus_loss": 0.3612988293170929,
+      "analytic_gradient": 0.82792067527771,
+      "central_finite_difference": 0.8276104927062988,
+      "finite_difference_using_actual_float_parameter_gap": 0.8275964833854865,
+      "absolute_error": 0.0003101825714111328,
+      "relative_error": 0.0003746525249017221,
+      "sign_matches": true,
+      "plus_receipts": [
+        {
+          "arrival_raw": 15,
+          "denominator": [
+            1.0067942142486572,
+            1.010421872138977
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.009308104878196801
+        },
+        {
+          "arrival_raw": 20,
+          "denominator": [
+            1.0037157535552979,
+            1.007017970085144
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.015191065948279703
+        },
+        {
+          "arrival_raw": 25,
+          "denominator": [
+            0.9942365884780884,
+            0.9735017418861389
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.0699850377456375
+        },
+        {
+          "arrival_raw": 30,
+          "denominator": [
+            0.9881151914596558,
+            0.9452047348022461
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.06295933574743824
+        }
+      ],
+      "minus_receipts": [
+        {
+          "arrival_raw": 15,
+          "denominator": [
+            1.0067942142486572,
+            1.010421872138977
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.00935868709393606
+        },
+        {
+          "arrival_raw": 20,
+          "denominator": [
+            1.0037145614624023,
+            1.0070184469223022
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.01518211099792649
+        },
+        {
+          "arrival_raw": 25,
+          "denominator": [
+            0.9942355751991272,
+            0.973501980304718
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.07012903009710274
+        },
+        {
+          "arrival_raw": 30,
+          "denominator": [
+            0.988115131855011,
+            0.9452037811279297
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.06272729847347681
+        }
+      ],
+      "parameter_reset_exact": true,
+      "seconds": 0.926498700020602
+    },
+    {
+      "parameter": "denominator",
+      "index": [
+        0,
+        0
+      ],
+      "epsilon": 0.001,
+      "original_parameter": 0.005273834802210331,
+      "plus_parameter": 0.006273834966123104,
+      "minus_parameter": 0.004273834638297558,
+      "plus_loss": 0.36088353395462036,
+      "minus_loss": 0.36188554763793945,
+      "analytic_gradient": -0.5010673403739929,
+      "central_finite_difference": -0.5010068416595459,
+      "finite_difference_using_actual_float_parameter_gap": -0.5010067595381386,
+      "absolute_error": 6.0498714447021484e-05,
+      "relative_error": 0.00012073968820611158,
+      "sign_matches": true,
+      "plus_receipts": [
+        {
+          "arrival_raw": 15,
+          "denominator": [
+            1.00765061378479,
+            1.010421872138977
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.009496174038443111
+        },
+        {
+          "arrival_raw": 20,
+          "denominator": [
+            1.0044292211532593,
+            1.0070196390151978
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.015134192416468484
+        },
+        {
+          "arrival_raw": 25,
+          "denominator": [
+            0.9948480725288391,
+            0.9735021591186523
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.07036864926286147
+        },
+        {
+          "arrival_raw": 30,
+          "denominator": [
+            0.9888588786125183,
+            0.9452018141746521
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.062104219333437974
+        }
+      ],
+      "minus_receipts": [
+        {
+          "arrival_raw": 15,
+          "denominator": [
+            1.0059361457824707,
+            1.010421872138977
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.009170823849280176
+        },
+        {
+          "arrival_raw": 20,
+          "denominator": [
+            1.0029982328414917,
+            1.007016658782959
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.015239308684416092
+        },
+        {
+          "arrival_raw": 25,
+          "denominator": [
+            0.9936220645904541,
+            0.9735015034675598
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.06974626394729055
+        },
+        {
+          "arrival_raw": 30,
+          "denominator": [
+            0.9873698949813843,
+            0.9452067613601685
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.06358815912432352
+        }
+      ],
+      "parameter_reset_exact": true,
+      "seconds": 0.9093278000073042
+    },
+    {
+      "parameter": "denominator",
+      "index": [
+        0,
+        0
+      ],
+      "epsilon": 0.0001,
+      "original_parameter": 0.005273834802210331,
+      "plus_parameter": 0.005373834632337093,
+      "minus_parameter": 0.005173834972083569,
+      "plus_loss": 0.3613315224647522,
+      "minus_loss": 0.36143171787261963,
+      "analytic_gradient": -0.5010673403739929,
+      "central_finite_difference": -0.5009770393371582,
+      "finite_difference_using_actual_float_parameter_gap": -0.5009778903645202,
+      "absolute_error": 9.03010368347168e-05,
+      "relative_error": 0.00018021736712537834,
+      "sign_matches": true,
+      "plus_receipts": [
+        {
+          "arrival_raw": 15,
+          "denominator": [
+            1.0068799257278442,
+            1.010421872138977
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.009349639650714274
+        },
+        {
+          "arrival_raw": 20,
+          "denominator": [
+            1.0037866830825806,
+            1.0070183277130127
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.015181205622454556
+        },
+        {
+          "arrival_raw": 25,
+          "denominator": [
+            0.9942973852157593,
+            0.9735019207000732
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.07008766968949671
+        },
+        {
+          "arrival_raw": 30,
+          "denominator": [
+            0.9881895780563354,
+            0.9452040195465088
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.06276873932931064
+        }
+      ],
+      "minus_receipts": [
+        {
+          "arrival_raw": 15,
+          "denominator": [
+            1.0067085027694702,
+            1.010421872138977
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.009317241464412014
+        },
+        {
+          "arrival_raw": 20,
+          "denominator": [
+            1.0036436319351196,
+            1.007017970085144
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.015191860080936247
+        },
+        {
+          "arrival_raw": 25,
+          "denominator": [
+            0.9941747784614563,
+            0.9735018610954285
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.070025569610836
+        },
+        {
+          "arrival_raw": 30,
+          "denominator": [
+            0.9880406856536865,
+            0.9452045559883118
+          ],
+          "jacobian_ranks": [
+            2
+          ],
+          "response_realization_residual_L2": 0.06291732365895955
+        }
+      ],
+      "parameter_reset_exact": true,
+      "seconds": 0.8575079999864101
+    }
+  ],
+  "epsilons": [
+    0.001,
+    0.0001
+  ],
+  "finite_difference_evaluations": 8,
+  "max_gpu_allocated": 5032147456,
+  "seconds": 9.672030000016093,
+  "scope": "actual finite-unroll derivative of the unchanged one-linearization R2 replay",
+  "limitations": [
+    "One original fit episode and two selected parameter coordinates.",
+    "Native float32 loss differences have finite numerical resolution.",
+    "This does not test an exact nonlinear optimum or full conditional-response closure."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "fit_ids": [
+    0,
+    1,
+    2,
+    3,
+    101,
+    102,
+    103,
+    104
+  ],
+  "confirmation_ids": [
+    405,
+    406,
+    407,
+    409,
+    410,
+    411,
+    412,
+    413
+  ],
+  "arrivals_raw": [
+    15,
+    20,
+    25,
+    30
+  ],
+  "future_raw": [
+    35,
+    40,
+    45,
+    50
+  ],
+  "response_dimension": 2,
+  "response_query": "five absolute controls at public goal centre (256,256)",
+  "response": "tanh of two fit-only PCA coordinates of native H1 goal-region visual mean",
+  "event_condition": "empty v only; not full Q4",
+  "write_linearizations": 1,
+  "numerator_features": "1,s(2),tanh(executed action)(10),fixed y(4),s*y(8)",
+  "denominator": "1+c.r; c=v/(1+L1(v)); bounded r; no epsilon or clipping",
+  "initialization": "fit-only minimum-norm least squares to bare-native next responses, d=1",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "updates": 16,
+  "seed": 0,
+  "batch": "all 8 episodes, sequential microbatches, no prefix detach",
+  "loss": "mean actual H1-H4 fixed-goal-region visual latent MSE at raw30",
+  "host_trainable_parameters": 0,
+  "rank_rule": "dimension times native precision epsilon",
+  "scope": "receiver-held-out official host training shard; no matched-history truth; no closed loop"
+}

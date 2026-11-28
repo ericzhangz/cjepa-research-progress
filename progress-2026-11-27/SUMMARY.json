@@ -1,0 +1,24 @@
+{
+  "training_updates": 16,
+  "trainable_scalars": 82,
+  "fit_loss_initial": 0.26150887948460877,
+  "fit_loss_final": 0.20389343914575875,
+  "confirmation_episodes": 8,
+  "native_goal_MSE": 0.22542152609908658,
+  "initialized_goal_MSE": 0.6727810017736284,
+  "learned_goal_MSE": 0.6002797428380178,
+  "reset_each_arrival_goal_MSE": 0.6616366391797336,
+  "native_visual_MSE": 0.07640301273512631,
+  "learned_visual_MSE": 0.22588005845004264,
+  "total_writes": 32,
+  "targets_outside_tanh_box": 17,
+  "jacobian_ranks": [
+    2
+  ],
+  "realized_residual_mean": 0.7893092532804411,
+  "realized_residual_max": 3.3459312921162843,
+  "exact_targets": 0,
+  "own_vs_donor_goal_MSE_reduction": 0.017571308382194784,
+  "exact_prediction_replay": true,
+  "native_gradient_check_status": "complete"
+}

@@ -1,0 +1,198 @@
+{
+  "date": "2026-11-27",
+  "copied_files": [
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_learning.py",
+      "bytes": 18091,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_write.py",
+      "bytes": 9799,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_audit.py",
+      "bytes": 16778,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_native_gradient_check.py",
+      "bytes": 11429,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/planning_pair_metrics.py",
+      "bytes": 4130,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_pusht_visual_arrival.py",
+      "bytes": 20418,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_pusht_host.py",
+      "bytes": 11254,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_visual_gain_learning.py",
+      "bytes": 19306,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/predictive_relation_learning.py",
+      "bytes": 19292,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_learning_protocol.json",
+      "bytes": 1293,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_learning_host_check.json",
+      "bytes": 1105,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_learning_initialization.json",
+      "bytes": 8464,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_learning_trace.json",
+      "bytes": 8499,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_learning_latest_fit.json",
+      "bytes": 91111,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_learning_result.json",
+      "bytes": 124241,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_learning_solver_check.json",
+      "bytes": 334,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_learning_audit.json",
+      "bytes": 595378,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/response_native_gradient_check.json",
+      "bytes": 18805,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_prefix_panel.json",
+      "bytes": 28832,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/fresh_prefix_panel.json",
+      "bytes": 9486,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "research/p1a/prbd_dino_arrival_native_probe.py",
+      "bytes": 42831,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "research/p1a/predictive_relation_receiver.py",
+      "bytes": 16686,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_janus_finite_write_20261123/native_write.py",
+      "bytes": 3506,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_janus_joint_step_20261123/implicit.py",
+      "bytes": 2390,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "research_probes/prbd_observation_equivalence.py",
+      "bytes": 41766,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "research_probes/results/prbd_observation_equivalence_rational_audit.json",
+      "bytes": 5442593,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_assets/physical-world-release/models/visual_world_model.py",
+      "bytes": 10550,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_assets/physical-world-release/models/vit.py",
+      "bytes": 4908,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_assets/physical-world-release/models/dino.py",
+      "bytes": 6689,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_assets/physical-world-release/models/proprio.py",
+      "bytes": 1125,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_assets/physical-world-release/datasets/common.py",
+      "bytes": 10458,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_assets/physical-world-release/datasets/pusht.py",
+      "bytes": 8361,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_assets/physical-world-release/runtime/checkpoints.py",
+      "bytes": 7498,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_current_frame_read_20261124/public_assets/physical-world-release/LICENSE.md",
+      "bytes": 1099,
+      "identical_to_local_source": true,
+      "source_filename": "LICENSE"
+    }
+  ],
+  "parameter_exports": [
+    {
+      "file": "runs/prbd_current_frame_read_20261124/response_learning_initial_parameters.json",
+      "float32_roundtrip_exact": true,
+      "tensor_values": 1246
+    },
+    {
+      "file": "runs/prbd_current_frame_read_20261124/response_learning_checkpoint_parameters.json",
+      "float32_roundtrip_exact": true,
+      "tensor_values": 1246
+    }
+  ],
+  "omitted_binary_assets": [
+    "public_prefix_panel.npz",
+    "fresh_prefix_panel.npz",
+    "DINO encoder weights",
+    "public world-model checkpoint",
+    "response_learning_confirmation.pt",
+    "response_learning_audit.pt"
+  ],
+  "source_proposals_modified": false,
+  "experiments_during_publication": 0
+}
