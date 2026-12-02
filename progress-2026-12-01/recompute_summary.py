@@ -3,6 +3,7 @@
 from fractions import Fraction
 from itertools import combinations
 import json
+from math import isclose
 from pathlib import Path
 from statistics import mean
 
@@ -62,6 +63,78 @@ def coarse_observation():
             "additional_squared_risk": str(loss)}
 
 
+def paired_receipt_summary():
+    replay = load(ANT / "paired_receipt_replay.json")
+    cases = replay["ordered_rows"]
+    assert len(cases) == 64
+    assert {(row["episode"], row["goal"]) for row in cases} == {
+        (episode, goal) for episode in (48, 49) for goal in range(10, 42)
+    }
+    differences = [abs(row["probability_full"] - row["probability_replaced_gain"]) for row in cases]
+    gains = []
+    for row in cases:
+        y = int(row["success"])
+        full = row["probability_full"]
+        other = row["probability_replaced_gain"]
+        gain = (other - y) ** 2 - (full - y) ** 2
+        assert isclose(gain, row["brier_replaced_minus_full"], rel_tol=1e-8, abs_tol=1e-16)
+        gains.append(gain)
+    return {
+        "physical_episodes": 2,
+        "rows": len(cases),
+        "second_gain_l2_mean": mean(row["second_gain_l2"] for row in cases),
+        "second_received_rms_mean": mean(row["second_received_rms"] for row in cases),
+        "mean_probability_absolute_difference": mean(differences),
+        "max_probability_absolute_difference": max(differences),
+        "brier_gain": mean(gains),
+    }
+
+
+def matched_reception_summary(split, episode_ids):
+    base = ANT / "original_goal_data"
+    folder = base / f"matched_reception_{split}"
+    scores = rows(folder / "rows.jsonl")
+    paired_receipts = rows(folder / "paired_receipts.jsonl")
+    training = rows(base / "matched_reception_learning" / "training.jsonl")
+    assert len(scores) == len(episode_ids) * 700
+    assert len(paired_receipts) == len(episode_ids) * 16
+    assert {row["episode"] for row in scores} == set(episode_ids)
+    assert set(episode_ids).isdisjoint(row["episode"] for row in training)
+    arms = ("matched_early", "matched_late")
+    for arm in arms:
+        assert [row["episode"] for row in training if row["arm"] == arm] == list(range(1559, 1571))
+    original = [row for row in scores if row["kind"] == "original"]
+    arm_scores = {arm: [r for r in original if r["program"] == arm] for arm in arms}
+    zero = [r for r in original if r["program"] == "zero_write" and r["model_arm"] == arms[0]]
+    clock = [r for r in original if r["program"] == "clock"]
+    for sample in (*arm_scores.values(), zero, clock):
+        assert {(r["episode"], r["root"]) for r in sample} == {
+            (episode, root) for episode in episode_ids for root in range(70)
+        }
+        assert len(sample) == len(episode_ids) * 70
+    early, late = arm_scores.values()
+    early_receipts = [r for r in paired_receipts if r["model_arm"] == arms[0]]
+    late_receipts = [r for r in paired_receipts if r["model_arm"] == arms[1]]
+    assert len(early_receipts) == len(late_receipts) == len(episode_ids) * 8
+    assert all(r["gain_delta_l2"] == r["replaced_minus_factual"]["nll"] == 0 for r in late_receipts)
+    return {
+        "physical_episodes": len(episode_ids),
+        "score_rows": len(scores),
+        "paired_receipts": len(paired_receipts),
+        "original_category_counts": [sum(r["category"] == k for r in early) for k in range(3)],
+        "original_nll": {name: mean(r["nll"] for r in sample) for name, sample in
+                         (("early", early), ("late", late), ("zero_write", zero), ("training_clock", clock))},
+        "original_episodes_favoring_early": sum(
+            mean(r["nll"] for r in early if r["episode"] == episode) <
+            mean(r["nll"] for r in late if r["episode"] == episode) for episode in episode_ids
+        ),
+        "early_receipt_gain_rows_changed": sum(r["gain_delta_l2"] > 0 for r in early_receipts),
+        "early_receipt_max_absolute_nll_difference": max(
+            abs(r["replaced_minus_factual"]["nll"]) for r in early_receipts
+        ),
+    }
+
+
 def build_summary():
     factual = [r for r in rows(ANT / "extension_learning/factual_rows.jsonl") if r["episode"] in (48, 49)]
     assert len(factual) == 192
@@ -113,6 +186,9 @@ def build_summary():
         "ant_first_arrival_deployment": {key: partial[key] for key in (
             "complete_final_group", "actual_controls", "runs", "unattempted_runs"
         )},
+        "ant_paired_receipt": paired_receipt_summary(),
+        "ant_matched_reception_development": matched_reception_summary("development", range(1571, 1575)),
+        "ant_matched_reception_holdout": matched_reception_summary("unseen", range(1575, 1591)),
         "finite_observation_example": coarse_observation(),
     }
 

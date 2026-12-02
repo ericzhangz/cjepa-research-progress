@@ -1,0 +1,657 @@
+{
+  "method": "Bernoulli Krichevsky-Trofimov half-count for root and at-risk hazard; raw0 root=0 exactly",
+  "inputs": [
+    "root_clock"
+  ],
+  "pooling": "all fit physical episodes and their two goals equally weighted",
+  "fit_episodes": [
+    1559,
+    1560,
+    1561,
+    1562,
+    1563,
+    1564,
+    1565,
+    1566,
+    1567,
+    1568,
+    1569,
+    1570
+  ],
+  "cases": {
+    "original": 12,
+    "paired": 12
+  },
+  "by_root": [
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.0,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        0,
+        24
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.02
+    },
+    {
+      "counts": [
+        0,
+        1,
+        23
+      ],
+      "root_probability": 0.02,
+      "conditional_hazard": 0.06
+    },
+    {
+      "counts": [
+        1,
+        2,
+        21
+      ],
+      "root_probability": 0.06,
+      "conditional_hazard": 0.10416666666666667
+    },
+    {
+      "counts": [
+        3,
+        2,
+        19
+      ],
+      "root_probability": 0.14,
+      "conditional_hazard": 0.11363636363636363
+    },
+    {
+      "counts": [
+        5,
+        1,
+        18
+      ],
+      "root_probability": 0.22,
+      "conditional_hazard": 0.075
+    },
+    {
+      "counts": [
+        6,
+        2,
+        16
+      ],
+      "root_probability": 0.26,
+      "conditional_hazard": 0.13157894736842105
+    },
+    {
+      "counts": [
+        8,
+        2,
+        14
+      ],
+      "root_probability": 0.34,
+      "conditional_hazard": 0.14705882352941177
+    },
+    {
+      "counts": [
+        10,
+        1,
+        13
+      ],
+      "root_probability": 0.42,
+      "conditional_hazard": 0.1
+    },
+    {
+      "counts": [
+        11,
+        2,
+        11
+      ],
+      "root_probability": 0.46,
+      "conditional_hazard": 0.17857142857142858
+    },
+    {
+      "counts": [
+        13,
+        0,
+        11
+      ],
+      "root_probability": 0.54,
+      "conditional_hazard": 0.041666666666666664
+    },
+    {
+      "counts": [
+        13,
+        1,
+        10
+      ],
+      "root_probability": 0.54,
+      "conditional_hazard": 0.125
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    },
+    {
+      "counts": [
+        14,
+        0,
+        10
+      ],
+      "root_probability": 0.58,
+      "conditional_hazard": 0.045454545454545456
+    }
+  ]
+}

@@ -1,0 +1,2598 @@
+{
+  "schema": "matched_reception_report",
+  "status": "complete",
+  "split": "dev",
+  "source": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\original_goal_data\\goal_activity_learning.h5",
+  "clock_source": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\original_goal_data\\goal_activity_learning.h5",
+  "episodes": [
+    1571,
+    1572,
+    1573,
+    1574
+  ],
+  "fit_episodes": [
+    1559,
+    1560,
+    1561,
+    1562,
+    1563,
+    1564,
+    1565,
+    1566,
+    1567,
+    1568,
+    1569,
+    1570
+  ],
+  "run_dir": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\original_goal_data\\matched_reception_learning",
+  "device": "cuda",
+  "roots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "first_receipts": [
+    1,
+    18,
+    36,
+    53
+  ],
+  "matched_query_state": "committed",
+  "attention_backend": "SDPBackend.MATH",
+  "clock": {
+    "method": "Bernoulli Krichevsky-Trofimov half-count for root and at-risk hazard; raw0 root=0 exactly",
+    "inputs": [
+      "root_clock"
+    ],
+    "pooling": "all fit physical episodes and their two goals equally weighted",
+    "fit_episodes": [
+      1559,
+      1560,
+      1561,
+      1562,
+      1563,
+      1564,
+      1565,
+      1566,
+      1567,
+      1568,
+      1569,
+      1570
+    ],
+    "cases": {
+      "original": 12,
+      "paired": 12
+    },
+    "by_root": [
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.0,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          0,
+          24
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.02
+      },
+      {
+        "counts": [
+          0,
+          1,
+          23
+        ],
+        "root_probability": 0.02,
+        "conditional_hazard": 0.06
+      },
+      {
+        "counts": [
+          1,
+          2,
+          21
+        ],
+        "root_probability": 0.06,
+        "conditional_hazard": 0.10416666666666667
+      },
+      {
+        "counts": [
+          3,
+          2,
+          19
+        ],
+        "root_probability": 0.14,
+        "conditional_hazard": 0.11363636363636363
+      },
+      {
+        "counts": [
+          5,
+          1,
+          18
+        ],
+        "root_probability": 0.22,
+        "conditional_hazard": 0.075
+      },
+      {
+        "counts": [
+          6,
+          2,
+          16
+        ],
+        "root_probability": 0.26,
+        "conditional_hazard": 0.13157894736842105
+      },
+      {
+        "counts": [
+          8,
+          2,
+          14
+        ],
+        "root_probability": 0.34,
+        "conditional_hazard": 0.14705882352941177
+      },
+      {
+        "counts": [
+          10,
+          1,
+          13
+        ],
+        "root_probability": 0.42,
+        "conditional_hazard": 0.1
+      },
+      {
+        "counts": [
+          11,
+          2,
+          11
+        ],
+        "root_probability": 0.46,
+        "conditional_hazard": 0.17857142857142858
+      },
+      {
+        "counts": [
+          13,
+          0,
+          11
+        ],
+        "root_probability": 0.54,
+        "conditional_hazard": 0.041666666666666664
+      },
+      {
+        "counts": [
+          13,
+          1,
+          10
+        ],
+        "root_probability": 0.54,
+        "conditional_hazard": 0.125
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      },
+      {
+        "counts": [
+          14,
+          0,
+          10
+        ],
+        "root_probability": 0.58,
+        "conditional_hazard": 0.045454545454545456
+      }
+    ]
+  },
+  "rows": 2800,
+  "interventions": 64,
+  "summary": {
+    "episode_means": [
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "original",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1571,
+        "roots": 70,
+        "category_counts": [
+          48,
+          1,
+          21
+        ],
+        "nll": 0.6284716255430665,
+        "root_nll": 0.5745084000485284,
+        "block_nll": 0.053963226106550015,
+        "brier": 0.3994937871948683
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "original",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1572,
+        "roots": 70,
+        "category_counts": [
+          50,
+          1,
+          19
+        ],
+        "nll": 0.7371995675776686,
+        "root_nll": 0.6852518013545446,
+        "block_nll": 0.05194776582398585,
+        "brier": 0.49139235569829387
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "original",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1573,
+        "roots": 70,
+        "category_counts": [
+          54,
+          1,
+          15
+        ],
+        "nll": 0.5699059092572757,
+        "root_nll": 0.5162759197609765,
+        "block_nll": 0.05362998821905681,
+        "brier": 0.3403355901794774
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "original",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1574,
+        "roots": 70,
+        "category_counts": [
+          48,
+          1,
+          21
+        ],
+        "nll": 0.6048297486667122,
+        "root_nll": 0.5519678277628762,
+        "block_nll": 0.05286192340510232,
+        "brier": 0.37907881615683436
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "paired",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1572,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.9568152306867498,
+        "root_nll": 0.9086427816322872,
+        "block_nll": 0.04817244740469115,
+        "brier": 0.7368978396124606
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "paired",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1571,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.8536971042198794,
+        "root_nll": 0.8189780584403447,
+        "block_nll": 0.03471904428941863,
+        "brier": 0.6434031555296055
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "paired",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1574,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.9016779391361135,
+        "root_nll": 0.8601518281868525,
+        "block_nll": 0.041526108288339206,
+        "brier": 0.6874165059865586
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "paired",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1573,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.8999719259462187,
+        "root_nll": 0.8580513145242419,
+        "block_nll": 0.04192061291209289,
+        "brier": 0.6860110162025583
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "original",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1571,
+        "roots": 70,
+        "category_counts": [
+          48,
+          1,
+          21
+        ],
+        "nll": 0.6585172038525343,
+        "root_nll": 0.6065595886537007,
+        "block_nll": 0.05195761370871748,
+        "brier": 0.4268779538272481
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "original",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1572,
+        "roots": 70,
+        "category_counts": [
+          50,
+          1,
+          19
+        ],
+        "nll": 0.5682338792298521,
+        "root_nll": 0.5174079430954797,
+        "block_nll": 0.05082593586828028,
+        "brier": 0.34579351264318187
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "original",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1573,
+        "roots": 70,
+        "category_counts": [
+          54,
+          1,
+          15
+        ],
+        "nll": 0.5646940812468528,
+        "root_nll": 0.513071003130504,
+        "block_nll": 0.05162307715841702,
+        "brier": 0.33463398356522833
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "original",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1574,
+        "roots": 70,
+        "category_counts": [
+          48,
+          1,
+          21
+        ],
+        "nll": 0.5998392927327326,
+        "root_nll": 0.549639379126685,
+        "block_nll": 0.05019991203610386,
+        "brier": 0.3745018316831972
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "paired",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1572,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 1.0255402580435786,
+        "root_nll": 0.9764545134135655,
+        "block_nll": 0.04908574393817357,
+        "brier": 0.8013623414361584
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "paired",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1571,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.8726609273680619,
+        "root_nll": 0.8337497549397604,
+        "block_nll": 0.03891117202916316,
+        "brier": 0.659522637365652
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "paired",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1574,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.9224181331161941,
+        "root_nll": 0.880384533745902,
+        "block_nll": 0.042033596177186286,
+        "brier": 0.7073485835987542
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "paired",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1573,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.937273391389421,
+        "root_nll": 0.8941608147961753,
+        "block_nll": 0.04311257781726974,
+        "brier": 0.7211785289259361
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "original",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1571,
+        "roots": 70,
+        "category_counts": [
+          48,
+          1,
+          21
+        ],
+        "nll": 0.6284756603517703,
+        "root_nll": 0.574512380361557,
+        "block_nll": 0.05396327895245382,
+        "brier": 0.3994989580042394
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "original",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1572,
+        "roots": 70,
+        "category_counts": [
+          50,
+          1,
+          19
+        ],
+        "nll": 0.7370285703667573,
+        "root_nll": 0.6850809565612248,
+        "block_nll": 0.051947614763464246,
+        "brier": 0.49124560469894535
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "original",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1573,
+        "roots": 70,
+        "category_counts": [
+          54,
+          1,
+          15
+        ],
+        "nll": 0.5699134053928512,
+        "root_nll": 0.5162836985928672,
+        "block_nll": 0.05362970328756741,
+        "brier": 0.3403417309480054
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "original",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1574,
+        "roots": 70,
+        "category_counts": [
+          48,
+          1,
+          21
+        ],
+        "nll": 0.6048077928700617,
+        "root_nll": 0.551945925610406,
+        "block_nll": 0.05286186717982803,
+        "brier": 0.3790590203899358
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "paired",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1572,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.9568080466240645,
+        "root_nll": 0.9086369710309165,
+        "block_nll": 0.048171074049813405,
+        "brier": 0.7368919396041227
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "paired",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1571,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.8539143546351364,
+        "root_nll": 0.8191919113908496,
+        "block_nll": 0.03472244249922889,
+        "brier": 0.6436145233921706
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "paired",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1574,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.9016513537615538,
+        "root_nll": 0.8601272123200553,
+        "block_nll": 0.041524141068969456,
+        "brier": 0.6873918552084692
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "paired",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1573,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.9000248037810836,
+        "root_nll": 0.8581047441278186,
+        "block_nll": 0.04192006204809461,
+        "brier": 0.6860625248335834
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "original",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1571,
+        "roots": 70,
+        "category_counts": [
+          48,
+          1,
+          21
+        ],
+        "nll": 0.6585172038525343,
+        "root_nll": 0.6065595886537007,
+        "block_nll": 0.05195761370871748,
+        "brier": 0.4268779538272481
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "original",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1572,
+        "roots": 70,
+        "category_counts": [
+          50,
+          1,
+          19
+        ],
+        "nll": 0.5682338792298521,
+        "root_nll": 0.5174079430954797,
+        "block_nll": 0.05082593586828028,
+        "brier": 0.34579351264318187
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "original",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1573,
+        "roots": 70,
+        "category_counts": [
+          54,
+          1,
+          15
+        ],
+        "nll": 0.5646940812468528,
+        "root_nll": 0.513071003130504,
+        "block_nll": 0.05162307715841702,
+        "brier": 0.33463398356522833
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "original",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1574,
+        "roots": 70,
+        "category_counts": [
+          48,
+          1,
+          21
+        ],
+        "nll": 0.5998392927327326,
+        "root_nll": 0.549639379126685,
+        "block_nll": 0.05019991203610386,
+        "brier": 0.3745018316831972
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "paired",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1572,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 1.0255402580435786,
+        "root_nll": 0.9764545134135655,
+        "block_nll": 0.04908574393817357,
+        "brier": 0.8013623414361584
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "paired",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1571,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.8726609273680619,
+        "root_nll": 0.8337497549397604,
+        "block_nll": 0.03891117202916316,
+        "brier": 0.659522637365652
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "paired",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1574,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.9224181331161941,
+        "root_nll": 0.880384533745902,
+        "block_nll": 0.042033596177186286,
+        "brier": 0.7073485835987542
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "paired",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1573,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.937273391389421,
+        "root_nll": 0.8941608147961753,
+        "block_nll": 0.04311257781726974,
+        "brier": 0.7211785289259361
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "original",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1571,
+        "roots": 70,
+        "category_counts": [
+          48,
+          1,
+          21
+        ],
+        "nll": 0.4546200965965753,
+        "root_nll": 0.40781674197033,
+        "block_nll": 0.04680335462624533,
+        "brier": 0.2660298424466682
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "original",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1572,
+        "roots": 70,
+        "category_counts": [
+          50,
+          1,
+          19
+        ],
+        "nll": 0.46049848904060336,
+        "root_nll": 0.4219034221085202,
+        "block_nll": 0.03859506693208315,
+        "brier": 0.27763568057139176
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "original",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1573,
+        "roots": 70,
+        "category_counts": [
+          54,
+          1,
+          15
+        ],
+        "nll": 0.5646878726044772,
+        "root_nll": 0.5201671393684367,
+        "block_nll": 0.04452073323604041,
+        "brier": 0.3520820943330687
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "original",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1574,
+        "roots": 70,
+        "category_counts": [
+          48,
+          1,
+          21
+        ],
+        "nll": 0.4546200965965753,
+        "root_nll": 0.40781674197033,
+        "block_nll": 0.04680335462624533,
+        "brier": 0.2660298424466682
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "paired",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1572,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.6682504213028007,
+        "root_nll": 0.617604531997651,
+        "block_nll": 0.05064588930515004,
+        "brier": 0.49026373236627235
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "paired",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1571,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.6682504213028007,
+        "root_nll": 0.617604531997651,
+        "block_nll": 0.05064588930515004,
+        "brier": 0.49026373236627235
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "paired",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1574,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.6682504213028007,
+        "root_nll": 0.617604531997651,
+        "block_nll": 0.05064588930515004,
+        "brier": 0.49026373236627235
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "paired",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1573,
+        "roots": 70,
+        "category_counts": [
+          0,
+          0,
+          70
+        ],
+        "nll": 0.6682504213028007,
+        "root_nll": 0.617604531997651,
+        "block_nll": 0.05064588930515004,
+        "brier": 0.49026373236627235
+      }
+    ],
+    "episode_equal_means": [
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "original",
+        "episodes": 4,
+        "nll": 0.6351017127611808,
+        "root_nll": 0.5820009872317314,
+        "block_nll": 0.05310072588867375,
+        "brier": 0.4025751373073685
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "paired",
+        "episodes": 4,
+        "nll": 0.9030405499972404,
+        "root_nll": 0.8614559956959316,
+        "block_nll": 0.04158455322363547,
+        "brier": 0.6884321293327957
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "original",
+        "episodes": 4,
+        "nll": 0.597821114265493,
+        "root_nll": 0.5466694785015924,
+        "block_nll": 0.05115163469287966,
+        "brier": 0.37045182042971386
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "paired",
+        "episodes": 4,
+        "nll": 0.9394731774793139,
+        "root_nll": 0.8961874042238508,
+        "block_nll": 0.04328577249044818,
+        "brier": 0.7223530228316252
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "original",
+        "episodes": 4,
+        "nll": 0.63505635724536,
+        "root_nll": 0.5819557402815138,
+        "block_nll": 0.05310061604582837,
+        "brier": 0.4025363285102815
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "paired",
+        "episodes": 4,
+        "nll": 0.9030996397004596,
+        "root_nll": 0.8615152097174099,
+        "block_nll": 0.04158442991652659,
+        "brier": 0.6884902107595865
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "original",
+        "episodes": 4,
+        "nll": 0.597821114265493,
+        "root_nll": 0.5466694785015924,
+        "block_nll": 0.05115163469287966,
+        "brier": 0.37045182042971386
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "paired",
+        "episodes": 4,
+        "nll": 0.9394731774793139,
+        "root_nll": 0.8961874042238508,
+        "block_nll": 0.04328577249044818,
+        "brier": 0.7223530228316252
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "original",
+        "episodes": 4,
+        "nll": 0.4836066387095578,
+        "root_nll": 0.4394260113544043,
+        "block_nll": 0.04418062735515355,
+        "brier": 0.29044436494944925
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "paired",
+        "episodes": 4,
+        "nll": 0.6682504213028007,
+        "root_nll": 0.617604531997651,
+        "block_nll": 0.05064588930515004,
+        "brier": 0.49026373236627235
+      }
+    ],
+    "exchange_pairs": [
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "original",
+        "pair": [
+          1571,
+          1572
+        ],
+        "episodes": [
+          1571,
+          1572
+        ],
+        "nll": 0.6828355965603675,
+        "root_nll": 0.6298801007015364,
+        "block_nll": 0.05295549596526793,
+        "brier": 0.4454430714465811
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "original",
+        "pair": [
+          1573,
+          1574
+        ],
+        "episodes": [
+          1573,
+          1574
+        ],
+        "nll": 0.5873678289619939,
+        "root_nll": 0.5341218737619264,
+        "block_nll": 0.05324595581207957,
+        "brier": 0.35970720316815585
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "paired",
+        "pair": [
+          1571,
+          1572
+        ],
+        "episodes": [
+          1571,
+          1572
+        ],
+        "nll": 0.9052561674533146,
+        "root_nll": 0.8638104200363159,
+        "block_nll": 0.04144574584705489,
+        "brier": 0.6901504975710331
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "matched_early",
+        "kind": "paired",
+        "pair": [
+          1573,
+          1574
+        ],
+        "episodes": [
+          1573,
+          1574
+        ],
+        "nll": 0.9008249325411661,
+        "root_nll": 0.8591015713555472,
+        "block_nll": 0.041723360600216045,
+        "brier": 0.6867137610945584
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "original",
+        "pair": [
+          1571,
+          1572
+        ],
+        "episodes": [
+          1571,
+          1572
+        ],
+        "nll": 0.6133755415411932,
+        "root_nll": 0.5619837658745902,
+        "block_nll": 0.05139177478849888,
+        "brier": 0.386335733235215
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "original",
+        "pair": [
+          1573,
+          1574
+        ],
+        "episodes": [
+          1573,
+          1574
+        ],
+        "nll": 0.5822666869897928,
+        "root_nll": 0.5313551911285945,
+        "block_nll": 0.05091149459726044,
+        "brier": 0.35456790762421275
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "paired",
+        "pair": [
+          1571,
+          1572
+        ],
+        "episodes": [
+          1571,
+          1572
+        ],
+        "nll": 0.9491005927058203,
+        "root_nll": 0.905102134176663,
+        "block_nll": 0.04399845798366836,
+        "brier": 0.7304424894009052
+      },
+      {
+        "model_arm": "matched_early",
+        "program": "zero_write",
+        "kind": "paired",
+        "pair": [
+          1573,
+          1574
+        ],
+        "episodes": [
+          1573,
+          1574
+        ],
+        "nll": 0.9298457622528076,
+        "root_nll": 0.8872726742710386,
+        "block_nll": 0.04257308699722801,
+        "brier": 0.7142635562623452
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "original",
+        "pair": [
+          1571,
+          1572
+        ],
+        "episodes": [
+          1571,
+          1572
+        ],
+        "nll": 0.6827521153592637,
+        "root_nll": 0.6297966684613909,
+        "block_nll": 0.05295544685795903,
+        "brier": 0.44537228135159235
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "original",
+        "pair": [
+          1573,
+          1574
+        ],
+        "episodes": [
+          1573,
+          1574
+        ],
+        "nll": 0.5873605991314564,
+        "root_nll": 0.5341148121016366,
+        "block_nll": 0.05324578523369772,
+        "brier": 0.3597003756689706
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "paired",
+        "pair": [
+          1571,
+          1572
+        ],
+        "episodes": [
+          1571,
+          1572
+        ],
+        "nll": 0.9053612006296005,
+        "root_nll": 0.863914441210883,
+        "block_nll": 0.04144675827452114,
+        "brier": 0.6902532314981467
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "matched_late",
+        "kind": "paired",
+        "pair": [
+          1573,
+          1574
+        ],
+        "episodes": [
+          1573,
+          1574
+        ],
+        "nll": 0.9008380787713187,
+        "root_nll": 0.8591159782239369,
+        "block_nll": 0.04172210155853204,
+        "brier": 0.6867271900210263
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "original",
+        "pair": [
+          1571,
+          1572
+        ],
+        "episodes": [
+          1571,
+          1572
+        ],
+        "nll": 0.6133755415411932,
+        "root_nll": 0.5619837658745902,
+        "block_nll": 0.05139177478849888,
+        "brier": 0.386335733235215
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "original",
+        "pair": [
+          1573,
+          1574
+        ],
+        "episodes": [
+          1573,
+          1574
+        ],
+        "nll": 0.5822666869897928,
+        "root_nll": 0.5313551911285945,
+        "block_nll": 0.05091149459726044,
+        "brier": 0.35456790762421275
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "paired",
+        "pair": [
+          1571,
+          1572
+        ],
+        "episodes": [
+          1571,
+          1572
+        ],
+        "nll": 0.9491005927058203,
+        "root_nll": 0.905102134176663,
+        "block_nll": 0.04399845798366836,
+        "brier": 0.7304424894009052
+      },
+      {
+        "model_arm": "matched_late",
+        "program": "zero_write",
+        "kind": "paired",
+        "pair": [
+          1573,
+          1574
+        ],
+        "episodes": [
+          1573,
+          1574
+        ],
+        "nll": 0.9298457622528076,
+        "root_nll": 0.8872726742710386,
+        "block_nll": 0.04257308699722801,
+        "brier": 0.7142635562623452
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "original",
+        "pair": [
+          1571,
+          1572
+        ],
+        "episodes": [
+          1571,
+          1572
+        ],
+        "nll": 0.4575592928185893,
+        "root_nll": 0.41486008203942515,
+        "block_nll": 0.04269921077916424,
+        "brier": 0.27183276150903
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "original",
+        "pair": [
+          1573,
+          1574
+        ],
+        "episodes": [
+          1573,
+          1574
+        ],
+        "nll": 0.5096539846005262,
+        "root_nll": 0.4639919406693834,
+        "block_nll": 0.04566204393114287,
+        "brier": 0.3090559683898685
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "paired",
+        "pair": [
+          1571,
+          1572
+        ],
+        "episodes": [
+          1571,
+          1572
+        ],
+        "nll": 0.6682504213028007,
+        "root_nll": 0.617604531997651,
+        "block_nll": 0.05064588930515004,
+        "brier": 0.49026373236627235
+      },
+      {
+        "model_arm": "shared",
+        "program": "clock",
+        "kind": "paired",
+        "pair": [
+          1573,
+          1574
+        ],
+        "episodes": [
+          1573,
+          1574
+        ],
+        "nll": 0.6682504213028007,
+        "root_nll": 0.617604531997651,
+        "block_nll": 0.05064588930515004,
+        "brier": 0.49026373236627235
+      }
+    ],
+    "trained_arm_contrasts": [
+      {
+        "kind": "original",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1571,
+        "late_minus_early": {
+          "nll": 4.0348087038122316e-06,
+          "root_nll": 3.980313028617566e-06,
+          "block_nll": 5.284590380572052e-08,
+          "brier": 5.170809371124463e-06
+        }
+      },
+      {
+        "kind": "original",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1572,
+        "late_minus_early": {
+          "nll": -0.0001709972109112945,
+          "root_nll": -0.00017084479331974656,
+          "block_nll": -1.5106052160540617e-07,
+          "brier": -0.00014675099934852165
+        }
+      },
+      {
+        "kind": "original",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1573,
+        "late_minus_early": {
+          "nll": 7.496135575491003e-06,
+          "root_nll": 7.778831890625781e-06,
+          "block_nll": -2.849314894026733e-07,
+          "brier": 6.140768528006824e-06
+        }
+      },
+      {
+        "kind": "original",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1574,
+        "late_minus_early": {
+          "nll": -2.195579665054126e-05,
+          "root_nll": -2.1902152470221203e-05,
+          "block_nll": -5.622527429055557e-08,
+          "brier": -1.9795766898589306e-05
+        }
+      },
+      {
+        "kind": "paired",
+        "episode": 1571,
+        "partner_episode": 1572,
+        "goal_episode": 1572,
+        "late_minus_early": {
+          "nll": -7.184062685294812e-06,
+          "root_nll": -5.810601370725976e-06,
+          "block_nll": -1.373354877744204e-06,
+          "brier": -5.900008337889062e-06
+        }
+      },
+      {
+        "kind": "paired",
+        "episode": 1572,
+        "partner_episode": 1571,
+        "goal_episode": 1571,
+        "late_minus_early": {
+          "nll": 0.00021725041525699762,
+          "root_nll": 0.00021385295050491138,
+          "block_nll": 3.3982098102541825e-06,
+          "brier": 0.00021136786256514828
+        }
+      },
+      {
+        "kind": "paired",
+        "episode": 1573,
+        "partner_episode": 1574,
+        "goal_episode": 1574,
+        "late_minus_early": {
+          "nll": -2.658537455968446e-05,
+          "root_nll": -2.4615866797250696e-05,
+          "block_nll": -1.967219369750084e-06,
+          "brier": -2.465077808933014e-05
+        }
+      },
+      {
+        "kind": "paired",
+        "episode": 1574,
+        "partner_episode": 1573,
+        "goal_episode": 1573,
+        "late_minus_early": {
+          "nll": 5.287783486496167e-05,
+          "root_nll": 5.342960357668236e-05,
+          "block_nll": -5.508639982776398e-07,
+          "brier": 5.150863102509895e-05
+        }
+      }
+    ],
+    "episode_goal_pair_contrasts": [
+      {
+        "episode": 1571,
+        "goal_episodes": [
+          1571,
+          1572
+        ],
+        "late_minus_early": {
+          "nll": -1.5746269907412902e-06,
+          "root_nll": -9.151441710542052e-07,
+          "block_nll": -6.602544869692417e-07,
+          "brier": -3.6459948338229964e-07
+        }
+      },
+      {
+        "episode": 1572,
+        "goal_episodes": [
+          1571,
+          1572
+        ],
+        "late_minus_early": {
+          "nll": 2.3126602172851562e-05,
+          "root_nll": 2.150407859258241e-05,
+          "block_nll": 1.6235746443243881e-06,
+          "brier": 3.2308431608313315e-05
+        }
+      },
+      {
+        "episode": 1573,
+        "goal_episodes": [
+          1573,
+          1574
+        ],
+        "late_minus_early": {
+          "nll": -9.544619492096729e-06,
+          "root_nll": -8.418517453312457e-06,
+          "block_nll": -1.1260754295763786e-06,
+          "brier": -9.255004780661658e-06
+        }
+      },
+      {
+        "episode": 1574,
+        "goal_episodes": [
+          1573,
+          1574
+        ],
+        "late_minus_early": {
+          "nll": 1.5461019107210205e-05,
+          "root_nll": 1.576372555323058e-05,
+          "block_nll": -3.0354463628409767e-07,
+          "brier": 1.585643206325482e-05
+        }
+      }
+    ],
+    "exchange_pair_contrasts": [
+      {
+        "pair": [
+          1571,
+          1572
+        ],
+        "physical_episodes": [
+          1571,
+          1572
+        ],
+        "goal_cases": 4,
+        "late_minus_early": {
+          "nll": 1.0775987591055136e-05,
+          "root_nll": 1.0294467210764102e-05,
+          "block_nll": 4.816600786775732e-07,
+          "brier": 1.5971916062465508e-05
+        }
+      },
+      {
+        "pair": [
+          1573,
+          1574
+        ],
+        "physical_episodes": [
+          1573,
+          1574
+        ],
+        "goal_cases": 4,
+        "late_minus_early": {
+          "nll": 2.9581998075567384e-06,
+          "root_nll": 3.6726040499590606e-06,
+          "block_nll": -7.148100329302381e-07,
+          "brier": 3.300713641296582e-06
+        }
+      }
+    ],
+    "coverage_by_kind": [
+      {
+        "kind": "original",
+        "physical_episodes": 4,
+        "roots": 280,
+        "episodes_ever_hit": 4,
+        "category_counts": [
+          200,
+          4,
+          76
+        ]
+      },
+      {
+        "kind": "paired",
+        "physical_episodes": 4,
+        "roots": 280,
+        "episodes_ever_hit": 0,
+        "category_counts": [
+          0,
+          0,
+          280
+        ]
+      }
+    ]
+  },
+  "intervention_summary": [
+    {
+      "model_arm": "matched_early",
+      "kind": "original",
+      "first_receipt": 1,
+      "physical_episodes": 4,
+      "category_counts": [
+        0,
+        0,
+        4
+      ],
+      "gain_delta_l2_mean": 1.0128811833709506e-07,
+      "second_received_delta_l2_mean": 1.2731046865610551e-06,
+      "query_root_delta_l2_mean": 1.2751750375628035e-06,
+      "nll_reduction": {
+        "visual": 4.470348358154297e-08,
+        "state": 0.0,
+        "interaction": -1.4901161193847656e-08
+      },
+      "replaced_minus_factual": {
+        "nll": 2.9802322387695312e-08,
+        "root_nll": 2.9802322387695312e-08,
+        "block_nll": 0.0,
+        "brier": 5.960464477539063e-08
+      }
+    },
+    {
+      "model_arm": "matched_early",
+      "kind": "original",
+      "first_receipt": 18,
+      "physical_episodes": 4,
+      "category_counts": [
+        1,
+        1,
+        2
+      ],
+      "gain_delta_l2_mean": 2.1849717768418486e-07,
+      "second_received_delta_l2_mean": 1.712023902200599e-06,
+      "query_root_delta_l2_mean": 1.7301163666161301e-06,
+      "nll_reduction": {
+        "visual": 1.4901161193847656e-08,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 1.4901161193847656e-08,
+        "root_nll": 0.0,
+        "block_nll": 2.7939677238464355e-09,
+        "brier": 0.0
+      }
+    },
+    {
+      "model_arm": "matched_early",
+      "kind": "original",
+      "first_receipt": 36,
+      "physical_episodes": 4,
+      "category_counts": [
+        4,
+        0,
+        0
+      ],
+      "gain_delta_l2_mean": 3.491950586465009e-07,
+      "second_received_delta_l2_mean": 1.3003457581817202e-06,
+      "query_root_delta_l2_mean": 1.3184335898586141e-06,
+      "nll_reduction": {
+        "visual": 0.0,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 0.0,
+        "root_nll": 0.0,
+        "block_nll": 0.0,
+        "brier": 1.1175870895385742e-08
+      }
+    },
+    {
+      "model_arm": "matched_early",
+      "kind": "original",
+      "first_receipt": 53,
+      "physical_episodes": 4,
+      "category_counts": [
+        4,
+        0,
+        0
+      ],
+      "gain_delta_l2_mean": 2.305748310504896e-06,
+      "second_received_delta_l2_mean": 1.6229931247835339e-06,
+      "query_root_delta_l2_mean": 1.710529858200971e-06,
+      "nll_reduction": {
+        "visual": 2.9802322387695312e-08,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 2.9802322387695312e-08,
+        "root_nll": 2.9802322387695312e-08,
+        "block_nll": 0.0,
+        "brier": 2.9802322387695312e-08
+      }
+    },
+    {
+      "model_arm": "matched_early",
+      "kind": "paired",
+      "first_receipt": 1,
+      "physical_episodes": 4,
+      "category_counts": [
+        0,
+        0,
+        4
+      ],
+      "gain_delta_l2_mean": 1.1293068347129065e-07,
+      "second_received_delta_l2_mean": 1.0191363344347337e-06,
+      "query_root_delta_l2_mean": 1.0238125298656087e-06,
+      "nll_reduction": {
+        "visual": 4.470348358154297e-08,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 4.470348358154297e-08,
+        "root_nll": 4.470348358154297e-08,
+        "block_nll": 0.0,
+        "brier": 5.960464477539063e-08
+      }
+    },
+    {
+      "model_arm": "matched_early",
+      "kind": "paired",
+      "first_receipt": 18,
+      "physical_episodes": 4,
+      "category_counts": [
+        0,
+        0,
+        4
+      ],
+      "gain_delta_l2_mean": 1.9862950040305805e-07,
+      "second_received_delta_l2_mean": 1.3574625938872487e-06,
+      "query_root_delta_l2_mean": 1.3756786643170926e-06,
+      "nll_reduction": {
+        "visual": 0.0,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 0.0,
+        "root_nll": 0.0,
+        "block_nll": -4.6566128730773926e-09,
+        "brier": 0.0
+      }
+    },
+    {
+      "model_arm": "matched_early",
+      "kind": "paired",
+      "first_receipt": 36,
+      "physical_episodes": 4,
+      "category_counts": [
+        0,
+        0,
+        4
+      ],
+      "gain_delta_l2_mean": 5.335842914178102e-07,
+      "second_received_delta_l2_mean": 1.3571476529250504e-06,
+      "query_root_delta_l2_mean": 1.3978204833620111e-06,
+      "nll_reduction": {
+        "visual": 0.0,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 0.0,
+        "root_nll": 0.0,
+        "block_nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model_arm": "matched_early",
+      "kind": "paired",
+      "first_receipt": 53,
+      "physical_episodes": 4,
+      "category_counts": [
+        0,
+        0,
+        4
+      ],
+      "gain_delta_l2_mean": 2.8180329962879114e-06,
+      "second_received_delta_l2_mean": 1.3583745044343232e-06,
+      "query_root_delta_l2_mean": 1.4488402939605294e-06,
+      "nll_reduction": {
+        "visual": -2.9802322387695312e-08,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": -2.9802322387695312e-08,
+        "root_nll": -2.9802322387695312e-08,
+        "block_nll": 0.0,
+        "brier": -2.9802322387695312e-08
+      }
+    },
+    {
+      "model_arm": "matched_late",
+      "kind": "original",
+      "first_receipt": 1,
+      "physical_episodes": 4,
+      "category_counts": [
+        0,
+        0,
+        4
+      ],
+      "gain_delta_l2_mean": 0.0,
+      "second_received_delta_l2_mean": 0.0,
+      "query_root_delta_l2_mean": 0.0,
+      "nll_reduction": {
+        "visual": 0.0,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 0.0,
+        "root_nll": 0.0,
+        "block_nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model_arm": "matched_late",
+      "kind": "original",
+      "first_receipt": 18,
+      "physical_episodes": 4,
+      "category_counts": [
+        1,
+        1,
+        2
+      ],
+      "gain_delta_l2_mean": 0.0,
+      "second_received_delta_l2_mean": 0.0,
+      "query_root_delta_l2_mean": 0.0,
+      "nll_reduction": {
+        "visual": 0.0,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 0.0,
+        "root_nll": 0.0,
+        "block_nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model_arm": "matched_late",
+      "kind": "original",
+      "first_receipt": 36,
+      "physical_episodes": 4,
+      "category_counts": [
+        4,
+        0,
+        0
+      ],
+      "gain_delta_l2_mean": 0.0,
+      "second_received_delta_l2_mean": 0.0,
+      "query_root_delta_l2_mean": 0.0,
+      "nll_reduction": {
+        "visual": 0.0,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 0.0,
+        "root_nll": 0.0,
+        "block_nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model_arm": "matched_late",
+      "kind": "original",
+      "first_receipt": 53,
+      "physical_episodes": 4,
+      "category_counts": [
+        4,
+        0,
+        0
+      ],
+      "gain_delta_l2_mean": 0.0,
+      "second_received_delta_l2_mean": 0.0,
+      "query_root_delta_l2_mean": 0.0,
+      "nll_reduction": {
+        "visual": 0.0,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 0.0,
+        "root_nll": 0.0,
+        "block_nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model_arm": "matched_late",
+      "kind": "paired",
+      "first_receipt": 1,
+      "physical_episodes": 4,
+      "category_counts": [
+        0,
+        0,
+        4
+      ],
+      "gain_delta_l2_mean": 0.0,
+      "second_received_delta_l2_mean": 0.0,
+      "query_root_delta_l2_mean": 0.0,
+      "nll_reduction": {
+        "visual": 0.0,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 0.0,
+        "root_nll": 0.0,
+        "block_nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model_arm": "matched_late",
+      "kind": "paired",
+      "first_receipt": 18,
+      "physical_episodes": 4,
+      "category_counts": [
+        0,
+        0,
+        4
+      ],
+      "gain_delta_l2_mean": 0.0,
+      "second_received_delta_l2_mean": 0.0,
+      "query_root_delta_l2_mean": 0.0,
+      "nll_reduction": {
+        "visual": 0.0,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 0.0,
+        "root_nll": 0.0,
+        "block_nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model_arm": "matched_late",
+      "kind": "paired",
+      "first_receipt": 36,
+      "physical_episodes": 4,
+      "category_counts": [
+        0,
+        0,
+        4
+      ],
+      "gain_delta_l2_mean": 0.0,
+      "second_received_delta_l2_mean": 0.0,
+      "query_root_delta_l2_mean": 0.0,
+      "nll_reduction": {
+        "visual": 0.0,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 0.0,
+        "root_nll": 0.0,
+        "block_nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model_arm": "matched_late",
+      "kind": "paired",
+      "first_receipt": 53,
+      "physical_episodes": 4,
+      "category_counts": [
+        0,
+        0,
+        4
+      ],
+      "gain_delta_l2_mean": 0.0,
+      "second_received_delta_l2_mean": 0.0,
+      "query_root_delta_l2_mean": 0.0,
+      "nll_reduction": {
+        "visual": 0.0,
+        "state": 0.0,
+        "interaction": 0.0
+      },
+      "replaced_minus_factual": {
+        "nll": 0.0,
+        "root_nll": 0.0,
+        "block_nll": 0.0,
+        "brier": 0.0
+      }
+    }
+  ],
+  "models": {
+    "matched_early": {
+      "schema": "matched_reception",
+      "arm": "matched_early",
+      "matched_query_state": "committed",
+      "seed": 0,
+      "fit_episodes": [
+        1559,
+        1560,
+        1561,
+        1562,
+        1563,
+        1564,
+        1565,
+        1566,
+        1567,
+        1568,
+        1569,
+        1570
+      ],
+      "updates": 12,
+      "calibrated_head_source": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\original_goal_data\\first_arrival_learning\\trained.pt",
+      "checkpoint_file": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\original_goal_data\\matched_reception_learning\\matched_early.pt"
+    },
+    "matched_late": {
+      "schema": "matched_reception",
+      "arm": "matched_late",
+      "matched_query_state": "committed",
+      "seed": 0,
+      "fit_episodes": [
+        1559,
+        1560,
+        1561,
+        1562,
+        1563,
+        1564,
+        1565,
+        1566,
+        1567,
+        1568,
+        1569,
+        1570
+      ],
+      "updates": 12,
+      "calibrated_head_source": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\original_goal_data\\first_arrival_learning\\trained.pt",
+      "checkpoint_file": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\original_goal_data\\matched_reception_learning\\matched_late.pt"
+    }
+  }
+}

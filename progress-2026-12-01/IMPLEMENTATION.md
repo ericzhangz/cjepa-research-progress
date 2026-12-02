@@ -12,7 +12,8 @@ Ant 的适配入口位于原预测器首个条件块之后。原生 last2 代价
 
 - Visual AntMaze 的旧 32 目标试验先接收真实前缀，随后用实走的 23 个块展开预测。任务标签是同一活动在原 350 个控制内是否曾命中。逐步位置只用于构造标签。一条物理行为轨迹可配多个声明目标，视觉和控制输入在目标之间共享。[训练及加载入口](runs/prbd_lewm_tension_20261130/ant_activity/learn_factual.py) · [训练协议](runs/prbd_lewm_tension_20261130/ant_activity/extension_protocol.json)
 - `no_prep` 使用同一个适配预测器和评分器。精确晚读在查询时完整重放相同事实和接收程序。匹配晚读还提供同样的活动态查询读出，只屏蔽旧态进入指定视觉增益的路径。完整程序与匹配晚读的关联测量由共有入口生成。[匹配接收与评分](runs/prbd_lewm_tension_20261130/ant_activity/learn_matched_reception.py) · [归因报告代码](runs/prbd_lewm_tension_20261130/ant_activity/report_matched_reception.py)
-- 新增成对接收接口用相同批大小和原生视觉末层分别读取首帧，普通接收的 gain 为零。处理第二帧时只替换由这次首帧差异形成的 gain，直接历史及动作不变。接口已通过软件测试。真实权重下该隔离对照的第二路输出尚未归档。[成对接收实现](runs/prbd_lewm_tension_20261130/ant_activity/learn_factual.py) · [回归测试](runs/prbd_lewm_tension_20261130/ant_activity/test_matched_planning.py)
+- 成对接收接口用相同批大小和原生视觉末层分别读取首帧，普通接收的 gain 为零。处理第二帧时只替换由这次首帧差异形成的 gain，直接历史及动作不变。冻结回放记录了两路的第二笔增益、提交、预测和评分。[成对接收实现](runs/prbd_lewm_tension_20261130/ant_activity/learn_factual.py) · [冻结回放入口](runs/prbd_lewm_tension_20261130/ant_activity/paired_receipt_replay.py)
+- 早读与晚读分别从同一初始化更新接收器与活动态查询投影。原生宿主、已适配入口和首达头固定。晚读屏蔽旧活动态参与当前视觉增益的依赖。两臂查询时均能读取本笔提交后的活动态，共用已执行动作块与真实结算。[训练协议](runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_learning/protocol.json) · [持出评分入口](runs/prbd_lewm_tension_20261130/ant_activity/report_matched_reception.py)
 
 ## 有限响应参照
 

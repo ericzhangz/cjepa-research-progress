@@ -1,0 +1,29 @@
+{
+  "status": "completed_two_independent_fits",
+  "stage": "fitting",
+  "device": "cuda",
+  "source_data": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\original_goal_data\\goal_activity_learning.h5",
+  "completed_updates": {
+    "matched_early": 12,
+    "matched_late": 12
+  },
+  "active_arm": "matched_late",
+  "active_episode": 1570,
+  "seconds": 60.62036899998202,
+  "process_memory": {
+    "rss": 1434886144,
+    "vms": 3748696064,
+    "num_page_faults": 398798,
+    "peak_wset": 1515261952,
+    "wset": 1434886144,
+    "peak_paged_pool": 10093632,
+    "paged_pool": 10020288,
+    "peak_nonpaged_pool": 137552,
+    "nonpaged_pool": 137016,
+    "pagefile": 3748696064,
+    "peak_pagefile": 3769393152,
+    "private": 3748696064
+  },
+  "process_memory_scope": "OS peak_wset included",
+  "peak_cuda_reserved_bytes": 236978176
+}

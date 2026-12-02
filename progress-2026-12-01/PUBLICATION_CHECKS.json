@@ -1,14 +1,17 @@
 {
-  "copied_files_checked_against_source": 107,
-  "copied_python_files_parsed": 34,
-  "copied_bytes": 10297881,
+  "copied_files_checked_against_source": 130,
+  "copied_python_files_parsed": 37,
+  "copied_bytes": 21460556,
   "all_copied_json_and_jsonl_parsed": true,
   "release_summary_recomputed_from_records": true,
   "software_verification": {
-    "passed": 52,
+    "passed": 56,
     "environment": "CPU",
     "entry_directory": "runs/prbd_lewm_tension_20261130/ant_activity",
-    "command": "python -m unittest test_matched_reception_data test_matched_planning test_report_matched_reception test_issued_plan_deadline"
+    "command": "python -m unittest test_matched_reception_data test_matched_planning test_report_matched_reception test_issued_plan_deadline test_learn_matched_reception"
   },
-  "new_checkpoint_evaluation_or_environment_rollouts": 0
+  "research_log_source": "research/PRBD_RESEARCH_LOG.md",
+  "research_log_date": "2026-12-01",
+  "research_log_original_lines_included": 309,
+  "model_runs_started_for_publication": 0
 }

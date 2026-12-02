@@ -1,0 +1,880 @@
+{
+  "payload_bytes": 15204352,
+  "requests": 109,
+  "limit_bytes": 120000000,
+  "ranges": [
+    {
+      "start": 212336640,
+      "end_exclusive": 212402176,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 212336640-212402175/3373634511"
+    },
+    {
+      "start": 1463877632,
+      "end_exclusive": 1464074240,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1463877632-1464074239/3373634511"
+    },
+    {
+      "start": 1464074240,
+      "end_exclusive": 1464270848,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1464074240-1464270847/3373634511"
+    },
+    {
+      "start": 1464270848,
+      "end_exclusive": 1464467456,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1464270848-1464467455/3373634511"
+    },
+    {
+      "start": 1464467456,
+      "end_exclusive": 1464598528,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1464467456-1464598527/3373634511"
+    },
+    {
+      "start": 1464664064,
+      "end_exclusive": 1464860672,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1464664064-1464860671/3373634511"
+    },
+    {
+      "start": 212402176,
+      "end_exclusive": 212467712,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 212402176-212467711/3373634511"
+    },
+    {
+      "start": 1464860672,
+      "end_exclusive": 1465057280,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1464860672-1465057279/3373634511"
+    },
+    {
+      "start": 1465057280,
+      "end_exclusive": 1465253888,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1465057280-1465253887/3373634511"
+    },
+    {
+      "start": 1465253888,
+      "end_exclusive": 1465450496,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1465253888-1465450495/3373634511"
+    },
+    {
+      "start": 1465450496,
+      "end_exclusive": 1465647104,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1465450496-1465647103/3373634511"
+    },
+    {
+      "start": 212467712,
+      "end_exclusive": 212533248,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 212467712-212533247/3373634511"
+    },
+    {
+      "start": 3097100288,
+      "end_exclusive": 3097165824,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3097100288-3097165823/3373634511"
+    },
+    {
+      "start": 3241934848,
+      "end_exclusive": 3242000384,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3241934848-3242000383/3373634511"
+    },
+    {
+      "start": 2949578752,
+      "end_exclusive": 2949644288,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 2949578752-2949644287/3373634511"
+    },
+    {
+      "start": 1465647104,
+      "end_exclusive": 1465843712,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1465647104-1465843711/3373634511"
+    },
+    {
+      "start": 1465843712,
+      "end_exclusive": 1466040320,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1465843712-1466040319/3373634511"
+    },
+    {
+      "start": 1466040320,
+      "end_exclusive": 1466171392,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1466040320-1466171391/3373634511"
+    },
+    {
+      "start": 1466171392,
+      "end_exclusive": 1466368000,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1466171392-1466367999/3373634511"
+    },
+    {
+      "start": 212533248,
+      "end_exclusive": 212598784,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 212533248-212598783/3373634511"
+    },
+    {
+      "start": 1466368000,
+      "end_exclusive": 1466564608,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1466368000-1466564607/3373634511"
+    },
+    {
+      "start": 1466564608,
+      "end_exclusive": 1466761216,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1466564608-1466761215/3373634511"
+    },
+    {
+      "start": 1466761216,
+      "end_exclusive": 1466892288,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1466761216-1466892287/3373634511"
+    },
+    {
+      "start": 1466892288,
+      "end_exclusive": 1467088896,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1466892288-1467088895/3373634511"
+    },
+    {
+      "start": 212598784,
+      "end_exclusive": 212664320,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 212598784-212664319/3373634511"
+    },
+    {
+      "start": 3097231360,
+      "end_exclusive": 3097362432,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3097231360-3097362431/3373634511"
+    },
+    {
+      "start": 3242065920,
+      "end_exclusive": 3242196992,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3242065920-3242196991/3373634511"
+    },
+    {
+      "start": 2949709824,
+      "end_exclusive": 2949840896,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 2949709824-2949840895/3373634511"
+    },
+    {
+      "start": 1467088896,
+      "end_exclusive": 1467219968,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1467088896-1467219967/3373634511"
+    },
+    {
+      "start": 1467219968,
+      "end_exclusive": 1467285504,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1467219968-1467285503/3373634511"
+    },
+    {
+      "start": 1467285504,
+      "end_exclusive": 1467416576,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1467285504-1467416575/3373634511"
+    },
+    {
+      "start": 1467416576,
+      "end_exclusive": 1467613184,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1467416576-1467613183/3373634511"
+    },
+    {
+      "start": 20381696,
+      "end_exclusive": 20447232,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 20381696-20447231/3373634511"
+    },
+    {
+      "start": 212664320,
+      "end_exclusive": 212729856,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 212664320-212729855/3373634511"
+    },
+    {
+      "start": 1467613184,
+      "end_exclusive": 1467809792,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1467613184-1467809791/3373634511"
+    },
+    {
+      "start": 1467809792,
+      "end_exclusive": 1468006400,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1467809792-1468006399/3373634511"
+    },
+    {
+      "start": 1468006400,
+      "end_exclusive": 1468203008,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1468006400-1468203007/3373634511"
+    },
+    {
+      "start": 1468203008,
+      "end_exclusive": 1468399616,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1468203008-1468399615/3373634511"
+    },
+    {
+      "start": 212729856,
+      "end_exclusive": 212795392,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 212729856-212795391/3373634511"
+    },
+    {
+      "start": 1468399616,
+      "end_exclusive": 1468596224,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1468399616-1468596223/3373634511"
+    },
+    {
+      "start": 1468596224,
+      "end_exclusive": 1468727296,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1468596224-1468727295/3373634511"
+    },
+    {
+      "start": 1468727296,
+      "end_exclusive": 1468923904,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1468727296-1468923903/3373634511"
+    },
+    {
+      "start": 1468923904,
+      "end_exclusive": 1469120512,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1468923904-1469120511/3373634511"
+    },
+    {
+      "start": 212795392,
+      "end_exclusive": 212860928,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 212795392-212860927/3373634511"
+    },
+    {
+      "start": 3097362432,
+      "end_exclusive": 3097427968,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3097362432-3097427967/3373634511"
+    },
+    {
+      "start": 3242196992,
+      "end_exclusive": 3242328064,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3242196992-3242328063/3373634511"
+    },
+    {
+      "start": 2949840896,
+      "end_exclusive": 2949971968,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 2949840896-2949971967/3373634511"
+    },
+    {
+      "start": 1469120512,
+      "end_exclusive": 1469251584,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1469120512-1469251583/3373634511"
+    },
+    {
+      "start": 1469251584,
+      "end_exclusive": 1469317120,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1469251584-1469317119/3373634511"
+    },
+    {
+      "start": 1469317120,
+      "end_exclusive": 1469382656,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1469317120-1469382655/3373634511"
+    },
+    {
+      "start": 1469382656,
+      "end_exclusive": 1469448192,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1469382656-1469448191/3373634511"
+    },
+    {
+      "start": 3346071552,
+      "end_exclusive": 3346137088,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3346071552-3346137087/3373634511"
+    },
+    {
+      "start": 343015424,
+      "end_exclusive": 343080960,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 343015424-343080959/3373634511"
+    },
+    {
+      "start": 212860928,
+      "end_exclusive": 212926464,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 212860928-212926463/3373634511"
+    },
+    {
+      "start": 1469448192,
+      "end_exclusive": 1469644800,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1469448192-1469644799/3373634511"
+    },
+    {
+      "start": 1469644800,
+      "end_exclusive": 1469841408,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1469644800-1469841407/3373634511"
+    },
+    {
+      "start": 1469841408,
+      "end_exclusive": 1470038016,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1469841408-1470038015/3373634511"
+    },
+    {
+      "start": 1470038016,
+      "end_exclusive": 1470234624,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1470038016-1470234623/3373634511"
+    },
+    {
+      "start": 3336044544,
+      "end_exclusive": 3336110080,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3336044544-3336110079/3373634511"
+    },
+    {
+      "start": 212926464,
+      "end_exclusive": 212992000,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 212926464-212991999/3373634511"
+    },
+    {
+      "start": 3097427968,
+      "end_exclusive": 3097559040,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3097427968-3097559039/3373634511"
+    },
+    {
+      "start": 3242328064,
+      "end_exclusive": 3242393600,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3242328064-3242393599/3373634511"
+    },
+    {
+      "start": 2949971968,
+      "end_exclusive": 2950103040,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 2949971968-2950103039/3373634511"
+    },
+    {
+      "start": 1470234624,
+      "end_exclusive": 1470431232,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1470234624-1470431231/3373634511"
+    },
+    {
+      "start": 1470431232,
+      "end_exclusive": 1470562304,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1470431232-1470562303/3373634511"
+    },
+    {
+      "start": 1470562304,
+      "end_exclusive": 1470758912,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1470562304-1470758911/3373634511"
+    },
+    {
+      "start": 1470758912,
+      "end_exclusive": 1470955520,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1470758912-1470955519/3373634511"
+    },
+    {
+      "start": 20447232,
+      "end_exclusive": 20512768,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 20447232-20512767/3373634511"
+    },
+    {
+      "start": 3363831808,
+      "end_exclusive": 3363897344,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3363831808-3363897343/3373634511"
+    },
+    {
+      "start": 212992000,
+      "end_exclusive": 213057536,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 212992000-213057535/3373634511"
+    },
+    {
+      "start": 1470955520,
+      "end_exclusive": 1471152128,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1470955520-1471152127/3373634511"
+    },
+    {
+      "start": 1471152128,
+      "end_exclusive": 1471348736,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1471152128-1471348735/3373634511"
+    },
+    {
+      "start": 1471348736,
+      "end_exclusive": 1471545344,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1471348736-1471545343/3373634511"
+    },
+    {
+      "start": 1471545344,
+      "end_exclusive": 1471741952,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1471545344-1471741951/3373634511"
+    },
+    {
+      "start": 213057536,
+      "end_exclusive": 213123072,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 213057536-213123071/3373634511"
+    },
+    {
+      "start": 1471741952,
+      "end_exclusive": 1471938560,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1471741952-1471938559/3373634511"
+    },
+    {
+      "start": 1471938560,
+      "end_exclusive": 1472069632,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1471938560-1472069631/3373634511"
+    },
+    {
+      "start": 1472069632,
+      "end_exclusive": 1472266240,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1472069632-1472266239/3373634511"
+    },
+    {
+      "start": 1472266240,
+      "end_exclusive": 1472397312,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1472266240-1472397311/3373634511"
+    },
+    {
+      "start": 332988416,
+      "end_exclusive": 333053952,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 332988416-333053951/3373634511"
+    },
+    {
+      "start": 213123072,
+      "end_exclusive": 213188608,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 213123072-213188607/3373634511"
+    },
+    {
+      "start": 3097559040,
+      "end_exclusive": 3097690112,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3097559040-3097690111/3373634511"
+    },
+    {
+      "start": 3242393600,
+      "end_exclusive": 3242524672,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3242393600-3242524671/3373634511"
+    },
+    {
+      "start": 2950103040,
+      "end_exclusive": 2950168576,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 2950103040-2950168575/3373634511"
+    },
+    {
+      "start": 1472397312,
+      "end_exclusive": 1472593920,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1472397312-1472593919/3373634511"
+    },
+    {
+      "start": 1472593920,
+      "end_exclusive": 1472790528,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1472593920-1472790527/3373634511"
+    },
+    {
+      "start": 1472790528,
+      "end_exclusive": 1472987136,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1472790528-1472987135/3373634511"
+    },
+    {
+      "start": 1472987136,
+      "end_exclusive": 1473183744,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1472987136-1473183743/3373634511"
+    },
+    {
+      "start": 213254144,
+      "end_exclusive": 213319680,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 213254144-213319679/3373634511"
+    },
+    {
+      "start": 213188608,
+      "end_exclusive": 213254144,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 213188608-213254143/3373634511"
+    },
+    {
+      "start": 1474691072,
+      "end_exclusive": 1474756608,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1474691072-1474756607/3373634511"
+    },
+    {
+      "start": 1473183744,
+      "end_exclusive": 1473380352,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1473183744-1473380351/3373634511"
+    },
+    {
+      "start": 1473380352,
+      "end_exclusive": 1473576960,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1473380352-1473576959/3373634511"
+    },
+    {
+      "start": 1473576960,
+      "end_exclusive": 1473773568,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1473576960-1473773567/3373634511"
+    },
+    {
+      "start": 1473773568,
+      "end_exclusive": 1473970176,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1473773568-1473970175/3373634511"
+    },
+    {
+      "start": 3097690112,
+      "end_exclusive": 3097821184,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3097690112-3097821183/3373634511"
+    },
+    {
+      "start": 3242524672,
+      "end_exclusive": 3242655744,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3242524672-3242655743/3373634511"
+    },
+    {
+      "start": 2950168576,
+      "end_exclusive": 2950299648,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 2950168576-2950299647/3373634511"
+    },
+    {
+      "start": 1473970176,
+      "end_exclusive": 1474166784,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1473970176-1474166783/3373634511"
+    },
+    {
+      "start": 1474166784,
+      "end_exclusive": 1474363392,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1474166784-1474363391/3373634511"
+    },
+    {
+      "start": 1474363392,
+      "end_exclusive": 1474560000,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1474363392-1474559999/3373634511"
+    },
+    {
+      "start": 1474560000,
+      "end_exclusive": 1474691072,
+      "received_bytes": 131072,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1474560000-1474691071/3373634511"
+    },
+    {
+      "start": 20512768,
+      "end_exclusive": 20578304,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 20512768-20578303/3373634511"
+    },
+    {
+      "start": 3326017536,
+      "end_exclusive": 3326083072,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 3326017536-3326083071/3373634511"
+    },
+    {
+      "start": 213319680,
+      "end_exclusive": 213385216,
+      "received_bytes": 65536,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 213319680-213385215/3373634511"
+    },
+    {
+      "start": 1474756608,
+      "end_exclusive": 1474953216,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1474756608-1474953215/3373634511"
+    },
+    {
+      "start": 1474953216,
+      "end_exclusive": 1475149824,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1474953216-1475149823/3373634511"
+    },
+    {
+      "start": 1475149824,
+      "end_exclusive": 1475346432,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1475149824-1475346431/3373634511"
+    },
+    {
+      "start": 1475346432,
+      "end_exclusive": 1475543040,
+      "received_bytes": 196608,
+      "transport": "curl_schannel",
+      "exit_code": 0,
+      "content_range": "bytes 1475346432-1475543039/3373634511"
+    }
+  ],
+  "note": "Panel HTTP payload only; exact existing probing_train cache reused; no whole-file request."
+}

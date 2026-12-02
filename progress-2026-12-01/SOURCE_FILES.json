@@ -7,6 +7,21 @@
       "identical_to_local_source": true
     },
     {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/MATCHED_RECEPTION_RESULTS.md",
+      "bytes": 4973,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/PAIRED_RECEIPT_PROTOCOL.md",
+      "bytes": 1613,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/PAIRED_RECEIPT_REPORT.md",
+      "bytes": 2417,
+      "identical_to_local_source": true
+    },
+    {
       "path": "runs/prbd_lewm_tension_20261130/ant_activity/ant_host.py",
       "bytes": 12197,
       "identical_to_local_source": true
@@ -267,8 +282,98 @@
       "identical_to_local_source": true
     },
     {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_development/REPORT.md",
+      "bytes": 7100,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_development/clock_fit.json",
+      "bytes": 11618,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_development/manifest.json",
+      "bytes": 1490,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_development/paired_receipts.jsonl",
+      "bytes": 884803,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_development/report.json",
+      "bytes": 61876,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_development/rows.jsonl",
+      "bytes": 1274284,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_holdout_network.json",
+      "bytes": 25910,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_learning/protocol.json",
+      "bytes": 1784,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_learning/run.json",
+      "bytes": 871,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_learning/training.jsonl",
+      "bytes": 9998,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_unseen/REPORT.md",
+      "bytes": 9983,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_unseen/clock_fit.json",
+      "bytes": 11618,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_unseen/manifest.json",
+      "bytes": 1629,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_unseen/paired_receipts.jsonl",
+      "bytes": 3505363,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_unseen/report.json",
+      "bytes": 158680,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/matched_reception_unseen/rows.jsonl",
+      "bytes": 5100028,
+      "identical_to_local_source": true
+    },
+    {
       "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/protocol.json",
       "bytes": 1797,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/paired_receipt_replay.json",
+      "bytes": 39034,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/paired_receipt_replay.py",
+      "bytes": 7016,
       "identical_to_local_source": true
     },
     {
@@ -427,8 +532,18 @@
       "identical_to_local_source": true
     },
     {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/test_first_arrival_planning.py",
+      "bytes": 31862,
+      "identical_to_local_source": true
+    },
+    {
       "path": "runs/prbd_lewm_tension_20261130/ant_activity/test_issued_plan_deadline.py",
       "bytes": 12428,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/test_learn_matched_reception.py",
+      "bytes": 8725,
       "identical_to_local_source": true
     },
     {
