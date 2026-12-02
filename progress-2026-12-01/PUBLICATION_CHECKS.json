@@ -1,7 +1,7 @@
 {
-  "copied_files_checked_against_source": 130,
-  "copied_python_files_parsed": 37,
-  "copied_bytes": 21460556,
+  "copied_files_checked_against_source": 200,
+  "copied_python_files_parsed": 39,
+  "copied_bytes": 40061563,
   "all_copied_json_and_jsonl_parsed": true,
   "release_summary_recomputed_from_records": true,
   "software_verification": {
@@ -12,6 +12,10 @@
   },
   "research_log_source": "research/PRBD_RESEARCH_LOG.md",
   "research_log_date": "2026-12-01",
-  "research_log_original_lines_included": 309,
-  "model_runs_started_for_publication": 0
+  "research_log_original_lines_included": 311,
+  "model_runs_started_for_publication": 0,
+  "paired_candidate_report_recomputed_from_records": {
+    "physics_roots": 60,
+    "matches_archived_result": true
+  }
 }

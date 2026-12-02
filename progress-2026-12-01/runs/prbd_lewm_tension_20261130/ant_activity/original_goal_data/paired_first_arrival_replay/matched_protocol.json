@@ -1,0 +1,51 @@
+{
+  "fit_episodes": [
+    1559,
+    1560,
+    1561,
+    1562,
+    1563,
+    1564,
+    1565,
+    1566,
+    1567,
+    1568,
+    1569,
+    1570
+  ],
+  "checkpoints": "original_goal_data/matched_reception_learning",
+  "roots_raw": [
+    0,
+    25,
+    50,
+    75,
+    100,
+    125,
+    150,
+    175,
+    200,
+    225,
+    250,
+    275,
+    300,
+    325,
+    345
+  ],
+  "episodes": [
+    1571,
+    1572,
+    1573,
+    1574
+  ],
+  "arms": [
+    "matched_early",
+    "matched_late",
+    "early_mask_current_gain",
+    "zero_write"
+  ],
+  "same_weight_removal": "At each nonreset root, keep the entire early prefix and mask only old S in current gain.",
+  "late_query": "Both trained programs and the deletion read the just-committed state before each candidate.",
+  "zero_write": "Objective embedding on the same adapted predictor and fixed task head.",
+  "head": "Original first-arrival distribution at every available candidate deadline.",
+  "device": "cpu"
+}

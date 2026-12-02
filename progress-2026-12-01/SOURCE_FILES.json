@@ -172,6 +172,11 @@
       "identical_to_local_source": true
     },
     {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/CANDIDATE_RECEIPT_COMPARISON.md",
+      "bytes": 4145,
+      "identical_to_local_source": true
+    },
+    {
       "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/fetch_goal_activity_learning.py",
       "bytes": 12313,
       "identical_to_local_source": true
@@ -362,6 +367,346 @@
       "identical_to_local_source": true
     },
     {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay.py",
+      "bytes": 29601,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/PROTOCOL.md",
+      "bytes": 1429,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/matched_model_resources.json",
+      "bytes": 485,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/matched_predictions.jsonl",
+      "bytes": 414413,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/matched_protocol.json",
+      "bytes": 1006,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/matched_results.json",
+      "bytes": 1643579,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw000.json",
+      "bytes": 333831,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw025.json",
+      "bytes": 334241,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw050.json",
+      "bytes": 334002,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw075.json",
+      "bytes": 334329,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw100.json",
+      "bytes": 334372,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw125.json",
+      "bytes": 334651,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw150.json",
+      "bytes": 334383,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw175.json",
+      "bytes": 334488,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw200.json",
+      "bytes": 334535,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw225.json",
+      "bytes": 334895,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw250.json",
+      "bytes": 293135,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw275.json",
+      "bytes": 223308,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw300.json",
+      "bytes": 152119,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw325.json",
+      "bytes": 82393,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1571_raw345.json",
+      "bytes": 25984,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw000.json",
+      "bytes": 334357,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw025.json",
+      "bytes": 334051,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw050.json",
+      "bytes": 334187,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw075.json",
+      "bytes": 334439,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw100.json",
+      "bytes": 334394,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw125.json",
+      "bytes": 334841,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw150.json",
+      "bytes": 334387,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw175.json",
+      "bytes": 334520,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw200.json",
+      "bytes": 334642,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw225.json",
+      "bytes": 335022,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw250.json",
+      "bytes": 293340,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw275.json",
+      "bytes": 223050,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw300.json",
+      "bytes": 152756,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw325.json",
+      "bytes": 82283,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1572_raw345.json",
+      "bytes": 26110,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw000.json",
+      "bytes": 333660,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw025.json",
+      "bytes": 333682,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw050.json",
+      "bytes": 334509,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw075.json",
+      "bytes": 334728,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw100.json",
+      "bytes": 334954,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw125.json",
+      "bytes": 335292,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw150.json",
+      "bytes": 335246,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw175.json",
+      "bytes": 334840,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw200.json",
+      "bytes": 334551,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw225.json",
+      "bytes": 334533,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw250.json",
+      "bytes": 292701,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw275.json",
+      "bytes": 222519,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw300.json",
+      "bytes": 152506,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw325.json",
+      "bytes": 82009,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1573_raw345.json",
+      "bytes": 25906,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw000.json",
+      "bytes": 333690,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw025.json",
+      "bytes": 333819,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw050.json",
+      "bytes": 334332,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw075.json",
+      "bytes": 334460,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw100.json",
+      "bytes": 335063,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw125.json",
+      "bytes": 335116,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw150.json",
+      "bytes": 335194,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw175.json",
+      "bytes": 334844,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw200.json",
+      "bytes": 334922,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw225.json",
+      "bytes": 334910,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw250.json",
+      "bytes": 292553,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw275.json",
+      "bytes": 222441,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw300.json",
+      "bytes": 152240,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw325.json",
+      "bytes": 82031,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_ep1574_raw345.json",
+      "bytes": 25825,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/physics_resources.json",
+      "bytes": 480,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/paired_first_arrival_replay/protocol.json",
+      "bytes": 2463,
+      "identical_to_local_source": true
+    },
+    {
       "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/protocol.json",
       "bytes": 1797,
       "identical_to_local_source": true
@@ -504,6 +849,11 @@
     {
       "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/verification.json",
       "bytes": 5050,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/replay_candidate.py",
+      "bytes": 17285,
       "identical_to_local_source": true
     },
     {

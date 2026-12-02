@@ -1,0 +1,20 @@
+{
+  "seconds": 4.117303399980301,
+  "process_memory": {
+    "rss": 82542592,
+    "vms": 103870464,
+    "num_page_faults": 21130,
+    "peak_wset": 82542592,
+    "wset": 82542592,
+    "peak_paged_pool": 322832,
+    "paged_pool": 322176,
+    "peak_nonpaged_pool": 36552,
+    "nonpaged_pool": 33856,
+    "pagefile": 103870464,
+    "peak_pagefile": 103870464,
+    "private": 103870464
+  },
+  "torch_imported": false,
+  "model_loaded": false,
+  "rendering": false
+}

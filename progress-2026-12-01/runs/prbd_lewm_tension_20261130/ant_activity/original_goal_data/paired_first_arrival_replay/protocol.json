@@ -1,0 +1,70 @@
+{
+  "schema": "original_goal_paired_first_arrival_replay",
+  "locked_before_execution": true,
+  "episodes": [
+    1571,
+    1572,
+    1573,
+    1574
+  ],
+  "physical_episodes": 4,
+  "roots_raw": [
+    0,
+    25,
+    50,
+    75,
+    100,
+    125,
+    150,
+    175,
+    200,
+    225,
+    250,
+    275,
+    300,
+    325,
+    345
+  ],
+  "roots_total": 60,
+  "horizon": "min(23,(350-raw)/5)",
+  "stride": 5,
+  "activity_deadline": 350,
+  "paired_donors": {
+    "1571": 1572,
+    "1572": 1571,
+    "1573": 1574,
+    "1574": 1573
+  },
+  "candidates": {
+    "A": "own recorded future controls",
+    "B": "paired episode controls at identical raw clock"
+  },
+  "goal": "root episode original public reset RGB; donor goal never relabels the physical task",
+  "receiver_order": "commit chronological real prefix before exposing either action menu",
+  "arms": [
+    "full",
+    "no_prep",
+    "clear_old_state",
+    "swapped_goal"
+  ],
+  "swapped_goal": "paired heldout goal only during this reception; read uses original goal",
+  "factual_A_is_offline_feedback_not_deployable_expert": true,
+  "candidate_inputs": "actions only, no source identity, future image, state, success or goal",
+  "physics": "replay_candidate.make_physics/integration_state/run_path; same full canonical state for A/B",
+  "unavailable_source_warmstart": "mj_resetData, recorded qpos/qvel and raw*dt; no inferred burn-in or tuning",
+  "gate": {
+    "complete_controls": true,
+    "root_qpos_qvel_max_abs": 1e-12,
+    "max_dense_xy_l2_m": 0.05,
+    "all_post_control_original_success_events_equal": true
+  },
+  "qpos_qvel_future_errors": "recorded diagnostics, not extra selection thresholds",
+  "event": "distance<=1.0 after each control; factual raw1..root prefix OR each branch's own future",
+  "candidate_choice": "maximum terminal CDF; exact numeric tie counted separately and as 0.5 correct",
+  "prefix_choice": "same rule at every native prefix including root; only unequal outcomes informative",
+  "aggregation": "equal weight per root, report episode and past-settled/unsettled; repeated roots not independent",
+  "restrictions": "fixed weights, no fitting/training/solver/GPU/network/rendering/new roots or replacements",
+  "threads": 1,
+  "model_source": "ant_activity.learn_first_arrival load_deployed/public_episode/committed/predictions/read",
+  "checkpoint": "original_goal_data/first_arrival_learning/trained.pt"
+}

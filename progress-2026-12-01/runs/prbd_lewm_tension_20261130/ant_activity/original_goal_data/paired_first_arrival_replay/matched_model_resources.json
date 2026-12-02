@@ -1,0 +1,20 @@
+{
+  "seconds": 58.57030089999898,
+  "process_memory": {
+    "rss": 665808896,
+    "vms": 1109143552,
+    "num_page_faults": 290112,
+    "peak_wset": 754237440,
+    "wset": 665808896,
+    "peak_paged_pool": 10062568,
+    "paged_pool": 9885032,
+    "peak_nonpaged_pool": 98992,
+    "nonpaged_pool": 98320,
+    "pagefile": 1109143552,
+    "peak_pagefile": 1209307136,
+    "private": 1109143552
+  },
+  "device": "cpu",
+  "threads": 1,
+  "model_state_unchanged": true
+}
