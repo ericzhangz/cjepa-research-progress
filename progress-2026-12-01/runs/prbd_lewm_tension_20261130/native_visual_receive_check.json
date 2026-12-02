@@ -1,0 +1,70 @@
+{
+  "status": "passed_native_visual_receive_contracts",
+  "device": "cpu",
+  "torch": "2.1.1+cu121",
+  "data": "D:\\cjepa\\runs\\prbd_official_protocols_20261119\\pusht_published_prefixes.npz",
+  "episodes": [
+    0,
+    1
+  ],
+  "raw_frame_indices": [
+    0,
+    5,
+    10
+  ],
+  "shapes": {
+    "final_block_input": [
+      2,
+      257,
+      192
+    ],
+    "raw_cls": [
+      2,
+      192
+    ],
+    "raw_base": [
+      2,
+      192
+    ],
+    "raw_patches": [
+      2,
+      256,
+      192
+    ],
+    "gain": [
+      2,
+      3,
+      1,
+      64
+    ],
+    "z_plus": [
+      2,
+      192
+    ],
+    "prediction": [
+      2,
+      192
+    ]
+  },
+  "zero_gain_cls_max_abs_difference": 0.0,
+  "zero_gain_projected_max_abs_difference": 0.0,
+  "nonzero_gain_cls_max_abs_shift": 0.03969717025756836,
+  "nonzero_gain_projected_max_abs_shift": 0.048546552658081055,
+  "native_predictor_gain_gradient_norm": 0.0025861095637083054,
+  "zero_gain_end_to_end_gradient_norm": 0.0025861095637083054,
+  "adapted_consumer_gradient_norm": 4.9554853439331055,
+  "independent_nonzero_sdpa_cls_max_abs_difference": 4.76837158203125e-07,
+  "independent_nonzero_sdpa_projected_max_abs_difference": 7.152557373046875e-07,
+  "visual_heads": 3,
+  "visual_head_width": 64,
+  "visual_block_parameters": 444864,
+  "temporal_entry_block_parameters": 1798400,
+  "archived_adapted_last_block_parameters": 1798400,
+  "archived_adapted_pred_proj_parameters": 792768,
+  "added_trainable_parameters": 0,
+  "optimizer_steps": 0,
+  "source_mutated": false,
+  "original_F0_frozen_without_parameter_gradients": true,
+  "attention_rule": "Full original 257-source competition with bias-free patch key response gains; no patch-mass conservation",
+  "scope": "Reusable visual primitive only; no persistent response state or learned receiver, no training or benefit claim"
+}

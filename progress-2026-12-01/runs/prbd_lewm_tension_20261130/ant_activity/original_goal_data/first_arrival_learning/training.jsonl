@@ -1,0 +1,6 @@
+{"episode": 1565, "gradient_before_clip": 0.019048752263188362, "loss": 0.06918357312679291, "first_state_gradient": 3.5416123864706606e-05, "last_gain_gradient": 1.7262858818867244e-05}
+{"episode": 1566, "gradient_before_clip": 0.029182439669966698, "loss": 0.0817948654294014, "first_state_gradient": 5.243483974481933e-05, "last_gain_gradient": 5.216185672907159e-05}
+{"episode": 1567, "gradient_before_clip": 0.00657353550195694, "loss": 0.06500424444675446, "first_state_gradient": 6.395981927198591e-06, "last_gain_gradient": 9.429279998585116e-06}
+{"episode": 1568, "gradient_before_clip": 0.004086479544639587, "loss": 0.04893631115555763, "first_state_gradient": 3.5818395645037526e-06, "last_gain_gradient": 3.7799475194333354e-06}
+{"episode": 1569, "gradient_before_clip": 0.007007187232375145, "loss": 0.05926141142845154, "first_state_gradient": 4.658544185076607e-06, "last_gain_gradient": 1.741658888931852e-05}
+{"episode": 1570, "gradient_before_clip": 0.0019114786991849542, "loss": 0.05909346416592598, "first_state_gradient": 1.370053041682695e-06, "last_gain_gradient": 1.639076799619943e-05}

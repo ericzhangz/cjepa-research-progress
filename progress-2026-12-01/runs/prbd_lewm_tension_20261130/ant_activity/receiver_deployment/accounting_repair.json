@@ -1,0 +1,25 @@
+{
+  "error": "post-run query count expected35 but native actual37",
+  "completed_activity_not_repeated": true,
+  "resource_retry": false,
+  "source_rule_unchanged": true,
+  "completed_task": 0,
+  "completed_arm": "full",
+  "actual_controls": 350,
+  "actual_receipts": 70,
+  "actual_queries": 37,
+  "unattempted_runs": [
+    [
+      0,
+      "no_prep"
+    ],
+    [
+      1,
+      "full"
+    ],
+    [
+      1,
+      "no_prep"
+    ]
+  ]
+}

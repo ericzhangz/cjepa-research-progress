@@ -1,0 +1,2306 @@
+{
+  "status": "completed_four_prelocked_deployments",
+  "protocol": {
+    "schema": "trained_ant_receiver_official_mini_deployment_v1",
+    "locked_before_gpu_or_environment_execution": true,
+    "task_pack": "benchmark_runtime/H-JEPA/h_jepa/assets/eval_trajs/ant/expert_grid_d3_n50.pt",
+    "official_task_ids": [
+      0,
+      1
+    ],
+    "run_order": [
+      [
+        0,
+        "full"
+      ],
+      [
+        0,
+        "no_prep"
+      ],
+      [
+        1,
+        "full"
+      ],
+      [
+        1,
+        "no_prep"
+      ]
+    ],
+    "seed": 42,
+    "base_checkpoint": "ant_activity/extension_learning/trained.pt",
+    "receiver_checkpoint": "ant_activity/assignment_learning/receiver.pt",
+    "no_prep": "same exact pilot parameters and native entry adapter, with no Prepare/Advance reception",
+    "native_score": "original host.model.criterion, native last2; activity scorer never invoked",
+    "planner": "original WorldModelPolicy and GradientSolver through existing AntPlanningConsumer/AntPlanningWorldStepper",
+    "planning_horizon": 23,
+    "horizon_schedule": "unchanged original get_planning_horizon; no explicit fixed-horizon override",
+    "receding_horizon": 2,
+    "action_block": 5,
+    "num_samples": 16,
+    "solver_iterations": 5,
+    "solver_optimizer": "original AdamW lr0.3, all other original ant_flat defaults",
+    "raw_activity_budget": 350,
+    "start_state_mode": "published xy_neutral",
+    "goal_state_mode": "published xy_neutral",
+    "setup": "original evaluate_from_dataset; original start/goal settling controls counted separately from350 activity controls",
+    "success": "original evaluate_from_dataset cumulative OR of terminated over raw1..350; no early termination/reset",
+    "real_commit": "after each five completed actual controls;70 total per complete full activity; candidate rollouts never commit",
+    "query_input_keys": [
+      "pixels",
+      "proprio",
+      "goal",
+      "goal_proprio"
+    ],
+    "expert_future": "only official initial and declared terminal goal used by published setup; no interior expert state/image/action enters policy, receiver, or training",
+    "training": false,
+    "model_weight_updates": 0,
+    "action_optimization": "original solver gradients only on private candidate controls",
+    "device": "cuda",
+    "num_envs": 1,
+    "torch_cpu_threads": 2,
+    "cuda_reserved_cap_bytes": 6442450944,
+    "system_available_ram_reserve_bytes": 536870912,
+    "resource_sampling_seconds": 0.1,
+    "resource_failure": "stop entire deployment, preserve partial counts and unattempted runs, no smaller search/CPU retry/task replacement",
+    "pair_checks": "exact initial simulator integration state, settled start/goal public facts, and first native selected plan across full/no_prep",
+    "runtime_interface_changes": [
+      "FactualPilot.to(host.device)",
+      "normalizer statistics detach().cpu().numpy() for original StandardScaler",
+      "equal-valued Python int reset seeds for installed Gymnasium"
+    ],
+    "old_ant_mini": "frozen and untouched; this is a new trained-receiver deployment, not completion of that stopped experiment",
+    "scope": "two predeclared official tasks only, not an official50-task score or a paper performance claim"
+  },
+  "runs": [
+    {
+      "task_id": 0,
+      "arm": "full",
+      "status": "completed",
+      "activity_raw_steps": 350,
+      "replans": 37,
+      "receipts": 70,
+      "setup_settle_calls": [
+        {
+          "xy": [
+            15.79342037416079,
+            0.8019376273991274
+          ],
+          "primitive_control_calls": 5
+        },
+        {
+          "xy": [
+            11.667190180847834,
+            6.724008379735689
+          ],
+          "primitive_control_calls": 5
+        }
+      ],
+      "underlying_ogbench_step_calls": 360,
+      "setup_physical_steps": 10,
+      "scorer_calls": 0,
+      "model_weight_updates": 0,
+      "phase": "activity",
+      "original_episode_idx": 0,
+      "original_frames": 68,
+      "expert_interior_or_actions_in_policy": false,
+      "paired_initial_and_goal_exact": true,
+      "paired_first_plan_exact": true,
+      "error": "AssertionError: ",
+      "traceback": "Traceback (most recent call last):\n  File \"D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\receiver_deployment\\run_receiver_deployment.py\", line 260, in run_one\n    assert task['replans']==35 and not bridge.pending\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+      "seconds": 20.17301940001198,
+      "peak_cuda_allocated_bytes": 115569152,
+      "peak_cuda_reserved_bytes": 125829120,
+      "sampled_resources": {
+        "rss_peak_bytes": 1848889344,
+        "min_available_ram_bytes": 1043431424,
+        "sampled_cuda_reserved_peak_bytes": 125829120
+      },
+      "process_memory": {
+        "rss": 1845784576,
+        "vms": 4242247680,
+        "num_page_faults": 511517,
+        "peak_wset": 1848889344,
+        "wset": 1845784576,
+        "peak_paged_pool": 11365520,
+        "paged_pool": 11365424,
+        "peak_nonpaged_pool": 198904,
+        "nonpaged_pool": 198768,
+        "pagefile": 4242247680,
+        "peak_pagefile": 4251181056,
+        "private": 4242247680
+      },
+      "postcondition_accounting_assertion_repaired": true,
+      "original_assertion_record": "accounting_attempt000/task0_full_result.json",
+      "official_metrics_reconstructed_from_completed_step_journal": true,
+      "official_metrics": {
+        "success_rate": 0.0,
+        "episode_successes": [
+          false
+        ],
+        "seeds": [
+          42
+        ],
+        "wall_clock_to_success": [
+          null
+        ],
+        "steps_to_success": [
+          null
+        ],
+        "loaded_eval_original_lengths": [
+          68
+        ],
+        "steps_to_success_success_only": null
+      },
+      "work": {
+        "arm": "full",
+        "actual_fact_blocks": 70,
+        "arrival_receptions": 70,
+        "query_receptions": 0,
+        "query_requests": 37,
+        "total_receptions": 70,
+        "retained_history_sources": 0,
+        "history_source_count_includes_current": false,
+        "retained_distinct_source_objects": 1,
+        "current_source_count": 1
+      },
+      "solve_records": [
+        {
+          "level": 1,
+          "horizon": 23,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 1.637458324432373,
+          "wall_clock_per_env": [
+            1.560868263244629
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 22,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.9775855541229248,
+          "wall_clock_per_env": [
+            0.9071371555328369
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 21,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.9165997505187988,
+          "wall_clock_per_env": [
+            0.8511240482330322
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 20,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.86895751953125,
+          "wall_clock_per_env": [
+            0.8042521476745605
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 19,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.8383080959320068,
+          "wall_clock_per_env": [
+            0.7747540473937988
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 18,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.7985970973968506,
+          "wall_clock_per_env": [
+            0.7430813312530518
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 17,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.7412729263305664,
+          "wall_clock_per_env": [
+            0.6881141662597656
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 16,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.6866598129272461,
+          "wall_clock_per_env": [
+            0.6390652656555176
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 15,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.6496682167053223,
+          "wall_clock_per_env": [
+            0.6029989719390869
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 14,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.6152136325836182,
+          "wall_clock_per_env": [
+            0.5641682147979736
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 13,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.6098799705505371,
+          "wall_clock_per_env": [
+            0.5673313140869141
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 12,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.517949104309082,
+          "wall_clock_per_env": [
+            0.48158717155456543
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 12,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.5224854946136475,
+          "wall_clock_per_env": [
+            0.4850192070007324
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 11,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4817056655883789,
+          "wall_clock_per_env": [
+            0.4419882297515869
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 11,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4790945053100586,
+          "wall_clock_per_env": [
+            0.44390869140625
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 10,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.43547749519348145,
+          "wall_clock_per_env": [
+            0.40578532218933105
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 10,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.43926095962524414,
+          "wall_clock_per_env": [
+            0.4063751697540283
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 9,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4040966033935547,
+          "wall_clock_per_env": [
+            0.373685359954834
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 9,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.3949096202850342,
+          "wall_clock_per_env": [
+            0.36591029167175293
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 8,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.34772229194641113,
+          "wall_clock_per_env": [
+            0.32256197929382324
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 8,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.3677492141723633,
+          "wall_clock_per_env": [
+            0.3378713130950928
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 7,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.33287644386291504,
+          "wall_clock_per_env": [
+            0.30869293212890625
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 7,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.30701231956481934,
+          "wall_clock_per_env": [
+            0.2868080139160156
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 6,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.2612619400024414,
+          "wall_clock_per_env": [
+            0.24324798583984375
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 6,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.2704479694366455,
+          "wall_clock_per_env": [
+            0.24990296363830566
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 5,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.22681069374084473,
+          "wall_clock_per_env": [
+            0.2108309268951416
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 5,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.22724390029907227,
+          "wall_clock_per_env": [
+            0.21176624298095703
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 4,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.18854546546936035,
+          "wall_clock_per_env": [
+            0.17537403106689453
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 4,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.1970500946044922,
+          "wall_clock_per_env": [
+            0.18144989013671875
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 3,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.1988077163696289,
+          "wall_clock_per_env": [
+            0.18630361557006836
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 3,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.16996502876281738,
+          "wall_clock_per_env": [
+            0.15979218482971191
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 2,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.10305047035217285,
+          "wall_clock_per_env": [
+            0.09533023834228516
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 2,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.10369873046875,
+          "wall_clock_per_env": [
+            0.0972895622253418
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.05452561378479004,
+          "wall_clock_per_env": [
+            0.050925254821777344
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.05360841751098633,
+          "wall_clock_per_env": [
+            0.050499916076660156
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.05768537521362305,
+          "wall_clock_per_env": [
+            0.05462193489074707
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.055411338806152344,
+          "wall_clock_per_env": [
+            0.05149412155151367
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 0,
+      "arm": "no_prep",
+      "status": "completed",
+      "activity_raw_steps": 350,
+      "replans": 37,
+      "receipts": 70,
+      "setup_settle_calls": [
+        {
+          "xy": [
+            15.79342037416079,
+            0.8019376273991274
+          ],
+          "primitive_control_calls": 5
+        },
+        {
+          "xy": [
+            11.667190180847834,
+            6.724008379735689
+          ],
+          "primitive_control_calls": 5
+        }
+      ],
+      "underlying_ogbench_step_calls": 360,
+      "setup_physical_steps": 10,
+      "scorer_calls": 0,
+      "model_weight_updates": 0,
+      "phase": "activity",
+      "original_episode_idx": 0,
+      "original_frames": 68,
+      "expert_interior_or_actions_in_policy": false,
+      "paired_initial_and_goal_exact": true,
+      "paired_first_plan_exact": true,
+      "official_metrics": {
+        "success_rate": 0.0,
+        "episode_successes": [
+          false
+        ],
+        "seeds": [
+          42
+        ],
+        "wall_clock_to_success": [
+          null
+        ],
+        "steps_to_success": [
+          null
+        ],
+        "loaded_eval_original_lengths": [
+          68
+        ],
+        "steps_to_success_success_only": null
+      },
+      "work": {
+        "arm": "no_prep",
+        "actual_fact_blocks": 70,
+        "arrival_receptions": 0,
+        "query_receptions": 0,
+        "query_requests": 37,
+        "total_receptions": 0,
+        "retained_history_sources": 0,
+        "history_source_count_includes_current": false,
+        "retained_distinct_source_objects": 1,
+        "current_source_count": 1
+      },
+      "solve_records": [
+        {
+          "level": 1,
+          "horizon": 23,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 1.1291019916534424,
+          "wall_clock_per_env": [
+            1.0524203777313232
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 22,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.9866552352905273,
+          "wall_clock_per_env": [
+            0.9160501956939697
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 21,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.92287278175354,
+          "wall_clock_per_env": [
+            0.8556149005889893
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 20,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.8907167911529541,
+          "wall_clock_per_env": [
+            0.8245747089385986
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 19,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.8404269218444824,
+          "wall_clock_per_env": [
+            0.7771146297454834
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 18,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.788022518157959,
+          "wall_clock_per_env": [
+            0.7319717407226562
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 17,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.7495701313018799,
+          "wall_clock_per_env": [
+            0.6964387893676758
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 16,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.7082664966583252,
+          "wall_clock_per_env": [
+            0.6590065956115723
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 15,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.6860561370849609,
+          "wall_clock_per_env": [
+            0.6386749744415283
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 14,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.6167254447937012,
+          "wall_clock_per_env": [
+            0.5687413215637207
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 13,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.5660786628723145,
+          "wall_clock_per_env": [
+            0.5267848968505859
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 12,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.5205552577972412,
+          "wall_clock_per_env": [
+            0.4843144416809082
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 12,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.532888650894165,
+          "wall_clock_per_env": [
+            0.49388909339904785
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 11,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.48083019256591797,
+          "wall_clock_per_env": [
+            0.44713664054870605
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 11,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4780597686767578,
+          "wall_clock_per_env": [
+            0.44181227684020996
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 10,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4399831295013428,
+          "wall_clock_per_env": [
+            0.4102795124053955
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 10,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4401099681854248,
+          "wall_clock_per_env": [
+            0.4082920551300049
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 9,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4084436893463135,
+          "wall_clock_per_env": [
+            0.3783547878265381
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 9,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.3964242935180664,
+          "wall_clock_per_env": [
+            0.36786651611328125
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 8,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.3526749610900879,
+          "wall_clock_per_env": [
+            0.32942676544189453
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 8,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.3585550785064697,
+          "wall_clock_per_env": [
+            0.3329463005065918
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 7,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.3107001781463623,
+          "wall_clock_per_env": [
+            0.2883119583129883
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 7,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.3164849281311035,
+          "wall_clock_per_env": [
+            0.2937767505645752
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 6,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.26982879638671875,
+          "wall_clock_per_env": [
+            0.24999260902404785
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 6,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.28078532218933105,
+          "wall_clock_per_env": [
+            0.25563907623291016
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 5,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.2261977195739746,
+          "wall_clock_per_env": [
+            0.20680737495422363
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 5,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.23705172538757324,
+          "wall_clock_per_env": [
+            0.21897435188293457
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 4,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.18985199928283691,
+          "wall_clock_per_env": [
+            0.17402172088623047
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 4,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.1884000301361084,
+          "wall_clock_per_env": [
+            0.17374706268310547
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 3,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.14896678924560547,
+          "wall_clock_per_env": [
+            0.13933849334716797
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 3,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.1421210765838623,
+          "wall_clock_per_env": [
+            0.13093900680541992
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 2,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.10255670547485352,
+          "wall_clock_per_env": [
+            0.09640145301818848
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 2,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.09958982467651367,
+          "wall_clock_per_env": [
+            0.0906839370727539
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.059511661529541016,
+          "wall_clock_per_env": [
+            0.057511329650878906
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.05753898620605469,
+          "wall_clock_per_env": [
+            0.054045915603637695
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.05455350875854492,
+          "wall_clock_per_env": [
+            0.05100512504577637
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.05589604377746582,
+          "wall_clock_per_env": [
+            0.051549434661865234
+          ]
+        }
+      ],
+      "seconds": 19.30540369998198,
+      "peak_cuda_allocated_bytes": 115569152,
+      "peak_cuda_reserved_bytes": 125829120,
+      "sampled_resources": {
+        "rss_peak_bytes": 1834033152,
+        "min_available_ram_bytes": 1564028928,
+        "sampled_cuda_reserved_peak_bytes": 125829120
+      },
+      "process_memory": {
+        "rss": 1830670336,
+        "vms": 4225683456,
+        "num_page_faults": 507979,
+        "peak_wset": 1834037248,
+        "wset": 1830670336,
+        "peak_paged_pool": 11365552,
+        "paged_pool": 11365456,
+        "peak_nonpaged_pool": 198304,
+        "nonpaged_pool": 198224,
+        "pagefile": 4225683456,
+        "peak_pagefile": 4233617408,
+        "private": 4225683456
+      }
+    },
+    {
+      "task_id": 1,
+      "arm": "full",
+      "status": "completed",
+      "activity_raw_steps": 350,
+      "replans": 37,
+      "receipts": 70,
+      "setup_settle_calls": [
+        {
+          "xy": [
+            20.978222837532865,
+            16.49066858134292
+          ],
+          "primitive_control_calls": 5
+        },
+        {
+          "xy": [
+            13.54957927779877,
+            11.642571142898325
+          ],
+          "primitive_control_calls": 5
+        }
+      ],
+      "underlying_ogbench_step_calls": 360,
+      "setup_physical_steps": 10,
+      "scorer_calls": 0,
+      "model_weight_updates": 0,
+      "phase": "activity",
+      "original_episode_idx": 1,
+      "original_frames": 116,
+      "expert_interior_or_actions_in_policy": false,
+      "paired_initial_and_goal_exact": true,
+      "paired_first_plan_exact": true,
+      "official_metrics": {
+        "success_rate": 0.0,
+        "episode_successes": [
+          false
+        ],
+        "seeds": [
+          42
+        ],
+        "wall_clock_to_success": [
+          null
+        ],
+        "steps_to_success": [
+          null
+        ],
+        "loaded_eval_original_lengths": [
+          116
+        ],
+        "steps_to_success_success_only": null
+      },
+      "work": {
+        "arm": "full",
+        "actual_fact_blocks": 70,
+        "arrival_receptions": 70,
+        "query_receptions": 0,
+        "query_requests": 37,
+        "total_receptions": 70,
+        "retained_history_sources": 0,
+        "history_source_count_includes_current": false,
+        "retained_distinct_source_objects": 1,
+        "current_source_count": 1
+      },
+      "solve_records": [
+        {
+          "level": 1,
+          "horizon": 23,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 1.0190000534057617,
+          "wall_clock_per_env": [
+            0.9433448314666748
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 22,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.9691691398620605,
+          "wall_clock_per_env": [
+            0.8981778621673584
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 21,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.9215192794799805,
+          "wall_clock_per_env": [
+            0.8561761379241943
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 20,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.8908257484436035,
+          "wall_clock_per_env": [
+            0.830507755279541
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 19,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.8401637077331543,
+          "wall_clock_per_env": [
+            0.7786970138549805
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 18,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.8195388317108154,
+          "wall_clock_per_env": [
+            0.7555196285247803
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 17,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.756598949432373,
+          "wall_clock_per_env": [
+            0.7031927108764648
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 16,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.7033309936523438,
+          "wall_clock_per_env": [
+            0.653369665145874
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 15,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.6632342338562012,
+          "wall_clock_per_env": [
+            0.6171276569366455
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 14,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.6187739372253418,
+          "wall_clock_per_env": [
+            0.5709939002990723
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 13,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.5667774677276611,
+          "wall_clock_per_env": [
+            0.524451494216919
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 12,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.5223128795623779,
+          "wall_clock_per_env": [
+            0.48500704765319824
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 12,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.530205249786377,
+          "wall_clock_per_env": [
+            0.4924743175506592
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 11,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4870572090148926,
+          "wall_clock_per_env": [
+            0.45378994941711426
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 11,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4790956974029541,
+          "wall_clock_per_env": [
+            0.4442555904388428
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 10,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.43300580978393555,
+          "wall_clock_per_env": [
+            0.39911603927612305
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 10,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4655930995941162,
+          "wall_clock_per_env": [
+            0.41817569732666016
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 9,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4024817943572998,
+          "wall_clock_per_env": [
+            0.37412452697753906
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 9,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.3936283588409424,
+          "wall_clock_per_env": [
+            0.36559462547302246
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 8,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.35602712631225586,
+          "wall_clock_per_env": [
+            0.332413911819458
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 8,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.35466670989990234,
+          "wall_clock_per_env": [
+            0.32925891876220703
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 7,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.31339359283447266,
+          "wall_clock_per_env": [
+            0.28841185569763184
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 7,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.31668782234191895,
+          "wall_clock_per_env": [
+            0.2932596206665039
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 6,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.26491403579711914,
+          "wall_clock_per_env": [
+            0.24501991271972656
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 6,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.27252674102783203,
+          "wall_clock_per_env": [
+            0.2518422603607178
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 5,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.2238297462463379,
+          "wall_clock_per_env": [
+            0.20861268043518066
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 5,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.22602343559265137,
+          "wall_clock_per_env": [
+            0.21123504638671875
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 4,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.18437814712524414,
+          "wall_clock_per_env": [
+            0.17170977592468262
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 4,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.18467187881469727,
+          "wall_clock_per_env": [
+            0.17083287239074707
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 3,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.13876795768737793,
+          "wall_clock_per_env": [
+            0.12900424003601074
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 3,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.14071989059448242,
+          "wall_clock_per_env": [
+            0.13064074516296387
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 2,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.10008859634399414,
+          "wall_clock_per_env": [
+            0.09320974349975586
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 2,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.10344123840332031,
+          "wall_clock_per_env": [
+            0.09587574005126953
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.05899500846862793,
+          "wall_clock_per_env": [
+            0.05513501167297363
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.06267118453979492,
+          "wall_clock_per_env": [
+            0.05864357948303223
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.05927276611328125,
+          "wall_clock_per_env": [
+            0.054949045181274414
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.06334400177001953,
+          "wall_clock_per_env": [
+            0.0583035945892334
+          ]
+        }
+      ],
+      "seconds": 18.226981500018155,
+      "peak_cuda_allocated_bytes": 115569152,
+      "peak_cuda_reserved_bytes": 125829120,
+      "sampled_resources": {
+        "rss_peak_bytes": 1857716224,
+        "min_available_ram_bytes": 1417089024,
+        "sampled_cuda_reserved_peak_bytes": 125829120
+      },
+      "process_memory": {
+        "rss": 1856765952,
+        "vms": 4251025408,
+        "num_page_faults": 524497,
+        "peak_wset": 1857728512,
+        "wset": 1856765952,
+        "peak_paged_pool": 11365920,
+        "paged_pool": 11365824,
+        "peak_nonpaged_pool": 199392,
+        "nonpaged_pool": 199040,
+        "pagefile": 4251025408,
+        "peak_pagefile": 4425314304,
+        "private": 4251025408
+      }
+    },
+    {
+      "task_id": 1,
+      "arm": "no_prep",
+      "status": "completed",
+      "activity_raw_steps": 350,
+      "replans": 37,
+      "receipts": 70,
+      "setup_settle_calls": [
+        {
+          "xy": [
+            20.978222837532865,
+            16.49066858134292
+          ],
+          "primitive_control_calls": 5
+        },
+        {
+          "xy": [
+            13.54957927779877,
+            11.642571142898325
+          ],
+          "primitive_control_calls": 5
+        }
+      ],
+      "underlying_ogbench_step_calls": 360,
+      "setup_physical_steps": 10,
+      "scorer_calls": 0,
+      "model_weight_updates": 0,
+      "phase": "activity",
+      "original_episode_idx": 1,
+      "original_frames": 116,
+      "expert_interior_or_actions_in_policy": false,
+      "paired_initial_and_goal_exact": true,
+      "paired_first_plan_exact": true,
+      "official_metrics": {
+        "success_rate": 0.0,
+        "episode_successes": [
+          false
+        ],
+        "seeds": [
+          42
+        ],
+        "wall_clock_to_success": [
+          null
+        ],
+        "steps_to_success": [
+          null
+        ],
+        "loaded_eval_original_lengths": [
+          116
+        ],
+        "steps_to_success_success_only": null
+      },
+      "work": {
+        "arm": "no_prep",
+        "actual_fact_blocks": 70,
+        "arrival_receptions": 0,
+        "query_receptions": 0,
+        "query_requests": 37,
+        "total_receptions": 0,
+        "retained_history_sources": 0,
+        "history_source_count_includes_current": false,
+        "retained_distinct_source_objects": 1,
+        "current_source_count": 1
+      },
+      "solve_records": [
+        {
+          "level": 1,
+          "horizon": 23,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 1.053706407546997,
+          "wall_clock_per_env": [
+            0.9794070720672607
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 22,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.9509520530700684,
+          "wall_clock_per_env": [
+            0.8812375068664551
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 21,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.960472583770752,
+          "wall_clock_per_env": [
+            0.8945281505584717
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 20,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.9178345203399658,
+          "wall_clock_per_env": [
+            0.8525729179382324
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 19,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.9518768787384033,
+          "wall_clock_per_env": [
+            0.8863601684570312
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 18,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.8118987083435059,
+          "wall_clock_per_env": [
+            0.7511487007141113
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 17,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.7328660488128662,
+          "wall_clock_per_env": [
+            0.6788592338562012
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 16,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.6992275714874268,
+          "wall_clock_per_env": [
+            0.6500053405761719
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 15,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.8190035820007324,
+          "wall_clock_per_env": [
+            0.749356746673584
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 14,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.6546502113342285,
+          "wall_clock_per_env": [
+            0.607492208480835
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 13,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.5768585205078125,
+          "wall_clock_per_env": [
+            0.5373320579528809
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 12,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.522327184677124,
+          "wall_clock_per_env": [
+            0.483614444732666
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 12,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.5330066680908203,
+          "wall_clock_per_env": [
+            0.4941751956939697
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 11,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.47785234451293945,
+          "wall_clock_per_env": [
+            0.4437265396118164
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 11,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.4899444580078125,
+          "wall_clock_per_env": [
+            0.45653605461120605
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 10,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.44121241569519043,
+          "wall_clock_per_env": [
+            0.41014790534973145
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 10,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.43934011459350586,
+          "wall_clock_per_env": [
+            0.40600085258483887
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 9,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.3995687961578369,
+          "wall_clock_per_env": [
+            0.37085771560668945
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 9,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.3965003490447998,
+          "wall_clock_per_env": [
+            0.3669116497039795
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 8,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.34831809997558594,
+          "wall_clock_per_env": [
+            0.32498788833618164
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 8,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.36139678955078125,
+          "wall_clock_per_env": [
+            0.33463573455810547
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 7,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.32967543601989746,
+          "wall_clock_per_env": [
+            0.3051016330718994
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 7,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.3269784450531006,
+          "wall_clock_per_env": [
+            0.30558180809020996
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 6,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.2856912612915039,
+          "wall_clock_per_env": [
+            0.2662796974182129
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 6,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.28041648864746094,
+          "wall_clock_per_env": [
+            0.2609889507293701
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 5,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.23294520378112793,
+          "wall_clock_per_env": [
+            0.21660494804382324
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 5,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.24293017387390137,
+          "wall_clock_per_env": [
+            0.2249608039855957
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 4,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.1910414695739746,
+          "wall_clock_per_env": [
+            0.17544031143188477
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 4,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.21969270706176758,
+          "wall_clock_per_env": [
+            0.20388317108154297
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 3,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.16547560691833496,
+          "wall_clock_per_env": [
+            0.15294218063354492
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 3,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.14681053161621094,
+          "wall_clock_per_env": [
+            0.13721728324890137
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 2,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.10288166999816895,
+          "wall_clock_per_env": [
+            0.09510993957519531
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 2,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.10210371017456055,
+          "wall_clock_per_env": [
+            0.09439897537231445
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.06489396095275879,
+          "wall_clock_per_env": [
+            0.05565047264099121
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.05728769302368164,
+          "wall_clock_per_env": [
+            0.054147958755493164
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.05604076385498047,
+          "wall_clock_per_env": [
+            0.05300784111022949
+          ]
+        },
+        {
+          "level": 1,
+          "horizon": 1,
+          "num_samples": 16,
+          "n_iters": [
+            5
+          ],
+          "wall_clock": 0.060075998306274414,
+          "wall_clock_per_env": [
+            0.05651211738586426
+          ]
+        }
+      ],
+      "seconds": 18.67966970000998,
+      "peak_cuda_allocated_bytes": 115569152,
+      "peak_cuda_reserved_bytes": 125829120,
+      "sampled_resources": {
+        "rss_peak_bytes": 1860481024,
+        "min_available_ram_bytes": 1089126400,
+        "sampled_cuda_reserved_peak_bytes": 125829120
+      },
+      "process_memory": {
+        "rss": 1858715648,
+        "vms": 4250370048,
+        "num_page_faults": 534660,
+        "peak_wset": 1860481024,
+        "wset": 1858715648,
+        "peak_paged_pool": 11365920,
+        "paged_pool": 11365824,
+        "peak_nonpaged_pool": 199720,
+        "nonpaged_pool": 198768,
+        "pagefile": 4250370048,
+        "peak_pagefile": 4452904960,
+        "private": 4250370048
+      }
+    }
+  ],
+  "unattempted_runs": [],
+  "base_checkpoint": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\extension_learning\\trained.pt",
+  "receiver_checkpoint": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\assignment_learning\\receiver.pt",
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "torchvision": "0.23.0+cu128",
+    "transformers": "5.24.1",
+    "scikit-learn": "1.7.2",
+    "gymnasium": "1.2.3",
+    "mujoco": "3.14.0",
+    "ogbench": "1.2.1"
+  },
+  "accounting_repair": {
+    "error": "post-run query count expected35 but native actual37",
+    "completed_activity_not_repeated": true,
+    "resource_retry": false,
+    "source_rule_unchanged": true,
+    "completed_task": 0,
+    "completed_arm": "full",
+    "actual_controls": 350,
+    "actual_receipts": 70,
+    "actual_queries": 37,
+    "unattempted_runs": [
+      [
+        0,
+        "no_prep"
+      ],
+      [
+        1,
+        "full"
+      ],
+      [
+        1,
+        "no_prep"
+      ]
+    ]
+  },
+  "first_attempt_seconds": 21.259068200015463,
+  "first_attempt_resource_peaks": {
+    "setup": {
+      "rss_peak_bytes": 968171520,
+      "min_available_ram_bytes": 1891954688,
+      "sampled_cuda_reserved_peak_bytes": 58720256
+    },
+    "task0_full": {
+      "rss_peak_bytes": 1850892288,
+      "min_available_ram_bytes": 1043431424,
+      "sampled_cuda_reserved_peak_bytes": 125829120
+    }
+  },
+  "first_attempt_model_state_exactly_unchanged": true,
+  "changed_parameter_or_buffer_tensors": [],
+  "model_state_exactly_unchanged": true,
+  "all_parameters_frozen": true,
+  "all_model_parameter_gradients_none": true,
+  "seconds": 57.426591700001154,
+  "resource_peaks": {
+    "setup": {
+      "rss_peak_bytes": 966983680,
+      "min_available_ram_bytes": 2414206976,
+      "sampled_cuda_reserved_peak_bytes": 58720256
+    },
+    "task0_no_prep": {
+      "rss_peak_bytes": 1834033152,
+      "min_available_ram_bytes": 1564028928,
+      "sampled_cuda_reserved_peak_bytes": 125829120
+    },
+    "task1_full": {
+      "rss_peak_bytes": 1857716224,
+      "min_available_ram_bytes": 1417089024,
+      "sampled_cuda_reserved_peak_bytes": 125829120
+    },
+    "task1_no_prep": {
+      "rss_peak_bytes": 1860481024,
+      "min_available_ram_bytes": 1089126400,
+      "sampled_cuda_reserved_peak_bytes": 125829120
+    }
+  },
+  "process_memory": {
+    "rss": 1844920320,
+    "vms": 4186677248,
+    "num_page_faults": 536330,
+    "peak_wset": 1860481024,
+    "wset": 1844920320,
+    "peak_paged_pool": 11365920,
+    "paged_pool": 10959496,
+    "peak_nonpaged_pool": 199720,
+    "nonpaged_pool": 190800,
+    "pagefile": 4186677248,
+    "peak_pagefile": 4452904960,
+    "private": 4186677248
+  },
+  "resource_stop_reason": null
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "ant_activity_training_source_protocol",
+  "status": "locked_before_hdf5_read",
+  "source_repository": "jepa-world-models/h-jepa",
+  "source_filename": "visual_antmaze_medium_explore_stitch_train.h5",
+  "source_url": "https://huggingface.co/datasets/jepa-world-models/h-jepa/resolve/main/visual_antmaze_medium_explore_stitch_train.h5",
+  "behavior_episode_ids": [0, 1, 2, 3, 4, 5, 6, 7],
+  "fit_episode_ids": [0, 1, 2, 3, 4, 5],
+  "development_episode_ids": [6, 7],
+  "goal_episode_ids": [8, 9],
+  "goal_local_raw_index": 0,
+  "requested_raw_rows_inclusive": [0, 350],
+  "sample_stride": 5,
+  "declared_raw_budget": 350,
+  "network_payload_limit_bytes": 268435456,
+  "cache_rgb_layout": "HWC_uint8",
+  "proprio_definition": "concat(qpos[2:],qvel), dimension27",
+  "selection_uses_outcomes": false,
+  "evaluation_task_pack_used": false,
+  "torch_model_loaded": false
+}

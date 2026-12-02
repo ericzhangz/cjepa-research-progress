@@ -1,0 +1,456 @@
+{
+  "schema": "public_training_source_goal_declarations",
+  "known_from_replay_start": true,
+  "original_behavior_intent_claim": false,
+  "evaluation_task_pack_used": false,
+  "goals": [
+    {
+      "goal_id": 0,
+      "source_episode_id": 10,
+      "local_raw_index": 0,
+      "source_row": 4020,
+      "hdf5_group": "goals/10",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 1,
+      "source_episode_id": 11,
+      "local_raw_index": 0,
+      "source_row": 4422,
+      "hdf5_group": "goals/11",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 2,
+      "source_episode_id": 12,
+      "local_raw_index": 0,
+      "source_row": 4824,
+      "hdf5_group": "goals/12",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 3,
+      "source_episode_id": 13,
+      "local_raw_index": 0,
+      "source_row": 5226,
+      "hdf5_group": "goals/13",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 4,
+      "source_episode_id": 14,
+      "local_raw_index": 0,
+      "source_row": 5628,
+      "hdf5_group": "goals/14",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 5,
+      "source_episode_id": 15,
+      "local_raw_index": 0,
+      "source_row": 6030,
+      "hdf5_group": "goals/15",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 6,
+      "source_episode_id": 16,
+      "local_raw_index": 0,
+      "source_row": 6432,
+      "hdf5_group": "goals/16",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 7,
+      "source_episode_id": 17,
+      "local_raw_index": 0,
+      "source_row": 6834,
+      "hdf5_group": "goals/17",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 8,
+      "source_episode_id": 18,
+      "local_raw_index": 0,
+      "source_row": 7236,
+      "hdf5_group": "goals/18",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 9,
+      "source_episode_id": 19,
+      "local_raw_index": 0,
+      "source_row": 7638,
+      "hdf5_group": "goals/19",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 10,
+      "source_episode_id": 20,
+      "local_raw_index": 0,
+      "source_row": 8040,
+      "hdf5_group": "goals/20",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 11,
+      "source_episode_id": 21,
+      "local_raw_index": 0,
+      "source_row": 8442,
+      "hdf5_group": "goals/21",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 12,
+      "source_episode_id": 22,
+      "local_raw_index": 0,
+      "source_row": 8844,
+      "hdf5_group": "goals/22",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 13,
+      "source_episode_id": 23,
+      "local_raw_index": 0,
+      "source_row": 9246,
+      "hdf5_group": "goals/23",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 14,
+      "source_episode_id": 24,
+      "local_raw_index": 0,
+      "source_row": 9648,
+      "hdf5_group": "goals/24",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 15,
+      "source_episode_id": 25,
+      "local_raw_index": 0,
+      "source_row": 10050,
+      "hdf5_group": "goals/25",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 16,
+      "source_episode_id": 26,
+      "local_raw_index": 0,
+      "source_row": 10452,
+      "hdf5_group": "goals/26",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 17,
+      "source_episode_id": 27,
+      "local_raw_index": 0,
+      "source_row": 10854,
+      "hdf5_group": "goals/27",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 18,
+      "source_episode_id": 28,
+      "local_raw_index": 0,
+      "source_row": 11256,
+      "hdf5_group": "goals/28",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 19,
+      "source_episode_id": 29,
+      "local_raw_index": 0,
+      "source_row": 11658,
+      "hdf5_group": "goals/29",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 20,
+      "source_episode_id": 30,
+      "local_raw_index": 0,
+      "source_row": 12060,
+      "hdf5_group": "goals/30",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 21,
+      "source_episode_id": 31,
+      "local_raw_index": 0,
+      "source_row": 12462,
+      "hdf5_group": "goals/31",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 22,
+      "source_episode_id": 32,
+      "local_raw_index": 0,
+      "source_row": 12864,
+      "hdf5_group": "goals/32",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 23,
+      "source_episode_id": 33,
+      "local_raw_index": 0,
+      "source_row": 13266,
+      "hdf5_group": "goals/33",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 24,
+      "source_episode_id": 34,
+      "local_raw_index": 0,
+      "source_row": 13668,
+      "hdf5_group": "goals/34",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 25,
+      "source_episode_id": 35,
+      "local_raw_index": 0,
+      "source_row": 14070,
+      "hdf5_group": "goals/35",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 26,
+      "source_episode_id": 36,
+      "local_raw_index": 0,
+      "source_row": 14472,
+      "hdf5_group": "goals/36",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 27,
+      "source_episode_id": 37,
+      "local_raw_index": 0,
+      "source_row": 14874,
+      "hdf5_group": "goals/37",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 28,
+      "source_episode_id": 38,
+      "local_raw_index": 0,
+      "source_row": 15276,
+      "hdf5_group": "goals/38",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 29,
+      "source_episode_id": 39,
+      "local_raw_index": 0,
+      "source_row": 15678,
+      "hdf5_group": "goals/39",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 30,
+      "source_episode_id": 40,
+      "local_raw_index": 0,
+      "source_row": 16080,
+      "hdf5_group": "goals/40",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    },
+    {
+      "goal_id": 31,
+      "source_episode_id": 41,
+      "local_raw_index": 0,
+      "source_row": 16482,
+      "hdf5_group": "goals/41",
+      "fields": {
+        "rgb": "pixels",
+        "xy": "sampled_xy",
+        "proprio": "proprio",
+        "qpos": "qpos",
+        "qvel": "qvel"
+      }
+    }
+  ]
+}

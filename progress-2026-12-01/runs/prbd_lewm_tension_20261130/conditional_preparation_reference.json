@@ -1,0 +1,1452 @@
+{
+  "kind": "fixed_exact_conditional_preparation_reference",
+  "theory_prior_known": true,
+  "learned_model": false,
+  "optimizer": false,
+  "benchmark": false,
+  "parameter_search": false,
+  "formula": "U,V iid uniform +/-1; s noisy U*V; y noisy V; both reliability 9/10",
+  "numeric_convention": "Each rational quantity includes exact fraction and decimal.",
+  "prior": [
+    {
+      "U": -1,
+      "V": -1,
+      "probability": {
+        "fraction": "1/4",
+        "decimal": 0.25
+      }
+    },
+    {
+      "U": -1,
+      "V": 1,
+      "probability": {
+        "fraction": "1/4",
+        "decimal": 0.25
+      }
+    },
+    {
+      "U": 1,
+      "V": -1,
+      "probability": {
+        "fraction": "1/4",
+        "decimal": 0.25
+      }
+    },
+    {
+      "U": 1,
+      "V": 1,
+      "probability": {
+        "fraction": "1/4",
+        "decimal": 0.25
+      }
+    }
+  ],
+  "reliability": {
+    "fraction": "9/10",
+    "decimal": 0.9
+  },
+  "complete_joint": [
+    {
+      "U": -1,
+      "V": -1,
+      "s": -1,
+      "y": -1,
+      "probability": {
+        "fraction": "9/400",
+        "decimal": 0.0225
+      }
+    },
+    {
+      "U": -1,
+      "V": -1,
+      "s": -1,
+      "y": 1,
+      "probability": {
+        "fraction": "1/400",
+        "decimal": 0.0025
+      }
+    },
+    {
+      "U": -1,
+      "V": -1,
+      "s": 1,
+      "y": -1,
+      "probability": {
+        "fraction": "81/400",
+        "decimal": 0.2025
+      }
+    },
+    {
+      "U": -1,
+      "V": -1,
+      "s": 1,
+      "y": 1,
+      "probability": {
+        "fraction": "9/400",
+        "decimal": 0.0225
+      }
+    },
+    {
+      "U": -1,
+      "V": 1,
+      "s": -1,
+      "y": -1,
+      "probability": {
+        "fraction": "9/400",
+        "decimal": 0.0225
+      }
+    },
+    {
+      "U": -1,
+      "V": 1,
+      "s": -1,
+      "y": 1,
+      "probability": {
+        "fraction": "81/400",
+        "decimal": 0.2025
+      }
+    },
+    {
+      "U": -1,
+      "V": 1,
+      "s": 1,
+      "y": -1,
+      "probability": {
+        "fraction": "1/400",
+        "decimal": 0.0025
+      }
+    },
+    {
+      "U": -1,
+      "V": 1,
+      "s": 1,
+      "y": 1,
+      "probability": {
+        "fraction": "9/400",
+        "decimal": 0.0225
+      }
+    },
+    {
+      "U": 1,
+      "V": -1,
+      "s": -1,
+      "y": -1,
+      "probability": {
+        "fraction": "81/400",
+        "decimal": 0.2025
+      }
+    },
+    {
+      "U": 1,
+      "V": -1,
+      "s": -1,
+      "y": 1,
+      "probability": {
+        "fraction": "9/400",
+        "decimal": 0.0225
+      }
+    },
+    {
+      "U": 1,
+      "V": -1,
+      "s": 1,
+      "y": -1,
+      "probability": {
+        "fraction": "9/400",
+        "decimal": 0.0225
+      }
+    },
+    {
+      "U": 1,
+      "V": -1,
+      "s": 1,
+      "y": 1,
+      "probability": {
+        "fraction": "1/400",
+        "decimal": 0.0025
+      }
+    },
+    {
+      "U": 1,
+      "V": 1,
+      "s": -1,
+      "y": -1,
+      "probability": {
+        "fraction": "1/400",
+        "decimal": 0.0025
+      }
+    },
+    {
+      "U": 1,
+      "V": 1,
+      "s": -1,
+      "y": 1,
+      "probability": {
+        "fraction": "9/400",
+        "decimal": 0.0225
+      }
+    },
+    {
+      "U": 1,
+      "V": 1,
+      "s": 1,
+      "y": -1,
+      "probability": {
+        "fraction": "9/400",
+        "decimal": 0.0225
+      }
+    },
+    {
+      "U": 1,
+      "V": 1,
+      "s": 1,
+      "y": 1,
+      "probability": {
+        "fraction": "81/400",
+        "decimal": 0.2025
+      }
+    }
+  ],
+  "complete_observed_target_U_triples": [
+    {
+      "s": -1,
+      "y": -1,
+      "target_U": -1,
+      "probability": {
+        "fraction": "9/200",
+        "decimal": 0.045
+      }
+    },
+    {
+      "s": -1,
+      "y": -1,
+      "target_U": 1,
+      "probability": {
+        "fraction": "41/200",
+        "decimal": 0.205
+      }
+    },
+    {
+      "s": -1,
+      "y": 1,
+      "target_U": -1,
+      "probability": {
+        "fraction": "41/200",
+        "decimal": 0.205
+      }
+    },
+    {
+      "s": -1,
+      "y": 1,
+      "target_U": 1,
+      "probability": {
+        "fraction": "9/200",
+        "decimal": 0.045
+      }
+    },
+    {
+      "s": 1,
+      "y": -1,
+      "target_U": -1,
+      "probability": {
+        "fraction": "41/200",
+        "decimal": 0.205
+      }
+    },
+    {
+      "s": 1,
+      "y": -1,
+      "target_U": 1,
+      "probability": {
+        "fraction": "9/200",
+        "decimal": 0.045
+      }
+    },
+    {
+      "s": 1,
+      "y": 1,
+      "target_U": -1,
+      "probability": {
+        "fraction": "9/200",
+        "decimal": 0.045
+      }
+    },
+    {
+      "s": 1,
+      "y": 1,
+      "target_U": 1,
+      "probability": {
+        "fraction": "41/200",
+        "decimal": 0.205
+      }
+    }
+  ],
+  "bayes_risks": {
+    "U": {
+      "none": {
+        "target": "U",
+        "cues": [],
+        "risk": {
+          "fraction": "1",
+          "decimal": 1.0
+        },
+        "groups": [
+          {
+            "observed": {},
+            "probability": {
+              "fraction": "1",
+              "decimal": 1.0
+            },
+            "conditional_mean": {
+              "fraction": "0",
+              "decimal": 0.0
+            },
+            "conditional_risk": {
+              "fraction": "1",
+              "decimal": 1.0
+            }
+          }
+        ]
+      },
+      "s": {
+        "target": "U",
+        "cues": [
+          "s"
+        ],
+        "risk": {
+          "fraction": "1",
+          "decimal": 1.0
+        },
+        "groups": [
+          {
+            "observed": {
+              "s": -1
+            },
+            "probability": {
+              "fraction": "1/2",
+              "decimal": 0.5
+            },
+            "conditional_mean": {
+              "fraction": "0",
+              "decimal": 0.0
+            },
+            "conditional_risk": {
+              "fraction": "1",
+              "decimal": 1.0
+            }
+          },
+          {
+            "observed": {
+              "s": 1
+            },
+            "probability": {
+              "fraction": "1/2",
+              "decimal": 0.5
+            },
+            "conditional_mean": {
+              "fraction": "0",
+              "decimal": 0.0
+            },
+            "conditional_risk": {
+              "fraction": "1",
+              "decimal": 1.0
+            }
+          }
+        ]
+      },
+      "y": {
+        "target": "U",
+        "cues": [
+          "y"
+        ],
+        "risk": {
+          "fraction": "1",
+          "decimal": 1.0
+        },
+        "groups": [
+          {
+            "observed": {
+              "y": -1
+            },
+            "probability": {
+              "fraction": "1/2",
+              "decimal": 0.5
+            },
+            "conditional_mean": {
+              "fraction": "0",
+              "decimal": 0.0
+            },
+            "conditional_risk": {
+              "fraction": "1",
+              "decimal": 1.0
+            }
+          },
+          {
+            "observed": {
+              "y": 1
+            },
+            "probability": {
+              "fraction": "1/2",
+              "decimal": 0.5
+            },
+            "conditional_mean": {
+              "fraction": "0",
+              "decimal": 0.0
+            },
+            "conditional_risk": {
+              "fraction": "1",
+              "decimal": 1.0
+            }
+          }
+        ]
+      },
+      "s+y": {
+        "target": "U",
+        "cues": [
+          "s",
+          "y"
+        ],
+        "risk": {
+          "fraction": "369/625",
+          "decimal": 0.5904
+        },
+        "groups": [
+          {
+            "observed": {
+              "s": -1,
+              "y": -1
+            },
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            },
+            "conditional_mean": {
+              "fraction": "16/25",
+              "decimal": 0.64
+            },
+            "conditional_risk": {
+              "fraction": "369/625",
+              "decimal": 0.5904
+            }
+          },
+          {
+            "observed": {
+              "s": -1,
+              "y": 1
+            },
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            },
+            "conditional_mean": {
+              "fraction": "-16/25",
+              "decimal": -0.64
+            },
+            "conditional_risk": {
+              "fraction": "369/625",
+              "decimal": 0.5904
+            }
+          },
+          {
+            "observed": {
+              "s": 1,
+              "y": -1
+            },
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            },
+            "conditional_mean": {
+              "fraction": "-16/25",
+              "decimal": -0.64
+            },
+            "conditional_risk": {
+              "fraction": "369/625",
+              "decimal": 0.5904
+            }
+          },
+          {
+            "observed": {
+              "s": 1,
+              "y": 1
+            },
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            },
+            "conditional_mean": {
+              "fraction": "16/25",
+              "decimal": 0.64
+            },
+            "conditional_risk": {
+              "fraction": "369/625",
+              "decimal": 0.5904
+            }
+          }
+        ]
+      }
+    },
+    "V": {
+      "none": {
+        "target": "V",
+        "cues": [],
+        "risk": {
+          "fraction": "1",
+          "decimal": 1.0
+        },
+        "groups": [
+          {
+            "observed": {},
+            "probability": {
+              "fraction": "1",
+              "decimal": 1.0
+            },
+            "conditional_mean": {
+              "fraction": "0",
+              "decimal": 0.0
+            },
+            "conditional_risk": {
+              "fraction": "1",
+              "decimal": 1.0
+            }
+          }
+        ]
+      },
+      "s": {
+        "target": "V",
+        "cues": [
+          "s"
+        ],
+        "risk": {
+          "fraction": "1",
+          "decimal": 1.0
+        },
+        "groups": [
+          {
+            "observed": {
+              "s": -1
+            },
+            "probability": {
+              "fraction": "1/2",
+              "decimal": 0.5
+            },
+            "conditional_mean": {
+              "fraction": "0",
+              "decimal": 0.0
+            },
+            "conditional_risk": {
+              "fraction": "1",
+              "decimal": 1.0
+            }
+          },
+          {
+            "observed": {
+              "s": 1
+            },
+            "probability": {
+              "fraction": "1/2",
+              "decimal": 0.5
+            },
+            "conditional_mean": {
+              "fraction": "0",
+              "decimal": 0.0
+            },
+            "conditional_risk": {
+              "fraction": "1",
+              "decimal": 1.0
+            }
+          }
+        ]
+      },
+      "y": {
+        "target": "V",
+        "cues": [
+          "y"
+        ],
+        "risk": {
+          "fraction": "9/25",
+          "decimal": 0.36
+        },
+        "groups": [
+          {
+            "observed": {
+              "y": -1
+            },
+            "probability": {
+              "fraction": "1/2",
+              "decimal": 0.5
+            },
+            "conditional_mean": {
+              "fraction": "-4/5",
+              "decimal": -0.8
+            },
+            "conditional_risk": {
+              "fraction": "9/25",
+              "decimal": 0.36
+            }
+          },
+          {
+            "observed": {
+              "y": 1
+            },
+            "probability": {
+              "fraction": "1/2",
+              "decimal": 0.5
+            },
+            "conditional_mean": {
+              "fraction": "4/5",
+              "decimal": 0.8
+            },
+            "conditional_risk": {
+              "fraction": "9/25",
+              "decimal": 0.36
+            }
+          }
+        ]
+      },
+      "s+y": {
+        "target": "V",
+        "cues": [
+          "s",
+          "y"
+        ],
+        "risk": {
+          "fraction": "9/25",
+          "decimal": 0.36
+        },
+        "groups": [
+          {
+            "observed": {
+              "s": -1,
+              "y": -1
+            },
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            },
+            "conditional_mean": {
+              "fraction": "-4/5",
+              "decimal": -0.8
+            },
+            "conditional_risk": {
+              "fraction": "9/25",
+              "decimal": 0.36
+            }
+          },
+          {
+            "observed": {
+              "s": -1,
+              "y": 1
+            },
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            },
+            "conditional_mean": {
+              "fraction": "4/5",
+              "decimal": 0.8
+            },
+            "conditional_risk": {
+              "fraction": "9/25",
+              "decimal": 0.36
+            }
+          },
+          {
+            "observed": {
+              "s": 1,
+              "y": -1
+            },
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            },
+            "conditional_mean": {
+              "fraction": "-4/5",
+              "decimal": -0.8
+            },
+            "conditional_risk": {
+              "fraction": "9/25",
+              "decimal": 0.36
+            }
+          },
+          {
+            "observed": {
+              "s": 1,
+              "y": 1
+            },
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            },
+            "conditional_mean": {
+              "fraction": "4/5",
+              "decimal": 0.8
+            },
+            "conditional_risk": {
+              "fraction": "9/25",
+              "decimal": 0.36
+            }
+          }
+        ]
+      }
+    }
+  },
+  "conditional_U_risk_gain": {
+    "fraction": "256/625",
+    "decimal": 0.4096
+  },
+  "same_actual_y_opposite_old_s": [
+    {
+      "old_s": -1,
+      "same_actual_y": 1,
+      "U_response": {
+        "fraction": "-16/25",
+        "decimal": -0.64
+      }
+    },
+    {
+      "old_s": 1,
+      "same_actual_y": 1,
+      "U_response": {
+        "fraction": "16/25",
+        "decimal": 0.64
+      }
+    }
+  ],
+  "exact_response_geometry": {
+    "state_meaning": "c=E[U*V | arrived s observations]",
+    "current_marginal_response": "E[U|c]=0",
+    "current_marginal_value_gradient": {
+      "fraction": "0",
+      "decimal": 0.0
+    },
+    "causal_response": "E[U|c,y]=(4/5)*c*y",
+    "jacobians": [
+      {
+        "y": -1,
+        "probability": {
+          "fraction": "1/2",
+          "decimal": 0.5
+        },
+        "response_jacobian": {
+          "fraction": "-4/5",
+          "decimal": -0.8
+        },
+        "outer_gram": {
+          "fraction": "16/25",
+          "decimal": 0.64
+        }
+      },
+      {
+        "y": 1,
+        "probability": {
+          "fraction": "1/2",
+          "decimal": 0.5
+        },
+        "response_jacobian": {
+          "fraction": "4/5",
+          "decimal": 0.8
+        },
+        "outer_gram": {
+          "fraction": "16/25",
+          "decimal": 0.64
+        }
+      }
+    ],
+    "causal_response_gram": {
+      "fraction": "16/25",
+      "decimal": 0.64
+    },
+    "current_cue_c_values": [
+      {
+        "s": -1,
+        "probability": {
+          "fraction": "1/2",
+          "decimal": 0.5
+        },
+        "c": {
+          "fraction": "-4/5",
+          "decimal": -0.8
+        }
+      },
+      {
+        "s": 1,
+        "probability": {
+          "fraction": "1/2",
+          "decimal": 0.5
+        },
+        "c": {
+          "fraction": "4/5",
+          "decimal": 0.8
+        }
+      }
+    ],
+    "current_cue_c_variance": {
+      "fraction": "16/25",
+      "decimal": 0.64
+    },
+    "conditional_risk_gain_from_gram": {
+      "fraction": "256/625",
+      "decimal": 0.4096
+    }
+  },
+  "actual_evidence_revision": {
+    "fixed_arrivals": [
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    "kernel": "Each s independently reports U*V with probability 9/10",
+    "posterior_updates": "Bayes update from the same kernel at every arrival",
+    "release_claim": false,
+    "zero_response_interpretation": "Conflicting evidence cancels the correlation; it is not an activity-settlement flag.",
+    "rows": [
+      {
+        "step": 1,
+        "arrived_s": 1,
+        "arrived_prefix": [
+          1
+        ],
+        "conditional_arrival_probability": {
+          "fraction": "1/2",
+          "decimal": 0.5
+        },
+        "prefix_probability": {
+          "fraction": "1/2",
+          "decimal": 0.5
+        },
+        "posterior": [
+          {
+            "U": -1,
+            "V": -1,
+            "probability": {
+              "fraction": "9/20",
+              "decimal": 0.45
+            }
+          },
+          {
+            "U": -1,
+            "V": 1,
+            "probability": {
+              "fraction": "1/20",
+              "decimal": 0.05
+            }
+          },
+          {
+            "U": 1,
+            "V": -1,
+            "probability": {
+              "fraction": "1/20",
+              "decimal": 0.05
+            }
+          },
+          {
+            "U": 1,
+            "V": 1,
+            "probability": {
+              "fraction": "9/20",
+              "decimal": 0.45
+            }
+          }
+        ],
+        "current_U_mean": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "correlation_c": {
+          "fraction": "4/5",
+          "decimal": 0.8
+        },
+        "same_later_y": 1,
+        "response_to_same_y": {
+          "fraction": "16/25",
+          "decimal": 0.64
+        },
+        "U_risk": {
+          "before_y_risk": {
+            "fraction": "1",
+            "decimal": 1.0
+          },
+          "after_y_expected_risk": {
+            "fraction": "369/625",
+            "decimal": 0.5904
+          },
+          "risk_reduction_from_y": {
+            "fraction": "256/625",
+            "decimal": 0.4096
+          },
+          "future_responses": [
+            {
+              "y": -1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "-16/25",
+                "decimal": -0.64
+              },
+              "conditional_risk": {
+                "fraction": "369/625",
+                "decimal": 0.5904
+              }
+            },
+            {
+              "y": 1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "16/25",
+                "decimal": 0.64
+              },
+              "conditional_risk": {
+                "fraction": "369/625",
+                "decimal": 0.5904
+              }
+            }
+          ]
+        },
+        "V_risk": {
+          "before_y_risk": {
+            "fraction": "1",
+            "decimal": 1.0
+          },
+          "after_y_expected_risk": {
+            "fraction": "9/25",
+            "decimal": 0.36
+          },
+          "risk_reduction_from_y": {
+            "fraction": "16/25",
+            "decimal": 0.64
+          },
+          "future_responses": [
+            {
+              "y": -1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "-4/5",
+                "decimal": -0.8
+              },
+              "conditional_risk": {
+                "fraction": "9/25",
+                "decimal": 0.36
+              }
+            },
+            {
+              "y": 1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "4/5",
+                "decimal": 0.8
+              },
+              "conditional_risk": {
+                "fraction": "9/25",
+                "decimal": 0.36
+              }
+            }
+          ]
+        }
+      },
+      {
+        "step": 2,
+        "arrived_s": -1,
+        "arrived_prefix": [
+          1,
+          -1
+        ],
+        "conditional_arrival_probability": {
+          "fraction": "9/50",
+          "decimal": 0.18
+        },
+        "prefix_probability": {
+          "fraction": "9/100",
+          "decimal": 0.09
+        },
+        "posterior": [
+          {
+            "U": -1,
+            "V": -1,
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            }
+          },
+          {
+            "U": -1,
+            "V": 1,
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            }
+          },
+          {
+            "U": 1,
+            "V": -1,
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            }
+          },
+          {
+            "U": 1,
+            "V": 1,
+            "probability": {
+              "fraction": "1/4",
+              "decimal": 0.25
+            }
+          }
+        ],
+        "current_U_mean": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "correlation_c": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "same_later_y": 1,
+        "response_to_same_y": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "U_risk": {
+          "before_y_risk": {
+            "fraction": "1",
+            "decimal": 1.0
+          },
+          "after_y_expected_risk": {
+            "fraction": "1",
+            "decimal": 1.0
+          },
+          "risk_reduction_from_y": {
+            "fraction": "0",
+            "decimal": 0.0
+          },
+          "future_responses": [
+            {
+              "y": -1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "0",
+                "decimal": 0.0
+              },
+              "conditional_risk": {
+                "fraction": "1",
+                "decimal": 1.0
+              }
+            },
+            {
+              "y": 1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "0",
+                "decimal": 0.0
+              },
+              "conditional_risk": {
+                "fraction": "1",
+                "decimal": 1.0
+              }
+            }
+          ]
+        },
+        "V_risk": {
+          "before_y_risk": {
+            "fraction": "1",
+            "decimal": 1.0
+          },
+          "after_y_expected_risk": {
+            "fraction": "9/25",
+            "decimal": 0.36
+          },
+          "risk_reduction_from_y": {
+            "fraction": "16/25",
+            "decimal": 0.64
+          },
+          "future_responses": [
+            {
+              "y": -1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "-4/5",
+                "decimal": -0.8
+              },
+              "conditional_risk": {
+                "fraction": "9/25",
+                "decimal": 0.36
+              }
+            },
+            {
+              "y": 1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "4/5",
+                "decimal": 0.8
+              },
+              "conditional_risk": {
+                "fraction": "9/25",
+                "decimal": 0.36
+              }
+            }
+          ]
+        }
+      },
+      {
+        "step": 3,
+        "arrived_s": -1,
+        "arrived_prefix": [
+          1,
+          -1,
+          -1
+        ],
+        "conditional_arrival_probability": {
+          "fraction": "1/2",
+          "decimal": 0.5
+        },
+        "prefix_probability": {
+          "fraction": "9/200",
+          "decimal": 0.045
+        },
+        "posterior": [
+          {
+            "U": -1,
+            "V": -1,
+            "probability": {
+              "fraction": "1/20",
+              "decimal": 0.05
+            }
+          },
+          {
+            "U": -1,
+            "V": 1,
+            "probability": {
+              "fraction": "9/20",
+              "decimal": 0.45
+            }
+          },
+          {
+            "U": 1,
+            "V": -1,
+            "probability": {
+              "fraction": "9/20",
+              "decimal": 0.45
+            }
+          },
+          {
+            "U": 1,
+            "V": 1,
+            "probability": {
+              "fraction": "1/20",
+              "decimal": 0.05
+            }
+          }
+        ],
+        "current_U_mean": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "correlation_c": {
+          "fraction": "-4/5",
+          "decimal": -0.8
+        },
+        "same_later_y": 1,
+        "response_to_same_y": {
+          "fraction": "-16/25",
+          "decimal": -0.64
+        },
+        "U_risk": {
+          "before_y_risk": {
+            "fraction": "1",
+            "decimal": 1.0
+          },
+          "after_y_expected_risk": {
+            "fraction": "369/625",
+            "decimal": 0.5904
+          },
+          "risk_reduction_from_y": {
+            "fraction": "256/625",
+            "decimal": 0.4096
+          },
+          "future_responses": [
+            {
+              "y": -1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "16/25",
+                "decimal": 0.64
+              },
+              "conditional_risk": {
+                "fraction": "369/625",
+                "decimal": 0.5904
+              }
+            },
+            {
+              "y": 1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "-16/25",
+                "decimal": -0.64
+              },
+              "conditional_risk": {
+                "fraction": "369/625",
+                "decimal": 0.5904
+              }
+            }
+          ]
+        },
+        "V_risk": {
+          "before_y_risk": {
+            "fraction": "1",
+            "decimal": 1.0
+          },
+          "after_y_expected_risk": {
+            "fraction": "9/25",
+            "decimal": 0.36
+          },
+          "risk_reduction_from_y": {
+            "fraction": "16/25",
+            "decimal": 0.64
+          },
+          "future_responses": [
+            {
+              "y": -1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "-4/5",
+                "decimal": -0.8
+              },
+              "conditional_risk": {
+                "fraction": "9/25",
+                "decimal": 0.36
+              }
+            },
+            {
+              "y": 1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "4/5",
+                "decimal": 0.8
+              },
+              "conditional_risk": {
+                "fraction": "9/25",
+                "decimal": 0.36
+              }
+            }
+          ]
+        }
+      },
+      {
+        "step": 4,
+        "arrived_s": -1,
+        "arrived_prefix": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "conditional_arrival_probability": {
+          "fraction": "41/50",
+          "decimal": 0.82
+        },
+        "prefix_probability": {
+          "fraction": "369/10000",
+          "decimal": 0.0369
+        },
+        "posterior": [
+          {
+            "U": -1,
+            "V": -1,
+            "probability": {
+              "fraction": "1/164",
+              "decimal": 0.006097560975609756
+            }
+          },
+          {
+            "U": -1,
+            "V": 1,
+            "probability": {
+              "fraction": "81/164",
+              "decimal": 0.49390243902439024
+            }
+          },
+          {
+            "U": 1,
+            "V": -1,
+            "probability": {
+              "fraction": "81/164",
+              "decimal": 0.49390243902439024
+            }
+          },
+          {
+            "U": 1,
+            "V": 1,
+            "probability": {
+              "fraction": "1/164",
+              "decimal": 0.006097560975609756
+            }
+          }
+        ],
+        "current_U_mean": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "correlation_c": {
+          "fraction": "-40/41",
+          "decimal": -0.975609756097561
+        },
+        "same_later_y": 1,
+        "response_to_same_y": {
+          "fraction": "-32/41",
+          "decimal": -0.7804878048780488
+        },
+        "U_risk": {
+          "before_y_risk": {
+            "fraction": "1",
+            "decimal": 1.0
+          },
+          "after_y_expected_risk": {
+            "fraction": "657/1681",
+            "decimal": 0.3908387864366449
+          },
+          "risk_reduction_from_y": {
+            "fraction": "1024/1681",
+            "decimal": 0.6091612135633552
+          },
+          "future_responses": [
+            {
+              "y": -1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "32/41",
+                "decimal": 0.7804878048780488
+              },
+              "conditional_risk": {
+                "fraction": "657/1681",
+                "decimal": 0.3908387864366449
+              }
+            },
+            {
+              "y": 1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "-32/41",
+                "decimal": -0.7804878048780488
+              },
+              "conditional_risk": {
+                "fraction": "657/1681",
+                "decimal": 0.3908387864366449
+              }
+            }
+          ]
+        },
+        "V_risk": {
+          "before_y_risk": {
+            "fraction": "1",
+            "decimal": 1.0
+          },
+          "after_y_expected_risk": {
+            "fraction": "9/25",
+            "decimal": 0.36
+          },
+          "risk_reduction_from_y": {
+            "fraction": "16/25",
+            "decimal": 0.64
+          },
+          "future_responses": [
+            {
+              "y": -1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "-4/5",
+                "decimal": -0.8
+              },
+              "conditional_risk": {
+                "fraction": "9/25",
+                "decimal": 0.36
+              }
+            },
+            {
+              "y": 1,
+              "probability": {
+                "fraction": "1/2",
+                "decimal": 0.5
+              },
+              "conditional_mean": {
+                "fraction": "4/5",
+                "decimal": 0.8
+              },
+              "conditional_risk": {
+                "fraction": "9/25",
+                "decimal": 0.36
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "checks": {
+    "all_passed": true,
+    "count": 16,
+    "names": [
+      "complete U,V,s,y probability law sums to one",
+      "complete observed s,y,target_U triples",
+      "U risks: none/s/y one; s+y 369/625",
+      "for goal V, s adds no risk reduction before or after y",
+      "future conditional gain is 256/625",
+      "same y has opposite U responses under opposite old s",
+      "s redundant for V given fixed y: s=-1, y=-1",
+      "s redundant for V given fixed y: s=-1, y=1",
+      "s redundant for V given fixed y: s=1, y=-1",
+      "s redundant for V given fixed y: s=1, y=1",
+      "current marginal U-value gradient is exactly zero",
+      "causal response Jacobian is (4/5)y",
+      "causal response outer Gram is 16/25",
+      "response Gram times correlation variance gives 256/625",
+      "repeated kernel evidence revises correlation through zero to opposite sign",
+      "same later y response reverses from arrived counterevidence"
+    ]
+  },
+  "scope": "Exact known-kernel statistical reference. No model learning, native-host validation, task-release demonstration or benchmark result."
+}

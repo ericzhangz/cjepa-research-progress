@@ -1,0 +1,60 @@
+{
+  "task_id": 2,
+  "arm": "no_prep",
+  "status": "stopped_without_retry",
+  "activity_raw_steps": 242,
+  "replans": 25,
+  "receipts": 48,
+  "setup_settle_calls": [
+    {
+      "xy": [
+        -0.21470943363338066,
+        20.72832644869101
+      ],
+      "primitive_control_calls": 5
+    },
+    {
+      "xy": [
+        3.3508606531320444,
+        12.34479210553138
+      ],
+      "primitive_control_calls": 5
+    }
+  ],
+  "underlying_ogbench_step_calls": 252,
+  "setup_physical_steps": 10,
+  "scorer_calls": 0,
+  "task_head_calls": 175,
+  "score_mode": "first_arrival",
+  "model_weight_updates": 0,
+  "phase": "activity",
+  "original_episode_idx": 2,
+  "original_frames": 80,
+  "expert_interior_or_actions_in_policy": false,
+  "paired_initial_and_goal_exact": true,
+  "paired_first_plan_exact": true,
+  "error": "MemoryError: system available RAM below512MiB reserve",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\receiver_deployment\\run_receiver_deployment.py\", line 268, in run_one\n    metrics=world.evaluate_from_dataset(None,episodes_idx=None,start_steps=None,\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\benchmark_runtime\\H-JEPA\\stable_worldmodel\\world.py\", line 1193, in evaluate_from_dataset\n    self.step()\n  File \"D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\receiver_deployment\\run_receiver_deployment.py\", line 259, in step\n    monitor.check()\n  File \"D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\ant_activity\\receiver_deployment\\run_receiver_deployment.py\", line 98, in check\n    if self.reason: raise MemoryError(self.reason)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nMemoryError: system available RAM below512MiB reserve\n",
+  "seconds": 21.732536199997412,
+  "peak_cuda_allocated_bytes": 116287488,
+  "peak_cuda_reserved_bytes": 127926272,
+  "sampled_resources": {
+    "rss_peak_bytes": 1850806272,
+    "min_available_ram_bytes": 525479936,
+    "sampled_cuda_reserved_peak_bytes": 127926272
+  },
+  "process_memory": {
+    "rss": 1849618432,
+    "vms": 4254621696,
+    "num_page_faults": 522202,
+    "peak_wset": 1850806272,
+    "wset": 1849618432,
+    "peak_paged_pool": 11366160,
+    "paged_pool": 11366064,
+    "peak_nonpaged_pool": 199984,
+    "nonpaged_pool": 199040,
+    "pagefile": 4254621696,
+    "peak_pagefile": 4445859840,
+    "private": 4254621696
+  }
+}

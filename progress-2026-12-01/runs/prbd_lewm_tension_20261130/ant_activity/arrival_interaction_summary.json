@@ -1,0 +1,4337 @@
+{
+  "schema": "ant_arrival_interaction_result_v1",
+  "protocol": {
+    "schema": "ant_arrival_interaction_locked_v1",
+    "checkpoint": "extension_learning/trained.pt",
+    "data": "ant_activity_extension.h5",
+    "source_episodes": [
+      48,
+      49
+    ],
+    "goal_episode_ids_inclusive": [
+      10,
+      41
+    ],
+    "raw_read_domain": {
+      "first": 5,
+      "last": 235,
+      "stride": 5
+    },
+    "raw_budget": 350,
+    "forecast_native_blocks": 23,
+    "goal_pairing": "adjacent declared IDs: 10<->11, ..., 40<->41",
+    "intervention": "swap only the old S between paired goal histories; keep the current scoring/preparation goal, old raw window, executed action, clock and current proprio fixed",
+    "visual_factor": "current actual RGB or preceding actual RGB at raw(t-5), both fused with current proprio; no physical counterfactual interpretation",
+    "four_case_order": [
+      "correct_S_current_visual",
+      "swapped_S_current_visual",
+      "correct_S_previous_visual",
+      "swapped_S_previous_visual"
+    ],
+    "public_commit": "only correct_S_current_visual advances the actual public state",
+    "forecast": "original FactualPilot.forecast, identical actual future action blocks and current scoring goal in all four cells",
+    "outcome_scoring": "Brier and physical MSE use actual future targets only on the two current-visual cells; previous-visual cells receive no factual-outcome risk label",
+    "primary_measures": [
+      "CLS and fused-z difference-in-differences",
+      "same-consumer probability difference-in-differences",
+      "current factual swapped-S risk minus correct-S risk"
+    ],
+    "stratification": [
+      "source episode",
+      "before_first_hit",
+      "first_hit_at_read",
+      "after_first_hit",
+      "never_hit_by_deadline"
+    ],
+    "negative_control": "raw5 old S is identical zero state for every goal, so all old-S swap differences must be exactly zero",
+    "historical_alignment": "current correct-S probabilities at raw20/115/230 agree with saved factual_rows at atol=1e-5 and rtol=1e-5",
+    "no_selection": "all 47 reads and all 32 declared goals retained, no threshold/rank/gain fitting and no training",
+    "batching": "all goals and four cells batched without changing native operations",
+    "seed": 0
+  },
+  "overall": {
+    "rows": 3008,
+    "source_episodes": 2,
+    "distinct_activity_pairs": 64,
+    "means": {
+      "old_state_swap_l2": 181.9967681505975,
+      "gain_swap_l2": 1.4302735390252874,
+      "cls_interaction_l2": 0.008363549553318635,
+      "fused_interaction_l2": 0.009073243027305382,
+      "fused_interaction_max_abs": 0.0017534249379829643,
+      "probability_interaction": 5.966904474065658e-08,
+      "abs_probability_interaction": 3.6847133665008748e-06,
+      "current_probability_correct_minus_swapped": 5.368083873961834e-07,
+      "factual_brier_swapped_minus_correct": 6.37291795998704e-07,
+      "factual_mse_swapped_minus_correct": 2.583875205945766e-08,
+      "prediction_endpoint_interaction_l2": 0.007469613447762117
+    },
+    "ranges": {
+      "old_state_swap_l2": [
+        0.0,
+        2209.794189453125
+      ],
+      "gain_swap_l2": [
+        0.0,
+        26.333801475630583
+      ],
+      "cls_interaction_l2": [
+        0.0,
+        0.2584207242975161
+      ],
+      "fused_interaction_l2": [
+        0.0,
+        0.3097457291478225
+      ],
+      "fused_interaction_max_abs": [
+        0.0,
+        0.06282663345336914
+      ],
+      "probability_interaction": [
+        -0.00016151368618011475,
+        0.0002155005931854248
+      ],
+      "abs_probability_interaction": [
+        0.0,
+        0.0002155005931854248
+      ],
+      "current_probability_correct_minus_swapped": [
+        -0.0002601742744445801,
+        0.00036787986755371094
+      ],
+      "factual_brier_swapped_minus_correct": [
+        -0.00013390308304384035,
+        0.00046489694003071236
+      ],
+      "factual_mse_swapped_minus_correct": [
+        -0.011694152058532525,
+        0.011686753310228504
+      ],
+      "prediction_endpoint_interaction_l2": [
+        0.0,
+        0.41851063370188657
+      ]
+    },
+    "factual_correct_brier": 0.10320798703006392,
+    "factual_swapped_brier": 0.10320862432185993,
+    "factual_brier_correct_better_rows": 1320,
+    "factual_brier_equal_rows": 385,
+    "exactly_zero_fused_interaction_rows": 64
+  },
+  "by_episode": {
+    "48": {
+      "rows": 1504,
+      "source_episodes": 1,
+      "distinct_activity_pairs": 32,
+      "means": {
+        "old_state_swap_l2": 180.6918345190426,
+        "gain_swap_l2": 1.3770180455251744,
+        "cls_interaction_l2": 0.0069077888884729296,
+        "fused_interaction_l2": 0.0073626675295629974,
+        "fused_interaction_max_abs": 0.00141183968801844,
+        "probability_interaction": 2.273616004497447e-07,
+        "abs_probability_interaction": 3.896217713964746e-06,
+        "current_probability_correct_minus_swapped": 8.842412461625769e-07,
+        "factual_brier_swapped_minus_correct": 1.1536297661554914e-06,
+        "factual_mse_swapped_minus_correct": 1.0828190479094928e-07,
+        "prediction_endpoint_interaction_l2": 0.009489781579925465
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          0.0,
+          2004.505126953125
+        ],
+        "gain_swap_l2": [
+          0.0,
+          23.741441522644134
+        ],
+        "cls_interaction_l2": [
+          0.0,
+          0.24146326879562421
+        ],
+        "fused_interaction_l2": [
+          0.0,
+          0.2790999128046587
+        ],
+        "fused_interaction_max_abs": [
+          0.0,
+          0.05106163024902344
+        ],
+        "probability_interaction": [
+          -0.00016151368618011475,
+          0.0002155005931854248
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          0.0002155005931854248
+        ],
+        "current_probability_correct_minus_swapped": [
+          -0.0002601742744445801,
+          0.00036787986755371094
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -0.00013390308304384035,
+          0.00046489694003071236
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.011694152058532525,
+          0.011686753310228504
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0,
+          0.41851063370188657
+        ]
+      },
+      "factual_correct_brier": 0.11994739895528529,
+      "factual_swapped_brier": 0.11994855258505145,
+      "factual_brier_correct_better_rows": 681,
+      "factual_brier_equal_rows": 133,
+      "exactly_zero_fused_interaction_rows": 32
+    },
+    "49": {
+      "rows": 1504,
+      "source_episodes": 1,
+      "distinct_activity_pairs": 32,
+      "means": {
+        "old_state_swap_l2": 183.30170178215238,
+        "gain_swap_l2": 1.4835290325254005,
+        "cls_interaction_l2": 0.00981931021816434,
+        "fused_interaction_l2": 0.010783818525047766,
+        "fused_interaction_max_abs": 0.0020950101879474883,
+        "probability_interaction": -1.0802351096843151e-07,
+        "abs_probability_interaction": 3.4732090190370033e-06,
+        "current_probability_correct_minus_swapped": 1.8937552862978996e-07,
+        "factual_brier_swapped_minus_correct": 1.2095382584191662e-07,
+        "factual_mse_swapped_minus_correct": -5.660440067203396e-08,
+        "prediction_endpoint_interaction_l2": 0.005449445315598769
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          0.0,
+          2209.794189453125
+        ],
+        "gain_swap_l2": [
+          0.0,
+          26.333801475630583
+        ],
+        "cls_interaction_l2": [
+          0.0,
+          0.2584207242975161
+        ],
+        "fused_interaction_l2": [
+          0.0,
+          0.3097457291478225
+        ],
+        "fused_interaction_max_abs": [
+          0.0,
+          0.06282663345336914
+        ],
+        "probability_interaction": [
+          -0.00011011958122253418,
+          0.00015088915824890137
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          0.00015088915824890137
+        ],
+        "current_probability_correct_minus_swapped": [
+          -0.00018525123596191406,
+          0.0001459866762161255
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -6.805233188367232e-05,
+          0.0001152610805776888
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0075414052544692245,
+          0.00753302865744554
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0,
+          0.3378899551890706
+        ]
+      },
+      "factual_correct_brier": 0.08646857510484257,
+      "factual_swapped_brier": 0.0864686960586684,
+      "factual_brier_correct_better_rows": 639,
+      "factual_brier_equal_rows": 252,
+      "exactly_zero_fused_interaction_rows": 32
+    }
+  },
+  "by_phase": {
+    "before_first_hit": {
+      "rows": 119,
+      "source_episodes": 1,
+      "distinct_activity_pairs": 3,
+      "means": {
+        "old_state_swap_l2": 241.0021308930982,
+        "gain_swap_l2": 2.409016903811908,
+        "cls_interaction_l2": 0.012235615624514294,
+        "fused_interaction_l2": 0.013130261235134064,
+        "fused_interaction_max_abs": 0.0025155049036530886,
+        "probability_interaction": 5.1918650875572396e-06,
+        "abs_probability_interaction": 8.186121948626864e-06,
+        "current_probability_correct_minus_swapped": 1.2568315538037724e-05,
+        "factual_brier_swapped_minus_correct": 1.6388737899958922e-05,
+        "factual_mse_swapped_minus_correct": 0.0003307080706759654,
+        "prediction_endpoint_interaction_l2": 0.01695151356577529
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          0.0,
+          2004.505126953125
+        ],
+        "gain_swap_l2": [
+          0.0,
+          23.73446918929376
+        ],
+        "cls_interaction_l2": [
+          0.0,
+          0.24136316491103135
+        ],
+        "fused_interaction_l2": [
+          0.0,
+          0.2789761288289399
+        ],
+        "fused_interaction_max_abs": [
+          0.0,
+          0.0510563850402832
+        ],
+        "probability_interaction": [
+          -3.254413604736328e-05,
+          0.0002155005931854248
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          0.0002155005931854248
+        ],
+        "current_probability_correct_minus_swapped": [
+          -3.635883331298828e-05,
+          0.00036787986755371094
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -4.6924842536100186e-05,
+          0.00046489694003071236
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.001971614154903656,
+          0.011686753310228504
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0,
+          0.4183541864349262
+        ]
+      },
+      "factual_correct_brier": 0.46400336147027094,
+      "factual_swapped_brier": 0.464019750208171,
+      "factual_brier_correct_better_rows": 49,
+      "factual_brier_equal_rows": 12,
+      "exactly_zero_fused_interaction_rows": 3
+    },
+    "first_hit_at_read": {
+      "rows": 1,
+      "source_episodes": 1,
+      "distinct_activity_pairs": 1,
+      "means": {
+        "old_state_swap_l2": 118.0091323852539,
+        "gain_swap_l2": 0.11451002367029972,
+        "cls_interaction_l2": 0.0003160666903835786,
+        "fused_interaction_l2": 0.00028456561377257077,
+        "fused_interaction_max_abs": 5.817413330078125e-05,
+        "probability_interaction": 1.4901161193847656e-07,
+        "abs_probability_interaction": 1.4901161193847656e-07,
+        "current_probability_correct_minus_swapped": -1.4901161193847656e-07,
+        "factual_brier_swapped_minus_correct": -2.0323871918748182e-07,
+        "factual_mse_swapped_minus_correct": 3.7400265795461962e-06,
+        "prediction_endpoint_interaction_l2": 0.00016991901931509516
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          118.0091323852539,
+          118.0091323852539
+        ],
+        "gain_swap_l2": [
+          0.11451002367029972,
+          0.11451002367029972
+        ],
+        "cls_interaction_l2": [
+          0.0003160666903835786,
+          0.0003160666903835786
+        ],
+        "fused_interaction_l2": [
+          0.00028456561377257077,
+          0.00028456561377257077
+        ],
+        "fused_interaction_max_abs": [
+          5.817413330078125e-05,
+          5.817413330078125e-05
+        ],
+        "probability_interaction": [
+          1.4901161193847656e-07,
+          1.4901161193847656e-07
+        ],
+        "abs_probability_interaction": [
+          1.4901161193847656e-07,
+          1.4901161193847656e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.4901161193847656e-07,
+          -1.4901161193847656e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -2.0323871918748182e-07,
+          -2.0323871918748182e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          3.7400265795461962e-06,
+          3.7400265795461962e-06
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.00016991901931509516,
+          0.00016991901931509516
+        ]
+      },
+      "factual_correct_brier": 0.4650640579234846,
+      "factual_swapped_brier": 0.4650638546847654,
+      "factual_brier_correct_better_rows": 0,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "after_first_hit": {
+      "rows": 21,
+      "source_episodes": 1,
+      "distinct_activity_pairs": 1,
+      "means": {
+        "old_state_swap_l2": 370.98802984328495,
+        "gain_swap_l2": 0.3944795571216697,
+        "cls_interaction_l2": 0.001624188451581042,
+        "fused_interaction_l2": 0.0015025408683804278,
+        "fused_interaction_max_abs": 0.0002726075195130848,
+        "probability_interaction": -4.498731522333054e-07,
+        "abs_probability_interaction": 7.478963761102585e-07,
+        "current_probability_correct_minus_swapped": 7.351239522298177e-07,
+        "factual_brier_swapped_minus_correct": 1.044208638963558e-06,
+        "factual_mse_swapped_minus_correct": 6.720989271521585e-06,
+        "prediction_endpoint_interaction_l2": 0.0012920896080686314
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          129.58880615234375,
+          787.5835571289062
+        ],
+        "gain_swap_l2": [
+          0.13350511655040462,
+          0.9036473371861586
+        ],
+        "cls_interaction_l2": [
+          0.00016458699882684365,
+          0.004455078001318459
+        ],
+        "fused_interaction_l2": [
+          0.0001387002880989984,
+          0.0036053704432428553
+        ],
+        "fused_interaction_max_abs": [
+          2.4646520614624023e-05,
+          0.00069427490234375
+        ],
+        "probability_interaction": [
+          -4.559755325317383e-06,
+          7.450580596923828e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          4.559755325317383e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -8.642673492431641e-07,
+          2.5033950805664062e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.2148788721688675e-06,
+          3.560654725731638e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.00011032697171908801,
+          0.00015365290259261588
+        ],
+        "prediction_endpoint_interaction_l2": [
+          2.0302430714075313e-05,
+          0.003134802915166955
+        ]
+      },
+      "factual_correct_brier": 0.49242051975414247,
+      "factual_swapped_brier": 0.49242156396278147,
+      "factual_brier_correct_better_rows": 15,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "never_hit_by_deadline": {
+      "rows": 2867,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 61,
+      "means": {
+        "old_state_swap_l2": 178.1856530385854,
+        "gain_swap_l2": 1.3976948772623725,
+        "cls_interaction_l2": 0.008255003408751889,
+        "fused_interaction_l2": 0.008963367985805328,
+        "fused_interaction_max_abs": 0.0017332313211981037,
+        "probability_interaction": -1.4965090137930086e-07,
+        "abs_probability_interaction": 3.5206189253706944e-06,
+        "current_probability_correct_minus_swapped": 3.62056117461956e-08,
+        "factual_brier_swapped_minus_correct": -1.918773297176757e-08,
+        "factual_mse_swapped_minus_correct": -1.3750058683476292e-05,
+        "prediction_endpoint_interaction_l2": 0.007123844902599382
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          0.0,
+          2209.794189453125
+        ],
+        "gain_swap_l2": [
+          0.0,
+          26.333801475630583
+        ],
+        "cls_interaction_l2": [
+          0.0,
+          0.2584207242975161
+        ],
+        "fused_interaction_l2": [
+          0.0,
+          0.3097457291478225
+        ],
+        "fused_interaction_max_abs": [
+          0.0,
+          0.06282663345336914
+        ],
+        "probability_interaction": [
+          -0.00016151368618011475,
+          0.00017276406288146973
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          0.00017276406288146973
+        ],
+        "current_probability_correct_minus_swapped": [
+          -0.0002601742744445801,
+          0.00023886561393737793
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -0.00013390308304384035,
+          0.0001152610805776888
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.011694152058532525,
+          0.011370033401228885
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0,
+          0.41851063370188657
+        ]
+      },
+      "factual_correct_brier": 0.08525543425138107,
+      "factual_swapped_brier": 0.0852554150636481,
+      "factual_brier_correct_better_rows": 1256,
+      "factual_brier_equal_rows": 373,
+      "exactly_zero_fused_interaction_rows": 61
+    }
+  },
+  "by_episode_and_phase": {
+    "48": {
+      "before_first_hit": {
+        "rows": 119,
+        "source_episodes": 1,
+        "distinct_activity_pairs": 3,
+        "means": {
+          "old_state_swap_l2": 241.0021308930982,
+          "gain_swap_l2": 2.409016903811908,
+          "cls_interaction_l2": 0.012235615624514294,
+          "fused_interaction_l2": 0.013130261235134064,
+          "fused_interaction_max_abs": 0.0025155049036530886,
+          "probability_interaction": 5.1918650875572396e-06,
+          "abs_probability_interaction": 8.186121948626864e-06,
+          "current_probability_correct_minus_swapped": 1.2568315538037724e-05,
+          "factual_brier_swapped_minus_correct": 1.6388737899958922e-05,
+          "factual_mse_swapped_minus_correct": 0.0003307080706759654,
+          "prediction_endpoint_interaction_l2": 0.01695151356577529
+        },
+        "ranges": {
+          "old_state_swap_l2": [
+            0.0,
+            2004.505126953125
+          ],
+          "gain_swap_l2": [
+            0.0,
+            23.73446918929376
+          ],
+          "cls_interaction_l2": [
+            0.0,
+            0.24136316491103135
+          ],
+          "fused_interaction_l2": [
+            0.0,
+            0.2789761288289399
+          ],
+          "fused_interaction_max_abs": [
+            0.0,
+            0.0510563850402832
+          ],
+          "probability_interaction": [
+            -3.254413604736328e-05,
+            0.0002155005931854248
+          ],
+          "abs_probability_interaction": [
+            0.0,
+            0.0002155005931854248
+          ],
+          "current_probability_correct_minus_swapped": [
+            -3.635883331298828e-05,
+            0.00036787986755371094
+          ],
+          "factual_brier_swapped_minus_correct": [
+            -4.6924842536100186e-05,
+            0.00046489694003071236
+          ],
+          "factual_mse_swapped_minus_correct": [
+            -0.001971614154903656,
+            0.011686753310228504
+          ],
+          "prediction_endpoint_interaction_l2": [
+            0.0,
+            0.4183541864349262
+          ]
+        },
+        "factual_correct_brier": 0.46400336147027094,
+        "factual_swapped_brier": 0.464019750208171,
+        "factual_brier_correct_better_rows": 49,
+        "factual_brier_equal_rows": 12,
+        "exactly_zero_fused_interaction_rows": 3
+      },
+      "first_hit_at_read": {
+        "rows": 1,
+        "source_episodes": 1,
+        "distinct_activity_pairs": 1,
+        "means": {
+          "old_state_swap_l2": 118.0091323852539,
+          "gain_swap_l2": 0.11451002367029972,
+          "cls_interaction_l2": 0.0003160666903835786,
+          "fused_interaction_l2": 0.00028456561377257077,
+          "fused_interaction_max_abs": 5.817413330078125e-05,
+          "probability_interaction": 1.4901161193847656e-07,
+          "abs_probability_interaction": 1.4901161193847656e-07,
+          "current_probability_correct_minus_swapped": -1.4901161193847656e-07,
+          "factual_brier_swapped_minus_correct": -2.0323871918748182e-07,
+          "factual_mse_swapped_minus_correct": 3.7400265795461962e-06,
+          "prediction_endpoint_interaction_l2": 0.00016991901931509516
+        },
+        "ranges": {
+          "old_state_swap_l2": [
+            118.0091323852539,
+            118.0091323852539
+          ],
+          "gain_swap_l2": [
+            0.11451002367029972,
+            0.11451002367029972
+          ],
+          "cls_interaction_l2": [
+            0.0003160666903835786,
+            0.0003160666903835786
+          ],
+          "fused_interaction_l2": [
+            0.00028456561377257077,
+            0.00028456561377257077
+          ],
+          "fused_interaction_max_abs": [
+            5.817413330078125e-05,
+            5.817413330078125e-05
+          ],
+          "probability_interaction": [
+            1.4901161193847656e-07,
+            1.4901161193847656e-07
+          ],
+          "abs_probability_interaction": [
+            1.4901161193847656e-07,
+            1.4901161193847656e-07
+          ],
+          "current_probability_correct_minus_swapped": [
+            -1.4901161193847656e-07,
+            -1.4901161193847656e-07
+          ],
+          "factual_brier_swapped_minus_correct": [
+            -2.0323871918748182e-07,
+            -2.0323871918748182e-07
+          ],
+          "factual_mse_swapped_minus_correct": [
+            3.7400265795461962e-06,
+            3.7400265795461962e-06
+          ],
+          "prediction_endpoint_interaction_l2": [
+            0.00016991901931509516,
+            0.00016991901931509516
+          ]
+        },
+        "factual_correct_brier": 0.4650640579234846,
+        "factual_swapped_brier": 0.4650638546847654,
+        "factual_brier_correct_better_rows": 0,
+        "factual_brier_equal_rows": 0,
+        "exactly_zero_fused_interaction_rows": 0
+      },
+      "after_first_hit": {
+        "rows": 21,
+        "source_episodes": 1,
+        "distinct_activity_pairs": 1,
+        "means": {
+          "old_state_swap_l2": 370.98802984328495,
+          "gain_swap_l2": 0.3944795571216697,
+          "cls_interaction_l2": 0.001624188451581042,
+          "fused_interaction_l2": 0.0015025408683804278,
+          "fused_interaction_max_abs": 0.0002726075195130848,
+          "probability_interaction": -4.498731522333054e-07,
+          "abs_probability_interaction": 7.478963761102585e-07,
+          "current_probability_correct_minus_swapped": 7.351239522298177e-07,
+          "factual_brier_swapped_minus_correct": 1.044208638963558e-06,
+          "factual_mse_swapped_minus_correct": 6.720989271521585e-06,
+          "prediction_endpoint_interaction_l2": 0.0012920896080686314
+        },
+        "ranges": {
+          "old_state_swap_l2": [
+            129.58880615234375,
+            787.5835571289062
+          ],
+          "gain_swap_l2": [
+            0.13350511655040462,
+            0.9036473371861586
+          ],
+          "cls_interaction_l2": [
+            0.00016458699882684365,
+            0.004455078001318459
+          ],
+          "fused_interaction_l2": [
+            0.0001387002880989984,
+            0.0036053704432428553
+          ],
+          "fused_interaction_max_abs": [
+            2.4646520614624023e-05,
+            0.00069427490234375
+          ],
+          "probability_interaction": [
+            -4.559755325317383e-06,
+            7.450580596923828e-07
+          ],
+          "abs_probability_interaction": [
+            0.0,
+            4.559755325317383e-06
+          ],
+          "current_probability_correct_minus_swapped": [
+            -8.642673492431641e-07,
+            2.5033950805664062e-06
+          ],
+          "factual_brier_swapped_minus_correct": [
+            -1.2148788721688675e-06,
+            3.560654725731638e-06
+          ],
+          "factual_mse_swapped_minus_correct": [
+            -0.00011032697171908801,
+            0.00015365290259261588
+          ],
+          "prediction_endpoint_interaction_l2": [
+            2.0302430714075313e-05,
+            0.003134802915166955
+          ]
+        },
+        "factual_correct_brier": 0.49242051975414247,
+        "factual_swapped_brier": 0.49242156396278147,
+        "factual_brier_correct_better_rows": 15,
+        "factual_brier_equal_rows": 0,
+        "exactly_zero_fused_interaction_rows": 0
+      },
+      "never_hit_by_deadline": {
+        "rows": 1363,
+        "source_episodes": 1,
+        "distinct_activity_pairs": 29,
+        "means": {
+          "old_state_swap_l2": 172.54035787327012,
+          "gain_swap_l2": 1.3029813266273071,
+          "cls_interaction_l2": 0.006528871756986428,
+          "fused_interaction_l2": 0.0069545949769860855,
+          "fused_interaction_max_abs": 0.0013340270544401618,
+          "probability_interaction": -1.9558457355681185e-07,
+          "abs_probability_interaction": 3.572933304773388e-06,
+          "current_probability_correct_minus_swapped": -1.3280946895294302e-07,
+          "factual_brier_swapped_minus_correct": -1.738266944213501e-07,
+          "factual_mse_swapped_minus_correct": -2.8860077202432715e-05,
+          "prediction_endpoint_interaction_l2": 0.008971458239979371
+        },
+        "ranges": {
+          "old_state_swap_l2": [
+            0.0,
+            2004.505126953125
+          ],
+          "gain_swap_l2": [
+            0.0,
+            23.741441522644134
+          ],
+          "cls_interaction_l2": [
+            0.0,
+            0.24146326879562421
+          ],
+          "fused_interaction_l2": [
+            0.0,
+            0.2790999128046587
+          ],
+          "fused_interaction_max_abs": [
+            0.0,
+            0.05106163024902344
+          ],
+          "probability_interaction": [
+            -0.00016151368618011475,
+            0.00017276406288146973
+          ],
+          "abs_probability_interaction": [
+            0.0,
+            0.00017276406288146973
+          ],
+          "current_probability_correct_minus_swapped": [
+            -0.0002601742744445801,
+            0.00023886561393737793
+          ],
+          "factual_brier_swapped_minus_correct": [
+            -0.00013390308304384035,
+            0.00011282363251652328
+          ],
+          "factual_mse_swapped_minus_correct": [
+            -0.011694152058532525,
+            0.011370033401228885
+          ],
+          "prediction_endpoint_interaction_l2": [
+            0.0,
+            0.41851063370188657
+          ]
+        },
+        "factual_correct_brier": 0.08391679606825116,
+        "factual_swapped_brier": 0.08391662224155676,
+        "factual_brier_correct_better_rows": 617,
+        "factual_brier_equal_rows": 121,
+        "exactly_zero_fused_interaction_rows": 29
+      }
+    },
+    "49": {
+      "before_first_hit": {
+        "rows": 0,
+        "source_episodes": 0,
+        "distinct_activity_pairs": 0
+      },
+      "first_hit_at_read": {
+        "rows": 0,
+        "source_episodes": 0,
+        "distinct_activity_pairs": 0
+      },
+      "after_first_hit": {
+        "rows": 0,
+        "source_episodes": 0,
+        "distinct_activity_pairs": 0
+      },
+      "never_hit_by_deadline": {
+        "rows": 1504,
+        "source_episodes": 1,
+        "distinct_activity_pairs": 32,
+        "means": {
+          "old_state_swap_l2": 183.30170178215238,
+          "gain_swap_l2": 1.4835290325254005,
+          "cls_interaction_l2": 0.00981931021816434,
+          "fused_interaction_l2": 0.010783818525047766,
+          "fused_interaction_max_abs": 0.0020950101879474883,
+          "probability_interaction": -1.0802351096843151e-07,
+          "abs_probability_interaction": 3.4732090190370033e-06,
+          "current_probability_correct_minus_swapped": 1.8937552862978996e-07,
+          "factual_brier_swapped_minus_correct": 1.2095382584191662e-07,
+          "factual_mse_swapped_minus_correct": -5.660440067203396e-08,
+          "prediction_endpoint_interaction_l2": 0.005449445315598769
+        },
+        "ranges": {
+          "old_state_swap_l2": [
+            0.0,
+            2209.794189453125
+          ],
+          "gain_swap_l2": [
+            0.0,
+            26.333801475630583
+          ],
+          "cls_interaction_l2": [
+            0.0,
+            0.2584207242975161
+          ],
+          "fused_interaction_l2": [
+            0.0,
+            0.3097457291478225
+          ],
+          "fused_interaction_max_abs": [
+            0.0,
+            0.06282663345336914
+          ],
+          "probability_interaction": [
+            -0.00011011958122253418,
+            0.00015088915824890137
+          ],
+          "abs_probability_interaction": [
+            0.0,
+            0.00015088915824890137
+          ],
+          "current_probability_correct_minus_swapped": [
+            -0.00018525123596191406,
+            0.0001459866762161255
+          ],
+          "factual_brier_swapped_minus_correct": [
+            -6.805233188367232e-05,
+            0.0001152610805776888
+          ],
+          "factual_mse_swapped_minus_correct": [
+            -0.0075414052544692245,
+            0.00753302865744554
+          ],
+          "prediction_endpoint_interaction_l2": [
+            0.0,
+            0.3378899551890706
+          ]
+        },
+        "factual_correct_brier": 0.08646857510484257,
+        "factual_swapped_brier": 0.0864686960586684,
+        "factual_brier_correct_better_rows": 639,
+        "factual_brier_equal_rows": 252,
+        "exactly_zero_fused_interaction_rows": 32
+      }
+    }
+  },
+  "by_raw": {
+    "5": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 0.0,
+        "gain_swap_l2": 0.0,
+        "cls_interaction_l2": 0.0,
+        "fused_interaction_l2": 0.0,
+        "fused_interaction_max_abs": 0.0,
+        "probability_interaction": 0.0,
+        "abs_probability_interaction": 0.0,
+        "current_probability_correct_minus_swapped": 0.0,
+        "factual_brier_swapped_minus_correct": 0.0,
+        "factual_mse_swapped_minus_correct": 0.0,
+        "prediction_endpoint_interaction_l2": 0.0
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          0.0,
+          0.0
+        ],
+        "gain_swap_l2": [
+          0.0,
+          0.0
+        ],
+        "cls_interaction_l2": [
+          0.0,
+          0.0
+        ],
+        "fused_interaction_l2": [
+          0.0,
+          0.0
+        ],
+        "fused_interaction_max_abs": [
+          0.0,
+          0.0
+        ],
+        "probability_interaction": [
+          0.0,
+          0.0
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          0.0
+        ],
+        "current_probability_correct_minus_swapped": [
+          0.0,
+          0.0
+        ],
+        "factual_brier_swapped_minus_correct": [
+          0.0,
+          0.0
+        ],
+        "factual_mse_swapped_minus_correct": [
+          0.0,
+          0.0
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0,
+          0.0
+        ]
+      },
+      "factual_correct_brier": 0.10705334478236127,
+      "factual_swapped_brier": 0.10705334478236127,
+      "factual_brier_correct_better_rows": 0,
+      "factual_brier_equal_rows": 64,
+      "exactly_zero_fused_interaction_rows": 64
+    },
+    "10": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 2.0731719713658094,
+        "gain_swap_l2": 0.002249270261483493,
+        "cls_interaction_l2": 9.499946099738503e-06,
+        "fused_interaction_l2": 1.5054769175893444e-05,
+        "fused_interaction_max_abs": 2.963643055409193e-06,
+        "probability_interaction": -2.7939677238464355e-09,
+        "abs_probability_interaction": 3.166496753692627e-08,
+        "current_probability_correct_minus_swapped": -2.561137080192566e-09,
+        "factual_brier_swapped_minus_correct": 4.0494986149053336e-09,
+        "factual_mse_swapped_minus_correct": -5.9315643344964863e-08,
+        "prediction_endpoint_interaction_l2": 6.0854207252580356e-05
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          0.9759134650230408,
+          2.669313669204712
+        ],
+        "gain_swap_l2": [
+          0.0004676970676268349,
+          0.006541095048294041
+        ],
+        "cls_interaction_l2": [
+          2.070688894782357e-06,
+          3.6282957081601976e-05
+        ],
+        "fused_interaction_l2": [
+          5.260324754213605e-06,
+          5.415117680774469e-05
+        ],
+        "fused_interaction_max_abs": [
+          9.5367431640625e-07,
+          1.0371208190917969e-05
+        ],
+        "probability_interaction": [
+          -1.4901161193847656e-07,
+          1.1920928955078125e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.4901161193847656e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.1920928955078125e-07,
+          5.960464477539063e-08
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -3.9791832051605525e-08,
+          8.254669836560424e-08
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -1.3579133777419372e-06,
+          9.563520358968347e-07
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.0974629070896962e-05,
+          0.0002263757188431385
+        ]
+      },
+      "factual_correct_brier": 0.10778149674675762,
+      "factual_swapped_brier": 0.10778150079625623,
+      "factual_brier_correct_better_rows": 20,
+      "factual_brier_equal_rows": 30,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "15": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 4.217933941632509,
+        "gain_swap_l2": 0.00467828900096998,
+        "cls_interaction_l2": 2.077550373597414e-05,
+        "fused_interaction_l2": 2.799193600632442e-05,
+        "fused_interaction_max_abs": 5.1286187954247e-06,
+        "probability_interaction": -5.587935447692871e-09,
+        "abs_probability_interaction": 3.67872416973114e-08,
+        "current_probability_correct_minus_swapped": 3.259629011154175e-09,
+        "factual_brier_swapped_minus_correct": -4.31761067870573e-09,
+        "factual_mse_swapped_minus_correct": -6.07500926135332e-08,
+        "prediction_endpoint_interaction_l2": 6.007667300753062e-05
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          1.9161754846572876,
+          5.438246250152588
+        ],
+        "gain_swap_l2": [
+          0.0009386473778901495,
+          0.01424880168485813
+        ],
+        "cls_interaction_l2": [
+          3.6107235089887015e-06,
+          6.865698963917058e-05
+        ],
+        "fused_interaction_l2": [
+          6.066973299997581e-06,
+          9.327489015119097e-05
+        ],
+        "fused_interaction_max_abs": [
+          1.2516975402832031e-06,
+          1.6048550605773926e-05
+        ],
+        "probability_interaction": [
+          -1.7881393432617188e-07,
+          1.4901161193847656e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.7881393432617188e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -5.960464477539063e-08,
+          1.043081283569336e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -7.189283479647202e-08,
+          4.810091525087046e-08
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -2.186967118067429e-06,
+          2.2971424690210185e-06
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.4539173567989423e-05,
+          0.0001589209908354788
+        ]
+      },
+      "factual_correct_brier": 0.10752131664571535,
+      "factual_swapped_brier": 0.10752131232810466,
+      "factual_brier_correct_better_rows": 15,
+      "factual_brier_equal_rows": 30,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "20": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 6.370890364050865,
+        "gain_swap_l2": 0.007297448633503047,
+        "cls_interaction_l2": 6.387004262429221e-05,
+        "fused_interaction_l2": 7.865565554768636e-05,
+        "fused_interaction_max_abs": 1.4838995411992073e-05,
+        "probability_interaction": -2.3283064365386963e-10,
+        "abs_probability_interaction": 4.1211023926734924e-08,
+        "current_probability_correct_minus_swapped": -1.6298145055770874e-09,
+        "factual_brier_swapped_minus_correct": 7.582709633802143e-10,
+        "factual_mse_swapped_minus_correct": 4.38157114254073e-08,
+        "prediction_endpoint_interaction_l2": 6.525741077393035e-05
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          2.8992152214050293,
+          8.30115795135498
+        ],
+        "gain_swap_l2": [
+          0.001737933606154916,
+          0.022253272587814496
+        ],
+        "cls_interaction_l2": [
+          1.6132927987636906e-05,
+          0.00024065564414682333
+        ],
+        "fused_interaction_l2": [
+          1.5562559287117535e-05,
+          0.0002930171564324243
+        ],
+        "fused_interaction_max_abs": [
+          3.4570693969726562e-06,
+          5.626678466796875e-05
+        ],
+        "probability_interaction": [
+          -1.1920928955078125e-07,
+          2.086162567138672e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          2.086162567138672e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.1920928955078125e-07,
+          5.960464477539063e-08
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -4.5048725638707765e-08,
+          6.339590186144051e-08
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -4.962520625151345e-06,
+          5.405027569904686e-06
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.140621311585597e-05,
+          0.00021705179829980468
+        ]
+      },
+      "factual_correct_brier": 0.11169876181683575,
+      "factual_swapped_brier": 0.11169876257510672,
+      "factual_brier_correct_better_rows": 17,
+      "factual_brier_equal_rows": 29,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "25": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 8.470514565706253,
+        "gain_swap_l2": 0.010575747173959059,
+        "cls_interaction_l2": 3.274020534293194e-05,
+        "fused_interaction_l2": 3.8474344993641346e-05,
+        "fused_interaction_max_abs": 7.520546205341816e-06,
+        "probability_interaction": -2.3283064365386963e-10,
+        "abs_probability_interaction": 5.192123353481293e-08,
+        "current_probability_correct_minus_swapped": -4.656612873077393e-10,
+        "factual_brier_swapped_minus_correct": -1.3856903888220806e-09,
+        "factual_mse_swapped_minus_correct": 1.7173522351074388e-07,
+        "prediction_endpoint_interaction_l2": 6.220442535567793e-05
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          3.7429046630859375,
+          11.077471733093262
+        ],
+        "gain_swap_l2": [
+          0.0019044163161562556,
+          0.03239530401697334
+        ],
+        "cls_interaction_l2": [
+          2.665135044547753e-06,
+          0.0001272351982409717
+        ],
+        "fused_interaction_l2": [
+          6.7539954884305195e-06,
+          0.00013866143239797755
+        ],
+        "fused_interaction_max_abs": [
+          1.3113021850585938e-06,
+          3.266334533691406e-05
+        ],
+        "probability_interaction": [
+          -2.086162567138672e-07,
+          2.384185791015625e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          2.384185791015625e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.1920928955078125e-07,
+          8.940696716308594e-08
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -7.298245563447381e-08,
+          7.46735722145786e-08
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -4.7126556496079886e-06,
+          4.628679661222712e-06
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.2341916275482075e-05,
+          0.00015762598967714465
+        ]
+      },
+      "factual_correct_brier": 0.10745915990062864,
+      "factual_swapped_brier": 0.10745915851493826,
+      "factual_brier_correct_better_rows": 21,
+      "factual_brier_equal_rows": 20,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "30": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 10.600860849022865,
+        "gain_swap_l2": 0.014306807236108643,
+        "cls_interaction_l2": 3.8885631273449616e-05,
+        "fused_interaction_l2": 4.542637270950489e-05,
+        "fused_interaction_max_abs": 8.768111001700163e-06,
+        "probability_interaction": -1.5366822481155396e-08,
+        "abs_probability_interaction": 5.960464477539063e-08,
+        "current_probability_correct_minus_swapped": -2.0721927285194397e-08,
+        "factual_brier_swapped_minus_correct": 6.406903504257988e-09,
+        "factual_mse_swapped_minus_correct": -2.480719739367948e-07,
+        "prediction_endpoint_interaction_l2": 6.860715300484256e-05
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          4.637976169586182,
+          13.877923965454102
+        ],
+        "gain_swap_l2": [
+          0.002026924844980627,
+          0.04417719098528394
+        ],
+        "cls_interaction_l2": [
+          6.016061797574637e-06,
+          9.794837063789171e-05
+        ],
+        "fused_interaction_l2": [
+          7.534095935379985e-06,
+          0.00012370714662349175
+        ],
+        "fused_interaction_max_abs": [
+          1.6689300537109375e-06,
+          2.250075340270996e-05
+        ],
+        "probability_interaction": [
+          -1.7881393432617188e-07,
+          1.7881393432617188e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.7881393432617188e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -2.086162567138672e-07,
+          2.2351741790771484e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.831699814047738e-07,
+          1.3094728057438942e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -1.556321630435953e-05,
+          1.2903498855632023e-05
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.3596186344444283e-05,
+          0.00022919445338253836
+        ]
+      },
+      "factual_correct_brier": 0.10351840025610529,
+      "factual_swapped_brier": 0.10351840666300878,
+      "factual_brier_correct_better_rows": 31,
+      "factual_brier_equal_rows": 10,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "35": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 12.81873519718647,
+        "gain_swap_l2": 0.019248182796194502,
+        "cls_interaction_l2": 8.894179361904238e-05,
+        "fused_interaction_l2": 9.471439463381696e-05,
+        "fused_interaction_max_abs": 1.9049388356506824e-05,
+        "probability_interaction": -1.4202669262886047e-08,
+        "abs_probability_interaction": 4.7264620661735535e-08,
+        "current_probability_correct_minus_swapped": -1.1641532182693481e-08,
+        "factual_brier_swapped_minus_correct": 3.588768032747325e-10,
+        "factual_mse_swapped_minus_correct": -1.8226837572837135e-07,
+        "prediction_endpoint_interaction_l2": 6.79975409673313e-05
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          5.546685695648193,
+          16.64297866821289
+        ],
+        "gain_swap_l2": [
+          0.003030900874696089,
+          0.056426701528594386
+        ],
+        "cls_interaction_l2": [
+          1.2907075461795855e-05,
+          0.00021370150404611618
+        ],
+        "fused_interaction_l2": [
+          1.355877746474017e-05,
+          0.00024289274259553775
+        ],
+        "fused_interaction_max_abs": [
+          2.86102294921875e-06,
+          5.817413330078125e-05
+        ],
+        "probability_interaction": [
+          -1.6391277313232422e-07,
+          1.4901161193847656e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.6391277313232422e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -2.682209014892578e-07,
+          1.4901161193847656e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.8353116804092906e-07,
+          1.261312734257558e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -6.661215396941422e-06,
+          6.684507241561111e-06
+        ],
+        "prediction_endpoint_interaction_l2": [
+          9.344368558866215e-06,
+          0.0002961641890150182
+        ]
+      },
+      "factual_correct_brier": 0.1080590663339036,
+      "factual_swapped_brier": 0.10805906669278041,
+      "factual_brier_correct_better_rows": 22,
+      "factual_brier_equal_rows": 17,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "40": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 15.178854569792747,
+        "gain_swap_l2": 0.023739229211486447,
+        "cls_interaction_l2": 7.856058606895379e-05,
+        "fused_interaction_l2": 0.00010990810708128045,
+        "fused_interaction_max_abs": 1.9443337805569172e-05,
+        "probability_interaction": -1.4202669262886047e-08,
+        "abs_probability_interaction": 7.101334631443024e-08,
+        "current_probability_correct_minus_swapped": -2.3050233721733093e-08,
+        "factual_brier_swapped_minus_correct": 4.3510823763415196e-10,
+        "factual_mse_swapped_minus_correct": 2.697800482748952e-08,
+        "prediction_endpoint_interaction_l2": 6.922987111430945e-05
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          6.464663505554199,
+          19.651472091674805
+        ],
+        "gain_swap_l2": [
+          0.0026110398346890214,
+          0.07159534741343046
+        ],
+        "cls_interaction_l2": [
+          2.8422674919750368e-06,
+          0.00039420472210660064
+        ],
+        "fused_interaction_l2": [
+          7.037305091318915e-06,
+          0.0006195857119656327
+        ],
+        "fused_interaction_max_abs": [
+          1.430511474609375e-06,
+          0.0001081228256225586
+        ],
+        "probability_interaction": [
+          -3.2782554626464844e-07,
+          1.7881393432617188e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          3.2782554626464844e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -3.427267074584961e-07,
+          2.086162567138672e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -3.9879081281668505e-07,
+          2.423246137084334e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -9.617394096606002e-06,
+          7.519102804609545e-06
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.2925991051869773e-05,
+          0.0002532105817607868
+        ]
+      },
+      "factual_correct_brier": 0.1085976844125818,
+      "factual_swapped_brier": 0.10859768484769004,
+      "factual_brier_correct_better_rows": 29,
+      "factual_brier_equal_rows": 12,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "45": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 17.6304299980402,
+        "gain_swap_l2": 0.02977008930337472,
+        "cls_interaction_l2": 0.0001618891066316269,
+        "fused_interaction_l2": 0.0001320500727646531,
+        "fused_interaction_max_abs": 2.4834065698087215e-05,
+        "probability_interaction": -1.6996636986732483e-08,
+        "abs_probability_interaction": 7.28759914636612e-08,
+        "current_probability_correct_minus_swapped": -1.4435499906539917e-08,
+        "factual_brier_swapped_minus_correct": -1.7006696620414097e-08,
+        "factual_mse_swapped_minus_correct": 8.035413528485746e-08,
+        "prediction_endpoint_interaction_l2": 8.905433933035061e-05
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          7.37764310836792,
+          22.913053512573242
+        ],
+        "gain_swap_l2": [
+          0.00375221308024186,
+          0.08855533105169577
+        ],
+        "cls_interaction_l2": [
+          7.216521597861676e-06,
+          0.0008345038883582617
+        ],
+        "fused_interaction_l2": [
+          1.0040668453664547e-05,
+          0.0006184731208575475
+        ],
+        "fused_interaction_max_abs": [
+          2.175569534301758e-06,
+          0.00011491775512695312
+        ],
+        "probability_interaction": [
+          -2.980232238769531e-07,
+          2.2351741790771484e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          2.980232238769531e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -8.940696716308594e-07,
+          8.642673492431641e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.008288740500518e-06,
+          7.004946489530539e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -9.114372366947343e-06,
+          1.2299045444641443e-05
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.1378497663412802e-05,
+          0.0003744087051312056
+        ]
+      },
+      "factual_correct_brier": 0.10458925387197444,
+      "factual_swapped_brier": 0.10458923686527782,
+      "factual_brier_correct_better_rows": 20,
+      "factual_brier_equal_rows": 18,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "50": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 20.243673354387283,
+        "gain_swap_l2": 0.037395773034709034,
+        "cls_interaction_l2": 0.00023527325546650815,
+        "fused_interaction_l2": 0.0003390421956009857,
+        "fused_interaction_max_abs": 6.47379201836884e-05,
+        "probability_interaction": -5.168840289115906e-08,
+        "abs_probability_interaction": 2.635642886161804e-07,
+        "current_probability_correct_minus_swapped": -5.3318217396736145e-08,
+        "factual_brier_swapped_minus_correct": -5.3146397633457854e-08,
+        "factual_mse_swapped_minus_correct": -6.039203042512709e-08,
+        "prediction_endpoint_interaction_l2": 0.00020923737371877362
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          8.425619125366211,
+          26.45512580871582
+        ],
+        "gain_swap_l2": [
+          0.0044981026686988085,
+          0.11113664263768953
+        ],
+        "cls_interaction_l2": [
+          1.993414106007434e-05,
+          0.0008538469845542796
+        ],
+        "fused_interaction_l2": [
+          2.728137065379169e-05,
+          0.0014744044761066208
+        ],
+        "fused_interaction_max_abs": [
+          5.0067901611328125e-06,
+          0.00029180943965911865
+        ],
+        "probability_interaction": [
+          -1.5497207641601562e-06,
+          1.1622905731201172e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.5497207641601562e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -2.562999725341797e-06,
+          1.9371509552001953e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -3.268685887292122e-06,
+          1.3945482209010152e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -2.6091680735529366e-05,
+          2.3680392397640304e-05
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.8662698829410608e-05,
+          0.0008157221123494276
+        ]
+      },
+      "factual_correct_brier": 0.1022725069610837,
+      "factual_swapped_brier": 0.10227245381468605,
+      "factual_brier_correct_better_rows": 20,
+      "factual_brier_equal_rows": 19,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "55": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 22.912025332450867,
+        "gain_swap_l2": 0.04586497364141302,
+        "cls_interaction_l2": 0.0002712836244173011,
+        "fused_interaction_l2": 0.0002918031968322134,
+        "fused_interaction_max_abs": 6.20054779574275e-05,
+        "probability_interaction": -2.514570951461792e-08,
+        "abs_probability_interaction": 1.4062970876693726e-07,
+        "current_probability_correct_minus_swapped": -2.3748725652694702e-08,
+        "factual_brier_swapped_minus_correct": -2.5949221243992682e-08,
+        "factual_mse_swapped_minus_correct": -2.8823098877431286e-07,
+        "prediction_endpoint_interaction_l2": 0.00017226983205212524
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          9.424023628234863,
+          30.091968536376953
+        ],
+        "gain_swap_l2": [
+          0.0038915832487533396,
+          0.13492079705336324
+        ],
+        "cls_interaction_l2": [
+          1.4600883277555702e-05,
+          0.0010195568157412142
+        ],
+        "fused_interaction_l2": [
+          1.942305915806159e-05,
+          0.0010031032911792738
+        ],
+        "fused_interaction_max_abs": [
+          3.039836883544922e-06,
+          0.0001881122589111328
+        ],
+        "probability_interaction": [
+          -8.046627044677734e-07,
+          4.6193599700927734e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          8.046627044677734e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.3113021850585938e-06,
+          8.940696716308594e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.6956812771695695e-06,
+          7.154958794330923e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -3.6210015639026594e-05,
+          3.441521824787408e-05
+        ],
+        "prediction_endpoint_interaction_l2": [
+          2.2015171229304517e-05,
+          0.0004890457406926319
+        ]
+      },
+      "factual_correct_brier": 0.10150986349069015,
+      "factual_swapped_brier": 0.1015098375414689,
+      "factual_brier_correct_better_rows": 30,
+      "factual_brier_equal_rows": 7,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "60": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 25.7273428440094,
+        "gain_swap_l2": 0.056429538785287184,
+        "cls_interaction_l2": 0.00024976353437259735,
+        "fused_interaction_l2": 0.00025409849642193656,
+        "fused_interaction_max_abs": 4.2409286834299564e-05,
+        "probability_interaction": 3.189779818058014e-08,
+        "abs_probability_interaction": 8.731149137020111e-08,
+        "current_probability_correct_minus_swapped": 3.958120942115784e-09,
+        "factual_brier_swapped_minus_correct": -4.593939268923708e-08,
+        "factual_mse_swapped_minus_correct": 6.010259335706425e-08,
+        "prediction_endpoint_interaction_l2": 0.0001862741811369545
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          10.483891487121582,
+          34.126216888427734
+        ],
+        "gain_swap_l2": [
+          0.0037217096129287504,
+          0.17197534068804793
+        ],
+        "cls_interaction_l2": [
+          5.292050062549228e-06,
+          0.0012245892910401272
+        ],
+        "fused_interaction_l2": [
+          7.164515841486585e-06,
+          0.0012178662079386515
+        ],
+        "fused_interaction_max_abs": [
+          1.5497207641601562e-06,
+          0.0001875758171081543
+        ],
+        "probability_interaction": [
+          -1.7881393432617188e-07,
+          2.682209014892578e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          2.682209014892578e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.1622905731201172e-06,
+          7.450580596923828e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.4847279752316922e-06,
+          4.66687912314967e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -2.4805125158011698e-05,
+          2.620422859073157e-05
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.3245377738141526e-05,
+          0.0008594770637257929
+        ]
+      },
+      "factual_correct_brier": 0.10281393696404201,
+      "factual_swapped_brier": 0.1028138910246493,
+      "factual_brier_correct_better_rows": 20,
+      "factual_brier_equal_rows": 9,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "65": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 28.767112225294113,
+        "gain_swap_l2": 0.06988067499579778,
+        "cls_interaction_l2": 0.0003526430786834438,
+        "fused_interaction_l2": 0.00034711873124930714,
+        "fused_interaction_max_abs": 6.211560685187578e-05,
+        "probability_interaction": 4.586763679981232e-08,
+        "abs_probability_interaction": 1.35740265250206e-07,
+        "current_probability_correct_minus_swapped": 1.83936208486557e-08,
+        "factual_brier_swapped_minus_correct": -6.847802319978613e-08,
+        "factual_mse_swapped_minus_correct": -2.2607981950677897e-07,
+        "prediction_endpoint_interaction_l2": 0.00037122650239953403
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          11.56028938293457,
+          38.467979431152344
+        ],
+        "gain_swap_l2": [
+          0.0044854133138894515,
+          0.21308280031695057
+        ],
+        "cls_interaction_l2": [
+          1.0956472221540947e-05,
+          0.0016416556231453351
+        ],
+        "fused_interaction_l2": [
+          1.7254799206294488e-05,
+          0.0015108270497934295
+        ],
+        "fused_interaction_max_abs": [
+          2.86102294921875e-06,
+          0.00025713443756103516
+        ],
+        "probability_interaction": [
+          -3.2782554626464844e-07,
+          5.364418029785156e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          5.364418029785156e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.6391277313232422e-06,
+          9.387731552124023e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -2.113523263069794e-06,
+          6.155883056635503e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -2.9102210750253654e-05,
+          3.075081196679541e-05
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.3144976954169865e-05,
+          0.0014442356650181964
+        ]
+      },
+      "factual_correct_brier": 0.1005395139904113,
+      "factual_swapped_brier": 0.1005394455123881,
+      "factual_brier_correct_better_rows": 20,
+      "factual_brier_equal_rows": 5,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "70": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 32.032570540905,
+        "gain_swap_l2": 0.08390884000451347,
+        "cls_interaction_l2": 0.0003635745099611962,
+        "fused_interaction_l2": 0.00033733331530998243,
+        "fused_interaction_max_abs": 6.208219565451145e-05,
+        "probability_interaction": -3.306195139884949e-08,
+        "abs_probability_interaction": 1.0477378964424133e-07,
+        "current_probability_correct_minus_swapped": -4.889443516731262e-08,
+        "factual_brier_swapped_minus_correct": -2.66450659314188e-08,
+        "factual_mse_swapped_minus_correct": -2.5328346313444744e-07,
+        "prediction_endpoint_interaction_l2": 0.0002635305814252892
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          12.7283935546875,
+          43.003353118896484
+        ],
+        "gain_swap_l2": [
+          0.004846317888514899,
+          0.25767275868405765
+        ],
+        "cls_interaction_l2": [
+          1.383078486005255e-05,
+          0.00172950983653885
+        ],
+        "fused_interaction_l2": [
+          1.571739721531039e-05,
+          0.001485788422765189
+        ],
+        "fused_interaction_max_abs": [
+          2.86102294921875e-06,
+          0.00026276707649230957
+        ],
+        "probability_interaction": [
+          -3.8743019104003906e-07,
+          2.980232238769531e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          3.8743019104003906e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.6093254089355469e-06,
+          8.195638656616211e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -2.065541465867682e-06,
+          5.773045508306041e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -1.8379821199454582e-05,
+          1.743873087156622e-05
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.2308557868005209e-05,
+          0.0008722515845421303
+        ]
+      },
+      "factual_correct_brier": 0.10230618771732454,
+      "factual_swapped_brier": 0.1023061610722586,
+      "factual_brier_correct_better_rows": 26,
+      "factual_brier_equal_rows": 16,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "75": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 35.55949741601944,
+        "gain_swap_l2": 0.10187842246911823,
+        "cls_interaction_l2": 0.0004903896521122113,
+        "fused_interaction_l2": 0.000594754497000569,
+        "fused_interaction_max_abs": 0.00010351475793868303,
+        "probability_interaction": -5.4249539971351624e-08,
+        "abs_probability_interaction": 1.525040715932846e-07,
+        "current_probability_correct_minus_swapped": -1.4435499906539917e-08,
+        "factual_brier_swapped_minus_correct": -2.173596243271181e-08,
+        "factual_mse_swapped_minus_correct": 1.1868638725466563e-07,
+        "prediction_endpoint_interaction_l2": 0.00033681951471690167
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          13.952425003051758,
+          48.03527069091797
+        ],
+        "gain_swap_l2": [
+          0.0059041439283335296,
+          0.3186578170280596
+        ],
+        "cls_interaction_l2": [
+          1.6536276803284865e-05,
+          0.0023357414659157033
+        ],
+        "fused_interaction_l2": [
+          2.7252171424980025e-05,
+          0.0026502116406737063
+        ],
+        "fused_interaction_max_abs": [
+          5.4836273193359375e-06,
+          0.00045812129974365234
+        ],
+        "probability_interaction": [
+          -7.450580596923828e-07,
+          6.258487701416016e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          7.450580596923828e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -8.046627044677734e-07,
+          4.917383193969727e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.03295382647417e-06,
+          2.650944423976398e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -1.3136531516466654e-05,
+          1.558234809573289e-05
+        ],
+        "prediction_endpoint_interaction_l2": [
+          2.4967726002725226e-05,
+          0.0016789122771281007
+        ]
+      },
+      "factual_correct_brier": 0.10167613086583926,
+      "factual_swapped_brier": 0.10167610912987682,
+      "factual_brier_correct_better_rows": 24,
+      "factual_brier_equal_rows": 16,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "80": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 39.40926796197891,
+        "gain_swap_l2": 0.11920789371255543,
+        "cls_interaction_l2": 0.0007899015707104533,
+        "fused_interaction_l2": 0.0009639163747792583,
+        "fused_interaction_max_abs": 0.00016072136349976063,
+        "probability_interaction": -1.816079020500183e-08,
+        "abs_probability_interaction": 1.555308699607849e-07,
+        "current_probability_correct_minus_swapped": -1.30385160446167e-08,
+        "factual_brier_swapped_minus_correct": -2.9488727876225695e-08,
+        "factual_mse_swapped_minus_correct": 2.9314736134117975e-07,
+        "prediction_endpoint_interaction_l2": 0.0002719899082848157
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          15.19835090637207,
+          53.65206527709961
+        ],
+        "gain_swap_l2": [
+          0.009840444153555717,
+          0.37052570090139353
+        ],
+        "cls_interaction_l2": [
+          6.247666912499066e-05,
+          0.0029491601681371857
+        ],
+        "fused_interaction_l2": [
+          8.291457645637223e-05,
+          0.0029312263089793563
+        ],
+        "fused_interaction_max_abs": [
+          1.249462366104126e-05,
+          0.0005242824554443359
+        ],
+        "probability_interaction": [
+          -7.450580596923828e-07,
+          4.3213367462158203e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          7.450580596923828e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.1026859283447266e-06,
+          6.854534149169922e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.413043196230035e-06,
+          4.5848862839648064e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -4.040112607128776e-06,
+          7.626035837260403e-06
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.8075402875115676e-05,
+          0.0009690803028252131
+        ]
+      },
+      "factual_correct_brier": 0.10296023494432972,
+      "factual_swapped_brier": 0.10296020545560185,
+      "factual_brier_correct_better_rows": 23,
+      "factual_brier_equal_rows": 18,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "85": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 43.560983777046204,
+        "gain_swap_l2": 0.1410402102814293,
+        "cls_interaction_l2": 0.0006391256705405437,
+        "fused_interaction_l2": 0.0007450695706843584,
+        "fused_interaction_max_abs": 0.00015125132631510496,
+        "probability_interaction": -9.313225746154785e-10,
+        "abs_probability_interaction": 4.237517714500427e-08,
+        "current_probability_correct_minus_swapped": -1.5366822481155396e-08,
+        "factual_brier_swapped_minus_correct": -2.0026216906998684e-08,
+        "factual_mse_swapped_minus_correct": 1.238595396203454e-07,
+        "prediction_endpoint_interaction_l2": 0.00013470755244581666
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          16.568050384521484,
+          60.05055618286133
+        ],
+        "gain_swap_l2": [
+          0.010861626437053821,
+          0.4438009979928015
+        ],
+        "cls_interaction_l2": [
+          4.702781530886247e-05,
+          0.0029747176716946274
+        ],
+        "fused_interaction_l2": [
+          5.146706710828627e-05,
+          0.0031933379326454722
+        ],
+        "fused_interaction_max_abs": [
+          9.432435035705566e-06,
+          0.0006462931632995605
+        ],
+        "probability_interaction": [
+          -1.1920928955078125e-07,
+          1.7881393432617188e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.7881393432617188e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -8.940696716308594e-07,
+          5.513429641723633e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.164399243691605e-06,
+          4.281401428940512e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -1.1304362918407307e-05,
+          1.2882447807394115e-05
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.132363752254362e-05,
+          0.0005076131267140231
+        ]
+      },
+      "factual_correct_brier": 0.10274520879814378,
+      "factual_swapped_brier": 0.10274518877192687,
+      "factual_brier_correct_better_rows": 27,
+      "factual_brier_equal_rows": 9,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "90": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 48.012978196144104,
+        "gain_swap_l2": 0.1650361539497321,
+        "cls_interaction_l2": 0.000684587473259568,
+        "fused_interaction_l2": 0.0007438634355075927,
+        "fused_interaction_max_abs": 0.00013118144124746323,
+        "probability_interaction": 1.979060471057892e-08,
+        "abs_probability_interaction": 5.171168595552444e-07,
+        "current_probability_correct_minus_swapped": 2.0954757928848267e-09,
+        "factual_brier_swapped_minus_correct": -1.9598231978251723e-08,
+        "factual_mse_swapped_minus_correct": -2.0817024577648308e-07,
+        "prediction_endpoint_interaction_l2": 0.0004520227252445405
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          18.00757598876953,
+          66.87544250488281
+        ],
+        "gain_swap_l2": [
+          0.01216476812707247,
+          0.5236907434530139
+        ],
+        "cls_interaction_l2": [
+          2.867716366306329e-05,
+          0.003123096367441963
+        ],
+        "fused_interaction_l2": [
+          2.8291008185887742e-05,
+          0.003159119017411527
+        ],
+        "fused_interaction_max_abs": [
+          4.5299530029296875e-06,
+          0.00054168701171875
+        ],
+        "probability_interaction": [
+          -3.039836883544922e-06,
+          3.3974647521972656e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          3.3974647521972656e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -2.771615982055664e-06,
+          3.0249357223510742e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.6410330170302245e-06,
+          2.0588524085596305e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.00012254975740677576,
+          0.00012133812929027155
+        ],
+        "prediction_endpoint_interaction_l2": [
+          2.5316859496457926e-05,
+          0.0025802305522235926
+        ]
+      },
+      "factual_correct_brier": 0.10478624742360917,
+      "factual_swapped_brier": 0.10478622782537719,
+      "factual_brier_correct_better_rows": 29,
+      "factual_brier_equal_rows": 3,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "95": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 52.85331493616104,
+        "gain_swap_l2": 0.19209394757992476,
+        "cls_interaction_l2": 0.0004757333395910652,
+        "fused_interaction_l2": 0.0005332848732402283,
+        "fused_interaction_max_abs": 0.00010331161320209503,
+        "probability_interaction": 4.889443516731262e-09,
+        "abs_probability_interaction": 3.396999090909958e-07,
+        "current_probability_correct_minus_swapped": -1.0710209608078003e-08,
+        "factual_brier_swapped_minus_correct": 1.9424303152049127e-08,
+        "factual_mse_swapped_minus_correct": 2.576779494032483e-08,
+        "prediction_endpoint_interaction_l2": 0.0003188042606814697
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          19.39516258239746,
+          74.72064208984375
+        ],
+        "gain_swap_l2": [
+          0.01878563686583866,
+          0.6163885794320214
+        ],
+        "cls_interaction_l2": [
+          2.083692338567993e-05,
+          0.0015213340752640052
+        ],
+        "fused_interaction_l2": [
+          3.1717460754288226e-05,
+          0.0017852659833310941
+        ],
+        "fused_interaction_max_abs": [
+          6.4373016357421875e-06,
+          0.0003504753112792969
+        ],
+        "probability_interaction": [
+          -1.2367963790893555e-06,
+          2.2351741790771484e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          2.2351741790771484e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -5.662441253662109e-07,
+          6.854534149169922e-07
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -3.6905688105548506e-07,
+          3.5714904900174815e-07
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -8.560451265893221e-05,
+          8.631261658453848e-05
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.3102056796642377e-05,
+          0.0014327103708170674
+        ]
+      },
+      "factual_correct_brier": 0.10484890037303178,
+      "factual_swapped_brier": 0.10484891979733493,
+      "factual_brier_correct_better_rows": 33,
+      "factual_brier_equal_rows": 11,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "100": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 58.071126222610474,
+        "gain_swap_l2": 0.2220103785505203,
+        "cls_interaction_l2": 0.0009627126396371961,
+        "fused_interaction_l2": 0.001223240739581503,
+        "fused_interaction_max_abs": 0.0002286289818584919,
+        "probability_interaction": 5.075708031654358e-08,
+        "abs_probability_interaction": 6.873160600662231e-07,
+        "current_probability_correct_minus_swapped": 4.7264620661735535e-08,
+        "factual_brier_swapped_minus_correct": 1.1040803652925812e-07,
+        "factual_mse_swapped_minus_correct": -6.430764775463421e-08,
+        "prediction_endpoint_interaction_l2": 0.0006484222207529545
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          20.910839080810547,
+          83.12344360351562
+        ],
+        "gain_swap_l2": [
+          0.01616593873340346,
+          0.7187757850888825
+        ],
+        "cls_interaction_l2": [
+          7.194829024199232e-05,
+          0.0033829302044005314
+        ],
+        "fused_interaction_l2": [
+          5.626715968683942e-05,
+          0.005145385897691091
+        ],
+        "fused_interaction_max_abs": [
+          1.3828277587890625e-05,
+          0.0009399652481079102
+        ],
+        "probability_interaction": [
+          -2.3543834686279297e-06,
+          3.7848949432373047e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          3.7848949432373047e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -2.9653310775756836e-06,
+          4.798173904418945e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.4697795274187797e-06,
+          6.144501374372169e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0001890428632383978,
+          0.00018694632537630262
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.5555730835194753e-05,
+          0.002542939772518995
+        ]
+      },
+      "factual_correct_brier": 0.10826184217424452,
+      "factual_swapped_brier": 0.10826195258228104,
+      "factual_brier_correct_better_rows": 33,
+      "factual_brier_equal_rows": 2,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "105": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 63.845169365406036,
+        "gain_swap_l2": 0.2549118924505604,
+        "cls_interaction_l2": 0.0009109981005527359,
+        "fused_interaction_l2": 0.0010675108903532805,
+        "fused_interaction_max_abs": 0.00020231446251273155,
+        "probability_interaction": -3.026798367500305e-08,
+        "abs_probability_interaction": 2.3515895009040833e-07,
+        "current_probability_correct_minus_swapped": 2.2817403078079224e-08,
+        "factual_brier_swapped_minus_correct": 5.2441598917540855e-08,
+        "factual_mse_swapped_minus_correct": -1.5547927236826686e-07,
+        "prediction_endpoint_interaction_l2": 0.00036997658736749996
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          22.459712982177734,
+          92.8804702758789
+        ],
+        "gain_swap_l2": [
+          0.01610841727681054,
+          0.8255497025194344
+        ],
+        "cls_interaction_l2": [
+          8.282062547945966e-05,
+          0.0030851652414930365
+        ],
+        "fused_interaction_l2": [
+          6.619103812080025e-05,
+          0.0033480551576725356
+        ],
+        "fused_interaction_max_abs": [
+          1.3917684555053711e-05,
+          0.0006124973297119141
+        ],
+        "probability_interaction": [
+          -9.834766387939453e-07,
+          7.450580596923828e-07
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          9.834766387939453e-07
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.3262033462524414e-06,
+          2.205371856689453e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.0989513299364262e-06,
+          2.8406069958464286e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.00011138680663891343,
+          0.00011027523977724663
+        ],
+        "prediction_endpoint_interaction_l2": [
+          2.0218853190773787e-05,
+          0.0011033262094895008
+        ]
+      },
+      "factual_correct_brier": 0.10703532417584813,
+      "factual_swapped_brier": 0.10703537661744705,
+      "factual_brier_correct_better_rows": 32,
+      "factual_brier_equal_rows": 5,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "110": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 70.11072224378586,
+        "gain_swap_l2": 0.29724408656103357,
+        "cls_interaction_l2": 0.0011728250977345244,
+        "fused_interaction_l2": 0.0011675051327440864,
+        "fused_interaction_max_abs": 0.00025116116739809513,
+        "probability_interaction": -2.6309862732887268e-08,
+        "abs_probability_interaction": 3.6298297345638275e-07,
+        "current_probability_correct_minus_swapped": -3.9814040064811707e-08,
+        "factual_brier_swapped_minus_correct": 1.9358683777184749e-07,
+        "factual_mse_swapped_minus_correct": 2.859943383226593e-07,
+        "prediction_endpoint_interaction_l2": 0.0006637160086215718
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          24.17120933532715,
+          104.58419799804688
+        ],
+        "gain_swap_l2": [
+          0.019829433503860676,
+          0.9612636178633696
+        ],
+        "cls_interaction_l2": [
+          7.121098185155196e-05,
+          0.004993484129358628
+        ],
+        "fused_interaction_l2": [
+          6.987147323591281e-05,
+          0.004407597475115991
+        ],
+        "fused_interaction_max_abs": [
+          1.3187527656555176e-05,
+          0.001046299934387207
+        ],
+        "probability_interaction": [
+          -1.6689300537109375e-06,
+          1.4901161193847656e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.6689300537109375e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -6.467103958129883e-06,
+          4.351139068603516e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -2.1821969156121668e-06,
+          4.924815972806584e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.00048557620428368864,
+          0.00048425404508090075
+        ],
+        "prediction_endpoint_interaction_l2": [
+          3.073805498040653e-05,
+          0.0032780220096084744
+        ]
+      },
+      "factual_correct_brier": 0.10514161222547064,
+      "factual_swapped_brier": 0.10514180581230842,
+      "factual_brier_correct_better_rows": 33,
+      "factual_brier_equal_rows": 1,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "115": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 76.99163317680359,
+        "gain_swap_l2": 0.34232803157206104,
+        "cls_interaction_l2": 0.0014245219591359805,
+        "fused_interaction_l2": 0.001607033457381936,
+        "fused_interaction_max_abs": 0.000311180017888546,
+        "probability_interaction": 8.754432201385498e-08,
+        "abs_probability_interaction": 5.834735929965973e-07,
+        "current_probability_correct_minus_swapped": 3.189779818058014e-08,
+        "factual_brier_swapped_minus_correct": 3.707439856850958e-08,
+        "factual_mse_swapped_minus_correct": 2.7292592714306396e-07,
+        "prediction_endpoint_interaction_l2": 0.0005539424687402835
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          25.965377807617188,
+          117.96395111083984
+        ],
+        "gain_swap_l2": [
+          0.023296198333919875,
+          1.1066671720800896
+        ],
+        "cls_interaction_l2": [
+          6.797310409944253e-05,
+          0.00523186183725741
+        ],
+        "fused_interaction_l2": [
+          6.0050465990878e-05,
+          0.005179259785133036
+        ],
+        "fused_interaction_max_abs": [
+          1.2159347534179688e-05,
+          0.0011533498764038086
+        ],
+        "probability_interaction": [
+          -2.339482307434082e-06,
+          3.814697265625e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          3.814697265625e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -9.98377799987793e-07,
+          1.3113021850585938e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -6.370959937385123e-07,
+          1.7038114492606837e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.00012063024313091475,
+          0.00011855921362557975
+        ],
+        "prediction_endpoint_interaction_l2": [
+          9.180180783389264e-06,
+          0.0030501878104036272
+        ]
+      },
+      "factual_correct_brier": 0.10686489580711127,
+      "factual_swapped_brier": 0.10686493288150985,
+      "factual_brier_correct_better_rows": 32,
+      "factual_brier_equal_rows": 5,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "120": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 84.56509131193161,
+        "gain_swap_l2": 0.39524711543211344,
+        "cls_interaction_l2": 0.0016771990501406003,
+        "fused_interaction_l2": 0.0025379473033220867,
+        "fused_interaction_max_abs": 0.00048771174624562263,
+        "probability_interaction": -9.802170097827911e-08,
+        "abs_probability_interaction": 9.390059858560562e-07,
+        "current_probability_correct_minus_swapped": -1.441221684217453e-07,
+        "factual_brier_swapped_minus_correct": -3.3841371760087724e-07,
+        "factual_mse_swapped_minus_correct": -5.932061178520742e-07,
+        "prediction_endpoint_interaction_l2": 0.0008183678639474561
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          27.8486385345459,
+          133.06817626953125
+        ],
+        "gain_swap_l2": [
+          0.027303749214066815,
+          1.2729538277839485
+        ],
+        "cls_interaction_l2": [
+          5.957224211723241e-05,
+          0.007801602561572445
+        ],
+        "fused_interaction_l2": [
+          7.341505934617312e-05,
+          0.01353438658334072
+        ],
+        "fused_interaction_max_abs": [
+          1.3232231140136719e-05,
+          0.002596735954284668
+        ],
+        "probability_interaction": [
+          -5.841255187988281e-06,
+          3.382563591003418e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          5.841255187988281e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -9.59634780883789e-06,
+          5.781650543212891e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.2366407734276663e-05,
+          4.120167620413895e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0003337472344031589,
+          0.0003345042725643177
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.7679626389755896e-05,
+          0.004064643323598574
+        ]
+      },
+      "factual_correct_brier": 0.10706315306091245,
+      "factual_swapped_brier": 0.10706281464719485,
+      "factual_brier_correct_better_rows": 25,
+      "factual_brier_equal_rows": 4,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "125": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 92.85454922914505,
+        "gain_swap_l2": 0.45532268751329297,
+        "cls_interaction_l2": 0.002404617055708022,
+        "fused_interaction_l2": 0.003484281104492553,
+        "fused_interaction_max_abs": 0.0007179644890129566,
+        "probability_interaction": -1.3830140233039856e-07,
+        "abs_probability_interaction": 1.9310973584651947e-06,
+        "current_probability_correct_minus_swapped": -2.5797635316848755e-07,
+        "factual_brier_swapped_minus_correct": -2.5791031551397614e-07,
+        "factual_mse_swapped_minus_correct": 1.891376254269453e-07,
+        "prediction_endpoint_interaction_l2": 0.00168831372343308
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          29.95404624938965,
+          150.15138244628906
+        ],
+        "gain_swap_l2": [
+          0.029504331076132595,
+          1.45808853285987
+        ],
+        "cls_interaction_l2": [
+          8.922165242445625e-05,
+          0.012582802126509236
+        ],
+        "fused_interaction_l2": [
+          9.358157591569129e-05,
+          0.017557845200239345
+        ],
+        "fused_interaction_max_abs": [
+          1.9371509552001953e-05,
+          0.003721952438354492
+        ],
+        "probability_interaction": [
+          -1.3262033462524414e-05,
+          8.434057235717773e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.3262033462524414e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -9.655952453613281e-06,
+          6.198883056640625e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.2177155539916384e-05,
+          3.808875335131745e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.00016044423396910368,
+          0.000161289253690855
+        ],
+        "prediction_endpoint_interaction_l2": [
+          3.629445648521994e-05,
+          0.007417723495180144
+        ]
+      },
+      "factual_correct_brier": 0.10582405279244436,
+      "factual_swapped_brier": 0.10582379488212884,
+      "factual_brier_correct_better_rows": 26,
+      "factual_brier_equal_rows": 7,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "130": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 101.95596194267273,
+        "gain_swap_l2": 0.5213816335670167,
+        "cls_interaction_l2": 0.0019790108180421672,
+        "fused_interaction_l2": 0.002328856065098234,
+        "fused_interaction_max_abs": 0.0004310924414312467,
+        "probability_interaction": -7.194466888904572e-08,
+        "abs_probability_interaction": 7.816124707460403e-07,
+        "current_probability_correct_minus_swapped": -1.448206603527069e-07,
+        "factual_brier_swapped_minus_correct": -1.190993316607658e-07,
+        "factual_mse_swapped_minus_correct": 5.993702910864207e-07,
+        "prediction_endpoint_interaction_l2": 0.001148032743266511
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          32.314022064208984,
+          169.48944091796875
+        ],
+        "gain_swap_l2": [
+          0.030480653019941885,
+          1.6756450417408688
+        ],
+        "cls_interaction_l2": [
+          5.598578528164958e-05,
+          0.00953531452557617
+        ],
+        "fused_interaction_l2": [
+          6.658384004767348e-05,
+          0.011295885645370693
+        ],
+        "fused_interaction_max_abs": [
+          1.2040138244628906e-05,
+          0.0020171403884887695
+        ],
+        "probability_interaction": [
+          -3.680586814880371e-06,
+          3.3974647521972656e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          3.680586814880371e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -4.589557647705078e-06,
+          3.039836883544922e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -5.751266229481189e-06,
+          1.751366910163199e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.00034170146355544384,
+          0.0003421054298170523
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.9882940355024517e-05,
+          0.005400703107211354
+        ]
+      },
+      "factual_correct_brier": 0.10321748151690063,
+      "factual_swapped_brier": 0.10321736241756897,
+      "factual_brier_correct_better_rows": 32,
+      "factual_brier_equal_rows": 1,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "135": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 111.97202932834625,
+        "gain_swap_l2": 0.600193819651554,
+        "cls_interaction_l2": 0.0023421984887708617,
+        "fused_interaction_l2": 0.0030791179894018358,
+        "fused_interaction_max_abs": 0.0006029352080076933,
+        "probability_interaction": -5.9138983488082886e-08,
+        "abs_probability_interaction": 1.0174699127674103e-06,
+        "current_probability_correct_minus_swapped": -1.434236764907837e-07,
+        "factual_brier_swapped_minus_correct": -2.3506573831183486e-07,
+        "factual_mse_swapped_minus_correct": -2.7818042175851987e-07,
+        "prediction_endpoint_interaction_l2": 0.0013197173050320775
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          34.74602127075195,
+          191.27076721191406
+        ],
+        "gain_swap_l2": [
+          0.029254157647311766,
+          1.915751087207651
+        ],
+        "cls_interaction_l2": [
+          0.00012617151194033773,
+          0.011160752554615875
+        ],
+        "fused_interaction_l2": [
+          0.00014729044537762284,
+          0.015328195331949528
+        ],
+        "fused_interaction_max_abs": [
+          2.4810433387756348e-05,
+          0.0030517578125
+        ],
+        "probability_interaction": [
+          -7.3015689849853516e-06,
+          4.947185516357422e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          7.3015689849853516e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -8.553266525268555e-06,
+          5.602836608886719e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.0449029008263722e-05,
+          1.8702295845329786e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.00021881181144167705,
+          0.00021753414125180726
+        ],
+        "prediction_endpoint_interaction_l2": [
+          3.4924336683280064e-05,
+          0.0058045325432915925
+        ]
+      },
+      "factual_correct_brier": 0.10935497632881494,
+      "factual_swapped_brier": 0.10935474126307662,
+      "factual_brier_correct_better_rows": 29,
+      "factual_brier_equal_rows": 3,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "140": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 122.98793852329254,
+        "gain_swap_l2": 0.6866826948011683,
+        "cls_interaction_l2": 0.0022056155314726282,
+        "fused_interaction_l2": 0.002434384402021289,
+        "fused_interaction_max_abs": 0.0005219607846811414,
+        "probability_interaction": -1.548323780298233e-07,
+        "abs_probability_interaction": 9.199138730764389e-07,
+        "current_probability_correct_minus_swapped": -2.130400389432907e-07,
+        "factual_brier_swapped_minus_correct": 1.6901589849557808e-07,
+        "factual_mse_swapped_minus_correct": -7.602781019779015e-07,
+        "prediction_endpoint_interaction_l2": 0.003049722375118546
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          37.44521713256836,
+          215.89157104492188
+        ],
+        "gain_swap_l2": [
+          0.032863264905882573,
+          2.195013240901754
+        ],
+        "cls_interaction_l2": [
+          0.0001285598320815898,
+          0.007807114870127628
+        ],
+        "fused_interaction_l2": [
+          0.0001487321830946514,
+          0.009796931164431057
+        ],
+        "fused_interaction_max_abs": [
+          2.6211142539978027e-05,
+          0.002292633056640625
+        ],
+        "probability_interaction": [
+          -4.157423973083496e-06,
+          4.380941390991211e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          4.380941390991211e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.6242265701293945e-05,
+          8.687376976013184e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -4.048470990669628e-06,
+          1.2099869883819281e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0009047312962944809,
+          0.0009061305096990657
+        ],
+        "prediction_endpoint_interaction_l2": [
+          4.91170652712775e-05,
+          0.014507732807966767
+        ]
+      },
+      "factual_correct_brier": 0.10832646846663019,
+      "factual_swapped_brier": 0.10832663748252869,
+      "factual_brier_correct_better_rows": 30,
+      "factual_brier_equal_rows": 4,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "145": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 135.18387496471405,
+        "gain_swap_l2": 0.7869944484956428,
+        "cls_interaction_l2": 0.0043098908826762145,
+        "fused_interaction_l2": 0.005117072284759,
+        "fused_interaction_max_abs": 0.0008901602705009282,
+        "probability_interaction": 4.260800778865814e-08,
+        "abs_probability_interaction": 2.2368039935827255e-06,
+        "current_probability_correct_minus_swapped": 1.4365650713443756e-07,
+        "factual_brier_swapped_minus_correct": 3.2298923421589243e-07,
+        "factual_mse_swapped_minus_correct": -5.654203476890621e-07,
+        "prediction_endpoint_interaction_l2": 0.006537805748768003
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          40.399200439453125,
+          243.81288146972656
+        ],
+        "gain_swap_l2": [
+          0.03399064549087835,
+          2.5076322167624276
+        ],
+        "cls_interaction_l2": [
+          0.0002674205948009955,
+          0.013856205017085108
+        ],
+        "fused_interaction_l2": [
+          0.0003442601119747122,
+          0.020247653018537513
+        ],
+        "fused_interaction_max_abs": [
+          6.826221942901611e-05,
+          0.0034561455249786377
+        ],
+        "probability_interaction": [
+          -1.8328428268432617e-05,
+          1.214444637298584e-05
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.8328428268432617e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.4036893844604492e-05,
+          1.3768672943115234e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -6.611683819102154e-06,
+          1.1215525756114175e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0008393231766286591,
+          0.0008397841698926656
+        ],
+        "prediction_endpoint_interaction_l2": [
+          2.0302430714075313e-05,
+          0.0270834393471973
+        ]
+      },
+      "factual_correct_brier": 0.10667396924628822,
+      "factual_swapped_brier": 0.10667429223552244,
+      "factual_brier_correct_better_rows": 32,
+      "factual_brier_equal_rows": 2,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "150": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 148.62839257717133,
+        "gain_swap_l2": 0.8994040658878699,
+        "cls_interaction_l2": 0.004625039534310918,
+        "fused_interaction_l2": 0.004771814958837796,
+        "fused_interaction_max_abs": 0.0008487051818519831,
+        "probability_interaction": 4.819594323635101e-08,
+        "abs_probability_interaction": 3.5155098885297775e-06,
+        "current_probability_correct_minus_swapped": 2.4400651454925537e-07,
+        "factual_brier_swapped_minus_correct": 1.360495320353039e-06,
+        "factual_mse_swapped_minus_correct": -3.5541844066629136e-07,
+        "prediction_endpoint_interaction_l2": 0.003486392174465231
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          43.604759216308594,
+          275.2738342285156
+        ],
+        "gain_swap_l2": [
+          0.03955635027147581,
+          2.861428072607027
+        ],
+        "cls_interaction_l2": [
+          0.0002634439647704742,
+          0.021395348093203797
+        ],
+        "fused_interaction_l2": [
+          0.000341021104138768,
+          0.019899838502903874
+        ],
+        "fused_interaction_max_abs": [
+          6.67572021484375e-05,
+          0.0037393569946289062
+        ],
+        "probability_interaction": [
+          -1.5079975128173828e-05,
+          2.008676528930664e-05
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          2.008676528930664e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -2.6851892471313477e-05,
+          3.8236379623413086e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.3873210889414622e-05,
+          4.82282816642865e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0005215525667836562,
+          0.0005245663609259044
+        ],
+        "prediction_endpoint_interaction_l2": [
+          6.782685469191678e-05,
+          0.012989372886532657
+        ]
+      },
+      "factual_correct_brier": 0.10276594098282979,
+      "factual_swapped_brier": 0.10276730147815014,
+      "factual_brier_correct_better_rows": 33,
+      "factual_brier_equal_rows": 2,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "155": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 163.53675270080566,
+        "gain_swap_l2": 1.028003733833975,
+        "cls_interaction_l2": 0.006089048318814391,
+        "fused_interaction_l2": 0.0059498624613203745,
+        "fused_interaction_max_abs": 0.0012529068626463413,
+        "probability_interaction": 1.0360963642597198e-07,
+        "abs_probability_interaction": 3.2123643904924393e-06,
+        "current_probability_correct_minus_swapped": 3.764871507883072e-07,
+        "factual_brier_swapped_minus_correct": 5.249971597696967e-07,
+        "factual_mse_swapped_minus_correct": -3.2164651659217364e-07,
+        "prediction_endpoint_interaction_l2": 0.003948166242130566
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          47.11835861206055,
+          310.8470153808594
+        ],
+        "gain_swap_l2": [
+          0.04560344616487622,
+          3.263479349298217
+        ],
+        "cls_interaction_l2": [
+          0.00018811113596308763,
+          0.031244619844246237
+        ],
+        "fused_interaction_l2": [
+          0.00023794100367310398,
+          0.030183506932219262
+        ],
+        "fused_interaction_max_abs": [
+          4.458427429199219e-05,
+          0.006606101989746094
+        ],
+        "probability_interaction": [
+          -1.7762184143066406e-05,
+          1.5541911125183105e-05
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.7762184143066406e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.3232231140136719e-05,
+          1.767277717590332e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -7.781005820106657e-06,
+          2.3238304636130636e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0006974798858067066,
+          0.0007011892463510971
+        ],
+        "prediction_endpoint_interaction_l2": [
+          8.429227846896752e-05,
+          0.015319806798761272
+        ]
+      },
+      "factual_correct_brier": 0.09859275245924534,
+      "factual_swapped_brier": 0.09859327745640512,
+      "factual_brier_correct_better_rows": 34,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "160": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 180.06008398532867,
+        "gain_swap_l2": 1.176447238242801,
+        "cls_interaction_l2": 0.001816634378005488,
+        "fused_interaction_l2": 0.0018207227838996007,
+        "fused_interaction_max_abs": 0.00030621839687228203,
+        "probability_interaction": 2.6775524020195007e-08,
+        "abs_probability_interaction": 2.926681190729141e-07,
+        "current_probability_correct_minus_swapped": 6.337650120258331e-07,
+        "factual_brier_swapped_minus_correct": -5.059007927230019e-07,
+        "factual_mse_swapped_minus_correct": 1.4241766742740386e-07,
+        "prediction_endpoint_interaction_l2": 0.0012291032563167743
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          50.970394134521484,
+          351.1100158691406
+        ],
+        "gain_swap_l2": [
+          0.04458582890888718,
+          3.732692808085504
+        ],
+        "cls_interaction_l2": [
+          3.4333014782907826e-05,
+          0.009018354385187949
+        ],
+        "fused_interaction_l2": [
+          3.2003693816517366e-05,
+          0.009682405739464389
+        ],
+        "fused_interaction_max_abs": [
+          6.020069122314453e-06,
+          0.0016251802444458008
+        ],
+        "probability_interaction": [
+          -1.296401023864746e-06,
+          1.2069940567016602e-06
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.296401023864746e-06
+        ],
+        "current_probability_correct_minus_swapped": [
+          -9.28342342376709e-06,
+          1.1026859283447266e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -7.625612453487918e-06,
+          4.108137676483992e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0003316028041279173,
+          0.0003328367224692541
+        ],
+        "prediction_endpoint_interaction_l2": [
+          2.55918816604432e-05,
+          0.0048925088816371065
+        ]
+      },
+      "factual_correct_brier": 0.09717573271218449,
+      "factual_swapped_brier": 0.09717522681139176,
+      "factual_brier_correct_better_rows": 29,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "165": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 198.41256093978882,
+        "gain_swap_l2": 1.3442035938080512,
+        "cls_interaction_l2": 0.0072351490712046895,
+        "fused_interaction_l2": 0.008737584157377767,
+        "fused_interaction_max_abs": 0.001789197325706482,
+        "probability_interaction": 7.746275514364243e-07,
+        "abs_probability_interaction": 2.9753427952528e-06,
+        "current_probability_correct_minus_swapped": 1.3918615877628326e-06,
+        "factual_brier_swapped_minus_correct": -3.8498857623386895e-07,
+        "factual_mse_swapped_minus_correct": 9.759355760899716e-07,
+        "prediction_endpoint_interaction_l2": 0.007859434912557948
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          55.156837463378906,
+          396.6237487792969
+        ],
+        "gain_swap_l2": [
+          0.0481762025216435,
+          4.265979960593301
+        ],
+        "cls_interaction_l2": [
+          0.00021752197033895676,
+          0.03441503709981304
+        ],
+        "fused_interaction_l2": [
+          0.00023787633746562498,
+          0.04481487788883785
+        ],
+        "fused_interaction_max_abs": [
+          4.601478576660156e-05,
+          0.009550511837005615
+        ],
+        "probability_interaction": [
+          -1.3321638107299805e-05,
+          2.104043960571289e-05
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          2.104043960571289e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -1.811981201171875e-05,
+          3.0875205993652344e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.4140262940998127e-05,
+          9.63160425726528e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0009829397788889138,
+          0.0009857130013018467
+        ],
+        "prediction_endpoint_interaction_l2": [
+          9.691016964721943e-05,
+          0.03747026855764264
+        ]
+      },
+      "factual_correct_brier": 0.09601495040694479,
+      "factual_swapped_brier": 0.09601456541836856,
+      "factual_brier_correct_better_rows": 32,
+      "factual_brier_equal_rows": 1,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "170": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 218.85470151901245,
+        "gain_swap_l2": 1.5343867757837555,
+        "cls_interaction_l2": 0.0061037111405718835,
+        "fused_interaction_l2": 0.005859829195577782,
+        "fused_interaction_max_abs": 0.0010197058436460793,
+        "probability_interaction": 5.553010851144791e-07,
+        "abs_probability_interaction": 4.484085366129875e-06,
+        "current_probability_correct_minus_swapped": 1.1671800166368484e-06,
+        "factual_brier_swapped_minus_correct": -1.0260069084958023e-07,
+        "factual_mse_swapped_minus_correct": 7.150374249087488e-07,
+        "prediction_endpoint_interaction_l2": 0.007254138651455128
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          59.72117614746094,
+          448.054443359375
+        ],
+        "gain_swap_l2": [
+          0.05027627434935939,
+          4.873106641675697
+        ],
+        "cls_interaction_l2": [
+          0.00020812131989720676,
+          0.02695742703750936
+        ],
+        "fused_interaction_l2": [
+          0.00026308391548242105,
+          0.023730963657134518
+        ],
+        "fused_interaction_max_abs": [
+          4.935264587402344e-05,
+          0.0040315985679626465
+        ],
+        "probability_interaction": [
+          -1.627206802368164e-05,
+          3.053247928619385e-05
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          3.053247928619385e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -4.228949546813965e-05,
+          5.462765693664551e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -2.6160741293246303e-05,
+          2.4913390984870887e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0009323148717520491,
+          0.0009355181214619757
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0001949337307479365,
+          0.03198221794704003
+        ]
+      },
+      "factual_correct_brier": 0.09844279782404848,
+      "factual_swapped_brier": 0.09844269522335762,
+      "factual_brier_correct_better_rows": 33,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "175": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 241.6456332206726,
+        "gain_swap_l2": 1.7520021444029896,
+        "cls_interaction_l2": 0.005368803397244198,
+        "fused_interaction_l2": 0.005783094379866507,
+        "fused_interaction_max_abs": 0.0010721040307544172,
+        "probability_interaction": -3.818422555923462e-08,
+        "abs_probability_interaction": 3.0454248189926147e-06,
+        "current_probability_correct_minus_swapped": 4.4959597289562225e-07,
+        "factual_brier_swapped_minus_correct": -2.12314451079193e-07,
+        "factual_mse_swapped_minus_correct": 1.002337774189642e-06,
+        "prediction_endpoint_interaction_l2": 0.0031174072745628117
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          64.7873306274414,
+          506.265869140625
+        ],
+        "gain_swap_l2": [
+          0.054294869650385325,
+          5.563247663163746
+        ],
+        "cls_interaction_l2": [
+          0.00015948181440203198,
+          0.02538524265366862
+        ],
+        "fused_interaction_l2": [
+          0.00016392054970565888,
+          0.027309156564892096
+        ],
+        "fused_interaction_max_abs": [
+          3.1948089599609375e-05,
+          0.004957437515258789
+        ],
+        "probability_interaction": [
+          -1.7583370208740234e-05,
+          1.615285873413086e-05
+        ],
+        "abs_probability_interaction": [
+          2.9802322387695312e-08,
+          1.7583370208740234e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -2.4527311325073242e-05,
+          2.6732683181762695e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.29279938514415e-05,
+          1.8110687752148635e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.00022959629545393767,
+          0.000234782367460884
+        ],
+        "prediction_endpoint_interaction_l2": [
+          6.822370558782573e-05,
+          0.00959104052241182
+        ]
+      },
+      "factual_correct_brier": 0.09907567869833511,
+      "factual_swapped_brier": 0.09907546638388405,
+      "factual_brier_correct_better_rows": 24,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "180": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 267.05975437164307,
+        "gain_swap_l2": 1.998971680104209,
+        "cls_interaction_l2": 0.01377888218285972,
+        "fused_interaction_l2": 0.011921173856718016,
+        "fused_interaction_max_abs": 0.0019162327516824007,
+        "probability_interaction": 1.4528632164001465e-07,
+        "abs_probability_interaction": 5.427747964859009e-06,
+        "current_probability_correct_minus_swapped": 7.012858986854553e-07,
+        "factual_brier_swapped_minus_correct": -2.702810327839811e-07,
+        "factual_mse_swapped_minus_correct": 9.85898768077545e-07,
+        "prediction_endpoint_interaction_l2": 0.005760930646894697
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          70.35327911376953,
+          572.12060546875
+        ],
+        "gain_swap_l2": [
+          0.057980191566228155,
+          6.349174755658979
+        ],
+        "cls_interaction_l2": [
+          0.0002655957381124335,
+          0.0754707307029045
+        ],
+        "fused_interaction_l2": [
+          0.00024020420600741167,
+          0.06118834731216061
+        ],
+        "fused_interaction_max_abs": [
+          4.220008850097656e-05,
+          0.009504914283752441
+        ],
+        "probability_interaction": [
+          -3.212690353393555e-05,
+          2.919137477874756e-05
+        ],
+        "abs_probability_interaction": [
+          2.9802322387695312e-08,
+          3.212690353393555e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -4.303455352783203e-05,
+          5.398690700531006e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -2.5858461534911115e-05,
+          2.7827335017605037e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.001587978679698565,
+          0.0015862092920926885
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0002583458963353893,
+          0.022151297233874396
+        ]
+      },
+      "factual_correct_brier": 0.10073539501045042,
+      "factual_swapped_brier": 0.10073512472941765,
+      "factual_brier_correct_better_rows": 26,
+      "factual_brier_equal_rows": 1,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "185": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 295.40653896331787,
+        "gain_swap_l2": 2.2800079986834065,
+        "cls_interaction_l2": 0.014463935657019374,
+        "fused_interaction_l2": 0.01668662497614238,
+        "fused_interaction_max_abs": 0.0029695641715079546,
+        "probability_interaction": -3.5669654607772827e-07,
+        "abs_probability_interaction": 2.6226043701171875e-06,
+        "current_probability_correct_minus_swapped": -1.3550743460655212e-07,
+        "factual_brier_swapped_minus_correct": -1.8278076897859652e-07,
+        "factual_mse_swapped_minus_correct": 3.6382451423181555e-07,
+        "prediction_endpoint_interaction_l2": 0.003850994210082772
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          76.46226501464844,
+          646.6173706054688
+        ],
+        "gain_swap_l2": [
+          0.06327488696576644,
+          7.2383520796641045
+        ],
+        "cls_interaction_l2": [
+          0.0003002848027242932,
+          0.07205056203459902
+        ],
+        "fused_interaction_l2": [
+          0.0002291583286273967,
+          0.08291721073651412
+        ],
+        "fused_interaction_max_abs": [
+          4.601478576660156e-05,
+          0.01464688777923584
+        ],
+        "probability_interaction": [
+          -1.7568469047546387e-05,
+          1.436471939086914e-05
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.7568469047546387e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -8.344650268554688e-06,
+          4.410743713378906e-06
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.1014563270350664e-05,
+          3.1348221058991044e-06
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0010779740036622742,
+          0.0010782302892534679
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0002211188320138887,
+          0.013152789520604039
+        ]
+      },
+      "factual_correct_brier": 0.10250336214707144,
+      "factual_swapped_brier": 0.10250317936630246,
+      "factual_brier_correct_better_rows": 31,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "190": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 327.10861587524414,
+        "gain_swap_l2": 2.598999713067845,
+        "cls_interaction_l2": 0.020361482011097103,
+        "fused_interaction_l2": 0.02574541847494092,
+        "fused_interaction_max_abs": 0.004282964393496513,
+        "probability_interaction": -5.683396011590958e-07,
+        "abs_probability_interaction": 1.2626638635993004e-05,
+        "current_probability_correct_minus_swapped": 3.671739250421524e-07,
+        "factual_brier_swapped_minus_correct": -7.131898542601933e-07,
+        "factual_mse_swapped_minus_correct": 1.1040180611064654e-06,
+        "prediction_endpoint_interaction_l2": 0.012298475415514038
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          83.2214584350586,
+          730.860595703125
+        ],
+        "gain_swap_l2": [
+          0.0661938913144903,
+          8.254224735862971
+        ],
+        "cls_interaction_l2": [
+          0.00013482110135449384,
+          0.12285263909669772
+        ],
+        "fused_interaction_l2": [
+          0.00012433314555772876,
+          0.1559311890599221
+        ],
+        "fused_interaction_max_abs": [
+          2.3245811462402344e-05,
+          0.025568753480911255
+        ],
+        "probability_interaction": [
+          -7.474422454833984e-05,
+          8.097290992736816e-05
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          8.097290992736816e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -9.003281593322754e-05,
+          0.00011417269706726074
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -5.439312706911892e-05,
+          5.667803179676412e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.005491965269982524,
+          0.005494061007579487
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.00014916075285161255,
+          0.056728838314144964
+        ]
+      },
+      "factual_correct_brier": 0.10208040707428323,
+      "factual_swapped_brier": 0.10207969388442897,
+      "factual_brier_correct_better_rows": 30,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "195": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 362.5000219345093,
+        "gain_swap_l2": 2.9576337082033595,
+        "cls_interaction_l2": 0.010547471541082574,
+        "fused_interaction_l2": 0.010077293240505703,
+        "fused_interaction_max_abs": 0.001942463219165802,
+        "probability_interaction": -8.228234946727753e-07,
+        "abs_probability_interaction": 5.7960860431194305e-06,
+        "current_probability_correct_minus_swapped": 9.082723408937454e-07,
+        "factual_brier_swapped_minus_correct": 4.398063592724044e-07,
+        "factual_mse_swapped_minus_correct": 3.7769934467003774e-07,
+        "prediction_endpoint_interaction_l2": 0.018601553431660773
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          90.76311492919922,
+          826.1605224609375
+        ],
+        "gain_swap_l2": [
+          0.07200656703111939,
+          9.401947314595498
+        ],
+        "cls_interaction_l2": [
+          0.000254039727562266,
+          0.040324688559818675
+        ],
+        "fused_interaction_l2": [
+          0.00037044055310755486,
+          0.04113047029221167
+        ],
+        "fused_interaction_max_abs": [
+          7.200241088867188e-05,
+          0.0080031156539917
+        ],
+        "probability_interaction": [
+          -3.190338611602783e-05,
+          3.7163496017456055e-05
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          3.7163496017456055e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -5.7071447372436523e-05,
+          6.371736526489258e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -3.013727062217697e-05,
+          3.372644225674293e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.003026365224606753,
+          0.003030272504029319
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.00011991026090806098,
+          0.07755580202975026
+        ]
+      },
+      "factual_correct_brier": 0.09764473370941763,
+      "factual_swapped_brier": 0.0976451735157769,
+      "factual_brier_correct_better_rows": 38,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "200": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 402.0978846549988,
+        "gain_swap_l2": 3.3667293140542043,
+        "cls_interaction_l2": 0.009733772843111017,
+        "fused_interaction_l2": 0.011740901228498676,
+        "fused_interaction_max_abs": 0.0023666690103709698,
+        "probability_interaction": -1.7532147467136383e-07,
+        "abs_probability_interaction": 2.763001248240471e-06,
+        "current_probability_correct_minus_swapped": -2.61492095887661e-06,
+        "factual_brier_swapped_minus_correct": 1.471011154715457e-06,
+        "factual_mse_swapped_minus_correct": -4.495045332706532e-07,
+        "prediction_endpoint_interaction_l2": 0.0081303913111881
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          99.13287353515625,
+          933.980712890625
+        ],
+        "gain_swap_l2": [
+          0.0770786461681615,
+          10.707848579504688
+        ],
+        "cls_interaction_l2": [
+          0.00039902421850204577,
+          0.034044560648078544
+        ],
+        "fused_interaction_l2": [
+          0.00034062086754407713,
+          0.047332972492818065
+        ],
+        "fused_interaction_max_abs": [
+          7.125735282897949e-05,
+          0.010525554418563843
+        ],
+        "probability_interaction": [
+          -1.1354684829711914e-05,
+          1.239776611328125e-05
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          1.239776611328125e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -3.431737422943115e-05,
+          2.473592758178711e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.2075224915975014e-05,
+          2.0062377927843045e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0075414052544692245,
+          0.00753302865744554
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0003058844711774698,
+          0.029040225073417195
+        ]
+      },
+      "factual_correct_brier": 0.09835764321147804,
+      "factual_swapped_brier": 0.09835911422263276,
+      "factual_brier_correct_better_rows": 40,
+      "factual_brier_equal_rows": 1,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "205": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 446.39641094207764,
+        "gain_swap_l2": 3.8297335780863904,
+        "cls_interaction_l2": 0.008676963012979806,
+        "fused_interaction_l2": 0.009542296626589682,
+        "fused_interaction_max_abs": 0.002061685430817306,
+        "probability_interaction": 1.0237563401460648e-06,
+        "abs_probability_interaction": 1.1001015082001686e-05,
+        "current_probability_correct_minus_swapped": 3.306195139884949e-08,
+        "factual_brier_swapped_minus_correct": 1.296672612699501e-06,
+        "factual_mse_swapped_minus_correct": -2.895413208671427e-07,
+        "prediction_endpoint_interaction_l2": 0.01584434248937018
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          108.55058288574219,
+          1056.0328369140625
+        ],
+        "gain_swap_l2": [
+          0.08152680453154008,
+          12.192434342355897
+        ],
+        "cls_interaction_l2": [
+          0.00023945278059291908,
+          0.02871733015559967
+        ],
+        "fused_interaction_l2": [
+          0.00022574677728221684,
+          0.03535687372559993
+        ],
+        "fused_interaction_max_abs": [
+          4.166364669799805e-05,
+          0.008791923522949219
+        ],
+        "probability_interaction": [
+          -5.879998207092285e-05,
+          5.3569674491882324e-05
+        ],
+        "abs_probability_interaction": [
+          1.1920928955078125e-07,
+          5.879998207092285e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -3.7476420402526855e-05,
+          3.9964914321899414e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.828074682919123e-05,
+          5.1810030593735235e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.003216438003560973,
+          0.0032105099166536144
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0001140805483435783,
+          0.06757545980206475
+        ]
+      },
+      "factual_correct_brier": 0.10044693655250699,
+      "factual_swapped_brier": 0.10044823322511968,
+      "factual_brier_correct_better_rows": 34,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "210": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 496.0003967285156,
+        "gain_swap_l2": 4.354362142926773,
+        "cls_interaction_l2": 0.021479535207399696,
+        "fused_interaction_l2": 0.02574925360957509,
+        "fused_interaction_max_abs": 0.005801234045065939,
+        "probability_interaction": -5.269655957818031e-06,
+        "abs_probability_interaction": 1.794775016605854e-05,
+        "current_probability_correct_minus_swapped": 8.039642125368118e-07,
+        "factual_brier_swapped_minus_correct": 2.8655670933665223e-06,
+        "factual_mse_swapped_minus_correct": 5.507899722492771e-07,
+        "prediction_endpoint_interaction_l2": 0.057886747870619815
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          119.04927062988281,
+          1194.1275634765625
+        ],
+        "gain_swap_l2": [
+          0.08759375794185045,
+          13.875712318052498
+        ],
+        "cls_interaction_l2": [
+          0.0005740462888877611,
+          0.09094044038826743
+        ],
+        "fused_interaction_l2": [
+          0.0005646285641176321,
+          0.13126871488083783
+        ],
+        "fused_interaction_max_abs": [
+          0.00010682642459869385,
+          0.03134429454803467
+        ],
+        "probability_interaction": [
+          -0.00011011958122253418,
+          7.763504981994629e-05
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          0.00011011958122253418
+        ],
+        "current_probability_correct_minus_swapped": [
+          -7.551908493041992e-05,
+          7.656216621398926e-05
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -2.7211939604976365e-05,
+          9.875896921673899e-05
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.00429921176038317,
+          0.004304010890074039
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0003770679236735489,
+          0.3378899551890706
+        ]
+      },
+      "factual_correct_brier": 0.09981699139537309,
+      "factual_swapped_brier": 0.09981985696246645,
+      "factual_brier_correct_better_rows": 34,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "215": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 551.5595541000366,
+        "gain_swap_l2": 4.947732954874542,
+        "cls_interaction_l2": 0.04152651994037448,
+        "fused_interaction_l2": 0.041422873672240346,
+        "fused_interaction_max_abs": 0.007429787830915302,
+        "probability_interaction": 1.775333657860756e-06,
+        "abs_probability_interaction": 4.381174221634865e-06,
+        "current_probability_correct_minus_swapped": 2.4582259356975555e-06,
+        "factual_brier_swapped_minus_correct": 2.5568686239305083e-06,
+        "factual_mse_swapped_minus_correct": -4.821598733675825e-07,
+        "prediction_endpoint_interaction_l2": 0.015594411754859181
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          130.76731872558594,
+          1350.3900146484375
+        ],
+        "gain_swap_l2": [
+          0.09670387120075584,
+          15.778184046399833
+        ],
+        "cls_interaction_l2": [
+          0.0008406737725178989,
+          0.16288507479922903
+        ],
+        "fused_interaction_l2": [
+          0.0008125912797024197,
+          0.1593983476998369
+        ],
+        "fused_interaction_max_abs": [
+          0.00013339519500732422,
+          0.027755767107009888
+        ],
+        "probability_interaction": [
+          -2.03549861907959e-05,
+          7.736682891845703e-05
+        ],
+        "abs_probability_interaction": [
+          2.9802322387695312e-08,
+          7.736682891845703e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -3.707408905029297e-05,
+          0.0001297593116760254
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -1.8550853995158434e-05,
+          0.00016618720902172868
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0036063184957567662,
+          0.003604912926667647
+        ],
+        "prediction_endpoint_interaction_l2": [
+          6.285625992796181e-05,
+          0.0904588424059348
+        ]
+      },
+      "factual_correct_brier": 0.1008134364146744,
+      "factual_swapped_brier": 0.10081599328329832,
+      "factual_brier_correct_better_rows": 34,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "220": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 613.831648349762,
+        "gain_swap_l2": 5.620081641352128,
+        "cls_interaction_l2": 0.0479178155537119,
+        "fused_interaction_l2": 0.05524074970265157,
+        "fused_interaction_max_abs": 0.01102667348459363,
+        "probability_interaction": 4.169996827840805e-07,
+        "abs_probability_interaction": 8.50181095302105e-06,
+        "current_probability_correct_minus_swapped": 2.896646037697792e-06,
+        "factual_brier_swapped_minus_correct": 3.3694241976002515e-06,
+        "factual_mse_swapped_minus_correct": -2.976124603235736e-07,
+        "prediction_endpoint_interaction_l2": 0.013017356802889398
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          143.81613159179688,
+          1527.200927734375
+        ],
+        "gain_swap_l2": [
+          0.10268694351857427,
+          17.945686751556735
+        ],
+        "cls_interaction_l2": [
+          0.00065647428148475,
+          0.2584207242975161
+        ],
+        "fused_interaction_l2": [
+          0.0006183567285238331,
+          0.3097457291478225
+        ],
+        "fused_interaction_max_abs": [
+          0.00011098384857177734,
+          0.06282663345336914
+        ],
+        "probability_interaction": [
+          -3.504753112792969e-05,
+          4.35560941696167e-05
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          4.35560941696167e-05
+        ],
+        "current_probability_correct_minus_swapped": [
+          -5.258619785308838e-05,
+          0.0001499950885772705
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -2.634887254271412e-05,
+          0.00019416303105845856
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.0036987688488254733,
+          0.0036997289687276114
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.00014726208618175973,
+          0.07612460940842239
+        ]
+      },
+      "factual_correct_brier": 0.09607518501723304,
+      "factual_swapped_brier": 0.09607855444143064,
+      "factual_brier_correct_better_rows": 35,
+      "factual_brier_equal_rows": 1,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "225": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 683.6846117973328,
+        "gain_swap_l2": 6.381721860408449,
+        "cls_interaction_l2": 0.035755723686512246,
+        "fused_interaction_l2": 0.04113156044905396,
+        "fused_interaction_max_abs": 0.0083338706754148,
+        "probability_interaction": 2.073589712381363e-06,
+        "abs_probability_interaction": 2.8275419026613235e-05,
+        "current_probability_correct_minus_swapped": 2.647051587700844e-06,
+        "factual_brier_swapped_minus_correct": 4.291520887430428e-06,
+        "factual_mse_swapped_minus_correct": -5.688875990977893e-07,
+        "prediction_endpoint_interaction_l2": 0.024609352143296938
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          158.4418487548828,
+          1727.2947998046875
+        ],
+        "gain_swap_l2": [
+          0.11006002849226443,
+          20.399224253316657
+        ],
+        "cls_interaction_l2": [
+          0.0012848576935953824,
+          0.1414527012244734
+        ],
+        "fused_interaction_l2": [
+          0.0012050484331917982,
+          0.17483158623414527
+        ],
+        "fused_interaction_max_abs": [
+          0.0002014636993408203,
+          0.038371264934539795
+        ],
+        "probability_interaction": [
+          -9.076297283172607e-05,
+          0.00015088915824890137
+        ],
+        "abs_probability_interaction": [
+          4.76837158203125e-07,
+          0.00015088915824890137
+        ],
+        "current_probability_correct_minus_swapped": [
+          -0.00018525123596191406,
+          0.00017273426055908203
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -6.805233188367232e-05,
+          0.00022170127564180575
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.007347032236434181,
+          0.007343798971172877
+        ],
+        "prediction_endpoint_interaction_l2": [
+          0.0005004036191523516,
+          0.0776515042085756
+        ]
+      },
+      "factual_correct_brier": 0.0990967772683446,
+      "factual_swapped_brier": 0.09910106878923203,
+      "factual_brier_correct_better_rows": 33,
+      "factual_brier_equal_rows": 1,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "230": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 762.0424337387085,
+        "gain_swap_l2": 7.244213274347489,
+        "cls_interaction_l2": 0.04534902423244701,
+        "fused_interaction_l2": 0.05058786261481572,
+        "fused_interaction_max_abs": 0.008674637414515018,
+        "probability_interaction": 4.375120624899864e-06,
+        "abs_probability_interaction": 2.599530853331089e-05,
+        "current_probability_correct_minus_swapped": 8.033821359276772e-06,
+        "factual_brier_swapped_minus_correct": 5.358771705519377e-06,
+        "factual_mse_swapped_minus_correct": -2.2629434783157099e-07,
+        "prediction_endpoint_interaction_l2": 0.06831151152363024
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          174.75233459472656,
+          1953.677001953125
+        ],
+        "gain_swap_l2": [
+          0.11785932993135416,
+          23.181297007523124
+        ],
+        "cls_interaction_l2": [
+          0.00024468580424831374,
+          0.24146326879562421
+        ],
+        "fused_interaction_l2": [
+          0.00021951648109898878,
+          0.2790999128046587
+        ],
+        "fused_interaction_max_abs": [
+          4.8041343688964844e-05,
+          0.046683549880981445
+        ],
+        "probability_interaction": [
+          -0.00016151368618011475,
+          0.0002155005931854248
+        ],
+        "abs_probability_interaction": [
+          0.0,
+          0.0002155005931854248
+        ],
+        "current_probability_correct_minus_swapped": [
+          -0.00016701221466064453,
+          0.0003631711006164551
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -0.00013390308304384035,
+          0.00046153592928277476
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.010236386865949187,
+          0.0102312132272252
+        ],
+        "prediction_endpoint_interaction_l2": [
+          1.2407272005675562e-05,
+          0.41851063370188657
+        ]
+      },
+      "factual_correct_brier": 0.10084047869163912,
+      "factual_swapped_brier": 0.10084583746334465,
+      "factual_brier_correct_better_rows": 35,
+      "factual_brier_equal_rows": 1,
+      "exactly_zero_fused_interaction_rows": 0
+    },
+    "235": {
+      "rows": 64,
+      "source_episodes": 2,
+      "distinct_activity_pairs": 64,
+      "means": {
+        "old_state_swap_l2": 850.0438523292542,
+        "gain_swap_l2": 8.221302635453746,
+        "cls_interaction_l2": 0.06782028914884754,
+        "fused_interaction_l2": 0.06393399618604603,
+        "fused_interaction_max_abs": 0.013625364750623703,
+        "probability_interaction": -7.348135113716125e-07,
+        "abs_probability_interaction": 1.8271151930093765e-05,
+        "current_probability_correct_minus_swapped": 5.791895091533661e-06,
+        "factual_brier_swapped_minus_correct": 9.156892839083663e-06,
+        "factual_mse_swapped_minus_correct": -3.009130550395145e-07,
+        "prediction_endpoint_interaction_l2": 0.060212940835364145
+      },
+      "ranges": {
+        "old_state_swap_l2": [
+          192.98924255371094,
+          2209.794189453125
+        ],
+        "gain_swap_l2": [
+          0.12747120788692226,
+          26.333801475630583
+        ],
+        "cls_interaction_l2": [
+          0.00054916005571976,
+          0.23066710102436894
+        ],
+        "fused_interaction_l2": [
+          0.000826167356760467,
+          0.22241028747913663
+        ],
+        "fused_interaction_max_abs": [
+          0.0001418590545654297,
+          0.05106163024902344
+        ],
+        "probability_interaction": [
+          -0.00012223422527313232,
+          0.00012007355690002441
+        ],
+        "abs_probability_interaction": [
+          2.9802322387695312e-08,
+          0.00012223422527313232
+        ],
+        "current_probability_correct_minus_swapped": [
+          -0.0002601742744445801,
+          0.00036787986755371094
+        ],
+        "factual_brier_swapped_minus_correct": [
+          -0.00012780674390810987,
+          0.00046489694003071236
+        ],
+        "factual_mse_swapped_minus_correct": [
+          -0.011694152058532525,
+          0.011686753310228504
+        ],
+        "prediction_endpoint_interaction_l2": [
+          2.40964422749912e-05,
+          0.3709014466217843
+        ]
+      },
+      "factual_correct_brier": 0.09979519874690987,
+      "factual_swapped_brier": 0.09980435563974896,
+      "factual_brier_correct_better_rows": 34,
+      "factual_brier_equal_rows": 0,
+      "exactly_zero_fused_interaction_rows": 0
+    }
+  },
+  "negative_control_raw5": {
+    "rows": 64,
+    "source_episodes": 2,
+    "distinct_activity_pairs": 64,
+    "means": {
+      "old_state_swap_l2": 0.0,
+      "gain_swap_l2": 0.0,
+      "cls_interaction_l2": 0.0,
+      "fused_interaction_l2": 0.0,
+      "fused_interaction_max_abs": 0.0,
+      "probability_interaction": 0.0,
+      "abs_probability_interaction": 0.0,
+      "current_probability_correct_minus_swapped": 0.0,
+      "factual_brier_swapped_minus_correct": 0.0,
+      "factual_mse_swapped_minus_correct": 0.0,
+      "prediction_endpoint_interaction_l2": 0.0
+    },
+    "ranges": {
+      "old_state_swap_l2": [
+        0.0,
+        0.0
+      ],
+      "gain_swap_l2": [
+        0.0,
+        0.0
+      ],
+      "cls_interaction_l2": [
+        0.0,
+        0.0
+      ],
+      "fused_interaction_l2": [
+        0.0,
+        0.0
+      ],
+      "fused_interaction_max_abs": [
+        0.0,
+        0.0
+      ],
+      "probability_interaction": [
+        0.0,
+        0.0
+      ],
+      "abs_probability_interaction": [
+        0.0,
+        0.0
+      ],
+      "current_probability_correct_minus_swapped": [
+        0.0,
+        0.0
+      ],
+      "factual_brier_swapped_minus_correct": [
+        0.0,
+        0.0
+      ],
+      "factual_mse_swapped_minus_correct": [
+        0.0,
+        0.0
+      ],
+      "prediction_endpoint_interaction_l2": [
+        0.0,
+        0.0
+      ]
+    },
+    "factual_correct_brier": 0.10705334478236127,
+    "factual_swapped_brier": 0.10705334478236127,
+    "factual_brier_correct_better_rows": 0,
+    "factual_brier_equal_rows": 64,
+    "exactly_zero_fused_interaction_rows": 64
+  },
+  "historical_alignment": {
+    "paired_rows": 192,
+    "max_abs_probability_difference": 1.7881393432617188e-07
+  },
+  "scope": {
+    "physical_episodes": 2,
+    "declared_goals": 32,
+    "reads_per_episode": 47,
+    "goal_read_pairs": 3008,
+    "batched_native_forecast_steps": 2162,
+    "optimizer_updates": 0,
+    "environment_steps": 0,
+    "downloaded_bytes": 0
+  },
+  "elapsed_seconds": 13.719000000011874,
+  "peak_cuda_reserved": 689963008,
+  "process_peak_working_set": 1312690176,
+  "interpretation": [
+    "The old-S transplant and previous-image/current-proprio combination are internal interventions, not naturally legal task histories or physical counterfactuals.",
+    "A nonzero difference-in-differences locates visual dependence of old-S influence; usefulness is separately tested by the two current-visual factual risks.",
+    "Previous-visual cells have no true-outcome risk labels. Same actual q and final goal are retained in every cell.",
+    "True first-hit strata are label-side information, never given to the model. First-hit times 290/295 are outside this fixed reading domain.",
+    "There are two physical episodes, not 3008 independent samples. There is no action ranking, new action truth or claim of a completed mechanism from nonzero interaction alone.",
+    "The swap changes a goal-conditioned persistent state. Even with current goal fixed, a redundant historical goal code could produce a visual interaction. This test does not uniquely identify which past physical fact S retains."
+  ],
+  "independent_row_audit": {
+    "unique_expected_rows": 3008,
+    "all_factual_labels_and_first_hit_match": true,
+    "probability_difference_in_differences_max_error": 0.0,
+    "factual_brier_difference_max_error": 0.0,
+    "source_episodes": [
+      48,
+      49
+    ],
+    "goals": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "raw_reads": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100,
+      105,
+      110,
+      115,
+      120,
+      125,
+      130,
+      135,
+      140,
+      145,
+      150,
+      155,
+      160,
+      165,
+      170,
+      175,
+      180,
+      185,
+      190,
+      195,
+      200,
+      205,
+      210,
+      215,
+      220,
+      225,
+      230,
+      235
+    ]
+  }
+}

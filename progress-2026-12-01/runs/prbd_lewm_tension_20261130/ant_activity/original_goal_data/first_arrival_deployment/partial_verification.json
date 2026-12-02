@@ -1,0 +1,50 @@
+{
+  "status": "verified_resource_stopped_partial_corrected_group",
+  "complete_final_group": false,
+  "runs": [
+    {
+      "task_id": 2,
+      "arm": "full",
+      "status": "completed",
+      "actual_controls": 350,
+      "actual_receipts": 70,
+      "queries": 37,
+      "cost_calls": 222,
+      "head_calls": 259,
+      "observed_prefix_hit": false,
+      "completed350": true,
+      "censored_at_resource_stop": false
+    },
+    {
+      "task_id": 2,
+      "arm": "no_prep",
+      "status": "stopped_without_retry",
+      "actual_controls": 242,
+      "actual_receipts": 48,
+      "queries": 25,
+      "cost_calls": 150,
+      "head_calls": 175,
+      "observed_prefix_hit": false,
+      "completed350": false,
+      "censored_at_resource_stop": true
+    }
+  ],
+  "actual_controls": 592,
+  "actual_receipts": 118,
+  "queries": 62,
+  "unattempted_runs": [
+    [
+      3,
+      "full"
+    ],
+    [
+      3,
+      "no_prep"
+    ]
+  ],
+  "minimum_saved_available_ram_bytes": 525520896,
+  "reserve_bytes": 536870912,
+  "resource_stop_reason": "system available RAM below512MiB reserve",
+  "model_state_exactly_unchanged": true,
+  "torch_loaded": false
+}

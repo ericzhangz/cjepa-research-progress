@@ -1,0 +1,133 @@
+{
+  "status": "verified",
+  "episodes": [
+    {
+      "episode_id": 1559,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 80,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1560,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 95,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1561,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 86,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1562,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 121,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1563,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 111,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1564,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 84,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1565,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 104,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1566,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 86,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1567,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 114,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1568,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 109,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1569,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 99,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1570,
+      "split": "fit",
+      "original_goal_constant": true,
+      "first_success_control": 96,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1571,
+      "split": "development",
+      "original_goal_constant": true,
+      "first_success_control": 108,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1572,
+      "split": "development",
+      "original_goal_constant": true,
+      "first_success_control": 99,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1573,
+      "split": "development",
+      "original_goal_constant": true,
+      "first_success_control": 77,
+      "cumulative_success_by350": true
+    },
+    {
+      "episode_id": 1574,
+      "split": "development",
+      "original_goal_constant": true,
+      "first_success_control": 109,
+      "cumulative_success_by350": true
+    }
+  ],
+  "goal_proprio_invented": false,
+  "torch_imported": false,
+  "raw0_separate": true,
+  "source_type_directly_recorded": false,
+  "fit": {
+    "episodes": 12,
+    "positive": 12,
+    "negative": 0,
+    "censored": 0
+  },
+  "development": {
+    "episodes": 4,
+    "positive": 4,
+    "negative": 0,
+    "censored": 0
+  }
+}

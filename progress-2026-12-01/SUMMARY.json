@@ -1,0 +1,141 @@
+{
+  "pusht": {
+    "native_zero_gain_projected_max_abs_difference": 0.0,
+    "native_nonzero_gain_projected_max_abs_shift": 0.048546552658081055,
+    "native_predictor_gain_gradient_norm": 0.0025861095637083054,
+    "candidate_roots": 4,
+    "sealed_candidates_total": 128,
+    "sealed_successful_candidates": 0
+  },
+  "ant_factual": {
+    "train_updates": 18,
+    "development_physical_episodes": 2,
+    "development_rows": 192,
+    "brier_full": 0.10646804623440455,
+    "brier_no_prep": 0.10647563990129295,
+    "mse_full": 0.6079695007453362,
+    "mse_no_prep": 0.6063803931077322,
+    "exact_late_max_abs_probability_difference": 0.0
+  },
+  "ant_arrival_interaction": {
+    "rows": 3008,
+    "mean_fused_interaction_l2": 0.009073243027305382,
+    "brier_gain_correct_current_vs_swapped": 6.37291795998704e-07,
+    "raw10_rows": 64,
+    "raw10_forecast_last_raw_step": 125,
+    "activity_deadline_raw_step": 350,
+    "raw10_first_hits_by_activity_deadline": [
+      [
+        48,
+        12,
+        130
+      ],
+      [
+        48,
+        29,
+        295
+      ],
+      [
+        48,
+        35,
+        290
+      ]
+    ],
+    "raw10_hits_by_forecast_last_step": 0
+  },
+  "ant_native_last2_deployment": [
+    {
+      "task": 0,
+      "raw_step": 10,
+      "matched_prefix_controls": 10,
+      "initial_scores_changed": 16,
+      "candidate_pairs": 120,
+      "rank_reversals": 0,
+      "first_ranked_index_each": [
+        4,
+        4
+      ],
+      "first_different_executed_control": 11,
+      "completed_success_each": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": 1,
+      "raw_step": 10,
+      "matched_prefix_controls": 10,
+      "initial_scores_changed": 16,
+      "candidate_pairs": 120,
+      "rank_reversals": 0,
+      "first_ranked_index_each": [
+        5,
+        5
+      ],
+      "first_different_executed_control": 11,
+      "completed_success_each": [
+        false,
+        false
+      ]
+    }
+  ],
+  "ant_first_arrival_offline": {
+    "roots": 60,
+    "physical_episodes": 4,
+    "full_brier": 0.10072594794134299,
+    "no_prep_brier": 0.1007437746040523,
+    "clock_brier": 0.021064814814814814,
+    "past_component": 1.7035782522636775e-05,
+    "continuation_component": 7.918649481540172e-07
+  },
+  "ant_first_arrival_deployment": {
+    "complete_final_group": false,
+    "actual_controls": 592,
+    "runs": [
+      {
+        "task_id": 2,
+        "arm": "full",
+        "status": "completed",
+        "actual_controls": 350,
+        "actual_receipts": 70,
+        "queries": 37,
+        "cost_calls": 222,
+        "head_calls": 259,
+        "observed_prefix_hit": false,
+        "completed350": true,
+        "censored_at_resource_stop": false
+      },
+      {
+        "task_id": 2,
+        "arm": "no_prep",
+        "status": "stopped_without_retry",
+        "actual_controls": 242,
+        "actual_receipts": 48,
+        "queries": 25,
+        "cost_calls": 150,
+        "head_calls": 175,
+        "observed_prefix_hit": false,
+        "completed350": false,
+        "censored_at_resource_stop": true
+      }
+    ],
+    "unattempted_runs": [
+      [
+        3,
+        "full"
+      ],
+      [
+        3,
+        "no_prep"
+      ]
+    ]
+  },
+  "finite_observation_example": {
+    "coarse_event_means": [
+      "-2/3",
+      "-1/9"
+    ],
+    "merged_mean": "-1/3",
+    "additional_squared_risk": "1/18"
+  }
+}

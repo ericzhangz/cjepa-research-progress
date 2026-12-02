@@ -1,0 +1,22 @@
+{
+  "schema": "ant_assignment_independent_source_protocol",
+  "source_filename": "visual_antmaze_medium_explore_stitch_train.h5",
+  "source_url": "https://huggingface.co/datasets/jepa-world-models/h-jepa/resolve/main/visual_antmaze_medium_explore_stitch_train.h5",
+  "behavior_episode_ids": [50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65],
+  "fit_episode_ids": [50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61],
+  "development_episode_ids": [62, 63, 64, 65],
+  "goal_episode_ids": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41],
+  "goal_source_file": "ant_activity_extension.h5",
+  "goal_declaration_source_file": "extension_goal_declarations.json",
+  "requested_raw_rows_inclusive": [0, 350],
+  "sample_stride": 5,
+  "declared_raw_budget": 350,
+  "network_payload_limit_bytes": 268435456,
+  "maximum_coalesced_request_bytes": 524288,
+  "output_filename": "ant_activity_assignment.h5",
+  "label_or_outcome_selection": false,
+  "compute_target_hit_labels": false,
+  "physics_assignment_execution": "pending separate root specification",
+  "torch_model_loaded": false,
+  "evaluation_tasks_used": false
+}

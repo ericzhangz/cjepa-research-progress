@@ -1,0 +1,1722 @@
+[
+  {
+    "weight_arm": "physical_priority",
+    "root": 0,
+    "condition": "full",
+    "readouts": {
+      "point": {
+        "selected_candidate": 19,
+        "predicted_cost": 1.6664314270019531,
+        "actual_native_cost": 2.021845817565918,
+        "native_cost_regret": 0.041764259338378906,
+        "mean_cost_half_squared_error": 0.049755919724702835,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 227.0294952392578,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 20,
+        "predicted_cost": 1.809607744216919,
+        "actual_native_cost": 2.03787899017334,
+        "native_cost_regret": 0.05779743194580078,
+        "mean_cost_half_squared_error": 0.010300029069185257,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 358.5163879394531,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.03304068744182587,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 0.5492573380470276
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 0,
+    "condition": "no_prep",
+    "readouts": {
+      "point": {
+        "selected_candidate": 19,
+        "predicted_cost": 1.6665410995483398,
+        "actual_native_cost": 2.021845817565918,
+        "native_cost_regret": 0.041764259338378906,
+        "mean_cost_half_squared_error": 0.049697745591402054,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 227.0294952392578,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 20,
+        "predicted_cost": 1.809596061706543,
+        "actual_native_cost": 2.03787899017334,
+        "native_cost_regret": 0.05779743194580078,
+        "mean_cost_half_squared_error": 0.010306243784725666,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 358.5163879394531,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.032980844378471375,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 0.5492573380470276
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 0,
+    "condition": "swapped_goal",
+    "readouts": {
+      "point": {
+        "selected_candidate": 19,
+        "predicted_cost": 1.6664495468139648,
+        "actual_native_cost": 2.021845817565918,
+        "native_cost_regret": 0.041764259338378906,
+        "mean_cost_half_squared_error": 0.04974948614835739,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 227.0294952392578,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 20,
+        "predicted_cost": 1.8096187114715576,
+        "actual_native_cost": 2.03787899017334,
+        "native_cost_regret": 0.05779743194580078,
+        "mean_cost_half_squared_error": 0.010298678651452065,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 358.5163879394531,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.03304137662053108,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 0.5492573380470276
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 0,
+    "condition": "no_old_state",
+    "readouts": {
+      "point": {
+        "selected_candidate": 19,
+        "predicted_cost": 1.6664600372314453,
+        "actual_native_cost": 2.021845817565918,
+        "native_cost_regret": 0.041764259338378906,
+        "mean_cost_half_squared_error": 0.04973813146352768,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 227.0294952392578,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 20,
+        "predicted_cost": 1.8095612525939941,
+        "actual_native_cost": 2.03787899017334,
+        "native_cost_regret": 0.05779743194580078,
+        "mean_cost_half_squared_error": 0.01030813716351986,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 358.5163879394531,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.033000390976667404,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 0.5492573380470276
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 0,
+    "condition": "exact_current_late",
+    "readouts": {
+      "point": {
+        "selected_candidate": 19,
+        "predicted_cost": 1.6664314270019531,
+        "actual_native_cost": 2.021845817565918,
+        "native_cost_regret": 0.041764259338378906,
+        "mean_cost_half_squared_error": 0.049755919724702835,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 227.0294952392578,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 20,
+        "predicted_cost": 1.809607744216919,
+        "actual_native_cost": 2.03787899017334,
+        "native_cost_regret": 0.05779743194580078,
+        "mean_cost_half_squared_error": 0.010300029069185257,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 358.5163879394531,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.03304068744182587,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 0.5492573380470276
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 0,
+    "condition": "F0",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.9485982656478882,
+        "actual_native_cost": 1.980081558227539,
+        "native_cost_regret": 0.0,
+        "mean_cost_half_squared_error": 0.0009866575710475445,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 361.66552734375,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.009739375673234463,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 0.5492573380470276
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 2,
+    "condition": "full",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 0.38172444701194763,
+        "actual_native_cost": 0.35002338886260986,
+        "native_cost_regret": 0.002637028694152832,
+        "mean_cost_half_squared_error": 0.00452010240405798,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 137.94631958007812,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 0,
+        "predicted_cost": 0.6025918126106262,
+        "actual_native_cost": 0.38397282361984253,
+        "native_cost_regret": 0.0365864634513855,
+        "mean_cost_half_squared_error": 0.036492686718702316,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 98.67708587646484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.06731483340263367,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.0864876508712769
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 2,
+    "condition": "no_prep",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 0.3817620277404785,
+        "actual_native_cost": 0.35002338886260986,
+        "native_cost_regret": 0.002637028694152832,
+        "mean_cost_half_squared_error": 0.004523983225226402,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 137.94631958007812,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 0,
+        "predicted_cost": 0.6019777059555054,
+        "actual_native_cost": 0.38397282361984253,
+        "native_cost_regret": 0.0365864634513855,
+        "mean_cost_half_squared_error": 0.03660637140274048,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 98.67708587646484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.06770060211420059,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.0864876508712769
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 2,
+    "condition": "swapped_goal",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 0.38175737857818604,
+        "actual_native_cost": 0.35002338886260986,
+        "native_cost_regret": 0.002637028694152832,
+        "mean_cost_half_squared_error": 0.004521423950791359,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 137.94631958007812,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 0,
+        "predicted_cost": 0.6026310920715332,
+        "actual_native_cost": 0.38397282361984253,
+        "native_cost_regret": 0.0365864634513855,
+        "mean_cost_half_squared_error": 0.03649467974901199,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 98.67708587646484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.06728968769311905,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.0864876508712769
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 2,
+    "condition": "no_old_state",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 0.3816166818141937,
+        "actual_native_cost": 0.35002338886260986,
+        "native_cost_regret": 0.002637028694152832,
+        "mean_cost_half_squared_error": 0.004516148939728737,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 137.94631958007812,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 0,
+        "predicted_cost": 0.6021618843078613,
+        "actual_native_cost": 0.38397282361984253,
+        "native_cost_regret": 0.0365864634513855,
+        "mean_cost_half_squared_error": 0.0364273339509964,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 98.67708587646484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.06726338714361191,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.0864876508712769
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 2,
+    "condition": "exact_current_late",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 0.38172444701194763,
+        "actual_native_cost": 0.35002338886260986,
+        "native_cost_regret": 0.002637028694152832,
+        "mean_cost_half_squared_error": 0.00452010240405798,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 137.94631958007812,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 0,
+        "predicted_cost": 0.6025918126106262,
+        "actual_native_cost": 0.38397282361984253,
+        "native_cost_regret": 0.0365864634513855,
+        "mean_cost_half_squared_error": 0.036492686718702316,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 98.67708587646484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.06731483340263367,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.0864876508712769
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 2,
+    "condition": "F0",
+    "readouts": {
+      "point": {
+        "selected_candidate": 2,
+        "predicted_cost": 0.3257511556148529,
+        "actual_native_cost": 0.35314807295799255,
+        "native_cost_regret": 0.0057617127895355225,
+        "mean_cost_half_squared_error": 0.003872970584779978,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 106.70125579833984,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.07313021272420883,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.0864876508712769
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 3,
+    "condition": "full",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.4284381866455078,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.013768909499049187,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 7,
+        "predicted_cost": 1.7505841255187988,
+        "actual_native_cost": 1.7093642950057983,
+        "native_cost_regret": 0.11436879634857178,
+        "mean_cost_half_squared_error": 0.0051768869161605835,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 84.70931243896484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.05366189032793045,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 1.441853404045105
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 3,
+    "condition": "no_prep",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.4285812377929688,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.013669392094016075,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 17,
+        "predicted_cost": 1.7521049976348877,
+        "actual_native_cost": 1.6872915029525757,
+        "native_cost_regret": 0.09229600429534912,
+        "mean_cost_half_squared_error": 0.005225321277976036,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 151.7920379638672,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.05458696931600571,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 1.441853404045105
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 3,
+    "condition": "swapped_goal",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.4284465312957764,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.01376429758965969,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 7,
+        "predicted_cost": 1.7506897449493408,
+        "actual_native_cost": 1.7093642950057983,
+        "native_cost_regret": 0.11436879634857178,
+        "mean_cost_half_squared_error": 0.0051796105690300465,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 84.70931243896484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.053692352026700974,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 1.441853404045105
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 3,
+    "condition": "no_old_state",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.428432822227478,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.013751571998000145,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 7,
+        "predicted_cost": 1.7509914636611938,
+        "actual_native_cost": 1.7093642950057983,
+        "native_cost_regret": 0.11436879634857178,
+        "mean_cost_half_squared_error": 0.0051863170228898525,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 84.70931243896484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.05384461209177971,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 1.441853404045105
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 3,
+    "condition": "exact_current_late",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.4284381866455078,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.013768909499049187,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 7,
+        "predicted_cost": 1.7505841255187988,
+        "actual_native_cost": 1.7093642950057983,
+        "native_cost_regret": 0.11436879634857178,
+        "mean_cost_half_squared_error": 0.0051768869161605835,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 84.70931243896484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.05366189032793045,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 1.441853404045105
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 3,
+    "condition": "F0",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.5703991651535034,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.0021387049928307533,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.05312439426779747,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 1.441853404045105
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 6,
+    "condition": "full",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.3713271617889404,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.02375524491071701,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 25,
+        "predicted_cost": 1.6681641340255737,
+        "actual_native_cost": 1.6255061626434326,
+        "native_cost_regret": 0.02526569366455078,
+        "mean_cost_half_squared_error": 0.0027534705586731434,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 354.963134765625,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.08599076420068741,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.639834403991699
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 6,
+    "condition": "no_prep",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.3722500801086426,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.02348296530544758,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 25,
+        "predicted_cost": 1.6679160594940186,
+        "actual_native_cost": 1.6255061626434326,
+        "native_cost_regret": 0.02526569366455078,
+        "mean_cost_half_squared_error": 0.002746235579252243,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 354.963134765625,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.0867280662059784,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.639834403991699
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 6,
+    "condition": "swapped_goal",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.3713338375091553,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.023754794150590897,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 25,
+        "predicted_cost": 1.6681640148162842,
+        "actual_native_cost": 1.6255061626434326,
+        "native_cost_regret": 0.02526569366455078,
+        "mean_cost_half_squared_error": 0.0027536889538168907,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 354.963134765625,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.08597654104232788,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.639834403991699
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 6,
+    "condition": "no_old_state",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.3714134693145752,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.02372715249657631,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 25,
+        "predicted_cost": 1.6681681871414185,
+        "actual_native_cost": 1.6255061626434326,
+        "native_cost_regret": 0.02526569366455078,
+        "mean_cost_half_squared_error": 0.0027531988453119993,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 354.963134765625,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.0859869197010994,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.639834403991699
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 6,
+    "condition": "exact_current_late",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.3713271617889404,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.02375524491071701,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 25,
+        "predicted_cost": 1.6681641340255737,
+        "actual_native_cost": 1.6255061626434326,
+        "native_cost_regret": 0.02526569366455078,
+        "mean_cost_half_squared_error": 0.0027534705586731434,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 354.963134765625,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.08599076420068741,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.639834403991699
+  },
+  {
+    "weight_arm": "physical_priority",
+    "root": 6,
+    "condition": "F0",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.4863805770874023,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.004893777891993523,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.07402676343917847,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.639834403991699
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 0,
+    "condition": "full",
+    "readouts": {
+      "point": {
+        "selected_candidate": 19,
+        "predicted_cost": 1.6821269989013672,
+        "actual_native_cost": 2.021845817565918,
+        "native_cost_regret": 0.041764259338378906,
+        "mean_cost_half_squared_error": 0.04576081410050392,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 227.0294952392578,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 20,
+        "predicted_cost": 1.723040223121643,
+        "actual_native_cost": 2.03787899017334,
+        "native_cost_regret": 0.05779743194580078,
+        "mean_cost_half_squared_error": 0.026588527485728264,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 358.5163879394531,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.03195453807711601,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 2.0612645149230957
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 0,
+    "condition": "no_prep",
+    "readouts": {
+      "point": {
+        "selected_candidate": 19,
+        "predicted_cost": 1.6850985288619995,
+        "actual_native_cost": 2.021845817565918,
+        "native_cost_regret": 0.041764259338378906,
+        "mean_cost_half_squared_error": 0.044918082654476166,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 227.0294952392578,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 20,
+        "predicted_cost": 1.7239630222320557,
+        "actual_native_cost": 2.03787899017334,
+        "native_cost_regret": 0.05779743194580078,
+        "mean_cost_half_squared_error": 0.026477476581931114,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 358.5163879394531,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.031206445768475533,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 2.0612645149230957
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 0,
+    "condition": "swapped_goal",
+    "readouts": {
+      "point": {
+        "selected_candidate": 19,
+        "predicted_cost": 1.6821670532226562,
+        "actual_native_cost": 2.021845817565918,
+        "native_cost_regret": 0.041764259338378906,
+        "mean_cost_half_squared_error": 0.045748643577098846,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 227.0294952392578,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 20,
+        "predicted_cost": 1.7230453491210938,
+        "actual_native_cost": 2.03787899017334,
+        "native_cost_regret": 0.05779743194580078,
+        "mean_cost_half_squared_error": 0.02658754400908947,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 358.5163879394531,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.0319482795894146,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 2.0612645149230957
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 0,
+    "condition": "no_old_state",
+    "readouts": {
+      "point": {
+        "selected_candidate": 19,
+        "predicted_cost": 1.6834354400634766,
+        "actual_native_cost": 2.021845817565918,
+        "native_cost_regret": 0.041764259338378906,
+        "mean_cost_half_squared_error": 0.04538480564951897,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 227.0294952392578,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 20,
+        "predicted_cost": 1.7234413623809814,
+        "actual_native_cost": 2.03787899017334,
+        "native_cost_regret": 0.05779743194580078,
+        "mean_cost_half_squared_error": 0.02654377557337284,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 358.5163879394531,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.03160930797457695,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 2.0612645149230957
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 0,
+    "condition": "exact_current_late",
+    "readouts": {
+      "point": {
+        "selected_candidate": 19,
+        "predicted_cost": 1.6821269989013672,
+        "actual_native_cost": 2.021845817565918,
+        "native_cost_regret": 0.041764259338378906,
+        "mean_cost_half_squared_error": 0.04576081410050392,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 227.0294952392578,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 20,
+        "predicted_cost": 1.723040223121643,
+        "actual_native_cost": 2.03787899017334,
+        "native_cost_regret": 0.05779743194580078,
+        "mean_cost_half_squared_error": 0.026588527485728264,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 358.5163879394531,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.03195453807711601,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 2.0612645149230957
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 0,
+    "condition": "F0",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.9485982656478882,
+        "actual_native_cost": 1.980081558227539,
+        "native_cost_regret": 0.0,
+        "mean_cost_half_squared_error": 0.0009866575710475445,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 361.66552734375,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.009739375673234463,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 0,
+    "preparation_swapped_goal_index": 1,
+    "gain_norm": 2.0612645149230957
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 2,
+    "condition": "full",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 0.36899393796920776,
+        "actual_native_cost": 0.35002338886260986,
+        "native_cost_regret": 0.002637028694152832,
+        "mean_cost_half_squared_error": 0.004427251406013966,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 137.94631958007812,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 0,
+        "predicted_cost": 0.5038039684295654,
+        "actual_native_cost": 0.38397282361984253,
+        "native_cost_regret": 0.0365864634513855,
+        "mean_cost_half_squared_error": 0.016983643174171448,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 98.67708587646484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.06893080472946167,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.8312956094741821
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 2,
+    "condition": "no_prep",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 0.37436506152153015,
+        "actual_native_cost": 0.35002338886260986,
+        "native_cost_regret": 0.002637028694152832,
+        "mean_cost_half_squared_error": 0.004659753292798996,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 137.94631958007812,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 0,
+        "predicted_cost": 0.509156346321106,
+        "actual_native_cost": 0.38397282361984253,
+        "native_cost_regret": 0.0365864634513855,
+        "mean_cost_half_squared_error": 0.018016308546066284,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 98.67708587646484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.07002217322587967,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.8312956094741821
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 2,
+    "condition": "swapped_goal",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 0.3687654137611389,
+        "actual_native_cost": 0.35002338886260986,
+        "native_cost_regret": 0.002637028694152832,
+        "mean_cost_half_squared_error": 0.004418087191879749,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 137.94631958007812,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 0,
+        "predicted_cost": 0.5035187005996704,
+        "actual_native_cost": 0.38397282361984253,
+        "native_cost_regret": 0.0365864634513855,
+        "mean_cost_half_squared_error": 0.016934838145971298,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 98.67708587646484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.06887318193912506,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.8312956094741821
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 2,
+    "condition": "no_old_state",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 0.37004584074020386,
+        "actual_native_cost": 0.35002338886260986,
+        "native_cost_regret": 0.002637028694152832,
+        "mean_cost_half_squared_error": 0.004470993764698505,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 137.94631958007812,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 0,
+        "predicted_cost": 0.5048458576202393,
+        "actual_native_cost": 0.38397282361984253,
+        "native_cost_regret": 0.0365864634513855,
+        "mean_cost_half_squared_error": 0.01718655601143837,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 98.67708587646484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.06913194060325623,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.8312956094741821
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 2,
+    "condition": "exact_current_late",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 0.36899393796920776,
+        "actual_native_cost": 0.35002338886260986,
+        "native_cost_regret": 0.002637028694152832,
+        "mean_cost_half_squared_error": 0.004427251406013966,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 137.94631958007812,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 0,
+        "predicted_cost": 0.5038039684295654,
+        "actual_native_cost": 0.38397282361984253,
+        "native_cost_regret": 0.0365864634513855,
+        "mean_cost_half_squared_error": 0.016983643174171448,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 98.67708587646484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.06893080472946167,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.8312956094741821
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 2,
+    "condition": "F0",
+    "readouts": {
+      "point": {
+        "selected_candidate": 2,
+        "predicted_cost": 0.3257511556148529,
+        "actual_native_cost": 0.35314807295799255,
+        "native_cost_regret": 0.0057617127895355225,
+        "mean_cost_half_squared_error": 0.003872970584779978,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 106.70125579833984,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.07313021272420883,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 1,
+    "preparation_swapped_goal_index": 2,
+    "gain_norm": 1.8312956094741821
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 3,
+    "condition": "full",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.4649255275726318,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.00943848118185997,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 17,
+        "predicted_cost": 1.6846415996551514,
+        "actual_native_cost": 1.6872915029525757,
+        "native_cost_regret": 0.09229600429534912,
+        "mean_cost_half_squared_error": 0.002911995630711317,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 151.7920379638672,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.0519145205616951,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 3.4863836765289307
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 3,
+    "condition": "no_prep",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.465233564376831,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.00937779899686575,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 17,
+        "predicted_cost": 1.6848468780517578,
+        "actual_native_cost": 1.6872915029525757,
+        "native_cost_regret": 0.09229600429534912,
+        "mean_cost_half_squared_error": 0.0028921770863234997,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 151.7920379638672,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.05231897160410881,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 3.4863836765289307
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 3,
+    "condition": "swapped_goal",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.4649232625961304,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.009440489113330841,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 17,
+        "predicted_cost": 1.6846266984939575,
+        "actual_native_cost": 1.6872915029525757,
+        "native_cost_regret": 0.09229600429534912,
+        "mean_cost_half_squared_error": 0.0029126829467713833,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 151.7920379638672,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.05189461261034012,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 3.4863836765289307
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 3,
+    "condition": "no_old_state",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.4649732112884521,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.009426520206034184,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 17,
+        "predicted_cost": 1.6847054958343506,
+        "actual_native_cost": 1.6872915029525757,
+        "native_cost_regret": 0.09229600429534912,
+        "mean_cost_half_squared_error": 0.002907118760049343,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 151.7920379638672,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.05198708549141884,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 3.4863836765289307
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 3,
+    "condition": "exact_current_late",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.4649255275726318,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.00943848118185997,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 17,
+        "predicted_cost": 1.6846415996551514,
+        "actual_native_cost": 1.6872915029525757,
+        "native_cost_regret": 0.09229600429534912,
+        "mean_cost_half_squared_error": 0.002911995630711317,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 151.7920379638672,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.0519145205616951,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 3.4863836765289307
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 3,
+    "condition": "F0",
+    "readouts": {
+      "point": {
+        "selected_candidate": 27,
+        "predicted_cost": 1.5703991651535034,
+        "actual_native_cost": 1.6467113494873047,
+        "native_cost_regret": 0.051715850830078125,
+        "mean_cost_half_squared_error": 0.0021387049928307533,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 123.64827728271484,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.05312439426779747,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 2,
+    "preparation_swapped_goal_index": 3,
+    "gain_norm": 3.4863836765289307
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 6,
+    "condition": "full",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.3842872381210327,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.020353492349386215,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 25,
+        "predicted_cost": 1.6174553632736206,
+        "actual_native_cost": 1.6255061626434326,
+        "native_cost_regret": 0.02526569366455078,
+        "mean_cost_half_squared_error": 0.004693040158599615,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 354.963134765625,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.09053558111190796,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.0822865962982178
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 6,
+    "condition": "no_prep",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.3863525390625,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.019743287935853004,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 25,
+        "predicted_cost": 1.6181966066360474,
+        "actual_native_cost": 1.6255061626434326,
+        "native_cost_regret": 0.02526569366455078,
+        "mean_cost_half_squared_error": 0.004664642736315727,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 354.963134765625,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.08800170570611954,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.0822865962982178
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 6,
+    "condition": "swapped_goal",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.3843138217926025,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.0203433595597744,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 25,
+        "predicted_cost": 1.6175040006637573,
+        "actual_native_cost": 1.6255061626434326,
+        "native_cost_regret": 0.02526569366455078,
+        "mean_cost_half_squared_error": 0.004693584982305765,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 354.963134765625,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.09044954180717468,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.0822865962982178
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 6,
+    "condition": "no_old_state",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.3846715688705444,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.020229846239089966,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 25,
+        "predicted_cost": 1.617663860321045,
+        "actual_native_cost": 1.6255061626434326,
+        "native_cost_regret": 0.02526569366455078,
+        "mean_cost_half_squared_error": 0.0046890610828995705,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 354.963134765625,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.08996324986219406,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.0822865962982178
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 6,
+    "condition": "exact_current_late",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.3842872381210327,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.020353492349386215,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      },
+      "expected": {
+        "selected_candidate": 25,
+        "predicted_cost": 1.6174553632736206,
+        "actual_native_cost": 1.6255061626434326,
+        "native_cost_regret": 0.02526569366455078,
+        "mean_cost_half_squared_error": 0.004693040158599615,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 354.963134765625,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.09053558111190796,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.0822865962982178
+  },
+  {
+    "weight_arm": "task_priority",
+    "root": 6,
+    "condition": "F0",
+    "readouts": {
+      "point": {
+        "selected_candidate": 10,
+        "predicted_cost": 1.4863805770874023,
+        "actual_native_cost": 1.6315878629684448,
+        "native_cost_regret": 0.03134739398956299,
+        "mean_cost_half_squared_error": 0.004893777891993523,
+        "selected_final_success": false,
+        "selected_ever_success": false,
+        "selected_state_dist": 188.4832763671875,
+        "candidates_successful": 0,
+        "candidates_total": 32,
+        "missed_available_success": null
+      }
+    },
+    "latent_mse": 0.07402676343917847,
+    "exact_current_late_max_abs": 0.0,
+    "goal_index": 3,
+    "preparation_swapped_goal_index": 0,
+    "gain_norm": 2.0822865962982178
+  }
+]

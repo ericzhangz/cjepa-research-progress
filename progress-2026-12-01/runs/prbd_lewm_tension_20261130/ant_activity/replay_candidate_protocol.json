@@ -1,0 +1,22 @@
+{
+  "schema": "raw235_original_ant_candidate_diagnostic",
+  "locked_before_execution": true,
+  "data_filename": "ant_activity_extension.h5",
+  "episodes": [48, 49],
+  "root_raw": 235,
+  "action_start_inclusive": 235,
+  "action_end_exclusive": 350,
+  "primitive_controls": 115,
+  "candidate_sources": {"48": {"factual": 48, "crossed": 49}, "49": {"factual": 49, "crossed": 48}},
+  "goal_source_episodes": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41],
+  "activity_budget_raw": 350,
+  "goal_radius": 1.0,
+  "success_comparator": "distance<=1.0 at raw1..350; prefix raw1..235 shared",
+  "threads": 1,
+  "tolerances": {"root_max_abs": 1e-12, "short_xy_l2": 0.001, "short_qpos_max_abs": 0.001, "short_qvel_max_abs": 0.01, "all_xy_l2_max": 0.05, "sampled_qpos_max_abs": 0.05, "sampled_qvel_max_abs": 0.5},
+  "crossed_requires_own_factual_pass": true,
+  "rendering": false,
+  "torch_import": false,
+  "network_fetch_required": false,
+  "selection_uses_candidate_outcome": false
+}

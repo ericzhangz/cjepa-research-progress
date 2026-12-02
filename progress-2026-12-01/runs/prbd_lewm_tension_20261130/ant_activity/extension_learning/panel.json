@@ -1,0 +1,135 @@
+{
+  "fit": {
+    "reads": 576,
+    "physical_episodes": 6,
+    "episode_goal_pairs": 192,
+    "hit_pairs": 8,
+    "brier": {
+      "full": 0.09355560218853007,
+      "no_prep": 0.09357918442575325,
+      "swapped": 0.09355514441207902,
+      "exact_late": 0.09355560218853007
+    },
+    "physical_mse": {
+      "full": 0.6932068115436576,
+      "no_prep": 0.6997213206357427,
+      "swapped": 0.6932068115436576,
+      "exact_late": 0.6932068115436576,
+      "F0": 0.7230911250743601
+    },
+    "exact_late_delta": 0.0
+  },
+  "development": {
+    "reads": 192,
+    "physical_episodes": 2,
+    "episode_goal_pairs": 64,
+    "hit_pairs": 3,
+    "brier": {
+      "full": 0.10646804623440455,
+      "no_prep": 0.10647563990129295,
+      "swapped": 0.1064698489991573,
+      "exact_late": 0.10646804623440455
+    },
+    "physical_mse": {
+      "full": 0.6079695007453362,
+      "no_prep": 0.6063803931077322,
+      "swapped": 0.6079695007453362,
+      "exact_late": 0.6079695007453362,
+      "F0": 0.6113002647956213
+    },
+    "exact_late_delta": 0.0
+  },
+  "dev_by_episode": {
+    "48": {
+      "reads": 96,
+      "physical_episodes": 1,
+      "episode_goal_pairs": 32,
+      "hit_pairs": 3,
+      "brier": {
+        "full": 0.12274336821169447,
+        "no_prep": 0.12276027456260331,
+        "swapped": 0.12274695084446197,
+        "exact_late": 0.12274336821169447
+      },
+      "physical_mse": {
+        "full": 0.6628551706671715,
+        "no_prep": 0.6595933437347412,
+        "swapped": 0.6628551706671715,
+        "exact_late": 0.6628551706671715,
+        "F0": 0.6709620555241903
+      },
+      "exact_late_delta": 0.0
+    },
+    "49": {
+      "reads": 96,
+      "physical_episodes": 1,
+      "episode_goal_pairs": 32,
+      "hit_pairs": 0,
+      "brier": {
+        "full": 0.09019272425711464,
+        "no_prep": 0.0901910052399826,
+        "swapped": 0.09019274715385264,
+        "exact_late": 0.09019272425711464
+      },
+      "physical_mse": {
+        "full": 0.553083830823501,
+        "no_prep": 0.553167442480723,
+        "swapped": 0.553083830823501,
+        "exact_late": 0.553083830823501,
+        "F0": 0.5516384740670522
+      },
+      "exact_late_delta": 0.0
+    }
+  },
+  "dev_hit_at_or_before_read": {
+    "reads": 1,
+    "physical_episodes": 1,
+    "episode_goal_pairs": 1,
+    "hit_pairs": 1,
+    "brier": {
+      "full": 0.5140671728052562,
+      "no_prep": 0.5140731130740193,
+      "swapped": 0.5140702070389693,
+      "exact_late": 0.5140671728052562
+    },
+    "physical_mse": {
+      "full": 0.6649327278137207,
+      "no_prep": 0.655682384967804,
+      "swapped": 0.664914608001709,
+      "exact_late": 0.6649327278137207,
+      "F0": 0.6970155239105225
+    },
+    "exact_late_delta": 0.0
+  },
+  "dev_no_hit_through_read": {
+    "reads": 191,
+    "physical_episodes": 2,
+    "episode_goal_pairs": 64,
+    "hit_pairs": 3,
+    "brier": {
+      "full": 0.10433401939371946,
+      "no_prep": 0.10434162171714255,
+      "swapped": 0.10433581571099075,
+      "exact_late": 0.10433401939371946
+    },
+    "physical_mse": {
+      "full": 0.6076712639544023,
+      "no_prep": 0.6061222674958993,
+      "swapped": 0.607671358822528,
+      "exact_late": 0.6076712639544023,
+      "F0": 0.6108514938054909
+    },
+    "exact_late_delta": 0.0
+  },
+  "fit_goals_with_both_outcomes": 7,
+  "descriptive_constant_baseline": {
+    "fit_prevalence": 0.041666666666666664,
+    "development_brier": 0.04470486111111112
+  },
+  "development_reception": {
+    "paired_goal_reads": 96,
+    "median_two_image_native_interaction": 0.001212220056913793,
+    "median_abs_two_image_score_interaction": 3.0547380447387695e-07,
+    "max_abs_two_image_score_interaction": 0.0002601742744445801
+  }
+}

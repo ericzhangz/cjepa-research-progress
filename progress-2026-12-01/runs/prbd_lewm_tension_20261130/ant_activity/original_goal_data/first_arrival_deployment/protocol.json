@@ -1,0 +1,68 @@
+{
+  "schema": "original_goal_first_arrival_official_mini_deployment",
+  "locked_before_new_model_deployment": true,
+  "scientific_protocol": "../FIRST_ARRIVAL_PROTOCOL.md",
+  "task_pack": "benchmark_runtime/H-JEPA/h_jepa/assets/eval_trajs/ant/expert_grid_d3_n50.pt",
+  "official_task_ids": [
+    2,
+    3
+  ],
+  "run_order": [
+    [
+      2,
+      "full"
+    ],
+    [
+      2,
+      "no_prep"
+    ],
+    [
+      3,
+      "full"
+    ],
+    [
+      3,
+      "no_prep"
+    ]
+  ],
+  "seed": 42,
+  "checkpoint": "ant_activity/original_goal_data/first_arrival_learning/trained.pt",
+  "loader": "ant_activity.learn_first_arrival.load_deployed(device)",
+  "consumer_score_mode": "first_arrival",
+  "cost": "exp(terminal_log_survival): expected probability of no arrival through the query horizon, including the root's not-already-arrived probability",
+  "shared_execution": "receiver_deployment.run_receiver_deployment.run_one with explicit output_dir, score_mode and task_head; original default behavior retained",
+  "same_base_control": "same loaded frozen host, entry adapter and first_arrival_head; no_prep makes zero Prepare/Advance writes",
+  "query_input_keys": [
+    "pixels",
+    "proprio",
+    "goal"
+  ],
+  "goal_proprio_used_by_policy": false,
+  "start_state_mode": "published xy_neutral",
+  "goal_state_mode": "published xy_neutral",
+  "native_solver": "original GradientSolver, AdamW lr0.3, no custom optimization loop",
+  "planning_horizon": 23,
+  "horizon_schedule": "unchanged native decreasing schedule",
+  "receding_horizon": 2,
+  "action_block": 5,
+  "num_samples": 16,
+  "solver_iterations": 5,
+  "raw_activity_budget": 350,
+  "expected_real_receipts": 70,
+  "expected_replans": 37,
+  "success": "published evaluate_from_dataset cumulative OR over real controls1..350; no autoreset",
+  "candidate_commits": 0,
+  "pair_checks": "exact full integration state and settled public start/goal before the first control; exact first selected plan across arms",
+  "device": "cuda",
+  "num_envs": 1,
+  "torch_cpu_threads": 2,
+  "cuda_reserved_cap_bytes": 6442450944,
+  "system_available_ram_reserve_bytes": 536870912,
+  "resource_failure": "stop and preserve partial results; no reduced-budget retry or replacement",
+  "training": false,
+  "official_test_data_used_for_training": false,
+  "execution_gate": "CPU-only preparation now; GPU execution only after root confirms training and intermediate-variable checks finished",
+  "scope": "four paired deployments on predeclared tasks2/3, not an official50-task score",
+  "raw0_boundary": "P(already_arrived at raw0)=0 exactly; raw0 is excluded from activity success.",
+  "boundary_group": "corrected protocol; original loaded-head implementation preserved under original_boundary_attempt000; do not mix groups"
+}

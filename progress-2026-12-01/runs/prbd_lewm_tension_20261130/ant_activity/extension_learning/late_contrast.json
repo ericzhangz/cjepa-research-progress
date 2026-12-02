@@ -1,0 +1,359 @@
+{
+  "schema": "ant_fixed_finite_late_contrast_v1",
+  "budget_raw": 350,
+  "raw_roots": [
+    20,
+    115,
+    230
+  ],
+  "fit_episode_ids": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "development_episode_ids": [
+    48,
+    49
+  ],
+  "missing_declared_episode_ids": [],
+  "independent_unit": "original source episode; roots and goals share the same physical history",
+  "feature_names": [
+    "intercept",
+    "no_prep_probability",
+    "remaining_fraction",
+    "goal_11_intercept",
+    "goal_12_intercept",
+    "goal_13_intercept",
+    "goal_14_intercept",
+    "goal_15_intercept",
+    "goal_16_intercept",
+    "goal_17_intercept",
+    "goal_18_intercept",
+    "goal_19_intercept",
+    "goal_20_intercept",
+    "goal_21_intercept",
+    "goal_22_intercept",
+    "goal_23_intercept",
+    "goal_24_intercept",
+    "goal_25_intercept",
+    "goal_26_intercept",
+    "goal_27_intercept",
+    "goal_28_intercept",
+    "goal_29_intercept",
+    "goal_30_intercept",
+    "goal_31_intercept",
+    "goal_32_intercept",
+    "goal_33_intercept",
+    "goal_34_intercept",
+    "goal_35_intercept",
+    "goal_36_intercept",
+    "goal_37_intercept",
+    "goal_38_intercept",
+    "goal_39_intercept",
+    "goal_40_intercept",
+    "goal_41_intercept"
+  ],
+  "reference_goal": 10,
+  "fitting": {
+    "method": "float64 SVD least squares; minimum Euclidean coefficient norm",
+    "rows": 576,
+    "columns": 34,
+    "rank": 34,
+    "nullity": 0,
+    "relative_rank_cutoff": 1.2789769243681803e-13,
+    "singular_values": [
+      29.866149244763243,
+      5.022112270914224,
+      4.383069793860046,
+      4.242640687119287,
+      4.242640687119287,
+      4.242640687119286,
+      4.242640687119286,
+      4.242640687119286,
+      4.242640687119286,
+      4.242640687119286,
+      4.242640687119286,
+      4.242640687119286,
+      4.242640687119286,
+      4.242640687119286,
+      4.242640687119286,
+      4.242640687119286,
+      4.242640687119286,
+      4.242640687119285,
+      4.242640687119285,
+      4.242640687119285,
+      4.242640687119285,
+      4.242640687119285,
+      4.242640687119285,
+      4.242640687119285,
+      4.242640687119285,
+      4.242640687119284,
+      4.242640687119284,
+      4.242640687119284,
+      4.242640687119284,
+      4.242640687119284,
+      4.242640687119284,
+      4.242640687119283,
+      0.7433475664553881,
+      0.35856508420365735
+    ],
+    "retained_condition_number": 83.29352343687738,
+    "empirical_null_directions": "discarded by SVD; equivalent reduced row-space fit",
+    "train_normal_equation_max_abs": 3.9968028886505635e-15
+  },
+  "coefficients": {
+    "success": [
+      -0.0008583325703985439,
+      0.0028281106707399167,
+      8.223151434270183e-05,
+      -0.0002194689473290035,
+      -4.817349163896489e-06,
+      0.16678469649611855,
+      0.00021824747165232302,
+      0.16654115771601277,
+      6.793863429878555e-05,
+      -9.934998953071513e-05,
+      0.00010714350040972778,
+      7.914278291908186e-05,
+      0.00014126274522079741,
+      0.16638641443525715,
+      0.00023352309114233627,
+      8.972823351985369e-06,
+      3.0684010111579915e-05,
+      0.16671059598429208,
+      0.00010634948175245312,
+      0.00016153511761732314,
+      0.00016788677755866986,
+      0.16644352314073496,
+      6.23488713443853e-05,
+      0.00024888711546252397,
+      -0.00013973668259518627,
+      -5.902844352114309e-05,
+      -1.5694732367563484e-05,
+      0.16675255456486918,
+      0.00018506220654566284,
+      -5.0140180700291553e-05,
+      0.333116065380643,
+      -2.857790082649149e-05,
+      0.00025067988394160623,
+      -1.5648174675617554e-05
+    ],
+    "full_minus_no_prep": [
+      -2.722342001764786e-05,
+      -0.00013698743407188183,
+      4.9719831821171055e-05,
+      1.7471879711345435e-05,
+      -2.8587159680692625e-05,
+      -3.709586680960369e-06,
+      -3.3982805375142696e-05,
+      -3.1805998151466406e-05,
+      -2.6000994882172974e-05,
+      -6.323840420015962e-06,
+      -2.295529001017231e-05,
+      -1.2225338870561978e-05,
+      -1.2775601034970017e-05,
+      1.3048291364130864e-05,
+      -2.541115258040509e-05,
+      1.1846357726773e-06,
+      -7.96164805502112e-06,
+      -3.767794686932207e-06,
+      -1.5845400671497074e-05,
+      -2.6271214009290378e-05,
+      -2.1482677258808302e-05,
+      1.2884807969455893e-05,
+      -3.4415960402945846e-05,
+      -3.673600427186337e-05,
+      -2.7052132606117785e-05,
+      -9.854794447200873e-06,
+      -2.470022441038952e-06,
+      -4.04183862980654e-06,
+      -2.8636848658950177e-05,
+      -1.4638117018758322e-05,
+      2.747322273582961e-05,
+      -1.045886138768027e-05,
+      -2.4838169205769423e-05,
+      -1.8565531682157993e-05
+    ]
+  },
+  "activity_label_counts": {
+    "fit": {
+      "source_episodes": 6,
+      "activity_pairs": 192,
+      "positive": 8,
+      "negative": 184
+    },
+    "development": {
+      "source_episodes": 2,
+      "activity_pairs": 64,
+      "positive": 3,
+      "negative": 61
+    }
+  },
+  "training_descriptive": {
+    "rows": 576,
+    "independent_source_episodes": 6,
+    "distinct_activity_labels": 192,
+    "bounded_original_probability_brier": {
+      "full": 0.09355560218853005,
+      "no_prep": 0.09357918442575325,
+      "swapped": 0.093555144412079,
+      "exact_late": 0.09355560218853005
+    },
+    "raw_no_prep_minus_full_brier": 2.3582237223193636e-05,
+    "raw_swapped_minus_full_brier": -4.577764510516058e-07,
+    "raw_exact_late_minus_full_brier": 0.0,
+    "exact_late_max_abs_probability_difference": 0.0,
+    "double_residual_inner_product": 7.369119736989438e-07,
+    "residual_increment_square": 2.811483669626954e-08,
+    "unit_increment": 1.0,
+    "unit_increment_calibrated_risk_improvement": 1.4457091107034081e-06,
+    "unit_increment_identity_2cross_minus_square": 1.445709110701618e-06,
+    "unclipped_linear_brier": {
+      "late": 0.032986109002114405,
+      "late_plus_unit_residual_increment": 0.0329846632930037
+    },
+    "unclipped_linear_prediction_ranges": {
+      "late": {
+        "min": -0.00011481993892955406,
+        "max": 0.3333986743257279,
+        "outside_probability_interval": 235
+      },
+      "late_plus_unit_residual_increment": {
+        "min": -0.0007041279779739401,
+        "max": 0.33349856808535394,
+        "outside_probability_interval": 151
+      }
+    }
+  },
+  "development": {
+    "rows": 192,
+    "independent_source_episodes": 2,
+    "distinct_activity_labels": 64,
+    "bounded_original_probability_brier": {
+      "full": 0.10646804623440455,
+      "no_prep": 0.10647563990129294,
+      "swapped": 0.1064698489991573,
+      "exact_late": 0.10646804623440455
+    },
+    "raw_no_prep_minus_full_brier": 7.5936668883919145e-06,
+    "raw_swapped_minus_full_brier": 1.802764752756314e-06,
+    "raw_exact_late_minus_full_brier": 0.0,
+    "exact_late_max_abs_probability_difference": 0.0,
+    "double_residual_inner_product": -6.709076005912582e-07,
+    "residual_increment_square": 5.491174251197875e-09,
+    "unit_increment": 1.0,
+    "unit_increment_calibrated_risk_improvement": -1.3473063754307346e-06,
+    "unit_increment_identity_2cross_minus_square": -1.3473063754337143e-06,
+    "unclipped_linear_brier": {
+      "late": 0.04513792784619423,
+      "late_plus_unit_residual_increment": 0.04513927515256966
+    },
+    "unclipped_linear_prediction_ranges": {
+      "late": {
+        "min": -5.546338238958063e-05,
+        "max": 0.33348648107573464,
+        "outside_probability_interval": 30
+      },
+      "late_plus_unit_residual_increment": {
+        "min": -0.00044002041120715736,
+        "max": 0.33349523412914805,
+        "outside_probability_interval": 21
+      }
+    }
+  },
+  "development_by_episode": {
+    "48": {
+      "rows": 96,
+      "independent_source_episodes": 1,
+      "distinct_activity_labels": 32,
+      "bounded_original_probability_brier": {
+        "full": 0.12274336821169446,
+        "no_prep": 0.1227602745626033,
+        "swapped": 0.12274695084446197,
+        "exact_late": 0.12274336821169446
+      },
+      "raw_no_prep_minus_full_brier": 1.690635090884074e-05,
+      "raw_swapped_minus_full_brier": 3.5826327675070324e-06,
+      "raw_exact_late_minus_full_brier": 0.0,
+      "exact_late_max_abs_probability_difference": 0.0,
+      "double_residual_inner_product": 2.7465183771896133e-07,
+      "residual_increment_square": 7.900480146360082e-09,
+      "unit_increment": 1.0,
+      "unit_increment_calibrated_risk_improvement": 5.414031952893916e-07,
+      "unit_increment_identity_2cross_minus_square": 5.414031952915626e-07,
+      "unclipped_linear_brier": {
+        "late": 0.08159067340079738,
+        "late_plus_unit_residual_increment": 0.0815901319976021
+      },
+      "unclipped_linear_prediction_ranges": {
+        "late": {
+          "min": -5.546338238958063e-05,
+          "max": 0.33348648107573464,
+          "outside_probability_interval": 28
+        },
+        "late_plus_unit_residual_increment": {
+          "min": -0.00044002041120715736,
+          "max": 0.33349523412914805,
+          "outside_probability_interval": 21
+        }
+      }
+    },
+    "49": {
+      "rows": 96,
+      "independent_source_episodes": 1,
+      "distinct_activity_labels": 32,
+      "bounded_original_probability_brier": {
+        "full": 0.09019272425711465,
+        "no_prep": 0.09019100523998258,
+        "swapped": 0.09019274715385266,
+        "exact_late": 0.09019272425711465
+      },
+      "raw_no_prep_minus_full_brier": -1.719017132070788e-06,
+      "raw_swapped_minus_full_brier": 2.289673800559555e-08,
+      "raw_exact_late_minus_full_brier": 0.0,
+      "exact_late_max_abs_probability_difference": 0.0,
+      "double_residual_inner_product": -1.6164670389014777e-06,
+      "residual_increment_square": 3.0818683560356686e-09,
+      "unit_increment": 1.0,
+      "unit_increment_calibrated_risk_improvement": -3.2360159461595345e-06,
+      "unit_increment_identity_2cross_minus_square": -3.236015946158991e-06,
+      "unclipped_linear_brier": {
+        "late": 0.008685182291591063,
+        "late_plus_unit_residual_increment": 0.008688418307537223
+      },
+      "unclipped_linear_prediction_ranges": {
+        "late": {
+          "min": -2.944778880260821e-05,
+          "max": 0.33343005174826496,
+          "outside_probability_interval": 2
+        },
+        "late_plus_unit_residual_increment": {
+          "min": 2.11053095355213e-05,
+          "max": 0.3334424979386342,
+          "outside_probability_interval": 0
+        }
+      }
+    }
+  },
+  "development_uncertainty": {
+    "independent_episodes": 2,
+    "episode_unit_improvements": {
+      "48": 5.414031952893916e-07,
+      "49": -3.2360159461595345e-06
+    },
+    "confidence_interval": null,
+    "reason": "Descriptive independent-episode results only; two development histories cannot support a reliable normal/row-IID interval. No development fitting or gain selection."
+  },
+  "semantics": [
+    "Positive improvement means lower squared risk after adding the fixed +1 residual increment.",
+    "The affine late and augmented readings are NOT clipped. Their linear Brier is the same quadratic formula, but values outside [0,1] are not bounded probability forecasts.",
+    "Original sigmoid probability Brier values are listed separately; model weights and native readouts are unchanged.",
+    "Both nuisance projections use fit episodes only. Training residual statistics are descriptive, not independent validation of the fitted native model.",
+    "This finite feature family does not exhaust history, image, action, or goal-conditioned late functions. A residual contrast is not an information advantage over the full Late sigma-field.",
+    "Exact late reprocessing retains all original raw evidence and repeats the same computation; matching predictions establish scheduling equivalence, not early information superiority.",
+    "Rows use the fixed behavior-response law. This analysis neither identifies unexecuted actions nor changes the task label or selection criterion."
+  ]
+}

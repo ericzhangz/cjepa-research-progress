@@ -1,0 +1,1426 @@
+{
+  "metrics": {
+    "fit/full/all/mse": 0.9349058982292449,
+    "fit/full/H1/mse": 0.13500480046059238,
+    "fit/full/H4/mse": 0.8916307439018661,
+    "fit/full/all/point_risk": 0.06120846531361096,
+    "fit/full/H1/point_risk": 0.010003336297726817,
+    "fit/full/H4/point_risk": 0.05558613665764393,
+    "fit/full/all/expected_risk": 0.04117272745172941,
+    "fit/full/H1/expected_risk": 0.01028961997417583,
+    "fit/full/H4/expected_risk": 0.03519065561306434,
+    "fit/no_prep/all/mse": 0.9380478805860316,
+    "fit/no_prep/H1/mse": 0.14021130753098987,
+    "fit/no_prep/H4/mse": 0.8967194720559443,
+    "fit/no_prep/all/point_risk": 0.061518395805546515,
+    "fit/no_prep/H1/point_risk": 0.010017229956083895,
+    "fit/no_prep/H4/point_risk": 0.0577961961106818,
+    "fit/no_prep/all/expected_risk": 0.04244376662910383,
+    "fit/no_prep/H1/expected_risk": 0.010522053377776786,
+    "fit/no_prep/H4/expected_risk": 0.037322218729704204,
+    "fit/F0/all/mse": 1.076946794315391,
+    "fit/F0/H1/mse": 0.14644713113375474,
+    "fit/F0/H4/mse": 0.9659007360460237,
+    "fit/F0/all/point_risk": 0.060365352124666836,
+    "fit/F0/H1/point_risk": 0.008085792791742652,
+    "fit/F0/H4/point_risk": 0.04704840141626695,
+    "fit/swapped_goal/all/mse": 0.9349058982292449,
+    "fit/swapped_goal/H1/mse": 0.13500480046059238,
+    "fit/swapped_goal/H4/mse": 0.8916307439018661,
+    "fit/swapped_goal/all/point_risk": 0.06108601550299148,
+    "fit/swapped_goal/H1/point_risk": 0.0099675147454521,
+    "fit/swapped_goal/H4/point_risk": 0.05509042816872286,
+    "fit/swapped_goal/all/expected_risk": 0.04128115344904821,
+    "fit/swapped_goal/H1/expected_risk": 0.01029502334723098,
+    "fit/swapped_goal/H4/expected_risk": 0.03527756683873425,
+    "fit/exact_current_late/all/mse": 0.9349058982292449,
+    "fit/exact_current_late/H1/mse": 0.13500480046059238,
+    "fit/exact_current_late/H4/mse": 0.8916307439018661,
+    "fit/exact_current_late/all/point_risk": 0.06120846531361096,
+    "fit/exact_current_late/H1/point_risk": 0.010003336297726817,
+    "fit/exact_current_late/H4/point_risk": 0.05558613665764393,
+    "fit/exact_current_late/all/expected_risk": 0.04117272745172941,
+    "fit/exact_current_late/H1/expected_risk": 0.01028961997417583,
+    "fit/exact_current_late/H4/expected_risk": 0.03519065561306434,
+    "check/full/all/mse": 0.9962643192817731,
+    "check/full/H1/mse": 0.17770397409185534,
+    "check/full/H4/mse": 0.8658678360516205,
+    "check/full/all/point_risk": 0.05875048325171353,
+    "check/full/H1/point_risk": 0.015660038886838645,
+    "check/full/H4/point_risk": 0.058378473801667496,
+    "check/full/all/expected_risk": 0.048956178580611756,
+    "check/full/H1/expected_risk": 0.009124615698477001,
+    "check/full/H4/expected_risk": 0.037518169673300385,
+    "check/no_prep/all/mse": 0.9911231741084817,
+    "check/no_prep/H1/mse": 0.17130055112647824,
+    "check/no_prep/H4/mse": 0.8684333194202433,
+    "check/no_prep/all/point_risk": 0.05826299972492838,
+    "check/no_prep/H1/point_risk": 0.014836108716828278,
+    "check/no_prep/H4/point_risk": 0.06478968326352212,
+    "check/no_prep/all/expected_risk": 0.049288081385129794,
+    "check/no_prep/H1/expected_risk": 0.008795988971119328,
+    "check/no_prep/H4/expected_risk": 0.04185430732771541,
+    "check/F0/all/mse": 1.1218234490649324,
+    "check/F0/H1/mse": 0.17631504248129204,
+    "check/F0/H4/mse": 0.9145433395169675,
+    "check/F0/all/point_risk": 0.06863882509903567,
+    "check/F0/H1/point_risk": 0.01235932603367118,
+    "check/F0/H4/point_risk": 0.04725642743058852,
+    "check/swapped_goal/all/mse": 0.9962643192817731,
+    "check/swapped_goal/H1/mse": 0.17770397409185534,
+    "check/swapped_goal/H4/mse": 0.8658678360516205,
+    "check/swapped_goal/all/point_risk": 0.05820212338440412,
+    "check/swapped_goal/H1/point_risk": 0.015627071156832262,
+    "check/swapped_goal/H4/point_risk": 0.05847573052627316,
+    "check/swapped_goal/all/expected_risk": 0.04895281356096546,
+    "check/swapped_goal/H1/expected_risk": 0.009197548424772606,
+    "check/swapped_goal/H4/expected_risk": 0.037822193315757126,
+    "check/exact_current_late/all/mse": 0.9962643192817731,
+    "check/exact_current_late/H1/mse": 0.17770397409185534,
+    "check/exact_current_late/H4/mse": 0.8658678360516205,
+    "check/exact_current_late/all/point_risk": 0.05875048325171353,
+    "check/exact_current_late/H1/point_risk": 0.015660038886838645,
+    "check/exact_current_late/H4/point_risk": 0.058378473801667496,
+    "check/exact_current_late/all/expected_risk": 0.048956178580611756,
+    "check/exact_current_late/H1/expected_risk": 0.009124615698477001,
+    "check/exact_current_late/H4/expected_risk": 0.037518169673300385
+  },
+  "root_counts": {
+    "fit/full/all/mse": 64,
+    "fit/full/H1/mse": 64,
+    "fit/full/H4/mse": 48,
+    "fit/full/all/point_risk": 64,
+    "fit/full/H1/point_risk": 64,
+    "fit/full/H4/point_risk": 48,
+    "fit/full/all/expected_risk": 64,
+    "fit/full/H1/expected_risk": 64,
+    "fit/full/H4/expected_risk": 48,
+    "fit/no_prep/all/mse": 64,
+    "fit/no_prep/H1/mse": 64,
+    "fit/no_prep/H4/mse": 48,
+    "fit/no_prep/all/point_risk": 64,
+    "fit/no_prep/H1/point_risk": 64,
+    "fit/no_prep/H4/point_risk": 48,
+    "fit/no_prep/all/expected_risk": 64,
+    "fit/no_prep/H1/expected_risk": 64,
+    "fit/no_prep/H4/expected_risk": 48,
+    "fit/F0/all/mse": 64,
+    "fit/F0/H1/mse": 64,
+    "fit/F0/H4/mse": 48,
+    "fit/F0/all/point_risk": 64,
+    "fit/F0/H1/point_risk": 64,
+    "fit/F0/H4/point_risk": 48,
+    "fit/swapped_goal/all/mse": 64,
+    "fit/swapped_goal/H1/mse": 64,
+    "fit/swapped_goal/H4/mse": 48,
+    "fit/swapped_goal/all/point_risk": 64,
+    "fit/swapped_goal/H1/point_risk": 64,
+    "fit/swapped_goal/H4/point_risk": 48,
+    "fit/swapped_goal/all/expected_risk": 64,
+    "fit/swapped_goal/H1/expected_risk": 64,
+    "fit/swapped_goal/H4/expected_risk": 48,
+    "fit/exact_current_late/all/mse": 64,
+    "fit/exact_current_late/H1/mse": 64,
+    "fit/exact_current_late/H4/mse": 48,
+    "fit/exact_current_late/all/point_risk": 64,
+    "fit/exact_current_late/H1/point_risk": 64,
+    "fit/exact_current_late/H4/point_risk": 48,
+    "fit/exact_current_late/all/expected_risk": 64,
+    "fit/exact_current_late/H1/expected_risk": 64,
+    "fit/exact_current_late/H4/expected_risk": 48,
+    "check/full/all/mse": 32,
+    "check/full/H1/mse": 32,
+    "check/full/H4/mse": 24,
+    "check/full/all/point_risk": 32,
+    "check/full/H1/point_risk": 32,
+    "check/full/H4/point_risk": 24,
+    "check/full/all/expected_risk": 32,
+    "check/full/H1/expected_risk": 32,
+    "check/full/H4/expected_risk": 24,
+    "check/no_prep/all/mse": 32,
+    "check/no_prep/H1/mse": 32,
+    "check/no_prep/H4/mse": 24,
+    "check/no_prep/all/point_risk": 32,
+    "check/no_prep/H1/point_risk": 32,
+    "check/no_prep/H4/point_risk": 24,
+    "check/no_prep/all/expected_risk": 32,
+    "check/no_prep/H1/expected_risk": 32,
+    "check/no_prep/H4/expected_risk": 24,
+    "check/F0/all/mse": 32,
+    "check/F0/H1/mse": 32,
+    "check/F0/H4/mse": 24,
+    "check/F0/all/point_risk": 32,
+    "check/F0/H1/point_risk": 32,
+    "check/F0/H4/point_risk": 24,
+    "check/swapped_goal/all/mse": 32,
+    "check/swapped_goal/H1/mse": 32,
+    "check/swapped_goal/H4/mse": 24,
+    "check/swapped_goal/all/point_risk": 32,
+    "check/swapped_goal/H1/point_risk": 32,
+    "check/swapped_goal/H4/point_risk": 24,
+    "check/swapped_goal/all/expected_risk": 32,
+    "check/swapped_goal/H1/expected_risk": 32,
+    "check/swapped_goal/H4/expected_risk": 24,
+    "check/exact_current_late/all/mse": 32,
+    "check/exact_current_late/H1/mse": 32,
+    "check/exact_current_late/H4/mse": 24,
+    "check/exact_current_late/all/point_risk": 32,
+    "check/exact_current_late/H1/point_risk": 32,
+    "check/exact_current_late/H4/point_risk": 24,
+    "check/exact_current_late/all/expected_risk": 32,
+    "check/exact_current_late/H1/expected_risk": 32,
+    "check/exact_current_late/H4/expected_risk": 24
+  },
+  "exact_current_late_max_abs": 0.0,
+  "query_timing": [
+    {
+      "episode": 3,
+      "root": 3,
+      "horizon": 31,
+      "full_query_seconds": 0.14568649997818284,
+      "late_query_seconds": 0.1613913000037428,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 31
+      }
+    },
+    {
+      "episode": 3,
+      "root": 11,
+      "horizon": 23,
+      "full_query_seconds": 0.11612599997897632,
+      "late_query_seconds": 0.10972390000824817,
+      "total_calls_each": {
+        "prepare": 11,
+        "read_visual": 11,
+        "commit": 11,
+        "predictor": 23
+      }
+    },
+    {
+      "episode": 3,
+      "root": 22,
+      "horizon": 12,
+      "full_query_seconds": 0.05597069999203086,
+      "late_query_seconds": 0.06114330000127666,
+      "total_calls_each": {
+        "prepare": 22,
+        "read_visual": 22,
+        "commit": 22,
+        "predictor": 12
+      }
+    },
+    {
+      "episode": 3,
+      "root": 33,
+      "horizon": 1,
+      "full_query_seconds": 0.005523999978322536,
+      "late_query_seconds": 0.007347500009927899,
+      "total_calls_each": {
+        "prepare": 33,
+        "read_visual": 33,
+        "commit": 33,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 7,
+      "root": 3,
+      "horizon": 33,
+      "full_query_seconds": 0.15866049999021925,
+      "late_query_seconds": 0.1613290999957826,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 33
+      }
+    },
+    {
+      "episode": 7,
+      "root": 12,
+      "horizon": 24,
+      "full_query_seconds": 0.11300690000643954,
+      "late_query_seconds": 0.12026769999647513,
+      "total_calls_each": {
+        "prepare": 12,
+        "read_visual": 12,
+        "commit": 12,
+        "predictor": 24
+      }
+    },
+    {
+      "episode": 7,
+      "root": 24,
+      "horizon": 12,
+      "full_query_seconds": 0.05397350000566803,
+      "late_query_seconds": 0.05673919999389909,
+      "total_calls_each": {
+        "prepare": 24,
+        "read_visual": 24,
+        "commit": 24,
+        "predictor": 12
+      }
+    },
+    {
+      "episode": 7,
+      "root": 35,
+      "horizon": 1,
+      "full_query_seconds": 0.004936099983751774,
+      "late_query_seconds": 0.0068842000036966056,
+      "total_calls_each": {
+        "prepare": 35,
+        "read_visual": 35,
+        "commit": 35,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 8,
+      "root": 3,
+      "horizon": 38,
+      "full_query_seconds": 0.17448919999878854,
+      "late_query_seconds": 0.18179929998586886,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 38
+      }
+    },
+    {
+      "episode": 8,
+      "root": 13,
+      "horizon": 28,
+      "full_query_seconds": 0.1310706999793183,
+      "late_query_seconds": 0.1347902000125032,
+      "total_calls_each": {
+        "prepare": 13,
+        "read_visual": 13,
+        "commit": 13,
+        "predictor": 28
+      }
+    },
+    {
+      "episode": 8,
+      "root": 27,
+      "horizon": 14,
+      "full_query_seconds": 0.06602709999424405,
+      "late_query_seconds": 0.0716021999833174,
+      "total_calls_each": {
+        "prepare": 27,
+        "read_visual": 27,
+        "commit": 27,
+        "predictor": 14
+      }
+    },
+    {
+      "episode": 8,
+      "root": 40,
+      "horizon": 1,
+      "full_query_seconds": 0.005197700025746599,
+      "late_query_seconds": 0.006322500004898757,
+      "total_calls_each": {
+        "prepare": 40,
+        "read_visual": 40,
+        "commit": 40,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 9,
+      "root": 3,
+      "horizon": 56,
+      "full_query_seconds": 0.25314699998125434,
+      "late_query_seconds": 0.26463310001417994,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 56
+      }
+    },
+    {
+      "episode": 9,
+      "root": 19,
+      "horizon": 40,
+      "full_query_seconds": 0.18793939999886788,
+      "late_query_seconds": 0.19141189998481423,
+      "total_calls_each": {
+        "prepare": 19,
+        "read_visual": 19,
+        "commit": 19,
+        "predictor": 40
+      }
+    },
+    {
+      "episode": 9,
+      "root": 39,
+      "horizon": 20,
+      "full_query_seconds": 0.09304989999509417,
+      "late_query_seconds": 0.0954353999986779,
+      "total_calls_each": {
+        "prepare": 39,
+        "read_visual": 39,
+        "commit": 39,
+        "predictor": 20
+      }
+    },
+    {
+      "episode": 9,
+      "root": 58,
+      "horizon": 1,
+      "full_query_seconds": 0.005397100001573563,
+      "late_query_seconds": 0.007801700005074963,
+      "total_calls_each": {
+        "prepare": 58,
+        "read_visual": 58,
+        "commit": 58,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 10,
+      "root": 3,
+      "horizon": 43,
+      "full_query_seconds": 0.20859049999853596,
+      "late_query_seconds": 0.23072140000294894,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 43
+      }
+    },
+    {
+      "episode": 10,
+      "root": 15,
+      "horizon": 31,
+      "full_query_seconds": 0.14699429998290725,
+      "late_query_seconds": 0.14476339999237098,
+      "total_calls_each": {
+        "prepare": 15,
+        "read_visual": 15,
+        "commit": 15,
+        "predictor": 31
+      }
+    },
+    {
+      "episode": 10,
+      "root": 30,
+      "horizon": 16,
+      "full_query_seconds": 0.07460870000068098,
+      "late_query_seconds": 0.07811040000524372,
+      "total_calls_each": {
+        "prepare": 30,
+        "read_visual": 30,
+        "commit": 30,
+        "predictor": 16
+      }
+    },
+    {
+      "episode": 10,
+      "root": 45,
+      "horizon": 1,
+      "full_query_seconds": 0.007897700008470565,
+      "late_query_seconds": 0.006274299987126142,
+      "total_calls_each": {
+        "prepare": 45,
+        "read_visual": 45,
+        "commit": 45,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 12,
+      "root": 3,
+      "horizon": 27,
+      "full_query_seconds": 0.13414839998586103,
+      "late_query_seconds": 0.13372090001939796,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 27
+      }
+    },
+    {
+      "episode": 12,
+      "root": 10,
+      "horizon": 20,
+      "full_query_seconds": 0.10104270000010729,
+      "late_query_seconds": 0.09448810000321828,
+      "total_calls_each": {
+        "prepare": 10,
+        "read_visual": 10,
+        "commit": 10,
+        "predictor": 20
+      }
+    },
+    {
+      "episode": 12,
+      "root": 20,
+      "horizon": 10,
+      "full_query_seconds": 0.045023700018646196,
+      "late_query_seconds": 0.04908119997708127,
+      "total_calls_each": {
+        "prepare": 20,
+        "read_visual": 20,
+        "commit": 20,
+        "predictor": 10
+      }
+    },
+    {
+      "episode": 12,
+      "root": 29,
+      "horizon": 1,
+      "full_query_seconds": 0.005323699995642528,
+      "late_query_seconds": 0.006985499989241362,
+      "total_calls_each": {
+        "prepare": 29,
+        "read_visual": 29,
+        "commit": 29,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 19,
+      "root": 3,
+      "horizon": 29,
+      "full_query_seconds": 0.13313830000697635,
+      "late_query_seconds": 0.14795650000451133,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 29
+      }
+    },
+    {
+      "episode": 19,
+      "root": 10,
+      "horizon": 22,
+      "full_query_seconds": 0.09975240001222119,
+      "late_query_seconds": 0.10461700000450946,
+      "total_calls_each": {
+        "prepare": 10,
+        "read_visual": 10,
+        "commit": 10,
+        "predictor": 22
+      }
+    },
+    {
+      "episode": 19,
+      "root": 21,
+      "horizon": 11,
+      "full_query_seconds": 0.05174840000108816,
+      "late_query_seconds": 0.05426699999952689,
+      "total_calls_each": {
+        "prepare": 21,
+        "read_visual": 21,
+        "commit": 21,
+        "predictor": 11
+      }
+    },
+    {
+      "episode": 19,
+      "root": 31,
+      "horizon": 1,
+      "full_query_seconds": 0.005878099997062236,
+      "late_query_seconds": 0.008913199999369681,
+      "total_calls_each": {
+        "prepare": 31,
+        "read_visual": 31,
+        "commit": 31,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 20,
+      "root": 3,
+      "horizon": 46,
+      "full_query_seconds": 0.277555399981793,
+      "late_query_seconds": 0.25389930000528693,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 46
+      }
+    },
+    {
+      "episode": 20,
+      "root": 16,
+      "horizon": 33,
+      "full_query_seconds": 0.15638170001329854,
+      "late_query_seconds": 0.16250289999879897,
+      "total_calls_each": {
+        "prepare": 16,
+        "read_visual": 16,
+        "commit": 16,
+        "predictor": 33
+      }
+    },
+    {
+      "episode": 20,
+      "root": 32,
+      "horizon": 17,
+      "full_query_seconds": 0.08115169999655336,
+      "late_query_seconds": 0.08229640001081862,
+      "total_calls_each": {
+        "prepare": 32,
+        "read_visual": 32,
+        "commit": 32,
+        "predictor": 17
+      }
+    },
+    {
+      "episode": 20,
+      "root": 48,
+      "horizon": 1,
+      "full_query_seconds": 0.004595999984303489,
+      "late_query_seconds": 0.007778700004564598,
+      "total_calls_each": {
+        "prepare": 48,
+        "read_visual": 48,
+        "commit": 48,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 26,
+      "root": 3,
+      "horizon": 31,
+      "full_query_seconds": 0.1407533999881707,
+      "late_query_seconds": 0.15197400000761263,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 31
+      }
+    },
+    {
+      "episode": 26,
+      "root": 11,
+      "horizon": 23,
+      "full_query_seconds": 0.14758140000049025,
+      "late_query_seconds": 0.17892679999931715,
+      "total_calls_each": {
+        "prepare": 11,
+        "read_visual": 11,
+        "commit": 11,
+        "predictor": 23
+      }
+    },
+    {
+      "episode": 26,
+      "root": 22,
+      "horizon": 12,
+      "full_query_seconds": 0.07131230001687072,
+      "late_query_seconds": 0.07061429999885149,
+      "total_calls_each": {
+        "prepare": 22,
+        "read_visual": 22,
+        "commit": 22,
+        "predictor": 12
+      }
+    },
+    {
+      "episode": 26,
+      "root": 33,
+      "horizon": 1,
+      "full_query_seconds": 0.004920900013530627,
+      "late_query_seconds": 0.009187000017846003,
+      "total_calls_each": {
+        "prepare": 33,
+        "read_visual": 33,
+        "commit": 33,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 27,
+      "root": 3,
+      "horizon": 37,
+      "full_query_seconds": 0.21136870002374053,
+      "late_query_seconds": 0.1960770999721717,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 37
+      }
+    },
+    {
+      "episode": 27,
+      "root": 13,
+      "horizon": 27,
+      "full_query_seconds": 0.1455718000070192,
+      "late_query_seconds": 0.14037320000352338,
+      "total_calls_each": {
+        "prepare": 13,
+        "read_visual": 13,
+        "commit": 13,
+        "predictor": 27
+      }
+    },
+    {
+      "episode": 27,
+      "root": 26,
+      "horizon": 14,
+      "full_query_seconds": 0.07549489999655634,
+      "late_query_seconds": 0.08054929997888394,
+      "total_calls_each": {
+        "prepare": 26,
+        "read_visual": 26,
+        "commit": 26,
+        "predictor": 14
+      }
+    },
+    {
+      "episode": 27,
+      "root": 39,
+      "horizon": 1,
+      "full_query_seconds": 0.005691400001524016,
+      "late_query_seconds": 0.009486099996138364,
+      "total_calls_each": {
+        "prepare": 39,
+        "read_visual": 39,
+        "commit": 39,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 30,
+      "root": 3,
+      "horizon": 56,
+      "full_query_seconds": 0.2978195999749005,
+      "late_query_seconds": 0.33314130001235753,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 56
+      }
+    },
+    {
+      "episode": 30,
+      "root": 19,
+      "horizon": 40,
+      "full_query_seconds": 0.24886789999436587,
+      "late_query_seconds": 0.23561809997772798,
+      "total_calls_each": {
+        "prepare": 19,
+        "read_visual": 19,
+        "commit": 19,
+        "predictor": 40
+      }
+    },
+    {
+      "episode": 30,
+      "root": 39,
+      "horizon": 20,
+      "full_query_seconds": 0.09893590002320707,
+      "late_query_seconds": 0.09982070000842214,
+      "total_calls_each": {
+        "prepare": 39,
+        "read_visual": 39,
+        "commit": 39,
+        "predictor": 20
+      }
+    },
+    {
+      "episode": 30,
+      "root": 58,
+      "horizon": 1,
+      "full_query_seconds": 0.005421100009698421,
+      "late_query_seconds": 0.012367399991489947,
+      "total_calls_each": {
+        "prepare": 58,
+        "read_visual": 58,
+        "commit": 58,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 35,
+      "root": 3,
+      "horizon": 53,
+      "full_query_seconds": 0.2574972999864258,
+      "late_query_seconds": 0.2755546999978833,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 53
+      }
+    },
+    {
+      "episode": 35,
+      "root": 18,
+      "horizon": 38,
+      "full_query_seconds": 0.17475930001819506,
+      "late_query_seconds": 0.18303909999667667,
+      "total_calls_each": {
+        "prepare": 18,
+        "read_visual": 18,
+        "commit": 18,
+        "predictor": 38
+      }
+    },
+    {
+      "episode": 35,
+      "root": 37,
+      "horizon": 19,
+      "full_query_seconds": 0.09182240001973696,
+      "late_query_seconds": 0.08725850001792423,
+      "total_calls_each": {
+        "prepare": 37,
+        "read_visual": 37,
+        "commit": 37,
+        "predictor": 19
+      }
+    },
+    {
+      "episode": 35,
+      "root": 55,
+      "horizon": 1,
+      "full_query_seconds": 0.004781399999046698,
+      "late_query_seconds": 0.006368100002873689,
+      "total_calls_each": {
+        "prepare": 55,
+        "read_visual": 55,
+        "commit": 55,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 37,
+      "root": 3,
+      "horizon": 39,
+      "full_query_seconds": 0.17859630001476035,
+      "late_query_seconds": 0.17844550000154413,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 39
+      }
+    },
+    {
+      "episode": 37,
+      "root": 14,
+      "horizon": 28,
+      "full_query_seconds": 0.13345429999753833,
+      "late_query_seconds": 0.1368922000110615,
+      "total_calls_each": {
+        "prepare": 14,
+        "read_visual": 14,
+        "commit": 14,
+        "predictor": 28
+      }
+    },
+    {
+      "episode": 37,
+      "root": 28,
+      "horizon": 14,
+      "full_query_seconds": 0.06392610000330023,
+      "late_query_seconds": 0.06982059997972101,
+      "total_calls_each": {
+        "prepare": 28,
+        "read_visual": 28,
+        "commit": 28,
+        "predictor": 14
+      }
+    },
+    {
+      "episode": 37,
+      "root": 41,
+      "horizon": 1,
+      "full_query_seconds": 0.006097399978898466,
+      "late_query_seconds": 0.0077785000030416995,
+      "total_calls_each": {
+        "prepare": 41,
+        "read_visual": 41,
+        "commit": 41,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 38,
+      "root": 3,
+      "horizon": 42,
+      "full_query_seconds": 0.23655149998376146,
+      "late_query_seconds": 0.21604900000966154,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 42
+      }
+    },
+    {
+      "episode": 38,
+      "root": 15,
+      "horizon": 30,
+      "full_query_seconds": 0.15015989998937584,
+      "late_query_seconds": 0.14051840000320226,
+      "total_calls_each": {
+        "prepare": 15,
+        "read_visual": 15,
+        "commit": 15,
+        "predictor": 30
+      }
+    },
+    {
+      "episode": 38,
+      "root": 30,
+      "horizon": 15,
+      "full_query_seconds": 0.0707719000056386,
+      "late_query_seconds": 0.08527590002631769,
+      "total_calls_each": {
+        "prepare": 30,
+        "read_visual": 30,
+        "commit": 30,
+        "predictor": 15
+      }
+    },
+    {
+      "episode": 38,
+      "root": 44,
+      "horizon": 1,
+      "full_query_seconds": 0.005363900010706857,
+      "late_query_seconds": 0.013155799999367446,
+      "total_calls_each": {
+        "prepare": 44,
+        "read_visual": 44,
+        "commit": 44,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 41,
+      "root": 3,
+      "horizon": 33,
+      "full_query_seconds": 0.1972599999862723,
+      "late_query_seconds": 0.16996060000383295,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 33
+      }
+    },
+    {
+      "episode": 41,
+      "root": 12,
+      "horizon": 24,
+      "full_query_seconds": 0.10555829998338595,
+      "late_query_seconds": 0.11783140001352876,
+      "total_calls_each": {
+        "prepare": 12,
+        "read_visual": 12,
+        "commit": 12,
+        "predictor": 24
+      }
+    },
+    {
+      "episode": 41,
+      "root": 24,
+      "horizon": 12,
+      "full_query_seconds": 0.05557930000941269,
+      "late_query_seconds": 0.05868210000335239,
+      "total_calls_each": {
+        "prepare": 24,
+        "read_visual": 24,
+        "commit": 24,
+        "predictor": 12
+      }
+    },
+    {
+      "episode": 41,
+      "root": 35,
+      "horizon": 1,
+      "full_query_seconds": 0.004468800005270168,
+      "late_query_seconds": 0.008924099995056167,
+      "total_calls_each": {
+        "prepare": 35,
+        "read_visual": 35,
+        "commit": 35,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 44,
+      "root": 3,
+      "horizon": 44,
+      "full_query_seconds": 0.20976739999605343,
+      "late_query_seconds": 0.23114020001958124,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 44
+      }
+    },
+    {
+      "episode": 44,
+      "root": 15,
+      "horizon": 32,
+      "full_query_seconds": 0.15027489999192767,
+      "late_query_seconds": 0.151248799986206,
+      "total_calls_each": {
+        "prepare": 15,
+        "read_visual": 15,
+        "commit": 15,
+        "predictor": 32
+      }
+    },
+    {
+      "episode": 44,
+      "root": 31,
+      "horizon": 16,
+      "full_query_seconds": 0.07285070000216365,
+      "late_query_seconds": 0.08328069999697618,
+      "total_calls_each": {
+        "prepare": 31,
+        "read_visual": 31,
+        "commit": 31,
+        "predictor": 16
+      }
+    },
+    {
+      "episode": 44,
+      "root": 46,
+      "horizon": 1,
+      "full_query_seconds": 0.004971299989847466,
+      "late_query_seconds": 0.007830600021407008,
+      "total_calls_each": {
+        "prepare": 46,
+        "read_visual": 46,
+        "commit": 46,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 45,
+      "root": 3,
+      "horizon": 34,
+      "full_query_seconds": 0.15662689998862334,
+      "late_query_seconds": 0.16137970000272617,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 34
+      }
+    },
+    {
+      "episode": 45,
+      "root": 12,
+      "horizon": 25,
+      "full_query_seconds": 0.11316139998962171,
+      "late_query_seconds": 0.11786209998535924,
+      "total_calls_each": {
+        "prepare": 12,
+        "read_visual": 12,
+        "commit": 12,
+        "predictor": 25
+      }
+    },
+    {
+      "episode": 45,
+      "root": 24,
+      "horizon": 13,
+      "full_query_seconds": 0.0566918000113219,
+      "late_query_seconds": 0.05940479997661896,
+      "total_calls_each": {
+        "prepare": 24,
+        "read_visual": 24,
+        "commit": 24,
+        "predictor": 13
+      }
+    },
+    {
+      "episode": 45,
+      "root": 36,
+      "horizon": 1,
+      "full_query_seconds": 0.004584299982525408,
+      "late_query_seconds": 0.006446800020057708,
+      "total_calls_each": {
+        "prepare": 36,
+        "read_visual": 36,
+        "commit": 36,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 46,
+      "root": 3,
+      "horizon": 36,
+      "full_query_seconds": 0.1717656000109855,
+      "late_query_seconds": 0.17459499998949468,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 36
+      }
+    },
+    {
+      "episode": 46,
+      "root": 13,
+      "horizon": 26,
+      "full_query_seconds": 0.12679320000461303,
+      "late_query_seconds": 0.12568289999035187,
+      "total_calls_each": {
+        "prepare": 13,
+        "read_visual": 13,
+        "commit": 13,
+        "predictor": 26
+      }
+    },
+    {
+      "episode": 46,
+      "root": 26,
+      "horizon": 13,
+      "full_query_seconds": 0.06104639999102801,
+      "late_query_seconds": 0.0648862999805715,
+      "total_calls_each": {
+        "prepare": 26,
+        "read_visual": 26,
+        "commit": 26,
+        "predictor": 13
+      }
+    },
+    {
+      "episode": 46,
+      "root": 38,
+      "horizon": 1,
+      "full_query_seconds": 0.00500629999442026,
+      "late_query_seconds": 0.00651609999476932,
+      "total_calls_each": {
+        "prepare": 38,
+        "read_visual": 38,
+        "commit": 38,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 51,
+      "root": 3,
+      "horizon": 36,
+      "full_query_seconds": 0.17134270002134144,
+      "late_query_seconds": 0.16638010001042858,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 36
+      }
+    },
+    {
+      "episode": 51,
+      "root": 13,
+      "horizon": 26,
+      "full_query_seconds": 0.11689679999835789,
+      "late_query_seconds": 0.12069910002173856,
+      "total_calls_each": {
+        "prepare": 13,
+        "read_visual": 13,
+        "commit": 13,
+        "predictor": 26
+      }
+    },
+    {
+      "episode": 51,
+      "root": 26,
+      "horizon": 13,
+      "full_query_seconds": 0.057987600011983886,
+      "late_query_seconds": 0.06325839998316951,
+      "total_calls_each": {
+        "prepare": 26,
+        "read_visual": 26,
+        "commit": 26,
+        "predictor": 13
+      }
+    },
+    {
+      "episode": 51,
+      "root": 38,
+      "horizon": 1,
+      "full_query_seconds": 0.005263400002149865,
+      "late_query_seconds": 0.007094200002029538,
+      "total_calls_each": {
+        "prepare": 38,
+        "read_visual": 38,
+        "commit": 38,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 56,
+      "root": 3,
+      "horizon": 44,
+      "full_query_seconds": 0.20403489997261204,
+      "late_query_seconds": 0.20624319999478757,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 44
+      }
+    },
+    {
+      "episode": 56,
+      "root": 15,
+      "horizon": 32,
+      "full_query_seconds": 0.15062649999163114,
+      "late_query_seconds": 0.15035209999768995,
+      "total_calls_each": {
+        "prepare": 15,
+        "read_visual": 15,
+        "commit": 15,
+        "predictor": 32
+      }
+    },
+    {
+      "episode": 56,
+      "root": 31,
+      "horizon": 16,
+      "full_query_seconds": 0.07946399998036213,
+      "late_query_seconds": 0.08292499999515712,
+      "total_calls_each": {
+        "prepare": 31,
+        "read_visual": 31,
+        "commit": 31,
+        "predictor": 16
+      }
+    },
+    {
+      "episode": 56,
+      "root": 46,
+      "horizon": 1,
+      "full_query_seconds": 0.004211899999063462,
+      "late_query_seconds": 0.007849299989175051,
+      "total_calls_each": {
+        "prepare": 46,
+        "read_visual": 46,
+        "commit": 46,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 59,
+      "root": 3,
+      "horizon": 36,
+      "full_query_seconds": 0.17028140000184067,
+      "late_query_seconds": 0.16931570001179352,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 36
+      }
+    },
+    {
+      "episode": 59,
+      "root": 13,
+      "horizon": 26,
+      "full_query_seconds": 0.12037009999039583,
+      "late_query_seconds": 0.11746239999774843,
+      "total_calls_each": {
+        "prepare": 13,
+        "read_visual": 13,
+        "commit": 13,
+        "predictor": 26
+      }
+    },
+    {
+      "episode": 59,
+      "root": 26,
+      "horizon": 13,
+      "full_query_seconds": 0.05932339999708347,
+      "late_query_seconds": 0.06442519999109209,
+      "total_calls_each": {
+        "prepare": 26,
+        "read_visual": 26,
+        "commit": 26,
+        "predictor": 13
+      }
+    },
+    {
+      "episode": 59,
+      "root": 38,
+      "horizon": 1,
+      "full_query_seconds": 0.004546899988781661,
+      "late_query_seconds": 0.006134600000223145,
+      "total_calls_each": {
+        "prepare": 38,
+        "read_visual": 38,
+        "commit": 38,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 64,
+      "root": 3,
+      "horizon": 44,
+      "full_query_seconds": 0.20392339999671094,
+      "late_query_seconds": 0.20262100000400096,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 44
+      }
+    },
+    {
+      "episode": 64,
+      "root": 15,
+      "horizon": 32,
+      "full_query_seconds": 0.14451179999741726,
+      "late_query_seconds": 0.14632159998291172,
+      "total_calls_each": {
+        "prepare": 15,
+        "read_visual": 15,
+        "commit": 15,
+        "predictor": 32
+      }
+    },
+    {
+      "episode": 64,
+      "root": 31,
+      "horizon": 16,
+      "full_query_seconds": 0.07747660001041368,
+      "late_query_seconds": 0.07764599999063648,
+      "total_calls_each": {
+        "prepare": 31,
+        "read_visual": 31,
+        "commit": 31,
+        "predictor": 16
+      }
+    },
+    {
+      "episode": 64,
+      "root": 46,
+      "horizon": 1,
+      "full_query_seconds": 0.004522899980656803,
+      "late_query_seconds": 0.006470699998317286,
+      "total_calls_each": {
+        "prepare": 46,
+        "read_visual": 46,
+        "commit": 46,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 67,
+      "root": 3,
+      "horizon": 37,
+      "full_query_seconds": 0.17387329999473877,
+      "late_query_seconds": 0.16807600000174716,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 37
+      }
+    },
+    {
+      "episode": 67,
+      "root": 13,
+      "horizon": 27,
+      "full_query_seconds": 0.12733439999283291,
+      "late_query_seconds": 0.12792919998173602,
+      "total_calls_each": {
+        "prepare": 13,
+        "read_visual": 13,
+        "commit": 13,
+        "predictor": 27
+      }
+    },
+    {
+      "episode": 67,
+      "root": 26,
+      "horizon": 14,
+      "full_query_seconds": 0.06598119999398477,
+      "late_query_seconds": 0.0712065999978222,
+      "total_calls_each": {
+        "prepare": 26,
+        "read_visual": 26,
+        "commit": 26,
+        "predictor": 14
+      }
+    },
+    {
+      "episode": 67,
+      "root": 39,
+      "horizon": 1,
+      "full_query_seconds": 0.005088000005343929,
+      "late_query_seconds": 0.008216099988203496,
+      "total_calls_each": {
+        "prepare": 39,
+        "read_visual": 39,
+        "commit": 39,
+        "predictor": 1
+      }
+    },
+    {
+      "episode": 71,
+      "root": 3,
+      "horizon": 27,
+      "full_query_seconds": 0.1374194000090938,
+      "late_query_seconds": 0.13882659998489544,
+      "total_calls_each": {
+        "prepare": 3,
+        "read_visual": 3,
+        "commit": 3,
+        "predictor": 27
+      }
+    },
+    {
+      "episode": 71,
+      "root": 10,
+      "horizon": 20,
+      "full_query_seconds": 0.10005529999034479,
+      "late_query_seconds": 0.10015230000135489,
+      "total_calls_each": {
+        "prepare": 10,
+        "read_visual": 10,
+        "commit": 10,
+        "predictor": 20
+      }
+    },
+    {
+      "episode": 71,
+      "root": 20,
+      "horizon": 10,
+      "full_query_seconds": 0.055237799999304116,
+      "late_query_seconds": 0.0529781999939587,
+      "total_calls_each": {
+        "prepare": 20,
+        "read_visual": 20,
+        "commit": 20,
+        "predictor": 10
+      }
+    },
+    {
+      "episode": 71,
+      "root": 29,
+      "horizon": 1,
+      "full_query_seconds": 0.005427700001746416,
+      "late_query_seconds": 0.007987200020579621,
+      "total_calls_each": {
+        "prepare": 29,
+        "read_visual": 29,
+        "commit": 29,
+        "predictor": 1
+      }
+    }
+  ],
+  "scope": "historical development; complete observed tails; no official task success"
+}

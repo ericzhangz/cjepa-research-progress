@@ -1,0 +1,55 @@
+{
+  "status": "passed_native_real_label_credit",
+  "optimizer_steps": 0,
+  "episodes": [
+    0,
+    1
+  ],
+  "source_raw_steps": [
+    0,
+    5,
+    10
+  ],
+  "target_raw_step": 15,
+  "diagnostic_goal": "existing native_evidence_data.pt goal; no new target or success test",
+  "gain_gradient_norm": 0.005169750191271305,
+  "norm_head_gradient_norms": [
+    9.48007869720459,
+    0.7042462825775146
+  ],
+  "mean_shape": [
+    2,
+    192
+  ],
+  "native_hidden_shape": [
+    2,
+    192
+  ],
+  "rows": {
+    "total": [
+      0.4965953230857849,
+      0.49825650453567505
+    ],
+    "latent": [
+      0.0015161606715992093,
+      0.0013854430289939046
+    ],
+    "norm": [
+      0.25015169382095337,
+      0.2506648004055023
+    ],
+    "task": [
+      0.24492748081684113,
+      0.24620623886585236
+    ],
+    "predicted_cost": [
+      2.415295124053955,
+      2.414311408996582
+    ],
+    "target_cost": [
+      1.7153987884521484,
+      1.7125903367996216
+    ]
+  },
+  "scope": "Loss/interface credit only. No learned S, preparation correctness, or performance claim."
+}

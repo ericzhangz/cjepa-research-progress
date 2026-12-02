@@ -1,0 +1,20 @@
+{
+  "updates": 18,
+  "goal_count": 32,
+  "fit_rows_source": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "dev_rows_source": [
+    48,
+    49
+  ],
+  "outcome_rows": 768,
+  "elapsed_seconds": 389.98450059999595,
+  "peak_cuda_reserved": 314572800,
+  "process_peak_wset": 1454874624
+}

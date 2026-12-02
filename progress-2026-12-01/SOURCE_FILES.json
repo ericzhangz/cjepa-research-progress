@@ -1,0 +1,540 @@
+{
+  "release": "2026-12-01",
+  "copied_files": [
+    {
+      "path": "runs/prbd_lewm_tension_20261130/activity_targets.py",
+      "bytes": 3554,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/ant_host.py",
+      "bytes": 12197,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/arrival_interaction.py",
+      "bytes": 14699,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/arrival_interaction_protocol.json",
+      "bytes": 2030,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/arrival_interaction_rows.jsonl",
+      "bytes": 3383101,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/arrival_interaction_summary.json",
+      "bytes": 146837,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/assignment_data_protocol.json",
+      "bytes": 1200,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/assignment_learning/heldout.jsonl",
+      "bytes": 271143,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/assignment_learning/summary.json",
+      "bytes": 27538,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/assignment_learning/training.jsonl",
+      "bytes": 3366,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/assignment_outcomes.json",
+      "bytes": 661419,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/brier_risk_decomposition.py",
+      "bytes": 9987,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/contrast_late.py",
+      "bytes": 21692,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/extension_goal_declarations.json",
+      "bytes": 10479,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/extension_learning/brier_risk_decomposition.json",
+      "bytes": 66667,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/extension_learning/factual_rows.jsonl",
+      "bytes": 293390,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/extension_learning/late_contrast.json",
+      "bytes": 12305,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/extension_learning/panel.json",
+      "bytes": 3830,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/extension_learning/summary.json",
+      "bytes": 310,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/extension_learning/training.jsonl",
+      "bytes": 6745,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/extension_protocol.json",
+      "bytes": 1093,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/fetch_ant_activity.py",
+      "bytes": 18511,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/fetch_ant_assignment.py",
+      "bytes": 18062,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/fetch_ant_extension.py",
+      "bytes": 20307,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/first_arrival.py",
+      "bytes": 13434,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/learn_assigned.py",
+      "bytes": 9015,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/learn_declared_goals.py",
+      "bytes": 6307,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/learn_factual.py",
+      "bytes": 24724,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/learn_first_arrival.py",
+      "bytes": 32484,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/learn_matched_reception.py",
+      "bytes": 10569,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/matched_reception_data.py",
+      "bytes": 3092,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/fetch_goal_activity_learning.py",
+      "bytes": 12313,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/fetch_original_goals.py",
+      "bytes": 11932,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/partial_verification.json",
+      "bytes": 1204,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/protocol.json",
+      "bytes": 2833,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/result.json",
+      "bytes": 21943,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/run_first_arrival_deployment.py",
+      "bytes": 8269,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/task2_full_cost_calls.jsonl",
+      "bytes": 98297,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/task2_full_receipts.jsonl",
+      "bytes": 91253,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/task2_full_replans.jsonl",
+      "bytes": 374728,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/task2_full_result.json",
+      "bytes": 10780,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/task2_full_steps.jsonl",
+      "bytes": 167382,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/task2_no_prep_cost_calls.jsonl",
+      "bytes": 66550,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/task2_no_prep_receipts.jsonl",
+      "bytes": 61194,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/task2_no_prep_replans.jsonl",
+      "bytes": 325094,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/task2_no_prep_result.json",
+      "bytes": 2553,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_deployment/task2_no_prep_steps.jsonl",
+      "bytes": 115810,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_learning/development.jsonl",
+      "bytes": 205523,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_learning/risk_components.jsonl",
+      "bytes": 37125,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_learning/summary.json",
+      "bytes": 5427,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/first_arrival_learning/training.jsonl",
+      "bytes": 1119,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/goal_activity_learning_protocol.json",
+      "bytes": 1726,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/goal_activity_learning_verification.json",
+      "bytes": 3307,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/original_goal_data/protocol.json",
+      "bytes": 1797,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/planning_consumer.py",
+      "bytes": 20185,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/protocol.json",
+      "bytes": 882,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/accounting_repair.json",
+      "bytes": 461,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/matched_planning.py",
+      "bytes": 1075,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/protocol.json",
+      "bytes": 2885,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/public_archive.py",
+      "bytes": 8239,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/repair_completed_accounting.py",
+      "bytes": 2957,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/result.json",
+      "bytes": 58189,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/run_receiver_deployment.py",
+      "bytes": 23797,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task0_full_cost_calls.jsonl",
+      "bytes": 91547,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task0_full_receipts.jsonl",
+      "bytes": 91293,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task0_full_replans.jsonl",
+      "bytes": 374554,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task0_full_steps.jsonl",
+      "bytes": 167345,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task0_no_prep_cost_calls.jsonl",
+      "bytes": 91369,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task0_no_prep_receipts.jsonl",
+      "bytes": 89243,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task0_no_prep_replans.jsonl",
+      "bytes": 374911,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task0_no_prep_steps.jsonl",
+      "bytes": 167385,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task1_full_cost_calls.jsonl",
+      "bytes": 91379,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task1_full_receipts.jsonl",
+      "bytes": 91259,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task1_full_replans.jsonl",
+      "bytes": 374125,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task1_full_steps.jsonl",
+      "bytes": 166819,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task1_no_prep_cost_calls.jsonl",
+      "bytes": 91368,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task1_no_prep_receipts.jsonl",
+      "bytes": 89150,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task1_no_prep_replans.jsonl",
+      "bytes": 374412,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/task1_no_prep_steps.jsonl",
+      "bytes": 166833,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/receiver_deployment/verification.json",
+      "bytes": 5050,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/replay_candidate_protocol.json",
+      "bytes": 1056,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/replay_candidate_verification.json",
+      "bytes": 4059,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/report_assigned_learning.py",
+      "bytes": 5539,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/report_declared_goals.py",
+      "bytes": 3096,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/report_matched_reception.py",
+      "bytes": 25418,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/test_issued_plan_deadline.py",
+      "bytes": 12428,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/test_matched_planning.py",
+      "bytes": 55315,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/test_matched_reception_data.py",
+      "bytes": 7023,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/ant_activity/test_report_matched_reception.py",
+      "bytes": 12696,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/conditional_preparation_reference.json",
+      "bytes": 34401,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/conditional_preparation_reference.py",
+      "bytes": 11821,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/lewm_host.py",
+      "bytes": 36744,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/native_response_objective_check.json",
+      "bytes": 1123,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/native_visual_receive_check.json",
+      "bytes": 1907,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/response_objective.py",
+      "bytes": 5655,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/s_joint_final_summary.json",
+      "bytes": 3197,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/s_joint_initial_summary.json",
+      "bytes": 3187,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/s_joint_training.jsonl",
+      "bytes": 52687,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/sequence_joint/candidate_readout/rows.json",
+      "bytes": 60565,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/sequence_joint/manifest.json",
+      "bytes": 2224,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/sequence_joint/physical_priority/completion.json",
+      "bytes": 152,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/sequence_joint/physical_priority/final_summary.json",
+      "bytes": 38515,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/sequence_joint/physical_priority/training.jsonl",
+      "bytes": 58464,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/sequence_joint/task_priority/completion.json",
+      "bytes": 151,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/sequence_joint/task_priority/final_summary.json",
+      "bytes": 38517,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/sequence_joint/task_priority/training.jsonl",
+      "bytes": 58529,
+      "identical_to_local_source": true
+    },
+    {
+      "path": "runs/prbd_lewm_tension_20261130/tension.py",
+      "bytes": 8454,
+      "identical_to_local_source": true
+    }
+  ]
+}
