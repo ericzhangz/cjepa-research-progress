@@ -1,0 +1,211 @@
+{
+  "episode": 0,
+  "source_episode": 0,
+  "h": 5,
+  "arm": "full_tension_armA",
+  "steps": 50,
+  "first_replan_history_size": 1,
+  "plans": [
+    {
+      "raw_step": 0,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.3921181559562683,
+      "objective_physical_scale": 0.3921181559562683,
+      "same_action_cost_minus_zero": 0.0,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.0,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 5,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.1604178547859192,
+      "objective_physical_scale": 0.15751716494560242,
+      "same_action_cost_minus_zero": 0.0029006898403167725,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.019805800169706345,
+      "work_rms": 0.08182037621736526
+    },
+    {
+      "raw_step": 10,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.08320943266153336,
+      "objective_physical_scale": 0.08696861565113068,
+      "same_action_cost_minus_zero": -0.0037591829895973206,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.02184678614139557,
+      "work_rms": 0.09009744971990585
+    },
+    {
+      "raw_step": 15,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.0746813416481018,
+      "objective_physical_scale": 0.0775391235947609,
+      "same_action_cost_minus_zero": -0.002857781946659088,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.022236505523324013,
+      "work_rms": 0.09147888422012329
+    },
+    {
+      "raw_step": 20,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.08287511020898819,
+      "objective_physical_scale": 0.08927582949399948,
+      "same_action_cost_minus_zero": -0.0064007192850112915,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.022172732278704643,
+      "work_rms": 0.09111679345369339
+    },
+    {
+      "raw_step": 25,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.08542194962501526,
+      "objective_physical_scale": 0.09186575561761856,
+      "same_action_cost_minus_zero": -0.006443805992603302,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.02209337428212166,
+      "work_rms": 0.09100408852100372
+    },
+    {
+      "raw_step": 30,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.15734565258026123,
+      "objective_physical_scale": 0.16637547314167023,
+      "same_action_cost_minus_zero": -0.009029820561408997,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.022433876991271973,
+      "work_rms": 0.09266069531440735
+    },
+    {
+      "raw_step": 35,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.08702908456325531,
+      "objective_physical_scale": 0.0912088006734848,
+      "same_action_cost_minus_zero": -0.004179716110229492,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.021770387887954712,
+      "work_rms": 0.08946529030799866
+    },
+    {
+      "raw_step": 40,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.0765426903963089,
+      "objective_physical_scale": 0.08230621367692947,
+      "same_action_cost_minus_zero": -0.005763523280620575,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.022185979411005974,
+      "work_rms": 0.09139630198478699
+    },
+    {
+      "raw_step": 45,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.11968648433685303,
+      "objective_physical_scale": 0.128366157412529,
+      "same_action_cost_minus_zero": -0.008679673075675964,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.022324269637465477,
+      "work_rms": 0.09188012033700943
+    }
+  ],
+  "receipts": [
+    {
+      "raw_step": 5,
+      "innovation_rms": 0.21492648124694824,
+      "innovation_standardized_rms": 0.4419831931591034,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.028018072247505188,
+      "work_rms": 0.08182037621736526
+    },
+    {
+      "raw_step": 10,
+      "innovation_rms": 0.16105623543262482,
+      "innovation_standardized_rms": 0.3240076005458832,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.034090086817741394,
+      "work_rms": 0.09009744971990585
+    },
+    {
+      "raw_step": 15,
+      "innovation_rms": 0.1276610642671585,
+      "innovation_standardized_rms": 0.25598055124282837,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.03226609155535698,
+      "work_rms": 0.09147888422012329
+    },
+    {
+      "raw_step": 20,
+      "innovation_rms": 0.1277066171169281,
+      "innovation_standardized_rms": 0.25842615962028503,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.01634533330798149,
+      "work_rms": 0.09111679345369339
+    },
+    {
+      "raw_step": 25,
+      "innovation_rms": 0.15962688624858856,
+      "innovation_standardized_rms": 0.3280690610408783,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.0541401170194149,
+      "work_rms": 0.09100408852100372
+    },
+    {
+      "raw_step": 30,
+      "innovation_rms": 0.36364924907684326,
+      "innovation_standardized_rms": 0.7480132579803467,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.08158981800079346,
+      "work_rms": 0.09266069531440735
+    },
+    {
+      "raw_step": 35,
+      "innovation_rms": 0.39529335498809814,
+      "innovation_standardized_rms": 0.8175431489944458,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.07345300912857056,
+      "work_rms": 0.08946529030799866
+    },
+    {
+      "raw_step": 40,
+      "innovation_rms": 0.17800384759902954,
+      "innovation_standardized_rms": 0.3664538264274597,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.03561229631304741,
+      "work_rms": 0.09139630198478699
+    },
+    {
+      "raw_step": 45,
+      "innovation_rms": 0.2981075048446655,
+      "innovation_standardized_rms": 0.6107039451599121,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.07671696692705154,
+      "work_rms": 0.09188012033700943
+    },
+    {
+      "raw_step": 50,
+      "innovation_rms": 0.3230021297931671,
+      "innovation_standardized_rms": 0.6744884252548218,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.10400498658418655,
+      "work_rms": 0.09098169207572937
+    }
+  ],
+  "first_step": 25,
+  "first_hit": true,
+  "final_success": false,
+  "dwell_ratio_after_first": 0.15384615384615385,
+  "never_hit": false,
+  "hit_final_out": true,
+  "donor_episode": null,
+  "wall_seconds": 9.51515270001255,
+  "trace": "cases/h05_full_tension_armA_ep000.npz"
+}

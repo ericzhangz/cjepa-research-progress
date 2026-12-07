@@ -1,0 +1,211 @@
+{
+  "episode": 0,
+  "source_episode": 0,
+  "h": 5,
+  "arm": "memoryless_field",
+  "steps": 50,
+  "first_replan_history_size": 1,
+  "plans": [
+    {
+      "raw_step": 0,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.3921181559562683,
+      "objective_physical_scale": 0.3921181559562683,
+      "same_action_cost_minus_zero": 0.0,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.0,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 5,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.15674269199371338,
+      "objective_physical_scale": 0.15674269199371338,
+      "same_action_cost_minus_zero": 0.0,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.0,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 10,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.08683118224143982,
+      "objective_physical_scale": 0.08683118224143982,
+      "same_action_cost_minus_zero": 0.0,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.0,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 15,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.13347019255161285,
+      "objective_physical_scale": 0.13347019255161285,
+      "same_action_cost_minus_zero": 0.0,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.0,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 20,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.09877300262451172,
+      "objective_physical_scale": 0.09877300262451172,
+      "same_action_cost_minus_zero": 0.0,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.0,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 25,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.09918493777513504,
+      "objective_physical_scale": 0.09918493777513504,
+      "same_action_cost_minus_zero": 0.0,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.0,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 30,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.15676406025886536,
+      "objective_physical_scale": 0.15676406025886536,
+      "same_action_cost_minus_zero": 0.0,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.0,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 35,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.15515616536140442,
+      "objective_physical_scale": 0.15515616536140442,
+      "same_action_cost_minus_zero": 0.0,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.0,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 40,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.13783207535743713,
+      "objective_physical_scale": 0.13783207535743713,
+      "same_action_cost_minus_zero": 0.0,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.0,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 45,
+      "horizon": 5,
+      "iterations": 15,
+      "chosen_cost": 0.13538214564323425,
+      "objective_physical_scale": 0.13538214564323425,
+      "same_action_cost_minus_zero": 0.0,
+      "same_action_cost_minus_recipient": null,
+      "offset_rms": 0.0,
+      "work_rms": 0.0
+    }
+  ],
+  "receipts": [
+    {
+      "raw_step": 5,
+      "innovation_rms": 0.21492648124694824,
+      "innovation_standardized_rms": 0.4419831931591034,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.028018072247505188,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 10,
+      "innovation_rms": 0.16333574056625366,
+      "innovation_standardized_rms": 0.3288329243659973,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.032523348927497864,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 15,
+      "innovation_rms": 0.37120676040649414,
+      "innovation_standardized_rms": 0.7603069543838501,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.0849776491522789,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 20,
+      "innovation_rms": 0.13077028095722198,
+      "innovation_standardized_rms": 0.2611386477947235,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.04355200007557869,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 25,
+      "innovation_rms": 0.25806689262390137,
+      "innovation_standardized_rms": 0.5327765345573425,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.10321551561355591,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 30,
+      "innovation_rms": 0.33251774311065674,
+      "innovation_standardized_rms": 0.6869186162948608,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.08225522190332413,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 35,
+      "innovation_rms": 0.1484169214963913,
+      "innovation_standardized_rms": 0.30471086502075195,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.0377163290977478,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 40,
+      "innovation_rms": 0.4715684950351715,
+      "innovation_standardized_rms": 0.9795505404472351,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.08382223546504974,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 45,
+      "innovation_rms": 0.4095194637775421,
+      "innovation_standardized_rms": 0.8487781286239624,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.10178957879543304,
+      "work_rms": 0.0
+    },
+    {
+      "raw_step": 50,
+      "innovation_rms": 0.2275274693965912,
+      "innovation_standardized_rms": 0.46153172850608826,
+      "basis_rank": 4,
+      "projected_standardized_rms": 0.04978436231613159,
+      "work_rms": 0.0
+    }
+  ],
+  "first_step": null,
+  "first_hit": false,
+  "final_success": false,
+  "dwell_ratio_after_first": null,
+  "never_hit": true,
+  "hit_final_out": false,
+  "donor_episode": null,
+  "wall_seconds": 4.627190800005337,
+  "trace": "cases/h05_memoryless_field_ep000.npz"
+}

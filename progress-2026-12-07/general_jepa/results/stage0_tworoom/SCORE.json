@@ -1,0 +1,885 @@
+{
+  "task": "tworoom",
+  "device": "cuda",
+  "records": "general_jepa\\results\\stage0_tworoom\\records.npz",
+  "scoring": "unwhitened mean squared frozen CLS; terminal plus 0.2 mean intermediate",
+  "predeclared_descriptive_screen": {
+    "pressure_gain": 0.8,
+    "materiality_relative_mean_pair_cost": 0.05,
+    "materiality_absolute_floor": 1e-07,
+    "minimum_material_pressure_pairs": 8,
+    "minimum_native_pressure_errors_or_ties": 4,
+    "same_candidate_commands_across_gains_required": true
+  },
+  "conditions": {
+    "1.0": {
+      "roots_declared": 16,
+      "replay_and_factual_prefix_pass": 16,
+      "complete_scored_pairs": 15,
+      "material_candidate_pairs": 13,
+      "native_direction_errors_or_ties_among_material_pairs": 1,
+      "native_error_fraction_wilson95": [
+        0.013710421242556559,
+        0.3331395092109959
+      ],
+      "median_regret_on_material_pairs": 0.0,
+      "required_replay_pass": 16,
+      "replay_gate": true,
+      "discrimination_gate": true,
+      "native_error_gate": false
+    },
+    "0.8": {
+      "roots_declared": 16,
+      "replay_and_factual_prefix_pass": 16,
+      "complete_scored_pairs": 15,
+      "material_candidate_pairs": 11,
+      "native_direction_errors_or_ties_among_material_pairs": 0,
+      "native_error_fraction_wilson95": [
+        0.0,
+        0.2588329669680317
+      ],
+      "median_regret_on_material_pairs": 0.0,
+      "required_replay_pass": 16,
+      "replay_gate": true,
+      "discrimination_gate": true,
+      "native_error_gate": false
+    }
+  },
+  "stage0_gate_pass": false,
+  "rows": [
+    {
+      "source_id": 2,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.960296392440796,
+        2.788283586502075
+      ],
+      "predicted_path_cost": [
+        3.1607789993286133,
+        2.9687771797180176
+      ],
+      "real_cost_1_minus_0": -0.1720128059387207,
+      "predicted_cost_1_minus_0": -0.1920018196105957,
+      "materiality_floor": 0.1437144994735718,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.19048810005187988,
+      "status": "scored"
+    },
+    {
+      "source_id": 2,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.9623942375183105,
+        2.7417707443237305
+      ],
+      "predicted_path_cost": [
+        3.1709232330322266,
+        3.0189883708953857
+      ],
+      "real_cost_1_minus_0": -0.22062349319458008,
+      "predicted_cost_1_minus_0": -0.15193486213684082,
+      "materiality_floor": 0.14260412454605104,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.24287331104278564,
+      "status": "scored"
+    },
+    {
+      "source_id": 3,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.568002223968506,
+        2.7163381576538086
+      ],
+      "predicted_path_cost": [
+        2.6970205307006836,
+        2.7924695014953613
+      ],
+      "real_cost_1_minus_0": 0.14833593368530273,
+      "predicted_cost_1_minus_0": 0.09544897079467773,
+      "materiality_floor": 0.13210850954055786,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.10257482528686523,
+      "status": "scored"
+    },
+    {
+      "source_id": 3,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.5614359378814697,
+        2.7335286140441895
+      ],
+      "predicted_path_cost": [
+        2.695286989212036,
+        2.8011605739593506
+      ],
+      "real_cost_1_minus_0": 0.17209267616271973,
+      "predicted_cost_1_minus_0": 0.10587358474731445,
+      "materiality_floor": 0.13237411975860597,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.10074150562286377,
+      "status": "scored"
+    },
+    {
+      "source_id": 4,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.8747997283935547,
+        2.9857935905456543
+      ],
+      "predicted_path_cost": [
+        3.115680456161499,
+        3.375509023666382
+      ],
+      "real_cost_1_minus_0": 0.11099386215209961,
+      "predicted_cost_1_minus_0": 0.2598285675048828,
+      "materiality_floor": 0.14651483297348022,
+      "material_candidate_difference": false,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.31529808044433594,
+      "status": "scored"
+    },
+    {
+      "source_id": 4,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.8887619972229004,
+        2.9895710945129395
+      ],
+      "predicted_path_cost": [
+        3.1206631660461426,
+        3.3807075023651123
+      ],
+      "real_cost_1_minus_0": 0.10080909729003906,
+      "predicted_cost_1_minus_0": 0.2600443363189697,
+      "materiality_floor": 0.146958327293396,
+      "material_candidate_difference": false,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.3115187883377075,
+      "status": "scored"
+    },
+    {
+      "source_id": 5,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        1.9735735654830933,
+        1.8723186254501343
+      ],
+      "predicted_path_cost": [
+        2.044995069503784,
+        1.8935807943344116
+      ],
+      "real_cost_1_minus_0": -0.10125494003295898,
+      "predicted_cost_1_minus_0": -0.15141427516937256,
+      "materiality_floor": 0.0961473047733307,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.04634183645248413,
+      "status": "scored"
+    },
+    {
+      "source_id": 5,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        1.9602112770080566,
+        1.8606971502304077
+      ],
+      "predicted_path_cost": [
+        2.0265016555786133,
+        1.876817226409912
+      ],
+      "real_cost_1_minus_0": -0.09951412677764893,
+      "predicted_cost_1_minus_0": -0.14968442916870117,
+      "materiality_floor": 0.09552271366119386,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.04120522737503052,
+      "status": "scored"
+    },
+    {
+      "source_id": 6,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.6549816131591797,
+        2.4286341667175293
+      ],
+      "predicted_path_cost": [
+        2.9931418895721436,
+        2.9104936122894287
+      ],
+      "real_cost_1_minus_0": -0.2263474464416504,
+      "predicted_cost_1_minus_0": -0.08264827728271484,
+      "materiality_floor": 0.12709039449691772,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.41000986099243164,
+      "status": "scored"
+    },
+    {
+      "source_id": 6,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.6549816131591797,
+        2.4286341667175293
+      ],
+      "predicted_path_cost": [
+        3.009582757949829,
+        2.907090187072754
+      ],
+      "real_cost_1_minus_0": -0.2263474464416504,
+      "predicted_cost_1_minus_0": -0.1024925708770752,
+      "materiality_floor": 0.12709039449691772,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.416528582572937,
+      "status": "scored"
+    },
+    {
+      "source_id": 7,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.529672622680664,
+        2.2238776683807373
+      ],
+      "predicted_path_cost": [
+        2.55428147315979,
+        2.569167375564575
+      ],
+      "real_cost_1_minus_0": -0.30579495429992676,
+      "predicted_cost_1_minus_0": 0.014885902404785156,
+      "materiality_floor": 0.11883876323699952,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": true,
+      "native_chosen_regret": 0.30579495429992676,
+      "absolute_cost_error_mean": 0.18494927883148193,
+      "status": "scored"
+    },
+    {
+      "source_id": 7,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.2889480590820312,
+        2.3269858360290527
+      ],
+      "predicted_path_cost": [
+        2.224608898162842,
+        2.57902455329895
+      ],
+      "real_cost_1_minus_0": 0.038037776947021484,
+      "predicted_cost_1_minus_0": 0.3544156551361084,
+      "materiality_floor": 0.1153983473777771,
+      "material_candidate_difference": false,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.15818893909454346,
+      "status": "scored"
+    },
+    {
+      "source_id": 8,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.813181161880493,
+        2.528801441192627
+      ],
+      "predicted_path_cost": [
+        3.1602799892425537,
+        2.8273730278015137
+      ],
+      "real_cost_1_minus_0": -0.2843797206878662,
+      "predicted_cost_1_minus_0": -0.33290696144104004,
+      "materiality_floor": 0.13354957103729248,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.32283520698547363,
+      "status": "scored"
+    },
+    {
+      "source_id": 8,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.7939600944519043,
+        2.5240859985351562
+      ],
+      "predicted_path_cost": [
+        3.186509609222412,
+        2.8088290691375732
+      ],
+      "real_cost_1_minus_0": -0.26987409591674805,
+      "predicted_cost_1_minus_0": -0.37768054008483887,
+      "materiality_floor": 0.13295115232467652,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.3386462926864624,
+      "status": "scored"
+    },
+    {
+      "source_id": 9,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.7614200115203857,
+        3.035719394683838
+      ],
+      "predicted_path_cost": [
+        2.543630361557007,
+        3.1510117053985596
+      ],
+      "real_cost_1_minus_0": 0.27429938316345215,
+      "predicted_cost_1_minus_0": 0.6073813438415527,
+      "materiality_floor": 0.1449284791946411,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.1665409803390503,
+      "status": "scored"
+    },
+    {
+      "source_id": 9,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.7556984424591064,
+        3.003119468688965
+      ],
+      "predicted_path_cost": [
+        2.5146725177764893,
+        3.1312270164489746
+      ],
+      "real_cost_1_minus_0": 0.2474210262298584,
+      "predicted_cost_1_minus_0": 0.6165544986724854,
+      "materiality_floor": 0.14397044181823732,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.18456673622131348,
+      "status": "scored"
+    },
+    {
+      "source_id": 12,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        1.976326584815979,
+        2.3432748317718506
+      ],
+      "predicted_path_cost": [
+        2.015552043914795,
+        2.215052843093872
+      ],
+      "real_cost_1_minus_0": 0.3669482469558716,
+      "predicted_cost_1_minus_0": 0.19950079917907715,
+      "materiality_floor": 0.10799003839492799,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.08372372388839722,
+      "status": "scored"
+    },
+    {
+      "source_id": 12,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.0186662673950195,
+        2.3562166690826416
+      ],
+      "predicted_path_cost": [
+        2.028660774230957,
+        2.2182092666625977
+      ],
+      "real_cost_1_minus_0": 0.33755040168762207,
+      "predicted_cost_1_minus_0": 0.18954849243164062,
+      "materiality_floor": 0.10937206745147705,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.07400095462799072,
+      "status": "scored"
+    },
+    {
+      "source_id": 14,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        3
+      ],
+      "status": "incomplete_real_continuation"
+    },
+    {
+      "source_id": 14,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        3
+      ],
+      "status": "incomplete_real_continuation"
+    },
+    {
+      "source_id": 15,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.71368408203125,
+        3.0651774406433105
+      ],
+      "predicted_path_cost": [
+        2.7668566703796387,
+        2.8626327514648438
+      ],
+      "real_cost_1_minus_0": 0.35149335861206055,
+      "predicted_cost_1_minus_0": 0.09577608108520508,
+      "materiality_floor": 0.14447153806686402,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.12785863876342773,
+      "status": "scored"
+    },
+    {
+      "source_id": 15,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.7683534622192383,
+        3.1289639472961426
+      ],
+      "predicted_path_cost": [
+        2.7957329750061035,
+        2.913499116897583
+      ],
+      "real_cost_1_minus_0": 0.3606104850769043,
+      "predicted_cost_1_minus_0": 0.11776614189147949,
+      "materiality_floor": 0.14743293523788453,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.1214221715927124,
+      "status": "scored"
+    },
+    {
+      "source_id": 16,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        1.516729474067688,
+        1.4269992113113403
+      ],
+      "predicted_path_cost": [
+        1.8242648839950562,
+        1.7221280336380005
+      ],
+      "real_cost_1_minus_0": -0.08973026275634766,
+      "predicted_cost_1_minus_0": -0.10213685035705566,
+      "materiality_floor": 0.07359321713447571,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.30133211612701416,
+      "status": "scored"
+    },
+    {
+      "source_id": 16,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        1.5092084407806396,
+        1.4189435243606567
+      ],
+      "predicted_path_cost": [
+        1.8295435905456543,
+        1.7255160808563232
+      ],
+      "real_cost_1_minus_0": -0.09026491641998291,
+      "predicted_cost_1_minus_0": -0.10402750968933105,
+      "materiality_floor": 0.07320380210876465,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.3134538531303406,
+      "status": "scored"
+    },
+    {
+      "source_id": 17,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.2288308143615723,
+        1.7704442739486694
+      ],
+      "predicted_path_cost": [
+        2.449213743209839,
+        2.134305953979492
+      ],
+      "real_cost_1_minus_0": -0.45838654041290283,
+      "predicted_cost_1_minus_0": -0.3149077892303467,
+      "materiality_floor": 0.09998188018798829,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.2921223044395447,
+      "status": "scored"
+    },
+    {
+      "source_id": 17,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.2062036991119385,
+        1.7561627626419067
+      ],
+      "predicted_path_cost": [
+        2.374626636505127,
+        2.1022582054138184
+      ],
+      "real_cost_1_minus_0": -0.45004093647003174,
+      "predicted_cost_1_minus_0": -0.2723684310913086,
+      "materiality_floor": 0.09905916452407837,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.25725919008255005,
+      "status": "scored"
+    },
+    {
+      "source_id": 18,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        3.0349698066711426,
+        2.773512840270996
+      ],
+      "predicted_path_cost": [
+        2.9788496494293213,
+        2.7038915157318115
+      ],
+      "real_cost_1_minus_0": -0.2614569664001465,
+      "predicted_cost_1_minus_0": -0.27495813369750977,
+      "materiality_floor": 0.14521206617355348,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.06287074089050293,
+      "status": "scored"
+    },
+    {
+      "source_id": 18,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.9335861206054688,
+        2.7975192070007324
+      ],
+      "predicted_path_cost": [
+        2.8747191429138184,
+        2.771089792251587
+      ],
+      "real_cost_1_minus_0": -0.13606691360473633,
+      "predicted_cost_1_minus_0": -0.10362935066223145,
+      "materiality_floor": 0.14327763319015505,
+      "material_candidate_difference": false,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.04264819622039795,
+      "status": "scored"
+    },
+    {
+      "source_id": 19,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.5817623138427734,
+        2.533043622970581
+      ],
+      "predicted_path_cost": [
+        2.6929068565368652,
+        2.5188987255096436
+      ],
+      "real_cost_1_minus_0": -0.04871869087219238,
+      "predicted_cost_1_minus_0": -0.17400813102722168,
+      "materiality_floor": 0.12787015438079835,
+      "material_candidate_difference": false,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.06264472007751465,
+      "status": "scored"
+    },
+    {
+      "source_id": 19,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        2.506086587905884,
+        2.533043622970581
+      ],
+      "predicted_path_cost": [
+        2.6103875637054443,
+        2.5338969230651855
+      ],
+      "real_cost_1_minus_0": 0.026957035064697266,
+      "predicted_cost_1_minus_0": -0.07649064064025879,
+      "materiality_floor": 0.12597825527191162,
+      "material_candidate_difference": false,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.026957035064697266,
+      "absolute_cost_error_mean": 0.05257713794708252,
+      "status": "scored"
+    },
+    {
+      "source_id": 20,
+      "gain": 1.0,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        3.089484453201294,
+        2.64292311668396
+      ],
+      "predicted_path_cost": [
+        3.200286388397217,
+        3.0240325927734375
+      ],
+      "real_cost_1_minus_0": -0.446561336517334,
+      "predicted_cost_1_minus_0": -0.1762537956237793,
+      "materiality_floor": 0.14331018924713135,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.2459557056427002,
+      "status": "scored"
+    },
+    {
+      "source_id": 20,
+      "gain": 0.8,
+      "replay_match": true,
+      "shared_factual_prefix": true,
+      "same_candidate_commands_across_gains": true,
+      "real_future_blocks_per_branch": [
+        4,
+        4
+      ],
+      "real_path_cost": [
+        3.1100285053253174,
+        2.5274171829223633
+      ],
+      "predicted_path_cost": [
+        3.22859263420105,
+        2.9191603660583496
+      ],
+      "real_cost_1_minus_0": -0.5826113224029541,
+      "predicted_cost_1_minus_0": -0.3094322681427002,
+      "materiality_floor": 0.14093613624572754,
+      "material_candidate_difference": true,
+      "native_direction_error_or_tie": false,
+      "native_chosen_regret": 0.0,
+      "absolute_cost_error_mean": 0.2551536560058594,
+      "status": "scored"
+    }
+  ]
+}

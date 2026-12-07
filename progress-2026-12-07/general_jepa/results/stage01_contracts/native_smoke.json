@@ -1,0 +1,47 @@
+{
+  "device": "cpu",
+  "input": "synthetic_latents",
+  "training": false,
+  "environment_interactions": 0,
+  "pytorch": "2.1.1+cu121",
+  "hosts": [
+    {
+      "task": "pusht",
+      "pass": true,
+      "max_abs_differences": {
+        "prior_after_goal_work_change_1": 0.0,
+        "context_after_goal_work_change_1": 0.0,
+        "actions_after_goal_work_change_1": 0.0,
+        "prior_after_goal_work_change_2": 0.0,
+        "context_after_goal_work_change_2": 0.0,
+        "actions_after_goal_work_change_2": 0.0,
+        "public_work_after_candidate_order_change": 0.0,
+        "public_states_after_candidate_order_change": 0.0,
+        "public_actions_after_candidate_order_change": 0.0,
+        "physical_under_candidate_permutation": 0.0,
+        "zero_work_prediction_vs_native": 0.0,
+        "zero_work_modulated_cost_vs_native": 0.0,
+        "zero_work_star_cost_vs_native": 0.0
+      }
+    },
+    {
+      "task": "tworoom",
+      "pass": true,
+      "max_abs_differences": {
+        "prior_after_goal_work_change_1": 0.0,
+        "context_after_goal_work_change_1": 0.0,
+        "actions_after_goal_work_change_1": 0.0,
+        "prior_after_goal_work_change_2": 0.0,
+        "context_after_goal_work_change_2": 0.0,
+        "actions_after_goal_work_change_2": 0.0,
+        "public_work_after_candidate_order_change": 0.0,
+        "public_states_after_candidate_order_change": 0.0,
+        "public_actions_after_candidate_order_change": 0.0,
+        "physical_under_candidate_permutation": 0.0,
+        "zero_work_prediction_vs_native": 0.0,
+        "zero_work_modulated_cost_vs_native": 0.0,
+        "zero_work_star_cost_vs_native": 0.0
+      }
+    }
+  ]
+}

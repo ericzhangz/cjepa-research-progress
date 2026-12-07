@@ -1,0 +1,104 @@
+{
+  "task_pack": "runs\\prbd_fourroom_preflight_20261202\\assets\\fourroom_tp35_cross2_goal75_n50_d1_tasks000-023_complete.pt",
+  "config": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\benchmark_runtime\\H-JEPA\\h_jepa\\config\\eval\\fourroom_flat.yaml",
+  "source_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "source_scope": "first sixteen ordinal official tasks, used here as a development panel",
+  "seeds": [
+    893859405,
+    227532876,
+    956409121,
+    532936965,
+    719177320,
+    989536104,
+    689611781,
+    97385441,
+    742580535,
+    595607569,
+    308972492,
+    539981127,
+    720293094,
+    916824388,
+    530420925,
+    633164837
+  ],
+  "reference": "released expert commands raw20:40 of the same source task",
+  "goal": "published raw75 RGB",
+  "prefix_raw_slice": [
+    0,
+    20
+  ],
+  "candidate_raw_slice": [
+    20,
+    40
+  ],
+  "gains": [
+    1.0,
+    0.8
+  ],
+  "effective_gain_raw_slice": [
+    10,
+    40
+  ],
+  "candidate_scales": [
+    0.6,
+    1.3
+  ],
+  "stride": 5,
+  "training": false,
+  "clipping": "native action-space low/high before and after hidden execution gain",
+  "restoration": "official seed and layout, copy initial distractor coordinates per branch to prevent archive aliasing",
+  "termination": "stop on official success, retain only complete block-end observations",
+  "runtime_kwargs": {
+    "max_episode_steps": 420,
+    "target_min_steps": null,
+    "agent_speed": 2.5,
+    "agent_radius": 3.5,
+    "wall_thickness": 10,
+    "door_size": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "door_positions": {
+      "top": 56,
+      "bottom": 168,
+      "left": 56,
+      "right": 168
+    },
+    "close_door_prob": 0.5,
+    "min_distractors": 0,
+    "max_distractors": 5,
+    "distractor_speed": 2.5,
+    "distractor_policy": "explore",
+    "distractor_action_noise": 0.0,
+    "distractor_explore": {
+      "speed_noise_std": 0.0,
+      "turn_autocorr": 0.0,
+      "turn_noise_std": 0.0,
+      "target_heading_gain": 0.0,
+      "switch_tau": null,
+      "switch_mode": "periodic",
+      "teleport_tau": 35,
+      "teleport_mode": "poisson",
+      "initial_turn_rate_std": 0.0
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task": "fourroom",
+  "checkpoint": "D:\\cjepa\\general_jepa\\results\\tension_standard_20261207\\fourroom\\model.pt",
+  "cases": [
+    24,
+    32,
+    40,
+    48
+  ],
+  "h": [
+    10
+  ],
+  "settings": {
+    "raw_budget": 210,
+    "observation_interval": 5,
+    "replan_intervals": [
+      10
+    ],
+    "horizon": 23,
+    "candidates": 32,
+    "iterations": 20,
+    "elites": null,
+    "seed": 42,
+    "native_cost_last_n": 2,
+    "optimizer": "adamw",
+    "learning_rate": 0.1,
+    "native_warm_start": false
+  },
+  "provenance": {
+    "panel": "D:\\cjepa\\runs\\prbd_fourroom_preflight_20261202\\assets\\fourroom_tp35_cross2_goal75_n50_d1.pt",
+    "published_eval_config": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\benchmark_runtime\\H-JEPA\\h_jepa\\config\\eval\\fourroom_flat.yaml",
+    "episode_count": 4,
+    "published_goal": "raw75 observation",
+    "published_history_size": 1,
+    "diagnostic_history_size": 3,
+    "continuation": "keep fixed goal and disable early stop after restoring released task",
+    "statistical_limitation": "task IDs 0–15 were used for development protocol checks, not adapter fitting",
+    "local_smoke": true,
+    "published_candidates": 200,
+    "published_max_iterations": 90,
+    "selection": "Fixed ordinals 24, 32, 40, 48; outside the earlier local 0–23 panels"
+  },
+  "planned_arms": [
+    "full_tension_armA",
+    "full_tension_armB",
+    "native_terminal",
+    "euclidean_path",
+    "memoryless_field",
+    "shuffled_context_armA",
+    "shuffled_context_armB"
+  ],
+  "euclidean_path": "Historical unweighted half-squared Euclidean cost, terminal plus 0.2 sum of intermediates.",
+  "model_path": "Innovation RMS standardized squared distance, terminal plus 0.2 mean intermediate. This is the exact zero-work Arm A/B score.",
+  "intervention": "Zero work at every boundary or use a prior aligned full episode from a different source. A read-only recipient shadow receives the same factual actions to isolate the planning-cost effect of swapping work.",
+  "optimizer": "Local smoke uses the released decreasing horizon and AdamW with 32 candidates and 20 updates, shared across every arm. The early-stop minimum of 30 is above this local ceiling, so each solve runs all 20 updates.",
+  "continuation": "Roll through the declared deadline after first hit, keeping the benchmark success predicate."
+}

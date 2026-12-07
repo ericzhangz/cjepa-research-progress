@@ -1,0 +1,95 @@
+{
+  "summary": [
+    {
+      "h": 5,
+      "arm": "native_lewm_endpoint",
+      "n": 32,
+      "first": 9,
+      "final": 0,
+      "mean_dwell_given_hit": 0.1930863254392666,
+      "never_hit": 23,
+      "hit_final_out": 9
+    },
+    {
+      "h": 5,
+      "arm": "pure_euclidean_path",
+      "n": 32,
+      "first": 25,
+      "final": 19,
+      "mean_dwell_given_hit": 0.8284646587224365,
+      "never_hit": 7,
+      "hit_final_out": 6
+    },
+    {
+      "h": 5,
+      "arm": "warmstart_euclidean_path",
+      "n": 32,
+      "first": 25,
+      "final": 17,
+      "mean_dwell_given_hit": 0.6024944566838646,
+      "never_hit": 7,
+      "hit_final_out": 8
+    },
+    {
+      "h": 15,
+      "arm": "native_lewm_endpoint",
+      "n": 32,
+      "first": 12,
+      "final": 1,
+      "mean_dwell_given_hit": 0.19753730837064176,
+      "never_hit": 20,
+      "hit_final_out": 11
+    },
+    {
+      "h": 15,
+      "arm": "pure_euclidean_path",
+      "n": 32,
+      "first": 23,
+      "final": 17,
+      "mean_dwell_given_hit": 0.7026921003993154,
+      "never_hit": 9,
+      "hit_final_out": 6
+    },
+    {
+      "h": 15,
+      "arm": "warmstart_euclidean_path",
+      "n": 32,
+      "first": 23,
+      "final": 16,
+      "mean_dwell_given_hit": 0.6856308292745815,
+      "never_hit": 9,
+      "hit_final_out": 7
+    },
+    {
+      "h": 25,
+      "arm": "native_lewm_endpoint",
+      "n": 32,
+      "first": 19,
+      "final": 15,
+      "mean_dwell_given_hit": 0.4757240880380626,
+      "never_hit": 13,
+      "hit_final_out": 4
+    },
+    {
+      "h": 25,
+      "arm": "pure_euclidean_path",
+      "n": 32,
+      "first": 20,
+      "final": 14,
+      "mean_dwell_given_hit": 0.5834216604874498,
+      "never_hit": 12,
+      "hit_final_out": 6
+    },
+    {
+      "h": 25,
+      "arm": "warmstart_euclidean_path",
+      "n": 32,
+      "first": 20,
+      "final": 14,
+      "mean_dwell_given_hit": 0.5834216604874498,
+      "never_hit": 12,
+      "hit_final_out": 6
+    }
+  ],
+  "seconds": 655.0655270999996
+}

@@ -1,0 +1,1714 @@
+{
+  "summary": [
+    {
+      "h": 10,
+      "arm": "euclidean_path",
+      "n": 4,
+      "first": 0,
+      "final": 0,
+      "first_hit_rate": 0.0,
+      "final_success_rate": 0.0,
+      "mean_dwell_given_hit": null,
+      "never_hit": 4,
+      "hit_final_out": 0,
+      "never_hit_rate": 1.0,
+      "hit_final_out_rate": 0.0,
+      "mean_plan_iterations": 20.0,
+      "mean_innovation_rms": 0.13219551227632023,
+      "mean_basis_rank": null,
+      "mean_offset_rms": null,
+      "mean_same_action_abs_cost_delta_from_zero": null,
+      "mean_same_action_abs_cost_delta_from_recipient": null
+    },
+    {
+      "h": 10,
+      "arm": "full_tension_armA",
+      "n": 4,
+      "first": 0,
+      "final": 0,
+      "first_hit_rate": 0.0,
+      "final_success_rate": 0.0,
+      "mean_dwell_given_hit": null,
+      "never_hit": 4,
+      "hit_final_out": 0,
+      "never_hit_rate": 1.0,
+      "hit_final_out_rate": 0.0,
+      "mean_plan_iterations": 20.0,
+      "mean_innovation_rms": 0.1316124775358254,
+      "mean_basis_rank": 4.0,
+      "mean_offset_rms": 0.0037007314438762314,
+      "mean_same_action_abs_cost_delta_from_zero": 0.05653738975524902,
+      "mean_same_action_abs_cost_delta_from_recipient": null
+    },
+    {
+      "h": 10,
+      "arm": "full_tension_armB",
+      "n": 4,
+      "first": 0,
+      "final": 0,
+      "first_hit_rate": 0.0,
+      "final_success_rate": 0.0,
+      "mean_dwell_given_hit": null,
+      "never_hit": 4,
+      "hit_final_out": 0,
+      "never_hit_rate": 1.0,
+      "hit_final_out_rate": 0.0,
+      "mean_plan_iterations": 20.0,
+      "mean_innovation_rms": 0.13440695163306027,
+      "mean_basis_rank": 4.0,
+      "mean_offset_rms": 0.0,
+      "mean_same_action_abs_cost_delta_from_zero": 1.488437760959972,
+      "mean_same_action_abs_cost_delta_from_recipient": null
+    },
+    {
+      "h": 10,
+      "arm": "memoryless_field",
+      "n": 4,
+      "first": 0,
+      "final": 0,
+      "first_hit_rate": 0.0,
+      "final_success_rate": 0.0,
+      "mean_dwell_given_hit": null,
+      "never_hit": 4,
+      "hit_final_out": 0,
+      "never_hit_rate": 1.0,
+      "hit_final_out_rate": 0.0,
+      "mean_plan_iterations": 20.0,
+      "mean_innovation_rms": 0.13410716650209256,
+      "mean_basis_rank": 4.0,
+      "mean_offset_rms": 0.0,
+      "mean_same_action_abs_cost_delta_from_zero": 0.0,
+      "mean_same_action_abs_cost_delta_from_recipient": null
+    },
+    {
+      "h": 10,
+      "arm": "native_terminal",
+      "n": 4,
+      "first": 0,
+      "final": 0,
+      "first_hit_rate": 0.0,
+      "final_success_rate": 0.0,
+      "mean_dwell_given_hit": null,
+      "never_hit": 4,
+      "hit_final_out": 0,
+      "never_hit_rate": 1.0,
+      "hit_final_out_rate": 0.0,
+      "mean_plan_iterations": 20.0,
+      "mean_innovation_rms": 0.15515718719966354,
+      "mean_basis_rank": null,
+      "mean_offset_rms": null,
+      "mean_same_action_abs_cost_delta_from_zero": null,
+      "mean_same_action_abs_cost_delta_from_recipient": null
+    },
+    {
+      "h": 10,
+      "arm": "shuffled_context_armA",
+      "n": 4,
+      "first": 0,
+      "final": 0,
+      "first_hit_rate": 0.0,
+      "final_success_rate": 0.0,
+      "mean_dwell_given_hit": null,
+      "never_hit": 4,
+      "hit_final_out": 0,
+      "never_hit_rate": 1.0,
+      "hit_final_out_rate": 0.0,
+      "mean_plan_iterations": 20.0,
+      "mean_innovation_rms": 0.13474011946735637,
+      "mean_basis_rank": 4.0,
+      "mean_offset_rms": 0.0037007314438762314,
+      "mean_same_action_abs_cost_delta_from_zero": 0.055932781913063744,
+      "mean_same_action_abs_cost_delta_from_recipient": 0.033196666023947975
+    },
+    {
+      "h": 10,
+      "arm": "shuffled_context_armB",
+      "n": 4,
+      "first": 0,
+      "final": 0,
+      "first_hit_rate": 0.0,
+      "final_success_rate": 0.0,
+      "mean_dwell_given_hit": null,
+      "never_hit": 4,
+      "hit_final_out": 0,
+      "never_hit_rate": 1.0,
+      "hit_final_out_rate": 0.0,
+      "mean_plan_iterations": 20.0,
+      "mean_innovation_rms": 0.16419529023447207,
+      "mean_basis_rank": 4.0,
+      "mean_offset_rms": 0.0,
+      "mean_same_action_abs_cost_delta_from_zero": 2.127159205350009,
+      "mean_same_action_abs_cost_delta_from_recipient": 1.3750039447437634
+    }
+  ],
+  "paired_closed_loop_comparisons": [
+    {
+      "h": 10,
+      "episode": 24,
+      "full": "full_tension_armA",
+      "control": "memoryless_field",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.7645416259765625,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": 3.7471466064453125
+        },
+        {
+          "raw_step": 20,
+          "difference": 3.8006820678710938
+        },
+        {
+          "raw_step": 30,
+          "difference": -7.57916259765625
+        },
+        {
+          "raw_step": 40,
+          "difference": -20.331588745117188
+        },
+        {
+          "raw_step": 50,
+          "difference": -40.45151329040527
+        },
+        {
+          "raw_step": 60,
+          "difference": -37.98003005981445
+        },
+        {
+          "raw_step": 70,
+          "difference": -34.801475524902344
+        },
+        {
+          "raw_step": 80,
+          "difference": -25.712831497192383
+        },
+        {
+          "raw_step": 90,
+          "difference": -23.095863342285156
+        },
+        {
+          "raw_step": 100,
+          "difference": -53.367563247680664
+        },
+        {
+          "raw_step": 110,
+          "difference": -44.44326400756836
+        },
+        {
+          "raw_step": 120,
+          "difference": -50.48134422302246
+        },
+        {
+          "raw_step": 130,
+          "difference": -24.853601455688477
+        },
+        {
+          "raw_step": 140,
+          "difference": 2.3966140747070312
+        },
+        {
+          "raw_step": 150,
+          "difference": -2.464162826538086
+        },
+        {
+          "raw_step": 160,
+          "difference": -0.3429450988769531
+        },
+        {
+          "raw_step": 170,
+          "difference": 0.10552597045898438
+        },
+        {
+          "raw_step": 180,
+          "difference": 0.207366943359375
+        },
+        {
+          "raw_step": 190,
+          "difference": -0.07541275024414062
+        },
+        {
+          "raw_step": 200,
+          "difference": -0.1327056884765625
+        },
+        {
+          "raw_step": 205,
+          "difference": -8.104827880859375
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 24,
+      "full": "full_tension_armA",
+      "control": "shuffled_context_armA",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.9665114879608154,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": 0.47338104248046875
+        },
+        {
+          "raw_step": 20,
+          "difference": 0.6246795654296875
+        },
+        {
+          "raw_step": 30,
+          "difference": -10.86434555053711
+        },
+        {
+          "raw_step": 40,
+          "difference": -12.175148010253906
+        },
+        {
+          "raw_step": 50,
+          "difference": -4.735830307006836
+        },
+        {
+          "raw_step": 60,
+          "difference": -11.130996704101562
+        },
+        {
+          "raw_step": 70,
+          "difference": -29.30817413330078
+        },
+        {
+          "raw_step": 80,
+          "difference": -21.3544864654541
+        },
+        {
+          "raw_step": 90,
+          "difference": -15.379615783691406
+        },
+        {
+          "raw_step": 100,
+          "difference": -21.959909439086914
+        },
+        {
+          "raw_step": 110,
+          "difference": -19.671642303466797
+        },
+        {
+          "raw_step": 120,
+          "difference": -23.642431259155273
+        },
+        {
+          "raw_step": 130,
+          "difference": -26.695253372192383
+        },
+        {
+          "raw_step": 140,
+          "difference": -24.53729248046875
+        },
+        {
+          "raw_step": 150,
+          "difference": -37.75484657287598
+        },
+        {
+          "raw_step": 160,
+          "difference": -21.643260955810547
+        },
+        {
+          "raw_step": 170,
+          "difference": -25.565853118896484
+        },
+        {
+          "raw_step": 180,
+          "difference": -24.409622192382812
+        },
+        {
+          "raw_step": 190,
+          "difference": -7.571949005126953
+        },
+        {
+          "raw_step": 200,
+          "difference": -7.074440002441406
+        },
+        {
+          "raw_step": 205,
+          "difference": -9.990699768066406
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 32,
+      "full": "full_tension_armA",
+      "control": "memoryless_field",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.7698273062705994,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": -8.811176300048828
+        },
+        {
+          "raw_step": 20,
+          "difference": -1.992523193359375
+        },
+        {
+          "raw_step": 30,
+          "difference": -22.33709716796875
+        },
+        {
+          "raw_step": 40,
+          "difference": 22.892303466796875
+        },
+        {
+          "raw_step": 50,
+          "difference": -2.040203094482422
+        },
+        {
+          "raw_step": 60,
+          "difference": -0.7292327880859375
+        },
+        {
+          "raw_step": 70,
+          "difference": 0.5097274780273438
+        },
+        {
+          "raw_step": 80,
+          "difference": 19.861434936523438
+        },
+        {
+          "raw_step": 90,
+          "difference": 17.424156188964844
+        },
+        {
+          "raw_step": 100,
+          "difference": 22.391983032226562
+        },
+        {
+          "raw_step": 110,
+          "difference": 19.259143829345703
+        },
+        {
+          "raw_step": 120,
+          "difference": 14.974994659423828
+        },
+        {
+          "raw_step": 130,
+          "difference": 24.064590454101562
+        },
+        {
+          "raw_step": 140,
+          "difference": 17.81241226196289
+        },
+        {
+          "raw_step": 150,
+          "difference": 16.54119110107422
+        },
+        {
+          "raw_step": 160,
+          "difference": 18.360244750976562
+        },
+        {
+          "raw_step": 170,
+          "difference": 19.903366088867188
+        },
+        {
+          "raw_step": 180,
+          "difference": 19.49334716796875
+        },
+        {
+          "raw_step": 190,
+          "difference": 7.245281219482422
+        },
+        {
+          "raw_step": 200,
+          "difference": 17.381317138671875
+        },
+        {
+          "raw_step": 205,
+          "difference": 4.2432098388671875
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 32,
+      "full": "full_tension_armA",
+      "control": "shuffled_context_armA",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.7132705450057983,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": -4.218761444091797
+        },
+        {
+          "raw_step": 20,
+          "difference": 0.34464263916015625
+        },
+        {
+          "raw_step": 30,
+          "difference": -18.469566345214844
+        },
+        {
+          "raw_step": 40,
+          "difference": 8.913986206054688
+        },
+        {
+          "raw_step": 50,
+          "difference": -0.8795433044433594
+        },
+        {
+          "raw_step": 60,
+          "difference": -3.9700546264648438
+        },
+        {
+          "raw_step": 70,
+          "difference": -10.82183837890625
+        },
+        {
+          "raw_step": 80,
+          "difference": -2.32373046875
+        },
+        {
+          "raw_step": 90,
+          "difference": 2.9809112548828125
+        },
+        {
+          "raw_step": 100,
+          "difference": -1.168609619140625
+        },
+        {
+          "raw_step": 110,
+          "difference": 0.68634033203125
+        },
+        {
+          "raw_step": 120,
+          "difference": 0.03215789794921875
+        },
+        {
+          "raw_step": 130,
+          "difference": 0.33812713623046875
+        },
+        {
+          "raw_step": 140,
+          "difference": 0.37346649169921875
+        },
+        {
+          "raw_step": 150,
+          "difference": 0.632720947265625
+        },
+        {
+          "raw_step": 160,
+          "difference": 0.9026412963867188
+        },
+        {
+          "raw_step": 170,
+          "difference": -0.5333175659179688
+        },
+        {
+          "raw_step": 180,
+          "difference": -0.51226806640625
+        },
+        {
+          "raw_step": 190,
+          "difference": -13.462577819824219
+        },
+        {
+          "raw_step": 200,
+          "difference": 0.03753662109375
+        },
+        {
+          "raw_step": 205,
+          "difference": 5.7514801025390625
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 40,
+      "full": "full_tension_armA",
+      "control": "memoryless_field",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.7500221133232117,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": -3.4415512084960938
+        },
+        {
+          "raw_step": 20,
+          "difference": -0.3617706298828125
+        },
+        {
+          "raw_step": 30,
+          "difference": 0.136322021484375
+        },
+        {
+          "raw_step": 40,
+          "difference": 3.5052566528320312
+        },
+        {
+          "raw_step": 50,
+          "difference": -0.28408050537109375
+        },
+        {
+          "raw_step": 60,
+          "difference": 3.6648788452148438
+        },
+        {
+          "raw_step": 70,
+          "difference": -1.9980392456054688
+        },
+        {
+          "raw_step": 80,
+          "difference": -11.24227523803711
+        },
+        {
+          "raw_step": 90,
+          "difference": 3.593170166015625
+        },
+        {
+          "raw_step": 100,
+          "difference": 1.3195648193359375
+        },
+        {
+          "raw_step": 110,
+          "difference": -1.77239990234375
+        },
+        {
+          "raw_step": 120,
+          "difference": 2.1914138793945312
+        },
+        {
+          "raw_step": 130,
+          "difference": 1.1891326904296875
+        },
+        {
+          "raw_step": 140,
+          "difference": 1.4742279052734375
+        },
+        {
+          "raw_step": 150,
+          "difference": 3.5234909057617188
+        },
+        {
+          "raw_step": 160,
+          "difference": 2.340972900390625
+        },
+        {
+          "raw_step": 170,
+          "difference": 3.0261001586914062
+        },
+        {
+          "raw_step": 180,
+          "difference": 3.1819992065429688
+        },
+        {
+          "raw_step": 190,
+          "difference": 1.0040359497070312
+        },
+        {
+          "raw_step": 200,
+          "difference": 0.575439453125
+        },
+        {
+          "raw_step": 205,
+          "difference": 1.324310302734375
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 40,
+      "full": "full_tension_armA",
+      "control": "shuffled_context_armA",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.6981845498085022,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": -2.9041061401367188
+        },
+        {
+          "raw_step": 20,
+          "difference": -1.604156494140625
+        },
+        {
+          "raw_step": 30,
+          "difference": 5.234626770019531
+        },
+        {
+          "raw_step": 40,
+          "difference": -0.1649627685546875
+        },
+        {
+          "raw_step": 50,
+          "difference": 2.2704086303710938
+        },
+        {
+          "raw_step": 60,
+          "difference": 4.371002197265625
+        },
+        {
+          "raw_step": 70,
+          "difference": -1.59197998046875
+        },
+        {
+          "raw_step": 80,
+          "difference": -10.126163482666016
+        },
+        {
+          "raw_step": 90,
+          "difference": 2.1694488525390625
+        },
+        {
+          "raw_step": 100,
+          "difference": 3.5779190063476562
+        },
+        {
+          "raw_step": 110,
+          "difference": -1.9350967407226562
+        },
+        {
+          "raw_step": 120,
+          "difference": 4.270210266113281
+        },
+        {
+          "raw_step": 130,
+          "difference": 1.8562774658203125
+        },
+        {
+          "raw_step": 140,
+          "difference": 4.128211975097656
+        },
+        {
+          "raw_step": 150,
+          "difference": 3.3686294555664062
+        },
+        {
+          "raw_step": 160,
+          "difference": 2.1768569946289062
+        },
+        {
+          "raw_step": 170,
+          "difference": 2.2901077270507812
+        },
+        {
+          "raw_step": 180,
+          "difference": 3.1139755249023438
+        },
+        {
+          "raw_step": 190,
+          "difference": 2.054901123046875
+        },
+        {
+          "raw_step": 200,
+          "difference": 1.456512451171875
+        },
+        {
+          "raw_step": 205,
+          "difference": 0.7571678161621094
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 48,
+      "full": "full_tension_armA",
+      "control": "memoryless_field",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.8250811100006104,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": -0.7595901489257812
+        },
+        {
+          "raw_step": 20,
+          "difference": 11.08001708984375
+        },
+        {
+          "raw_step": 30,
+          "difference": 15.068603515625
+        },
+        {
+          "raw_step": 40,
+          "difference": 11.75970458984375
+        },
+        {
+          "raw_step": 50,
+          "difference": -1.2455520629882812
+        },
+        {
+          "raw_step": 60,
+          "difference": -7.034526824951172
+        },
+        {
+          "raw_step": 70,
+          "difference": 0.7268905639648438
+        },
+        {
+          "raw_step": 80,
+          "difference": 1.5160369873046875
+        },
+        {
+          "raw_step": 90,
+          "difference": 0.08023834228515625
+        },
+        {
+          "raw_step": 100,
+          "difference": 0.8670616149902344
+        },
+        {
+          "raw_step": 110,
+          "difference": -4.681983947753906
+        },
+        {
+          "raw_step": 120,
+          "difference": 4.327709197998047
+        },
+        {
+          "raw_step": 130,
+          "difference": 10.52444839477539
+        },
+        {
+          "raw_step": 140,
+          "difference": -1.2573928833007812
+        },
+        {
+          "raw_step": 150,
+          "difference": 0.3163566589355469
+        },
+        {
+          "raw_step": 160,
+          "difference": 1.7006950378417969
+        },
+        {
+          "raw_step": 170,
+          "difference": 2.0886306762695312
+        },
+        {
+          "raw_step": 180,
+          "difference": -0.17506790161132812
+        },
+        {
+          "raw_step": 190,
+          "difference": -1.1677742004394531
+        },
+        {
+          "raw_step": 200,
+          "difference": -0.05741119384765625
+        },
+        {
+          "raw_step": 205,
+          "difference": 0.1451263427734375
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 48,
+      "full": "full_tension_armA",
+      "control": "shuffled_context_armA",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.7569069266319275,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": 1.553863525390625
+        },
+        {
+          "raw_step": 20,
+          "difference": 4.077384948730469
+        },
+        {
+          "raw_step": 30,
+          "difference": 12.008155822753906
+        },
+        {
+          "raw_step": 40,
+          "difference": 19.58535385131836
+        },
+        {
+          "raw_step": 50,
+          "difference": -0.9756393432617188
+        },
+        {
+          "raw_step": 60,
+          "difference": -12.662654876708984
+        },
+        {
+          "raw_step": 70,
+          "difference": 2.3691635131835938
+        },
+        {
+          "raw_step": 80,
+          "difference": 1.0925140380859375
+        },
+        {
+          "raw_step": 90,
+          "difference": 0.49477386474609375
+        },
+        {
+          "raw_step": 100,
+          "difference": 1.6643142700195312
+        },
+        {
+          "raw_step": 110,
+          "difference": -0.9703521728515625
+        },
+        {
+          "raw_step": 120,
+          "difference": 0.3724098205566406
+        },
+        {
+          "raw_step": 130,
+          "difference": 2.0259971618652344
+        },
+        {
+          "raw_step": 140,
+          "difference": 1.5967559814453125
+        },
+        {
+          "raw_step": 150,
+          "difference": 2.562236785888672
+        },
+        {
+          "raw_step": 160,
+          "difference": 1.8146629333496094
+        },
+        {
+          "raw_step": 170,
+          "difference": -1.4122467041015625
+        },
+        {
+          "raw_step": 180,
+          "difference": 0.6382522583007812
+        },
+        {
+          "raw_step": 190,
+          "difference": 0.041599273681640625
+        },
+        {
+          "raw_step": 200,
+          "difference": 0.26000213623046875
+        },
+        {
+          "raw_step": 205,
+          "difference": 0.16055679321289062
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 24,
+      "full": "full_tension_armB",
+      "control": "memoryless_field",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.7906740307807922,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": 0.726104736328125
+        },
+        {
+          "raw_step": 20,
+          "difference": -15.200492858886719
+        },
+        {
+          "raw_step": 30,
+          "difference": 17.870201110839844
+        },
+        {
+          "raw_step": 40,
+          "difference": 11.7578125
+        },
+        {
+          "raw_step": 50,
+          "difference": 2.1222763061523438
+        },
+        {
+          "raw_step": 60,
+          "difference": -9.694252014160156
+        },
+        {
+          "raw_step": 70,
+          "difference": -31.218658447265625
+        },
+        {
+          "raw_step": 80,
+          "difference": -7.604686737060547
+        },
+        {
+          "raw_step": 90,
+          "difference": -25.55310821533203
+        },
+        {
+          "raw_step": 100,
+          "difference": -48.78413772583008
+        },
+        {
+          "raw_step": 110,
+          "difference": -47.511871337890625
+        },
+        {
+          "raw_step": 120,
+          "difference": -43.151641845703125
+        },
+        {
+          "raw_step": 130,
+          "difference": -24.367361068725586
+        },
+        {
+          "raw_step": 140,
+          "difference": -2.545257568359375
+        },
+        {
+          "raw_step": 150,
+          "difference": -1.7653884887695312
+        },
+        {
+          "raw_step": 160,
+          "difference": -0.9089698791503906
+        },
+        {
+          "raw_step": 170,
+          "difference": -0.7399063110351562
+        },
+        {
+          "raw_step": 180,
+          "difference": -0.1279754638671875
+        },
+        {
+          "raw_step": 190,
+          "difference": 1.9893264770507812
+        },
+        {
+          "raw_step": 200,
+          "difference": -0.26055908203125
+        },
+        {
+          "raw_step": 205,
+          "difference": 0.014984130859375
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 24,
+      "full": "full_tension_armB",
+      "control": "shuffled_context_armB",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 1.032336950302124,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": -0.6815109252929688
+        },
+        {
+          "raw_step": 20,
+          "difference": -25.873497009277344
+        },
+        {
+          "raw_step": 30,
+          "difference": 5.357757568359375
+        },
+        {
+          "raw_step": 40,
+          "difference": 18.827423095703125
+        },
+        {
+          "raw_step": 50,
+          "difference": 27.044334411621094
+        },
+        {
+          "raw_step": 60,
+          "difference": 2.2876625061035156
+        },
+        {
+          "raw_step": 70,
+          "difference": 0.98321533203125
+        },
+        {
+          "raw_step": 80,
+          "difference": -3.092010498046875
+        },
+        {
+          "raw_step": 90,
+          "difference": -16.987987518310547
+        },
+        {
+          "raw_step": 100,
+          "difference": -33.06003189086914
+        },
+        {
+          "raw_step": 110,
+          "difference": -27.522724151611328
+        },
+        {
+          "raw_step": 120,
+          "difference": -22.914749145507812
+        },
+        {
+          "raw_step": 130,
+          "difference": -29.012731552124023
+        },
+        {
+          "raw_step": 140,
+          "difference": -30.205108642578125
+        },
+        {
+          "raw_step": 150,
+          "difference": -33.5367317199707
+        },
+        {
+          "raw_step": 160,
+          "difference": -20.986942291259766
+        },
+        {
+          "raw_step": 170,
+          "difference": -29.90709686279297
+        },
+        {
+          "raw_step": 180,
+          "difference": -22.271949768066406
+        },
+        {
+          "raw_step": 190,
+          "difference": -21.09062957763672
+        },
+        {
+          "raw_step": 200,
+          "difference": -6.485759735107422
+        },
+        {
+          "raw_step": 205,
+          "difference": 7.450653076171875
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 32,
+      "full": "full_tension_armB",
+      "control": "memoryless_field",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.7231945395469666,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": -3.8126144409179688
+        },
+        {
+          "raw_step": 20,
+          "difference": 1.185089111328125
+        },
+        {
+          "raw_step": 30,
+          "difference": -4.692329406738281
+        },
+        {
+          "raw_step": 40,
+          "difference": 22.067169189453125
+        },
+        {
+          "raw_step": 50,
+          "difference": -1.8958396911621094
+        },
+        {
+          "raw_step": 60,
+          "difference": 9.93585205078125
+        },
+        {
+          "raw_step": 70,
+          "difference": -5.782981872558594
+        },
+        {
+          "raw_step": 80,
+          "difference": 3.9194717407226562
+        },
+        {
+          "raw_step": 90,
+          "difference": 11.038719177246094
+        },
+        {
+          "raw_step": 100,
+          "difference": 15.229171752929688
+        },
+        {
+          "raw_step": 110,
+          "difference": 10.282054901123047
+        },
+        {
+          "raw_step": 120,
+          "difference": 1.4344825744628906
+        },
+        {
+          "raw_step": 130,
+          "difference": 7.196876525878906
+        },
+        {
+          "raw_step": 140,
+          "difference": 0.4239921569824219
+        },
+        {
+          "raw_step": 150,
+          "difference": -0.7788581848144531
+        },
+        {
+          "raw_step": 160,
+          "difference": -0.5090789794921875
+        },
+        {
+          "raw_step": 170,
+          "difference": -0.819122314453125
+        },
+        {
+          "raw_step": 180,
+          "difference": 0.069183349609375
+        },
+        {
+          "raw_step": 190,
+          "difference": 0.17679214477539062
+        },
+        {
+          "raw_step": 200,
+          "difference": 1.8565177917480469
+        },
+        {
+          "raw_step": 205,
+          "difference": -8.548622131347656
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 32,
+      "full": "full_tension_armB",
+      "control": "shuffled_context_armB",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.9014492630958557,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": 1.6331405639648438
+        },
+        {
+          "raw_step": 20,
+          "difference": 6.2144927978515625
+        },
+        {
+          "raw_step": 30,
+          "difference": -0.46588897705078125
+        },
+        {
+          "raw_step": 40,
+          "difference": 5.083137512207031
+        },
+        {
+          "raw_step": 50,
+          "difference": -3.8195266723632812
+        },
+        {
+          "raw_step": 60,
+          "difference": 13.711280822753906
+        },
+        {
+          "raw_step": 70,
+          "difference": -5.035919189453125
+        },
+        {
+          "raw_step": 80,
+          "difference": -4.234527587890625
+        },
+        {
+          "raw_step": 90,
+          "difference": 13.91656494140625
+        },
+        {
+          "raw_step": 100,
+          "difference": 16.133834838867188
+        },
+        {
+          "raw_step": 110,
+          "difference": 13.454727172851562
+        },
+        {
+          "raw_step": 120,
+          "difference": 0.3121376037597656
+        },
+        {
+          "raw_step": 130,
+          "difference": -2.2413406372070312
+        },
+        {
+          "raw_step": 140,
+          "difference": 9.013885498046875
+        },
+        {
+          "raw_step": 150,
+          "difference": 10.835578918457031
+        },
+        {
+          "raw_step": 160,
+          "difference": 15.198562622070312
+        },
+        {
+          "raw_step": 170,
+          "difference": -0.36853790283203125
+        },
+        {
+          "raw_step": 180,
+          "difference": -4.7192230224609375
+        },
+        {
+          "raw_step": 190,
+          "difference": -1.799163818359375
+        },
+        {
+          "raw_step": 200,
+          "difference": -1.3630752563476562
+        },
+        {
+          "raw_step": 205,
+          "difference": -17.412582397460938
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 40,
+      "full": "full_tension_armB",
+      "control": "memoryless_field",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.6971496343612671,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": -36.618961334228516
+        },
+        {
+          "raw_step": 20,
+          "difference": -0.063446044921875
+        },
+        {
+          "raw_step": 30,
+          "difference": 0.32379150390625
+        },
+        {
+          "raw_step": 40,
+          "difference": 0.8855667114257812
+        },
+        {
+          "raw_step": 50,
+          "difference": -2.6926651000976562
+        },
+        {
+          "raw_step": 60,
+          "difference": 1.3951034545898438
+        },
+        {
+          "raw_step": 70,
+          "difference": -3.3915939331054688
+        },
+        {
+          "raw_step": 80,
+          "difference": -2.4351272583007812
+        },
+        {
+          "raw_step": 90,
+          "difference": 1.9677810668945312
+        },
+        {
+          "raw_step": 100,
+          "difference": -0.0778961181640625
+        },
+        {
+          "raw_step": 110,
+          "difference": -2.9316864013671875
+        },
+        {
+          "raw_step": 120,
+          "difference": -0.36698150634765625
+        },
+        {
+          "raw_step": 130,
+          "difference": -0.2295989990234375
+        },
+        {
+          "raw_step": 140,
+          "difference": -1.9025039672851562
+        },
+        {
+          "raw_step": 150,
+          "difference": 0.41605377197265625
+        },
+        {
+          "raw_step": 160,
+          "difference": -0.06223297119140625
+        },
+        {
+          "raw_step": 170,
+          "difference": -0.1943511962890625
+        },
+        {
+          "raw_step": 180,
+          "difference": 0.18679046630859375
+        },
+        {
+          "raw_step": 190,
+          "difference": -0.11357879638671875
+        },
+        {
+          "raw_step": 200,
+          "difference": 0.0146026611328125
+        },
+        {
+          "raw_step": 205,
+          "difference": 0.09124755859375
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 40,
+      "full": "full_tension_armB",
+      "control": "shuffled_context_armB",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.7130935788154602,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": -38.33037185668945
+        },
+        {
+          "raw_step": 20,
+          "difference": -1.2264404296875
+        },
+        {
+          "raw_step": 30,
+          "difference": -0.5949859619140625
+        },
+        {
+          "raw_step": 40,
+          "difference": -0.9127578735351562
+        },
+        {
+          "raw_step": 50,
+          "difference": -2.2206344604492188
+        },
+        {
+          "raw_step": 60,
+          "difference": 38.99824523925781
+        },
+        {
+          "raw_step": 70,
+          "difference": -3.8777389526367188
+        },
+        {
+          "raw_step": 80,
+          "difference": 1.25042724609375
+        },
+        {
+          "raw_step": 90,
+          "difference": 1.0616836547851562
+        },
+        {
+          "raw_step": 100,
+          "difference": 5.7506561279296875
+        },
+        {
+          "raw_step": 110,
+          "difference": 0.979949951171875
+        },
+        {
+          "raw_step": 120,
+          "difference": -8.854316711425781
+        },
+        {
+          "raw_step": 130,
+          "difference": -5.7125091552734375
+        },
+        {
+          "raw_step": 140,
+          "difference": -4.391349792480469
+        },
+        {
+          "raw_step": 150,
+          "difference": -3.370269775390625
+        },
+        {
+          "raw_step": 160,
+          "difference": -0.7282867431640625
+        },
+        {
+          "raw_step": 170,
+          "difference": 0.0674591064453125
+        },
+        {
+          "raw_step": 180,
+          "difference": 0.2347869873046875
+        },
+        {
+          "raw_step": 190,
+          "difference": 0.10848236083984375
+        },
+        {
+          "raw_step": 200,
+          "difference": 0.11365127563476562
+        },
+        {
+          "raw_step": 205,
+          "difference": -0.499847412109375
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 48,
+      "full": "full_tension_armB",
+      "control": "memoryless_field",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.8741204738616943,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": 0.4940032958984375
+        },
+        {
+          "raw_step": 20,
+          "difference": 10.869766235351562
+        },
+        {
+          "raw_step": 30,
+          "difference": -1.8582496643066406
+        },
+        {
+          "raw_step": 40,
+          "difference": 6.505702972412109
+        },
+        {
+          "raw_step": 50,
+          "difference": -26.872920989990234
+        },
+        {
+          "raw_step": 60,
+          "difference": 5.687526702880859
+        },
+        {
+          "raw_step": 70,
+          "difference": 8.3204345703125
+        },
+        {
+          "raw_step": 80,
+          "difference": 2.7164955139160156
+        },
+        {
+          "raw_step": 90,
+          "difference": 2.412029266357422
+        },
+        {
+          "raw_step": 100,
+          "difference": -1.6279296875
+        },
+        {
+          "raw_step": 110,
+          "difference": -5.747413635253906
+        },
+        {
+          "raw_step": 120,
+          "difference": 4.233028411865234
+        },
+        {
+          "raw_step": 130,
+          "difference": 9.044475555419922
+        },
+        {
+          "raw_step": 140,
+          "difference": -2.2165985107421875
+        },
+        {
+          "raw_step": 150,
+          "difference": -0.7583808898925781
+        },
+        {
+          "raw_step": 160,
+          "difference": 0.17497634887695312
+        },
+        {
+          "raw_step": 170,
+          "difference": 2.9016876220703125
+        },
+        {
+          "raw_step": 180,
+          "difference": -0.9037895202636719
+        },
+        {
+          "raw_step": 190,
+          "difference": -1.8482933044433594
+        },
+        {
+          "raw_step": 200,
+          "difference": -0.42945098876953125
+        },
+        {
+          "raw_step": 205,
+          "difference": 0.060977935791015625
+        }
+      ]
+    },
+    {
+      "h": 10,
+      "episode": 48,
+      "full": "full_tension_armB",
+      "control": "shuffled_context_armB",
+      "first_action_difference_raw": 11,
+      "executed_action_rms": 0.696585476398468,
+      "per_replan_physical_cost_difference": [
+        {
+          "raw_step": 0,
+          "difference": 0.0
+        },
+        {
+          "raw_step": 10,
+          "difference": 1.9124908447265625
+        },
+        {
+          "raw_step": 20,
+          "difference": 27.72024917602539
+        },
+        {
+          "raw_step": 30,
+          "difference": -0.4646148681640625
+        },
+        {
+          "raw_step": 40,
+          "difference": 3.512310028076172
+        },
+        {
+          "raw_step": 50,
+          "difference": -23.330501556396484
+        },
+        {
+          "raw_step": 60,
+          "difference": 7.478233337402344
+        },
+        {
+          "raw_step": 70,
+          "difference": 11.390613555908203
+        },
+        {
+          "raw_step": 80,
+          "difference": 4.634803771972656
+        },
+        {
+          "raw_step": 90,
+          "difference": -1.2613716125488281
+        },
+        {
+          "raw_step": 100,
+          "difference": -0.7056312561035156
+        },
+        {
+          "raw_step": 110,
+          "difference": -5.115131378173828
+        },
+        {
+          "raw_step": 120,
+          "difference": 2.2015419006347656
+        },
+        {
+          "raw_step": 130,
+          "difference": 0.7047119140625
+        },
+        {
+          "raw_step": 140,
+          "difference": -1.6761283874511719
+        },
+        {
+          "raw_step": 150,
+          "difference": -0.9754295349121094
+        },
+        {
+          "raw_step": 160,
+          "difference": -2.93670654296875
+        },
+        {
+          "raw_step": 170,
+          "difference": -1.5094223022460938
+        },
+        {
+          "raw_step": 180,
+          "difference": -0.3833885192871094
+        },
+        {
+          "raw_step": 190,
+          "difference": -0.7490425109863281
+        },
+        {
+          "raw_step": 200,
+          "difference": -0.10338211059570312
+        },
+        {
+          "raw_step": 205,
+          "difference": -0.0400543212890625
+        }
+      ]
+    }
+  ]
+}

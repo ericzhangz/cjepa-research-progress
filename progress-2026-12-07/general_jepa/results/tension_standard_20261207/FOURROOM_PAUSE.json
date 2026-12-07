@@ -1,0 +1,7 @@
+{
+  "status": "paused_after_record",
+  "completed": 6,
+  "requested_at_rows": 5,
+  "last_record": "h10_full_tension_armA_ep001.json",
+  "observed_at": "2026-12-07T05:02:26.4369975-08:00"
+}
