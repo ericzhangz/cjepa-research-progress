@@ -21,6 +21,9 @@ ANT_DATA = (PRESSURE.parents[2] / "runs/prbd_lewm_tension_20261130/ant_activity"
             / "original_goal_data")
 ARMS = ("A", "N", "B", "C", "D", "D_star")
 COMPARISONS = (("C", "B"), ("C", "D_star"), ("B", "N"), ("C", "A"), ("C", "published"))
+PREPARATION_ARMS = ("root_u_reset", "preparation_goal_swap")
+TRAINED_ARMS = ("B", "C", "D_star", *PREPARATION_ARMS)
+TRAINED_COMPARISONS = (*COMPARISONS[:2], ("C", "root_u_reset"), ("C", "preparation_goal_swap"), ("C", "published"))
 GROUP_SIZE = 2
 STEP_SIZE = 0.05
 
@@ -131,14 +134,40 @@ def _arrival_goal_check(model, u, v, anchor, command, observed, goal, swapped_go
                 finite_step_write_max_abs=(first - first_swapped).abs().flatten(1).amax(-1).tolist())
 
 
-def _prefix_arms(model, sensors, commands, goal, swapped_goal):
+def _factual_prefix(model, sensors, commands, goal):
     state = model.initial(sensors[:, 0])
-    # Complete factual history through raw45. Only the final receipt is forked.
     for i in range(commands.shape[1] - 1):
         anchor, command = state[:, -1], commands[:, i]
         u, v = model.prior(state, command, goal)
         state = model.receive(u, v, anchor, command, goal, sensors[:, i + 1])
         torch.testing.assert_close(state[:, -1], sensors[:, i + 1], rtol=0, atol=0)
+    return state
+
+
+def _preparation_arms(model, sensors, commands, goal, swapped_goal, state, u, v):
+    anchor, command, actual = state[:, -1], commands[:, -1], sensors[:, -1]
+    prefixes = {
+        "root_u_reset": model.initial(anchor),
+        "preparation_goal_swap": _factual_prefix(model, sensors, commands, swapped_goal),
+    }
+    residual = actual - v
+    full_write = model.evidence_step(u, anchor, command, residual)
+    full = model.receive(u, v, anchor, command, goal, actual)
+    controls = {}
+    write_change = {}
+    for arm, prefix in prefixes.items():
+        torch.testing.assert_close(prefix[:, -1], anchor, rtol=0, atol=0)
+        control_u, control_v = model.prior(prefix, command, goal)
+        controls[arm] = model.receive(control_u, control_v, anchor, command, goal, actual)
+        # Use C's one realized innovation for every state to isolate how preparation reads it.
+        write = model.evidence_step(control_u, anchor, command, residual)
+        write_change[arm] = _rms(full_write - write).tolist()
+    return full, controls, _rms(full_write).tolist(), write_change
+
+
+def _prefix_arms(model, sensors, commands, goal, swapped_goal, trained=False):
+    # Complete factual history through raw45. The final receipt and its preparation are forked.
+    state = _factual_prefix(model, sensors, commands, goal)
     anchor, command, actual = state[:, -1], commands[:, -1], sensors[:, -1]
     u, v = model.prior(state, command, goal)
     fixed_contract = _arrival_goal_check(model, u, v, anchor, command, actual, goal, swapped_goal)
@@ -168,7 +197,26 @@ def _prefix_arms(model, sensors, commands, goal, swapped_goal):
                                    for a, b in COMPARISONS if b != "published"})
         for i in range(len(actual))
     ]
-    return torch.stack([arms[name] for name in ARMS], dim=1), state_diagnostics
+    names = ARMS
+    if trained:
+        full, controls, full_write, write_change = _preparation_arms(
+            model, sensors, commands, goal, swapped_goal, state, u, v)
+        torch.testing.assert_close(full, arms["C"], rtol=1e-5, atol=2e-6)
+        arms.update(controls, C=full)
+        names = TRAINED_ARMS
+        state_change = {arm: _rms(full - controls[arm]).tolist() for arm in PREPARATION_ARMS}
+        shared_anchor_difference = torch.stack([arms[arm][:, -1] - actual for arm in names]).abs().amax((0, 2))
+        torch.testing.assert_close(shared_anchor_difference, torch.zeros_like(shared_anchor_difference), rtol=0, atol=0)
+        for i, diagnostic in enumerate(state_diagnostics):
+            diagnostic["fixed_c_residual_first_write_rms"] = full_write[i]
+            diagnostic["fixed_c_residual_first_write_difference_rms"] = {
+                arm: write_change[arm][i] for arm in PREPARATION_ARMS
+            }
+            diagnostic["state_difference_rms"].update({
+                f"C_vs_{arm}": state_change[arm][i] for arm in PREPARATION_ARMS
+            })
+            diagnostic["shared_raw50_anchor_max_abs"] = shared_anchor_difference[i].item()
+    return torch.stack([arms[name] for name in names], dim=1), state_diagnostics
 
 
 def _visual_cost(paths, goal):
@@ -183,15 +231,15 @@ def _paired(records, first, second):
                 choices_changed=sum(row["chosen"][first] != row["chosen"][second] for row in records))
 
 
-def _score_effect(scores, first, second):
-    effect = scores[ARMS.index(first)] - scores[ARMS.index(second)]
+def _score_effect(scores, first, second, arms):
+    effect = scores[arms.index(first)] - scores[arms.index(second)]
     shared = effect.mean()
     total = effect.square().mean()
     return dict(mean_centered_rms=(effect - shared).square().mean().sqrt().item(),
                 common_energy_fraction=(shared.square() / total).item() if total.item() > 0 else None)
 
 
-def _summarize(records, per_candidate, per_pair):
+def _summarize(records, per_candidate, per_pair, arms, comparisons):
     panels = {
         "all": list(range(len(records))),
         "decisive": [i for i, r in enumerate(records) if any(r["truth"]) and not all(r["truth"])],
@@ -209,20 +257,25 @@ def _summarize(records, per_candidate, per_pair):
         panel = [records[i] for i in indices]
         oracle_is_possible = sum(any(row["truth"]) for row in panel)
         arm_results = {}
-        for arm in (*ARMS, "published", "actual_path"):
+        for arm in (*arms, "published", "actual_path"):
             selected = sum(row["selected_hit"][arm] for row in panel)
             result = dict(chosen_success=selected, regret=(oracle_is_possible - selected) / len(panel))
             concordance = [row["pair_concordance"][arm] for row in panel if row["pair_concordance"][arm] is not None]
             result["mean_mixed_pair_concordance"] = sum(concordance) / len(concordance) if concordance else None
-            if arm in ARMS:
-                arm_index = ARMS.index(arm)
+            if arm in arms:
+                arm_index = arms.index(arm)
                 result.update(
                     candidate_mse_by_horizon=per_candidate[indices, arm_index].mean((0, 1)).tolist(),
                     candidate_difference_mse_by_horizon=per_pair[indices, arm_index].mean((0, 1)).tolist(),
                 )
             arm_results[arm] = result
         summary[panel_name] = dict(menus=len(panel), oracle_possible=oracle_is_possible, arms=arm_results,
-                                   paired={f"{a}_vs_{b}": _paired(panel, a, b) for a, b in COMPARISONS})
+                                   paired={f"{a}_vs_{b}": _paired(panel, a, b) for a, b in comparisons})
+        if "root_u_reset" in arms:
+            summary[panel_name]["median_fixed_c_residual_first_write_difference_rms"] = {
+                arm: float(np.median([r["fixed_c_residual_first_write_difference_rms"][arm] for r in panel]))
+                for arm in PREPARATION_ARMS
+            }
     if (summary["decisive"]["arms"]["published"]["chosen_success"] != 18
             or summary["original_goal_decisive"]["arms"]["published"]["chosen_success"] != 8):
         raise ValueError("Published Ant control outcomes have changed")
@@ -230,16 +283,23 @@ def _summarize(records, per_candidate, per_pair):
 
 
 @torch.no_grad()
-def evaluate(device, truth_path):
+def evaluate(device, truth_path, checkpoint=None):
     from torch.nn.attention import SDPBackend, sdpa_kernel
     from general_jepa.stateful_jepa import JointPredictiveDynamics
     from general_jepa.train_native_revision import load_host
 
     start = time.perf_counter()
-    menus, truth = _menu_data(truth_path)
     torch.manual_seed(0)
     model = JointPredictiveDynamics(load_host("ant", device), visual_dim=256, step_size=STEP_SIZE)
+    trained = checkpoint is not None
+    if trained:
+        from general_jepa.train_stateful_jepa import load_trainable
+
+        load_trainable(model, checkpoint, "ant")
     model.eval().requires_grad_(False)
+    menus, truth = _menu_data(truth_path)
+    arms, comparisons = (TRAINED_ARMS, TRAINED_COMPARISONS) if trained else (ARMS, COMPARISONS)
+    score_comparisons = TRAINED_COMPARISONS[:-1] if trained else COMPARISONS[:2]
     pairs = torch.triu_indices(8, 8, 1)
     left, right = pairs.to(device)
     records, candidate_errors, pair_errors, score_gaps = [], [], [], []
@@ -254,8 +314,8 @@ def evaluate(device, truth_path):
             goal = torch.stack([goal_vectors[row["goal_id"]] for row, _, _ in group])
             candidates = _tensor_batch(group, "candidate_actions", device)
             swapped_goal = torch.stack([goal_vectors[alternate[row["goal_id"]]] for row, _, _ in group])
-            root_states, diagnostics = _prefix_arms(model, sensors, commands, goal, swapped_goal)
-            factor = len(ARMS)
+            root_states, diagnostics = _prefix_arms(model, sensors, commands, goal, swapped_goal, trained=trained)
+            factor = len(arms)
             forecasts = model.rollout(root_states.flatten(0, 1), candidates.repeat_interleave(factor, 0),
                                       goal.repeat_interleave(factor, 0))
             forecasts = forecasts.reshape(len(group), factor, 8, 60, 384)
@@ -273,7 +333,7 @@ def evaluate(device, truth_path):
 
             for j, ((row, _, ref), diagnostic) in enumerate(zip(group, diagnostics, strict=True)):
                 labels = row["goal_hit"].tolist()
-                costs = {arm: cost[j, k].tolist() for k, arm in enumerate(ARMS)}
+                costs = {arm: cost[j, k].tolist() for k, arm in enumerate(arms)}
                 costs["published"] = [-score for score in ref["scores"]["nominal"]]
                 costs["actual_path"] = true_cost[j].tolist()
                 chosen = {arm: min(range(8), key=values.__getitem__) for arm, values in costs.items()}
@@ -288,8 +348,10 @@ def evaluate(device, truth_path):
                                     receipt_goal_swap=alternate[row["goal_id"]],
                                     selected_hit={a: bool(labels[k]) for a, k in chosen.items()},
                                     score_effect={
-                                        f"{a}_vs_{b}": _score_effect(cost[j], a, b) for a, b in COMPARISONS[:2]
+                                        f"{a}_vs_{b}": _score_effect(cost[j], a, b, arms) for a, b in score_comparisons
                                     }, pair_concordance=agreement, **diagnostic))
+                if trained:
+                    records[-1]["preparation_goal_swap"] = alternate[row["goal_id"]]
             if len(records) % 16 == 0 or len(records) == len(menus):
                 print(json.dumps(dict(scored_menus=len(records), seconds=time.perf_counter() - start)), flush=True)
 
@@ -297,8 +359,11 @@ def evaluate(device, truth_path):
     report = dict(device=device, seed=0, step_size=STEP_SIZE, scored_menus=len(records), query_raw=50,
                   deadline_raw=350, seconds=time.perf_counter() - start, true_paths=str(truth_path),
                   baseline=str(BASELINE), prefix_encoding_alignment=alignment,
-                  panels=_summarize(records, per_candidate, per_pair), rows=records)
-    raw = dict(arms=list(ARMS), menu_ids=torch.tensor([[r["source"], r["history"], r["goal"]] for r in records]),
+                  panels=_summarize(records, per_candidate, per_pair, arms, comparisons), rows=records)
+    if trained:
+        report.update(checkpoint=str(checkpoint), preparation_intervention_raw=45,
+                      shared_raw50_anchor_max_abs=max(row["shared_raw50_anchor_max_abs"] for row in records))
+    raw = dict(arms=list(arms), menu_ids=torch.tensor([[r["source"], r["history"], r["goal"]] for r in records]),
                candidate_ids=truth["candidate_ids"], raw_indices=truth["raw_indices"], pair_indices=pairs,
                physical_mse_per_candidate=per_candidate, physical_difference_mse_per_pair=per_pair,
                goal_cost_gap_per_pair=torch.cat(score_gaps))
@@ -309,6 +374,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
     parser.add_argument("--truth", type=Path, default=TRUTH)
+    parser.add_argument("--checkpoint", type=Path, help="evaluate a finalized joint_predictive Ant checkpoint")
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cuda")
     args = parser.parse_args()
     torch.set_num_threads(2)
@@ -316,7 +382,9 @@ def main():
         torch.cuda.set_per_process_memory_fraction(.75)
     if args.output.exists():
         raise FileExistsError(args.output)
-    report, raw = evaluate(args.device, args.truth)
+    if args.checkpoint is not None and not args.checkpoint.is_file():
+        raise FileNotFoundError(args.checkpoint)
+    report, raw = evaluate(args.device, args.truth, args.checkpoint)
     args.output.mkdir(parents=True, exist_ok=False)
     torch.save(raw, args.output / "RAW_METRICS.pt")
     (args.output / "REPORT.json").write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf-8")

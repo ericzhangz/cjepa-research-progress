@@ -117,7 +117,7 @@ class StatefulJEPA(nn.Module):
         prior = self.unfold(state, action, goal)
         return self.assimilate(prior, observed, receipt_goal)
 
-    def rollout(self, root: Tensor, actions: Tensor, goal: Tensor) -> Tensor:
+    def rollout(self, root: Tensor, actions: Tensor, goal: Tensor, *, checkpoint_forecast: bool = False) -> Tensor:
         """Forecast native sensor vectors [B,C,H,D] in independent private states."""
         self._check_state(root, goal)
         if (actions.ndim != 4 or actions.shape[0] != root.shape[0] or actions.shape[-1] != self.action_dim
@@ -128,7 +128,12 @@ class StatefulJEPA(nn.Module):
         repeated_goal = goal.repeat_interleave(candidates, dim=0)
         predictions = []
         for action in actions.flatten(0, 1).unbind(1):
-            private = self.unfold(private, action, repeated_goal)
+            if checkpoint_forecast and torch.is_grad_enabled():
+                from torch.utils.checkpoint import checkpoint
+
+                private = checkpoint(self.unfold, private, action, repeated_goal, use_reentrant=False)
+            else:
+                private = self.unfold(private, action, repeated_goal)
             predictions.append(private[:, -1])
         return torch.stack(predictions, 1).reshape(batch, candidates, horizon, self.sensor_dim)
 

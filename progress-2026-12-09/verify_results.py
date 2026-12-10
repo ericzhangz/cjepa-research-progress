@@ -17,6 +17,35 @@ def compare(rows, control):
     return contrast.count(1), contrast.count(-1), contrast.count(0)
 
 
+def verify_first_fit():
+    run = ANT / "fit_full_pass"
+    protocol = load(run / "PROTOCOL.json")
+    fit = load(run / "FIT.json")
+    log = [json.loads(line) for line in (run / "TRAIN.jsonl").read_text(encoding="utf-8").splitlines()]
+    assert log == fit["rows"]
+    assert len(log) == len({(r["source"], r["menu"], r["goal_id"]) for r in log}) == protocol["expected_menus"] == 383
+    assert sorted({r["source"] for r in log}) == protocol["fit_sources"]
+    assert all(r["clip_applied"] for r in log)
+
+    audit = load(run / "DEV_AUDIT/REPORT.json")
+    rows = audit["rows"]
+    decisive = [r for r in rows if any(r["truth"]) and not all(r["truth"])]
+    original = [r for r in decisive if r["source"] == r["goal"]]
+    assert len(rows) == len({(r["source"], r["history"], r["goal"]) for r in rows}) == 122
+    assert (len(decisive), len(original)) == (56, 21)
+    assert not ({r["source"] for r in rows} & set(protocol["fit_sources"]))
+    assert all(r["shared_raw50_anchor_max_abs"] == 0 for r in rows)
+    assert all(all(r["selected_hit"][arm] == r["truth"][index] for arm, index in r["chosen"].items())
+               for r in rows)
+    controls = ("B", "D_star", "root_u_reset", "preparation_goal_swap", "published")
+    result = {arm: (sum(r["selected_hit"][arm] for r in decisive), sum(r["selected_hit"][arm] for r in original))
+              for arm in ("C", *controls, "actual_path")}
+    assert list(result.values()) == [(17, 6), (20, 9), (17, 6), (17, 6), (22, 9), (18, 8), (56, 21)], result
+    assert [compare(decisive, arm)[:2] for arm in controls] == [(1, 4), (2, 2), (4, 4), (2, 7), (7, 8)]
+    assert sum(r["chosen"]["C"] != r["chosen"]["preparation_goal_swap"] for r in decisive) == 19
+    print("AntMaze first fit: 383 updates verified; development successes (all decisive, original goal):", result)
+
+
 def main():
     raw = load(ANT / "audit_seed0/REPORT.json")
     rows = raw["rows"]
@@ -53,6 +82,7 @@ def main():
     print("AntMaze success counts:", hits)
     print("Paired C/B and C/D_star:", compare(decisive, "B"), compare(decisive, "D_star"))
     print("Joint objective gradient/parity, 288 PushT and 256 FourRoom branches verified.")
+    verify_first_fit()
 
 
 if __name__ == "__main__":

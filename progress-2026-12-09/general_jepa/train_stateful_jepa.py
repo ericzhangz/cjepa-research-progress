@@ -2,9 +2,13 @@
 
 import argparse
 from collections import defaultdict
+from contextlib import nullcontext
+from itertools import zip_longest
 import json
+import math
 from pathlib import Path
 import random
+import time
 
 import torch
 
@@ -50,21 +54,114 @@ def factual_state(model, row, *, receipt_goal=None):
     return state
 
 
-def objective(model, task, row, *, temperature, grounding_weight, root=None):
+def joint_factual_prefix(model, row, *, diagnostics=False):
+    history = row["history_latents"]
     goal = row["goal"][None]
-    state = factual_state(model, row) if root is None else root
+    state = model.initial(history[:1])
+    predictions, states, gap_rms = [], [], []
+    for action, observation in zip(row["history_actions"], history[1:], strict=True):
+        anchor, action = state[:, -1], action[None]
+        u, v = model.prior(state, action, goal)
+        predictions.append(v)
+        if diagnostics:
+            with torch.no_grad():
+                gap = v - model.physical(u, anchor, action)
+                gap_rms.append(gap.square().mean().sqrt())
+        state = model.receive(u, v, anchor, action, goal, observation[None])
+        states.append(state)
+    return state, torch.cat(predictions), states, gap_rms
+
+
+def objective(model, task, row, *, temperature, grounding_weight, root=None, return_details=False,
+              checkpoint_forecast=False):
+    goal = row["goal"][None]
+    joint = isinstance(model, JointPredictiveDynamics)
+    if joint:
+        if root is not None:
+            raise ValueError("Joint training requires predictions from the full factual prefix")
+        state, factual, states, gap_rms = joint_factual_prefix(model, row, diagnostics=return_details)
+    else:
+        state = factual_state(model, row) if root is None else root
     branches = row["candidate_actions"][None]
-    predicted = model.rollout(state, branches, goal)
+    predicted = model.rollout(state, branches, goal, checkpoint_forecast=checkpoint_forecast)
     cost = row["cost"][None]
     scores = planner_cost(task, predicted, goal)
     activity = expected_activity_cost(scores, cost, torch.isfinite(cost), temperature=temperature).mean()
-    grounding = visual_grounding_loss(predicted, row["actual"][None], row["observed"][None]).mean()
-    return activity + grounding_weight * grounding, activity, grounding, scores
+    observed = row["observed"]
+    candidate_grounding = visual_grounding_loss(predicted, row["actual"][None], observed[None]).mean()
+    grounding = candidate_grounding
+    details = None
+    if joint:
+        prefix_blocks, candidate_blocks = len(factual), int(observed.sum())
+        prefix_grounding = (factual - row["history_latents"][1:].detach()).square().mean()
+        grounding = (prefix_blocks * prefix_grounding + candidate_blocks * candidate_grounding) / (
+            prefix_blocks + candidate_blocks)
+        if return_details:
+            with torch.no_grad():
+                work = torch.cat([x[:, :-1] for x in states])
+                current_u = state[:, :-1].expand(branches.shape[1], -1, -1)
+                anchor = state[:, -1].expand(branches.shape[1], -1)
+                physical = model.physical(current_u, anchor, branches[0, :, 0])
+                def centered(x):
+                    return x - x.mean(dim=0, keepdim=True)
+
+                first_truth, first_mask = row["actual"][:, 0], observed[:, 0]
+                response_error = None
+                if bool(first_mask.any()):
+                    response_error = centered(physical[first_mask] - first_truth[first_mask]).square().mean().item()
+                details = dict(prefix_grounding=prefix_grounding, candidate_grounding=candidate_grounding,
+                               prefix_blocks=prefix_blocks, candidate_blocks=candidate_blocks,
+                               prefix_gap_rms=torch.stack(gap_rms), prefix_work_rms=work.square().mean((1, 2)).sqrt(),
+                               prefix_states=states, physical_relative_rms=centered(physical).square().mean().sqrt().item(),
+                               physical_relative_error_mse=response_error)
+    total = activity + grounding_weight * grounding
+    if return_details:
+        return total, activity, grounding, scores, details
+    return total, activity, grounding, scores
 
 
 def gradient_norm(gradients):
     squared = [g.detach().float().square().sum() for g in gradients if g is not None]
     return torch.stack(squared).sum().sqrt().item() if squared else 0.0
+
+
+def _clip_gradients(model, max_norm):
+    if not math.isfinite(max_norm) or max_norm <= 0:
+        raise ValueError("The global gradient norm limit must be finite and positive")
+    trainable = [(name, p) for name, p in model.named_parameters() if p.requires_grad]
+    for name, parameter in trainable:
+        if parameter.grad is None:
+            raise RuntimeError(f"Missing gradient for trainable parameter {name}")
+        if not bool(parameter.grad.isfinite().all()):
+            raise FloatingPointError(f"Nonfinite gradient in trainable parameter {name}")
+    return float(torch.nn.utils.clip_grad_norm_([p for _, p in trainable], max_norm, error_if_nonfinite=True))
+
+
+def _fit_schedule(by_source, steps, *, complete_pass):
+    rng = random.Random(0)
+    sources = sorted(by_source)
+    if not complete_pass:
+        return [rng.choice(by_source[rng.choice(sources)]) for _ in range(steps)]
+    queues = [rng.sample(by_source[source], len(by_source[source])) for source in sources]
+    return [row for cycle in zip_longest(*queues) for row in cycle if row is not None]
+
+
+def _fit_probes(model, task, rows, device, temperature, grounding_weight):
+    results = []
+    with torch.no_grad():
+        for row in rows:
+            row = {k: v.to(device) if isinstance(v, torch.Tensor) else v for k, v in row.items()}
+            loss, activity, grounding, scores, details = objective(
+                model, task, row, temperature=temperature, grounding_weight=grounding_weight, return_details=True)
+            picked = int(scores[0].argmin())
+            results.append(dict(source=row["source"], menu=row["menu"], goal_id=row["goal_id"],
+                                loss=loss.item(), activity=activity.item(), grounding=grounding.item(),
+                                prefix_grounding=details["prefix_grounding"].item(),
+                                candidate_grounding=details["candidate_grounding"].item(),
+                                physical_relative_error_mse=details["physical_relative_error_mse"],
+                                prefix_gap_rms=details["prefix_gap_rms"].tolist(),
+                                actual_cost=float(row["cost"][picked])))
+    return results
 
 
 def load_trainable(model, path, task):
@@ -136,12 +233,18 @@ def main():
     parser.add_argument("task", choices=("pusht", "fourroom", "ant"))
     parser.add_argument("output", type=Path)
     parser.add_argument("--steps", type=int)
+    parser.add_argument("--complete-fit-pass", action="store_true",
+                        help="visit each eligible Ant fit menu once, interleaved by source")
+    parser.add_argument("--progress", type=Path, help="write each completed training step to JSONL")
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
     parser.add_argument("--temperature", type=float, default=1.0)
     parser.add_argument("--grounding-weight", type=float, default=0.1)
     parser.add_argument("--lr", type=float, default=3e-4)
     parser.add_argument("--memory-tokens", type=int, default=2)
     parser.add_argument("--joint", action="store_true", help="fit the AntMaze joint predictive dynamics")
+    parser.add_argument("--clip-norm", type=float, default=1.0)
+    parser.add_argument("--checkpoint-forecast", action="store_true",
+                        help="use non-reentrant checkpointing through candidate transitions")
     parser.add_argument("--warm-start", type=Path, help="load compatible trainable tensors after nominal distillation")
     parser.add_argument("--intervention-root", type=Path, help="replayed real same-root menus for PushT or FourRoom")
     parser.add_argument("--evaluate-heldout", action="store_true", help="score captured heldout same-root menus without fitting")
@@ -149,10 +252,18 @@ def main():
     args = parser.parse_args()
     if args.joint and (args.task != "ant" or args.memory_tokens != 2):
         parser.error("The joint training route uses the audited two-slot AntMaze model")
+    if args.complete_fit_pass and (not args.joint or args.steps is not None):
+        parser.error("Use --complete-fit-pass only for the joint route and without --steps")
     if args.evaluate_heldout and args.intervention_root is None:
         parser.error("Heldout evaluation requires a captured intervention archive")
-    if (not args.evaluate_heldout and (args.steps is None or args.steps < 1)) or args.grounding_weight <= 0 or args.lr <= 0:
+    requires_steps = not (args.evaluate_heldout or args.complete_fit_pass)
+    if (requires_steps and (args.steps is None or args.steps < 1)) or args.grounding_weight <= 0 or args.lr <= 0:
         parser.error("Steps, grounding weight and learning rate must be positive")
+    if not math.isfinite(args.clip_norm) or args.clip_norm <= 0:
+        parser.error("The global gradient norm limit must be finite and positive")
+    for path in (args.output, args.progress, args.checkpoint):
+        if path is not None and path.exists():
+            raise FileExistsError(path)
     torch.manual_seed(0)
     torch.set_num_threads(2)
     if args.device == "cuda":
@@ -196,40 +307,74 @@ def main():
     if not any(row["cost"].min() != row["cost"].max() for rows in by_source.values() for row in rows):
         raise ValueError("Fit archive has no real same-root contrast in activity outcomes")
     sources = sorted(by_source)
-    rng = random.Random(0)
+    schedule = _fit_schedule(by_source, args.steps, complete_pass=args.complete_fit_pass)
     records = []
-    with native_attention(args.task):
-        for step in range(1, args.steps + 1):
-            row = rng.choice(by_source[rng.choice(sources)])
+    probes = [min(by_source[source], key=lambda row: (row["goal_id"] != source, row["menu"], row["goal_id"]))
+              for source in sources] if args.joint else []
+    started = time.perf_counter()
+    logger = args.progress.open("x", encoding="utf-8", buffering=1) if args.progress else nullcontext()
+    with native_attention(args.task), logger as log:
+        before = _fit_probes(model, args.task, probes, args.device, args.temperature, args.grounding_weight)
+        for step, row in enumerate(schedule, 1):
             row = {key: value.to(args.device) if isinstance(value, torch.Tensor) else value
                    for key, value in row.items()}
             optimizer.zero_grad(set_to_none=True)
-            root = factual_state(model, row)
-            loss, activity, grounding, scores = objective(model, args.task, row,
-                                                           temperature=args.temperature,
-                                                           grounding_weight=args.grounding_weight, root=root)
+            root = None if args.joint else factual_state(model, row)
+            loss, activity, grounding, scores, details = objective(
+                model, args.task, row, temperature=args.temperature, grounding_weight=args.grounding_weight,
+                root=root, return_details=True, checkpoint_forecast=args.checkpoint_forecast)
             if not bool(torch.isfinite(loss)):
                 raise FloatingPointError(f"Nonfinite objective on fit step {step}")
             receipt = 0.0
-            if root.requires_grad:
+            propagation = None
+            if args.joint and (step == 1 or step % 24 == 0 or step == len(schedule)):
+                states = details["prefix_states"]
+                indices = sorted({0, len(states) // 2 - 1, len(states) - 1})
+                cotangents = torch.autograd.grad(activity, tuple(states[i] for i in indices), retain_graph=True)
+                propagation = {5 * (i + 1): gradient_norm((g[:, :model.memory_tokens],))
+                               for i, g in zip(indices, cotangents, strict=True)}
+                receipt = propagation[5 * len(states)]
+            elif root is not None and root.requires_grad:
                 task_gradient = torch.autograd.grad(activity, root, retain_graph=True)[0]
                 receipt = gradient_norm((task_gradient[:, :model.memory_tokens],))
             loss.backward()
             lora_gradient = gradient_norm(p.grad for p in lora)
             if not torch.isfinite(torch.tensor([lora_gradient, receipt])).all():
                 raise FloatingPointError(f"Nonfinite gradients on fit step {step}")
+            role_gradient = gradient_norm((model.roles.grad,))
+            global_gradient = _clip_gradients(model, args.clip_norm) if args.joint else gradient_norm(
+                p.grad for p in trainable)
             optimizer.step()
             record = dict(step=step, source=int(row["source"]), anchor_raw=int(row["anchor_raw"]),
                           candidates=scores.shape[-1], forecast_blocks=row["candidate_actions"].shape[1],
                           real_target_blocks=int(row["observed"].sum()),
                           loss=loss.item(), activity=activity.item(), grounding=grounding.item(),
-                          lora_gradient_l2=lora_gradient, activity_root_memory_gradient_l2=receipt)
+                          lora_gradient_l2=lora_gradient, role_gradient_l2=role_gradient,
+                          global_gradient_preclip_l2=global_gradient, seconds=time.perf_counter()-started)
+            if details is not None:
+                record.update(menu=row["menu"], goal_id=row["goal_id"],
+                              prefix_grounding=details["prefix_grounding"].item(),
+                              candidate_grounding=details["candidate_grounding"].item(),
+                              prefix_blocks=details["prefix_blocks"], candidate_blocks=details["candidate_blocks"],
+                              prefix_gap_rms=details["prefix_gap_rms"].tolist(),
+                              prefix_work_rms=details["prefix_work_rms"].tolist(),
+                              physical_relative_rms=details["physical_relative_rms"],
+                              physical_relative_error_mse=details["physical_relative_error_mse"],
+                              activity_prefix_memory_gradient_l2=propagation,
+                              clip_applied=global_gradient > args.clip_norm)
             records.append(record)
-            print(json.dumps(record, allow_nan=False), flush=True)
+            encoded = json.dumps(record, allow_nan=False)
+            if log is not None:
+                log.write(encoded + "\n")
+            if step == 1 or step % 12 == 0 or step == len(schedule):
+                print(encoded, flush=True)
+        after = _fit_probes(model, args.task, probes, args.device, args.temperature, args.grounding_weight)
     with args.output.open("x", encoding="utf-8") as stream:
         json.dump(dict(task=args.task, temperature=args.temperature, learning_rate=args.lr,
                        grounding_weight=args.grounding_weight, branch_sources=sources,
-                       mechanism=model.mechanism, memory_tokens=model.memory_tokens, seed=0, rows=records),
+                       mechanism=model.mechanism, memory_tokens=model.memory_tokens, seed=0, rows=records,
+                       complete_fit_pass=args.complete_fit_pass, checkpoint_forecast=args.checkpoint_forecast,
+                       clip_norm=args.clip_norm if args.joint else None, fit_probes_before=before, fit_probes_after=after),
                   stream, indent=2, allow_nan=False)
     if args.checkpoint is not None:
         parameters = {name: value.detach().cpu() for name, value in model.named_parameters()

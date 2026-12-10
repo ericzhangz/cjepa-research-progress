@@ -3,7 +3,8 @@
   "timezone": "America/Los_Angeles",
   "notes": {
     "research/PRBD_CURRENT_METHOD_20261203.md": "Extract of the December 9 joint-prediction contract and activity-credit derivation.",
-    "general_jepa/results": "Includes recorded numerical audits, true branch outcomes, and derived AntMaze latents."
+    "general_jepa/results": "Includes recorded numerical audits, true branch outcomes, and derived AntMaze latents.",
+    "general_jepa/results/ant_joint_predictive_20261209/fit_full_pass": "Frozen AntMaze training protocol, logs, fitted adapter tensors and independent fixed-menu audits. JSON artifact locations are relative to this release."
   },
   "files": [
     "README.md",
@@ -17,6 +18,7 @@
     "general_jepa/collect_stateful_fourroom.py",
     "general_jepa/distill_stateful_pusht.py",
     "general_jepa/internal_state.py",
+    "general_jepa/joint_curvature_diagnostic.py",
     "general_jepa/lewm_rollout.py",
     "general_jepa/native_revision_data.py",
     "general_jepa/objective.py",
@@ -28,6 +30,14 @@
     "general_jepa/results/ant_joint_predictive_20261209/TRUE_PATHS.pt",
     "general_jepa/results/ant_joint_predictive_20261209/audit_seed0/RAW_METRICS.pt",
     "general_jepa/results/ant_joint_predictive_20261209/audit_seed0/REPORT.json",
+    "general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/CURVATURE.json",
+    "general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/DEV_AUDIT/RAW_METRICS.pt",
+    "general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/DEV_AUDIT/REPORT.json",
+    "general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/FIT.json",
+    "general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/PROTOCOL.json",
+    "general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/REPORT.md",
+    "general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/TRAIN.jsonl",
+    "general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/model.pt",
     "general_jepa/results/pusht_actual_activity_branches_20261209/NATIVE_ENCODER_SMOKE.json",
     "general_jepa/results/pusht_actual_activity_branches_20261209/PROTOCOL.json",
     "general_jepa/results/pusht_actual_activity_branches_20261209/READER_VALIDATION.json",
@@ -117,6 +127,7 @@
     "general_jepa/subconscious_jepa.py",
     "general_jepa/tension_flow.py",
     "general_jepa/tests/test_activity_completion.py",
+    "general_jepa/tests/test_joint_activity_training.py",
     "general_jepa/tests/test_joint_predictive.py",
     "general_jepa/tests/test_stateful_jepa.py",
     "general_jepa/train_native_revision.py",

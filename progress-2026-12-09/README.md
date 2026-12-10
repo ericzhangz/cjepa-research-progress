@@ -1,12 +1,27 @@
 # cJEPA · 2026 年 12 月 9 日研究进展
 
-本版交接分段连续的联合预测动力学、AntMaze 六臂真实回放，以及 PushT 和 FourRoom 的训练前置数据。**完整同化改变了候选相对排序，但在本轮 AntMaze 冷启动中增加了真实选错。** 同一方法的活动梯度已接通，联合动力学尚无训练后的任务成绩。
+**首轮 AntMaze 活动训练已走完 12 个拟合来源的 383 个菜单。** 同一个联合预测系统接续真实交互，让事前目标通过内部状态影响后续证据写入，并从真实候选结局学习。开发集证实了准备目标对后续写入的影响，完整持续态尚未表现出任务收益。 [首轮完整报告](general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/REPORT.md)
 
 ## 核心思想与代码
 
 每个物理转移从本次物理预测初始化新的终点槽 \(v\)，仅 \(u\) 跨转移接续。真实观察钳位 \(v\)，自由预测和同化沿同一平方相容能量推进。\(P(u;z,a)\) 在固定 \(u,z,a\) 下与目标无关，目标通过内部提议 \(M(u;z,a,g)\) 组织演化。\(D^\star\) 使用相同步数、无新证据反事实下的第二次 Jacobian，隔离第一笔证据额外改变第二次读取的那一项。 [公式与训练信用](research/PRBD_CURRENT_METHOD_20261203.md) · [联合动力学](general_jepa/stateful_jepa.py#L129) · [实走候选损失](general_jepa/activity_completion.py)
 
-## 真实结果
+## 首轮正式训练与开发集
+
+用真实候选的活动结局监督原生视觉评分。同时将每次真实钳位前的实际预测和有实到后继的候选预测做接地。槽位非相容只记录，C/B/\(D^\star\) 用于训后机制归因。固定拟合探针的活动代价从 0.7024 升至 0.7238，成功首选保持 6/12。383 步均触发全局裁剪，裁剪前范数峰值为 \(1.44\times10^{14}\)。单路径上测得负曲率与 Euler 二次项共同引起放大，峰值成因仍未归因。 [训练源码](general_jepa/train_stateful_jepa.py) · [冻结协议](general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/PROTOCOL.json) · [曲率诊断](general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/CURVATURE.json)
+
+| 固定开发集对照 | 成功首选 | 原目标成功首选 | 完整态配对胜／负 |
+| --- | ---: | ---: | ---: |
+| 完整同化 C | 17/56 | 6/21 | — |
+| 单次证据写入 B | 20/56 | 9/21 | 1／4 |
+| 无新证据 Jacobian 对照 \(D^\star\) | 17/56 | 6/21 | 2／2 |
+| 保持真实锚点的根态重置 | 17/56 | 6/21 | 4／4 |
+| 仅置换真实前缀的准备目标 | 22/56 | 9/21 | 2／7 |
+| 发布版 LeWM | 18/56 | 8/21 | 7／8 |
+
+准备目标置换只发生在 raw0 至 raw45，随后的真实反馈、推演和候选评分使用原目标。同一创新的首步写入差 RMS 中位数为 0.00245，19 个菜单发生改选。完整态相对该反事实净负 5 个菜单。要归因于活动学习本身，仍需同构训练对照。活动完成率仍需在真实长程闭环上验证。 [回放源码](general_jepa/audit_joint_ant.py) · [分组与逐菜单 JSON](general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/DEV_AUDIT/REPORT.json)
+
+## 此前的冷启动与数据准备
 
 | 评估 | 结果 |
 | --- | --- |
@@ -22,6 +37,7 @@ AntMaze 的联合演化回放使用同根同动作且真实锚点相同的候选
 
 ## 数据与复算
 
+- [本轮逐步训练 JSONL](general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/TRAIN.jsonl) · [同菜单拟合探针](general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/FIT.json) · [训后误差张量](general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/DEV_AUDIT/RAW_METRICS.pt) · [第 383 步适配权重](general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/model.pt)
 - [AntMaze 逐菜单](general_jepa/results/ant_joint_predictive_20261209/audit_seed0/REPORT.json) · [逐候选误差张量](general_jepa/results/ant_joint_predictive_20261209/audit_seed0/RAW_METRICS.pt) · [真实后继融合编码](general_jepa/results/ant_joint_predictive_20261209/TRUE_PATHS.pt)
 - [PushT 蒸馏数据与日志](general_jepa/results/zero_drift_additive_potential_20261208/stateful_pusht_distillation_20261209/) · [288 条真实续行清单](general_jepa/results/pusht_actual_activity_branches_20261209/manifest.json) · [数值审计目录](general_jepa/results/pusht_actual_activity_branches_20261209/audit/)
 - [FourRoom 256 条续行清单](general_jepa/results/stateful_interference_20261209/fourroom/MANIFEST.json) · [实走真值目录](general_jepa/results/stateful_interference_20261209/fourroom/truth/) · [冷启动逐菜单](general_jepa/results/stateful_interference_20261209/fourroom/HELDOUT_COLD.json)

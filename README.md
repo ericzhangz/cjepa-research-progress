@@ -1,6 +1,6 @@
 # CJepa 研究进展与代码交接
 
-**2026-12-09 · 分段联合预测、真实同化与活动信用**　[本版索引](progress-2026-12-09/) · [核心推导](progress-2026-12-09/research/PRBD_CURRENT_METHOD_20261203.md) · [AntMaze 回放](progress-2026-12-09/general_jepa/results/ant_joint_predictive_20261209/REPORT.md)。56 个有成败差的菜单中，完整同化 16/56，单次写入 21/56，无新证据 Jacobian 对照 20/56。归档同时收录训练前梯度核验、PushT 蒸馏和两个环境的真实候选结局。
+**2026-12-09 · 联合预测动力学的首轮活动训练**　AntMaze 完成 12 个拟合来源的 383 次更新。独立固定菜单中，完整持续态与根态重置均为 17/56，置换早期准备目标为 22/56。早期目标确实改变了后续证据写入，本轮尚未获得持续接续的任务收益。 [本版索引](progress-2026-12-09/) · [核心推导](progress-2026-12-09/research/PRBD_CURRENT_METHOD_20261203.md) · [训练与独立复盘](progress-2026-12-09/general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/REPORT.md)
 
 **2026-12-07 · 持续张力、真实反馈与闭环对照**　[本版索引](progress-2026-12-07/) · [理论与张量流](progress-2026-12-07/TENSOR_FLOW_AND_EVIDENCE.md) · [实测结果](progress-2026-12-07/general_jepa/results/tension_standard_20261207/REPORT.md)。归档包含 PushT 的 768 条闭环、FourRoom 的 28 条本地小测与 6 条暂停前发布预算记录。工作态影响了规划和动作，PushT 的完成率相对同权重错配没有一致优势。另保留 [12 月 6–7 日实验探索](progress-2026-12-07/EXPLORATION_12-06_TO_12-07.md) 和 [12 月 3–5 日方向收束](progress-2026-12-07/HISTORY_12-03_TO_12-05.md)。
 

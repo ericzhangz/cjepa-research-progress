@@ -1,0 +1,62 @@
+{
+  "source": 1559,
+  "history": 0,
+  "goal_id": 1559,
+  "probe": "actual raw45 second evidence write",
+  "measured_transfer_raw": [
+    45,
+    50
+  ],
+  "step_size": 0.05,
+  "input_l2": 0.20456514060264572,
+  "after_free_work_l2": 0.25570003612998915,
+  "after_free_sensor_l2": 0.22867616139163482,
+  "clamped_steps": [
+    {
+      "input_l2": 0.25570003612998915,
+      "output_l2": 0.31186728886301524,
+      "rayleigh": -3.0309078304012127,
+      "curvature_power": 73.79258541415598,
+      "instantaneous_log_power_rate": 6.061815660802425,
+      "euler_quadratic_term": 0.18448146353539,
+      "measured_gain_squared": 1.4875722594394396,
+      "identity_gain_squared": 1.4875722465755112,
+      "identity_absolute_error": 1.286392836696848e-08,
+      "negative_rayleigh": true,
+      "quadratic_overcomes_contraction": false,
+      "positive_curvature_above_step_limit": false
+    },
+    {
+      "input_l2": 0.31186728886301524,
+      "output_l2": 0.3076814282639385,
+      "rayleigh": 4.620572673851324,
+      "curvature_power": 174.15742065746664,
+      "instantaneous_log_power_rate": -9.241145347702648,
+      "euler_quadratic_term": 0.4353935516436667,
+      "measured_gain_squared": 0.9733362902379665,
+      "identity_gain_squared": 0.9733362842585342,
+      "identity_absolute_error": 5.9794322826434154e-09,
+      "negative_rayleigh": false,
+      "quadratic_overcomes_contraction": false,
+      "positive_curvature_above_step_limit": false
+    }
+  ],
+  "endpoint_work_l2": 0.3076814314546684,
+  "transfer_work_gain": 1.5040755748914194,
+  "endpoint_sensor_l2": 0.0,
+  "chain_tangent_l2_error": 9.829141984780264e-08,
+  "chain_primal_l2_error": 1.4462884342124661e-07,
+  "loss_scope": "post-query objective conditional on endpoint; prefix grounding is not varied",
+  "forecast_checkpointed": true,
+  "conditional_task_loss": 0.8070619702339172,
+  "conditional_future_grounding_loss": 0.9745129346847534,
+  "endpoint_task_memory_cotangent_l2": 25.930977818179453,
+  "endpoint_task_tangent_alignment": -0.20460366316165038,
+  "directional_task_loss_derivative": -1.6324263110076134,
+  "directional_future_grounding_loss_derivative": -0.47108490603099423,
+  "directional_conditional_loss_derivative": -1.6795348016107128,
+  "checkpoint": "general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/model.pt",
+  "device": "cpu",
+  "temperature": 1.0,
+  "grounding_weight": 0.1
+}
