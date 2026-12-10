@@ -1,0 +1,29 @@
+{
+  "status": "stopped_by_revised_user_goal",
+  "local_stop": "2026-12-10T08:29:50-08:00",
+  "completed_rounds": [
+    {
+      "round": 1,
+      "activity_receipts": 24,
+      "decision_count": 522,
+      "successes": 2,
+      "checkpoint": "incremental_task_early/round_1/checkpoint.pt"
+    },
+    {
+      "round": 2,
+      "activity_receipts": 24,
+      "decision_count": 503,
+      "successes": 6,
+      "checkpoint": "incremental_task_early/round_2/checkpoint.pt"
+    }
+  ],
+  "interrupted_round": {
+    "round": 3,
+    "activity_receipts": 24,
+    "directory": "incremental_task_early/round_3",
+    "last_completed_adjoint_milestone": 4,
+    "parameter_update_committed": false
+  },
+  "pending_github_publish_process": "stopped_before_publication",
+  "current_stage": "../fourroom_first_update_audit_20261210/"
+}

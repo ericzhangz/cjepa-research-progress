@@ -1,0 +1,33 @@
+{
+  "phase": "low_cost_first_update_audit",
+  "start_local": "2026-12-10T08:29:50-08:00",
+  "stop_by_local": "2026-12-10T10:29:50-08:00",
+  "training_input": "../fourroom_full_activity_20261210/incremental_task_early/round_1",
+  "original_receipts": 24,
+  "active_source_rule": "Replay each complete four-activity source group with nonzero first-round leave-one-out advantage, capped at two sources. Keep the original denominator of 24.",
+  "active_sources": [
+    7,
+    11
+  ],
+  "paired_update": "Reconstruct the original first-step combined gradient from the saved AdamW first moment if combined clipping was inactive. Replay the complete activity component, subtract it to recover the weighted grounding component, verify both archived norms and the replayed update, and use the same initialized model and AdamW state for the physical-only step.",
+  "intervention_sources": [
+    7,
+    11
+  ],
+  "intervention_repeat": 0,
+  "intervention_queries_raw": [
+    10,
+    110,
+    205
+  ],
+  "closed_loop_sources": [
+    25,
+    30
+  ],
+  "closed_loop_modes": [
+    "joint_first_update",
+    "matched_physical_first_update"
+  ],
+  "closed_loop_selection": "Original mixed sampler; same initial snapshot and seed for both arms per source. Each arm regenerates candidates from its actual world state.",
+  "core": "HiddenContinuationJEPA, exact Jacobian and full activity adjoint. No additional training batches planned for this local audit."
+}

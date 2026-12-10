@@ -1,0 +1,42 @@
+[
+  {
+    "condition": "joint",
+    "source": 25,
+    "success": false,
+    "first_hit_raw": -1,
+    "raw_steps": 210,
+    "seconds": 114.35848349996377,
+    "decisions": 22,
+    "trace": "activity_details/closed_loop/joint/source25.jsonl"
+  },
+  {
+    "condition": "joint",
+    "source": 30,
+    "success": false,
+    "first_hit_raw": -1,
+    "raw_steps": 210,
+    "seconds": 110.53045469999779,
+    "decisions": 22,
+    "trace": "activity_details/closed_loop/joint/source30.jsonl"
+  },
+  {
+    "condition": "physical",
+    "source": 25,
+    "success": false,
+    "first_hit_raw": -1,
+    "raw_steps": 210,
+    "seconds": 113.86812060000375,
+    "decisions": 22,
+    "trace": "activity_details/closed_loop/physical/source25.jsonl"
+  },
+  {
+    "condition": "physical",
+    "source": 30,
+    "success": false,
+    "first_hit_raw": -1,
+    "raw_steps": 210,
+    "seconds": 112.58862940000836,
+    "decisions": 22,
+    "trace": "activity_details/closed_loop/physical/source30.jsonl"
+  }
+]

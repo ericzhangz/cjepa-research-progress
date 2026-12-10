@@ -1,0 +1,99 @@
+{
+  "schema": "fourroom_full_activity_v1",
+  "task": "fourroom",
+  "fit": [
+    0,
+    1,
+    3,
+    7,
+    8,
+    11
+  ],
+  "dev": [
+    25,
+    29,
+    30,
+    34
+  ],
+  "task_pack": "runs/prbd_fourroom_preflight_20261202/assets/fourroom_tp35_cross2_goal75_n50_d1.pt",
+  "deadline_raw": 210,
+  "observation_stride": 5,
+  "max_commit_raw": 10,
+  "configured_horizon": 23,
+  "planner": {
+    "budget": "fourroom_author_default",
+    "num_samples": 200,
+    "n_steps": 90,
+    "optimizer": "AdamW",
+    "lr": 0.1,
+    "var_scale": 1.0,
+    "action_noise": 0.0,
+    "seed": 42,
+    "native_history": 1,
+    "device": "cuda",
+    "visual_layout": "native_contiguous",
+    "attention": "math",
+    "min_its": 30,
+    "early_stop_patience": 5,
+    "early_stop_rel_delta": 0.01
+  },
+  "planner_seed": "42 + source for every official episode; carry the generator through decisions",
+  "sampling_seed": "100000 + 10000 * round + 16 * source + repeat (one RNG per episode)",
+  "evaluation_round_for_sampling": 4,
+  "setup": "One original saved setup per source, matched across arms and repeats",
+  "terminal_rule": "Stop at the first actual raw-step success or the original raw210 deadline",
+  "ranks": [
+    0,
+    1,
+    3,
+    7,
+    15,
+    31,
+    63,
+    127
+  ],
+  "deduplication": "Stable native order and clipped actually committed controls",
+  "scoring": "Native last min(2,H) blocks squared sum; temperature uses its actual coordinate count",
+  "mixture": {
+    "learned": 0.7,
+    "native": 0.2,
+    "uniform": 0.1
+  },
+  "conditions": {
+    "incremental_task_early": {
+      "mechanism": "incremental",
+      "timing": "early",
+      "activity_weight": 1.0
+    },
+    "incremental_physical": {
+      "mechanism": "incremental",
+      "timing": "early",
+      "activity_weight": 0.0
+    },
+    "recurrent_task_early": {
+      "mechanism": "recurrent",
+      "timing": "early",
+      "activity_weight": 1.0
+    },
+    "incremental_task_late": {
+      "mechanism": "incremental",
+      "timing": "late",
+      "activity_weight": 1.0
+    }
+  },
+  "initialization_seed": 0,
+  "memory_tokens": 2,
+  "hidden_dim": 192,
+  "lora_rank": 4,
+  "rounds": 3,
+  "repeats_per_source": 4,
+  "activities_per_batch": 24,
+  "updates_per_batch": 1,
+  "activity": "Actual cost minus same-source leave-one-out cost, times sum log actual pi",
+  "grounding_weight": 0.1,
+  "learning_rate": 0.0003,
+  "clip_norm": 1.0,
+  "receipt_credit": "Exact entire trajectory adjoint, including trainable initial roles",
+  "paired_physical": "Use the exact saved incremental_task_early data for each corresponding update",
+  "dev_evaluation": "One paired episode per source and policy; soft sample and hard selection separately"
+}

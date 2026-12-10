@@ -174,6 +174,23 @@ def native_pixels(host, images):
     return torch.stack(frames).contiguous().to(host.device)
 
 
+ACTIVITY_RANKS = (0, 1, 3, 7, 15, 31, 63, 127)
+
+
+def activity_bank_indices(scores, commands):
+    """Keep the best-scoring representative of each clipped commitment."""
+    if (scores.ndim != 1 or len(scores) == 0 or commands.ndim != 3
+            or len(commands) != len(scores) or not bool(torch.isfinite(scores).all())
+            or not np.isfinite(commands).all()):
+        raise ValueError("Expected finite native scores and commands for the whole optimized bank")
+    order = scores.argsort(stable=True).cpu().numpy()
+    commitments = np.clip(commands[order, :10], -1, 1).reshape(len(order), -1)
+    _, first = np.unique(commitments, axis=0, return_index=True)
+    pool = order[np.sort(first)].tolist()
+    ranks = [rank for rank in ACTIVITY_RANKS if rank < len(pool)]
+    return [pool[rank] for rank in ranks], pool, ranks
+
+
 class NativePlanner:
     """Original solver, persistent RNG, optional alternative cost-compatible model."""
     def __init__(self, host, model=None, seed=SEED, verify_final_cost=False,
@@ -254,6 +271,8 @@ class NativePlanner:
             # gradient steps. Capturing it avoids a second scoring forward.
             if not torch.is_grad_enabled():
                 captured["final_costs"] = value.detach().clone()
+                if portfolio == "activity_ranked" and self.model is host.model:
+                    captured["native_predictions"] = arguments[0]["predicted_embed_0"][0, :, 1:].detach()
             else:
                 iterations += 1
                 if self.progress_hook is not None and (iterations == 1 or iterations % 10 == 0):
@@ -288,7 +307,12 @@ class NativePlanner:
         raw_bank = self.scaler.inverse_transform(bank[0].cpu().numpy().reshape(-1, self.raw_action_dim).copy())
         raw_bank = raw_bank.reshape(self.config["num_samples"], -1, self.raw_action_dim)
         chosen, pool = [], []
-        if portfolio is not None:
+        if portfolio == "activity_ranked":
+            if not self.fourroom:
+                raise ValueError("The full-activity portfolio uses the FourRoom native budget")
+            chosen, pool, distinct_ranks = activity_bank_indices(scores, raw_bank)
+            order = scores.argsort(stable=True).tolist()
+        elif portfolio is not None:
             if portfolio != "net_top50" or not self.fourroom or menu_size != 2:
                 raise ValueError("The frozen net_top50 portfolio applies only to binary FourRoom recovery menus")
             for index in order:
@@ -315,7 +339,8 @@ class NativePlanner:
         if len(chosen) != menu_size and portfolio is None:
             raise ValueError("Native optimized sample bank lacks declared distinct menu")
         packed = bank[0, chosen].cpu().numpy().copy()
-        np.testing.assert_array_equal(output["actions"][0].numpy(), packed[0])
+        if portfolio != "activity_ranked":
+            np.testing.assert_array_equal(output["actions"][0].numpy(), packed[0])
         raw_controls = raw_bank[chosen].copy()
         delivered = np.stack([self.pack_controls(value).numpy() for value in raw_controls])
         np.testing.assert_allclose(delivered, packed, atol=3e-6, rtol=0)
@@ -329,6 +354,8 @@ class NativePlanner:
         if portfolio is not None:
             record.update(portfolio=portfolio, distinct_pool_size=len(pool),
                           no_second_distinct_commit=len(chosen) < 2)
+        if portfolio == "activity_ranked":
+            record["selected_distinct_ranks"] = distinct_ranks
         self.records.append(record)
         if self.progress_hook is not None:
             self.progress_hook(dict(event="solve_done", **record))
@@ -336,8 +363,10 @@ class NativePlanner:
             raise AssertionError("Frozen native model acquired gradients")
         result = dict(actions=delivered, raw_actions=raw_controls, scores=scores[chosen].cpu(), record=record)
         if portfolio is not None:
-            result.update(native_bank_actions=bank.cpu(), native_bank_costs=scores.cpu(),
+            result.update(native_bank_actions=bank.to(device="cpu", copy=True), native_bank_costs=scores.cpu(),
                           sampler_before=sampler_before, sampler_after=self.rng_state())
+        if "native_predictions" in captured:
+            result["native_predictions"] = captured["native_predictions"][chosen].cpu()
         return result
 
 

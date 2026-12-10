@@ -1,0 +1,55 @@
+{
+  "schema": "fourroom_full_activity_public_receipts_v1",
+  "run_status": "stopped_by_revised_user_goal",
+  "episode_summary": "EPISODE_SUMMARY.json",
+  "recorded_activities": 72,
+  "groups": {
+    "incremental_task_early/round_1": {
+      "recorded": 24,
+      "successes": 2,
+      "details": [
+        "activity_details/incremental_task_early/round_1/source00.jsonl",
+        "activity_details/incremental_task_early/round_1/source01.jsonl",
+        "activity_details/incremental_task_early/round_1/source03.jsonl",
+        "activity_details/incremental_task_early/round_1/source07.jsonl",
+        "activity_details/incremental_task_early/round_1/source08.jsonl",
+        "activity_details/incremental_task_early/round_1/source11.jsonl"
+      ],
+      "expected": 24,
+      "update_committed": true
+    },
+    "incremental_task_early/round_2": {
+      "recorded": 24,
+      "successes": 6,
+      "details": [
+        "activity_details/incremental_task_early/round_2/source00.jsonl",
+        "activity_details/incremental_task_early/round_2/source01.jsonl",
+        "activity_details/incremental_task_early/round_2/source03.jsonl",
+        "activity_details/incremental_task_early/round_2/source07.jsonl",
+        "activity_details/incremental_task_early/round_2/source08.jsonl",
+        "activity_details/incremental_task_early/round_2/source11.jsonl"
+      ],
+      "expected": 24,
+      "update_committed": true
+    },
+    "incremental_task_early/round_3": {
+      "recorded": 24,
+      "successes": 0,
+      "details": [
+        "activity_details/incremental_task_early/round_3/source00.jsonl",
+        "activity_details/incremental_task_early/round_3/source01.jsonl",
+        "activity_details/incremental_task_early/round_3/source03.jsonl",
+        "activity_details/incremental_task_early/round_3/source07.jsonl",
+        "activity_details/incremental_task_early/round_3/source08.jsonl",
+        "activity_details/incremental_task_early/round_3/source11.jsonl"
+      ],
+      "expected": 24,
+      "update_committed": false
+    }
+  },
+  "paired_physical_data": "Use the exact saved incremental_task_early data for each corresponding update",
+  "round_scope": "Training round identifies the batch collected before that update. Evaluation round identifies the sampling seed schedule.",
+  "data_scope": "Snapshot of committed activity receipts. Each local_receipt_ref is relative to the original run, where complete archives, candidate tensors, RNG state and raw latents live.",
+  "probe_scope": "True probe scores summarize physically executed fixed candidates over the local planning horizon. Complete activity outcomes come from the actual policy trajectory.",
+  "score_scope": "In direct_native evaluation, native scores and rank-zero index belong to the native optimizer using cJEPA as its prediction model."
+}

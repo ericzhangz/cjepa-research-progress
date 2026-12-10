@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "finished_local": "2026-12-10T09:26:11-08:00",
+  "original_training_stopped": true,
+  "original_publication_stopped": true,
+  "archived_first_round_episodes": 24,
+  "verified_first_round_decisions": 522,
+  "active_source_groups": [
+    7,
+    11
+  ],
+  "activity_replay_count": 8,
+  "matched_adamw_update_reconstruction": true,
+  "fixed_history_interventions": 6,
+  "new_training_batches": 0,
+  "actual_paired_evaluations": 4,
+  "actual_evaluation_first_hits": {
+    "joint": "0/2",
+    "physical": "0/2"
+  },
+  "behavior_diverged_in_evaluation": false,
+  "tests_passed": 13
+}

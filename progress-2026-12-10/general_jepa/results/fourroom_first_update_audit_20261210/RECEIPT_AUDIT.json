@@ -1,0 +1,4557 @@
+{
+  "status": "passed",
+  "scope": "Completed incremental_task_early round 1 receipts only",
+  "totals": {
+    "episodes": 24,
+    "successes": 2,
+    "decisions": 522,
+    "complete_receipts": 996,
+    "terminal_partial_blocks": 2,
+    "candidate_target_blocks": 10907,
+    "episodes_with_nonzero_advantage": 8,
+    "decisions_with_nonzero_advantage": 170,
+    "surrogate_from_saved_probabilities": -0.9587843798928795,
+    "logged_surrogate": -0.9587843474000692,
+    "factual_mse_from_saved_predictions": 0.1334012510403654,
+    "max_cpu_recomputed_probability_error": 5.960464477539063e-08
+  },
+  "evidence_boundary": [
+    "No model forward, policy optimization, or environment step was run for this audit.",
+    "All sampled controls come from the saved chosen candidate and match the action and clipping records. In the collector, observation encoding follows execution, submission follows encoding, and physical probes run on copies after actual choice; a post-run archive is not an independent test of data leakage.",
+    "Recorded solver wall time and CUDA event time are overlapping diagnostics inside planner wall time.",
+    "The unallocated episode remainder includes physical execution, rendering, encoding and bookkeeping. Individual durations for these operations were not logged; setup and artifact writing are outside episode wall time."
+  ],
+  "source00_repeat0_timing_seconds": {
+    "response_seconds": 100.21716670005117,
+    "planner_seconds": 98.02554990013596,
+    "candidate_seconds": 2.180078000179492,
+    "probe_seconds": 3.225922199897468,
+    "issue_seconds": 0.334962600027211,
+    "submit_seconds": 4.80322159989737,
+    "episode_seconds": 109.38672680000309,
+    "native_solver_wall_seconds": 97.47042870521545,
+    "native_solver_cuda_event_seconds": 97.49538864135742,
+    "response_other_seconds": 0.011538799735717475,
+    "unallocated_episode_seconds": 0.805453700129874
+  },
+  "episodes": [
+    {
+      "source": 0,
+      "repeat": 0,
+      "seed": 110000,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "physical_candidate_target_blocks": 427,
+      "factual_mse": 0.14564690011597814,
+      "sampled_candidate_indices": [
+        2,
+        3,
+        2,
+        3,
+        1,
+        0,
+        0,
+        3,
+        0,
+        4,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        4,
+        4,
+        1,
+        2,
+        4,
+        0
+      ],
+      "sampled_log_probability_sum": -39.5252023935318,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 100.21716670005117,
+        "planner_seconds": 98.02554990013596,
+        "candidate_seconds": 2.180078000179492,
+        "probe_seconds": 3.225922199897468,
+        "issue_seconds": 0.334962600027211,
+        "submit_seconds": 4.80322159989737,
+        "episode_seconds": 109.38672680000309,
+        "native_solver_wall_seconds": 97.47042870521545,
+        "native_solver_cuda_event_seconds": 97.49538864135742,
+        "response_other_seconds": 0.011538799735717475,
+        "unallocated_episode_seconds": 0.805453700129874
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 0,
+      "repeat": 1,
+      "seed": 110001,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "physical_candidate_target_blocks": 444,
+      "factual_mse": 0.15651823320825184,
+      "sampled_candidate_indices": [
+        5,
+        2,
+        0,
+        4,
+        0,
+        2,
+        5,
+        3,
+        0,
+        7,
+        5,
+        0,
+        5,
+        7,
+        0,
+        7,
+        3,
+        0,
+        7,
+        3,
+        4,
+        0
+      ],
+      "sampled_log_probability_sum": -42.32075786590576,
+      "maximum_probability_error": 3.725290298461914e-08,
+      "seconds": {
+        "response_seconds": 88.34338370000478,
+        "planner_seconds": 86.1663815000793,
+        "candidate_seconds": 2.1697918000863865,
+        "probe_seconds": 3.471759800100699,
+        "issue_seconds": 0.3572340000537224,
+        "submit_seconds": 5.100694200256839,
+        "episode_seconds": 98.00010810000822,
+        "native_solver_wall_seconds": 85.64153623580933,
+        "native_solver_cuda_event_seconds": 85.65954705810547,
+        "response_other_seconds": 0.007210399839095771,
+        "unallocated_episode_seconds": 0.7270363995921798
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 0,
+      "repeat": 2,
+      "seed": 110002,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "physical_candidate_target_blocks": 480,
+      "factual_mse": 0.20976584872585677,
+      "sampled_candidate_indices": [
+        2,
+        0,
+        0,
+        5,
+        7,
+        3,
+        2,
+        3,
+        6,
+        3,
+        4,
+        4,
+        4,
+        6,
+        7,
+        3,
+        7,
+        4,
+        5,
+        2,
+        1,
+        0
+      ],
+      "sampled_log_probability_sum": -47.28442370891571,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 97.67855350009631,
+        "planner_seconds": 95.4499904998811,
+        "candidate_seconds": 2.222596599953249,
+        "probe_seconds": 3.9256651998730376,
+        "issue_seconds": 0.3737553000682965,
+        "submit_seconds": 4.9715774998185225,
+        "episode_seconds": 107.67533629998798,
+        "native_solver_wall_seconds": 94.90368247032166,
+        "native_solver_cuda_event_seconds": 94.92569598388671,
+        "response_other_seconds": 0.005966400261968374,
+        "unallocated_episode_seconds": 0.7257848001318052
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 0,
+      "repeat": 3,
+      "seed": 110003,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "physical_candidate_target_blocks": 468,
+      "factual_mse": 0.1787163427188283,
+      "sampled_candidate_indices": [
+        1,
+        7,
+        2,
+        2,
+        3,
+        0,
+        0,
+        3,
+        1,
+        0,
+        4,
+        2,
+        2,
+        1,
+        3,
+        6,
+        0,
+        4,
+        3,
+        4,
+        0,
+        3
+      ],
+      "sampled_log_probability_sum": -43.870999813079834,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 101.85167590010678,
+        "planner_seconds": 99.62142920010956,
+        "candidate_seconds": 2.2241679999860935,
+        "probe_seconds": 3.6665164001169614,
+        "issue_seconds": 0.36352130002342165,
+        "submit_seconds": 5.116183900216129,
+        "episode_seconds": 111.71649789996445,
+        "native_solver_wall_seconds": 99.0815327167511,
+        "native_solver_cuda_event_seconds": 99.10414028930664,
+        "response_other_seconds": 0.006078700011130422,
+        "unallocated_episode_seconds": 0.7186003995011561
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 1,
+      "repeat": 0,
+      "seed": 110016,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "physical_candidate_target_blocks": 459,
+      "factual_mse": 0.1129121529603643,
+      "sampled_candidate_indices": [
+        4,
+        3,
+        2,
+        0,
+        1,
+        0,
+        1,
+        7,
+        3,
+        1,
+        0,
+        6,
+        2,
+        3,
+        7,
+        0,
+        2,
+        0,
+        4,
+        0,
+        2,
+        1
+      ],
+      "sampled_log_probability_sum": -42.64731514453888,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 123.15585920016747,
+        "planner_seconds": 121.08687809994444,
+        "candidate_seconds": 2.063214199966751,
+        "probe_seconds": 3.3264349000528455,
+        "issue_seconds": 0.36280710017308593,
+        "submit_seconds": 4.8950084000243805,
+        "episode_seconds": 132.43707019998692,
+        "native_solver_wall_seconds": 120.56363868713379,
+        "native_solver_cuda_event_seconds": 120.58626614379882,
+        "response_other_seconds": 0.005766900256276131,
+        "unallocated_episode_seconds": 0.6969605995691381
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 1,
+      "repeat": 1,
+      "seed": 110017,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "physical_candidate_target_blocks": 443,
+      "factual_mse": 0.10401006749210258,
+      "sampled_candidate_indices": [
+        0,
+        6,
+        4,
+        2,
+        5,
+        6,
+        0,
+        0,
+        0,
+        1,
+        7,
+        2,
+        1,
+        0,
+        4,
+        3,
+        4,
+        4,
+        3,
+        2,
+        0,
+        2
+      ],
+      "sampled_log_probability_sum": -44.330639004707336,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 113.39799819997279,
+        "planner_seconds": 111.35412099992391,
+        "candidate_seconds": 2.038039100007154,
+        "probe_seconds": 3.3669576000538655,
+        "issue_seconds": 0.3676491001388058,
+        "submit_seconds": 4.920550699986052,
+        "episode_seconds": 122.77483150002081,
+        "native_solver_wall_seconds": 110.81722211837769,
+        "native_solver_cuda_event_seconds": 110.83916351318359,
+        "response_other_seconds": 0.005838100041728467,
+        "unallocated_episode_seconds": 0.7216758998692967
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 1,
+      "repeat": 2,
+      "seed": 110018,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "physical_candidate_target_blocks": 451,
+      "factual_mse": 0.10572701437576186,
+      "sampled_candidate_indices": [
+        0,
+        7,
+        1,
+        1,
+        1,
+        4,
+        6,
+        5,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        5,
+        1,
+        4,
+        2
+      ],
+      "sampled_log_probability_sum": -42.80477511882782,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 95.23971629998414,
+        "planner_seconds": 93.26844610006083,
+        "candidate_seconds": 1.965548099949956,
+        "probe_seconds": 3.1652390999370255,
+        "issue_seconds": 0.34069610002916306,
+        "submit_seconds": 4.759152299899142,
+        "episode_seconds": 104.17052970000077,
+        "native_solver_wall_seconds": 92.76183867454529,
+        "native_solver_cuda_event_seconds": 92.78131646728515,
+        "response_other_seconds": 0.005722099973354489,
+        "unallocated_episode_seconds": 0.6657259001513012
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 1,
+      "repeat": 3,
+      "seed": 110019,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "physical_candidate_target_blocks": 476,
+      "factual_mse": 0.09774535479733631,
+      "sampled_candidate_indices": [
+        5,
+        0,
+        3,
+        6,
+        2,
+        6,
+        4,
+        3,
+        4,
+        2,
+        6,
+        5,
+        1,
+        0,
+        1,
+        0,
+        0,
+        4,
+        4,
+        0,
+        4,
+        0
+      ],
+      "sampled_log_probability_sum": -43.507951617240906,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 98.22393350012135,
+        "planner_seconds": 96.26758640020853,
+        "candidate_seconds": 1.9497443999862298,
+        "probe_seconds": 3.3641530000022613,
+        "issue_seconds": 0.3395689998869784,
+        "submit_seconds": 4.6380561999976635,
+        "episode_seconds": 107.22514739999315,
+        "native_solver_wall_seconds": 95.76305723190308,
+        "native_solver_cuda_event_seconds": 95.78587457275391,
+        "response_other_seconds": 0.006602699926588684,
+        "unallocated_episode_seconds": 0.6594356999848969
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 3,
+      "repeat": 0,
+      "seed": 110048,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "physical_candidate_target_blocks": 497,
+      "factual_mse": 0.09887143957339936,
+      "sampled_candidate_indices": [
+        7,
+        7,
+        4,
+        7,
+        1,
+        1,
+        3,
+        4,
+        5,
+        6,
+        0,
+        3,
+        6,
+        0,
+        3,
+        4,
+        2,
+        0,
+        2,
+        3,
+        2,
+        0
+      ],
+      "sampled_log_probability_sum": -46.698864102363586,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 149.74213309999323,
+        "planner_seconds": 147.47341400012374,
+        "candidate_seconds": 2.261312599934172,
+        "probe_seconds": 4.11488650017418,
+        "issue_seconds": 0.401269500493072,
+        "submit_seconds": 5.464562000124715,
+        "episode_seconds": 160.47338809998473,
+        "native_solver_wall_seconds": 146.8983952999115,
+        "native_solver_cuda_event_seconds": 146.92397564697265,
+        "response_other_seconds": 0.007406499935314059,
+        "unallocated_episode_seconds": 0.7505369991995394
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 3,
+      "repeat": 1,
+      "seed": 110049,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "physical_candidate_target_blocks": 471,
+      "factual_mse": 0.12867129831353114,
+      "sampled_candidate_indices": [
+        2,
+        0,
+        1,
+        5,
+        4,
+        4,
+        5,
+        0,
+        5,
+        0,
+        2,
+        5,
+        3,
+        1,
+        3,
+        3,
+        2,
+        4,
+        7,
+        2,
+        5,
+        0
+      ],
+      "sampled_log_probability_sum": -45.35145604610443,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 131.40335519996006,
+        "planner_seconds": 129.33228720008628,
+        "candidate_seconds": 2.063623200287111,
+        "probe_seconds": 3.594822800019756,
+        "issue_seconds": 0.3359193000360392,
+        "submit_seconds": 4.809063700202387,
+        "episode_seconds": 140.83204740000656,
+        "native_solver_wall_seconds": 128.81476163864136,
+        "native_solver_cuda_event_seconds": 128.83308306884766,
+        "response_other_seconds": 0.007444799586664885,
+        "unallocated_episode_seconds": 0.6888863997883163
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 3,
+      "repeat": 2,
+      "seed": 110050,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "physical_candidate_target_blocks": 441,
+      "factual_mse": 0.07819547636123995,
+      "sampled_candidate_indices": [
+        0,
+        1,
+        0,
+        7,
+        0,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0,
+        2,
+        0,
+        7
+      ],
+      "sampled_log_probability_sum": -43.87602877616882,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 96.15036120003788,
+        "planner_seconds": 94.20154390000971,
+        "candidate_seconds": 1.942676999955438,
+        "probe_seconds": 3.071793899871409,
+        "issue_seconds": 0.3312321997946128,
+        "submit_seconds": 4.572305700043216,
+        "episode_seconds": 104.76564160000999,
+        "native_solver_wall_seconds": 93.67840242385864,
+        "native_solver_cuda_event_seconds": 93.70153842163086,
+        "response_other_seconds": 0.0061403000727295876,
+        "unallocated_episode_seconds": 0.6399486002628691
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 3,
+      "repeat": 3,
+      "seed": 110051,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "physical_candidate_target_blocks": 487,
+      "factual_mse": 0.22198157168791763,
+      "sampled_candidate_indices": [
+        5,
+        6,
+        2,
+        1,
+        5,
+        0,
+        4,
+        6,
+        1,
+        4,
+        5,
+        2,
+        0,
+        4,
+        0,
+        1,
+        2,
+        4,
+        6,
+        1,
+        0,
+        5
+      ],
+      "sampled_log_probability_sum": -46.92163968086243,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 116.542457500007,
+        "planner_seconds": 114.54894979996607,
+        "candidate_seconds": 1.9868837000103667,
+        "probe_seconds": 3.49581389996456,
+        "issue_seconds": 0.34301070001674816,
+        "submit_seconds": 4.9309172999928705,
+        "episode_seconds": 126.01095169998007,
+        "native_solver_wall_seconds": 114.01572227478027,
+        "native_solver_cuda_event_seconds": 114.03790203857422,
+        "response_other_seconds": 0.006624000030569732,
+        "unallocated_episode_seconds": 0.6987522999988869
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 7,
+      "repeat": 0,
+      "seed": 110112,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "physical_candidate_target_blocks": 476,
+      "factual_mse": 0.11093366774730384,
+      "sampled_candidate_indices": [
+        1,
+        4,
+        5,
+        0,
+        1,
+        5,
+        5,
+        5,
+        1,
+        0,
+        1,
+        5,
+        0,
+        3,
+        6,
+        5,
+        6,
+        4,
+        0,
+        4,
+        5,
+        1
+      ],
+      "sampled_log_probability_sum": -46.63176715373993,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 119.90259469999,
+        "planner_seconds": 117.85052190010902,
+        "candidate_seconds": 2.046016199979931,
+        "probe_seconds": 3.489873999962583,
+        "issue_seconds": 0.3545085998484865,
+        "submit_seconds": 4.848201799963135,
+        "episode_seconds": 129.29242159996647,
+        "native_solver_wall_seconds": 117.29856324195862,
+        "native_solver_cuda_event_seconds": 117.31850067138672,
+        "response_other_seconds": 0.00605659990105778,
+        "unallocated_episode_seconds": 0.6972425002022646
+      },
+      "leave_one_out_cost": 0.6666666666666666,
+      "signed_advantage": 0.33333333333333337
+    },
+    {
+      "source": 7,
+      "repeat": 1,
+      "seed": 110113,
+      "cost": 0.0,
+      "first_hit_raw": 182,
+      "raw_steps": 182,
+      "decisions": 19,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          182,
+          4
+        ]
+      ],
+      "completed_receipts": 36,
+      "terminal_partial_blocks": 1,
+      "probe_counts": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "physical_candidate_target_blocks": 396,
+      "factual_mse": 0.08749526470071739,
+      "sampled_candidate_indices": [
+        0,
+        1,
+        0,
+        5,
+        2,
+        7,
+        0,
+        2,
+        5,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        6,
+        0,
+        7
+      ],
+      "sampled_log_probability_sum": -33.15797758102417,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 99.06481770001119,
+        "planner_seconds": 97.0774104000302,
+        "candidate_seconds": 1.982492299983278,
+        "probe_seconds": 2.9067850001738407,
+        "issue_seconds": 0.3003163999528624,
+        "submit_seconds": 3.965792900067754,
+        "episode_seconds": 106.83967630000552,
+        "native_solver_wall_seconds": 96.62172436714172,
+        "native_solver_cuda_event_seconds": 96.64089807128906,
+        "response_other_seconds": 0.0049149999977089465,
+        "unallocated_episode_seconds": 0.6019642997998744
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": -1.0
+    },
+    {
+      "source": 7,
+      "repeat": 2,
+      "seed": 110114,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "physical_candidate_target_blocks": 476,
+      "factual_mse": 0.0933510671214511,
+      "sampled_candidate_indices": [
+        0,
+        4,
+        5,
+        3,
+        7,
+        1,
+        7,
+        2,
+        6,
+        4,
+        0,
+        7,
+        1,
+        0,
+        5,
+        3,
+        6,
+        2,
+        7,
+        0,
+        1,
+        0
+      ],
+      "sampled_log_probability_sum": -43.706698536872864,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 125.57513840001775,
+        "planner_seconds": 123.61980789981317,
+        "candidate_seconds": 1.9488740999950096,
+        "probe_seconds": 3.3075554000097327,
+        "issue_seconds": 0.34488329984014854,
+        "submit_seconds": 4.61174070026027,
+        "episode_seconds": 134.5069900000235,
+        "native_solver_wall_seconds": 123.10971117019653,
+        "native_solver_cuda_event_seconds": 123.13210723876954,
+        "response_other_seconds": 0.006456400209572166,
+        "unallocated_episode_seconds": 0.6676721998956054
+      },
+      "leave_one_out_cost": 0.6666666666666666,
+      "signed_advantage": 0.33333333333333337
+    },
+    {
+      "source": 7,
+      "repeat": 3,
+      "seed": 110115,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "physical_candidate_target_blocks": 403,
+      "factual_mse": 0.18973816527674595,
+      "sampled_candidate_indices": [
+        1,
+        6,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        6,
+        0,
+        5,
+        3,
+        2,
+        2,
+        3,
+        0,
+        6,
+        2,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sampled_log_probability_sum": -39.01294231414795,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 100.16420090006432,
+        "planner_seconds": 98.12694680009736,
+        "candidate_seconds": 2.031480100005865,
+        "probe_seconds": 2.940954400051851,
+        "issue_seconds": 0.33860379992984235,
+        "submit_seconds": 4.706737699743826,
+        "episode_seconds": 108.8185153999948,
+        "native_solver_wall_seconds": 97.588308095932,
+        "native_solver_cuda_event_seconds": 97.61669079589844,
+        "response_other_seconds": 0.005773999961093068,
+        "unallocated_episode_seconds": 0.6680186002049595
+      },
+      "leave_one_out_cost": 0.6666666666666666,
+      "signed_advantage": 0.33333333333333337
+    },
+    {
+      "source": 8,
+      "repeat": 0,
+      "seed": 110128,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "physical_candidate_target_blocks": 404,
+      "factual_mse": 0.17547147503743568,
+      "sampled_candidate_indices": [
+        7,
+        3,
+        1,
+        6,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        7,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        5,
+        0,
+        3
+      ],
+      "sampled_log_probability_sum": -37.72733199596405,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 122.80240019998746,
+        "planner_seconds": 120.72560809995048,
+        "candidate_seconds": 2.0697939999517985,
+        "probe_seconds": 3.304757200065069,
+        "issue_seconds": 0.35567810002248734,
+        "submit_seconds": 5.004385100095533,
+        "episode_seconds": 132.1524853000301,
+        "native_solver_wall_seconds": 120.20617032051086,
+        "native_solver_cuda_event_seconds": 120.22924545288086,
+        "response_other_seconds": 0.006998100085183978,
+        "unallocated_episode_seconds": 0.6852646998595446
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 8,
+      "repeat": 1,
+      "seed": 110129,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "physical_candidate_target_blocks": 448,
+      "factual_mse": 0.14912561149824233,
+      "sampled_candidate_indices": [
+        0,
+        7,
+        1,
+        0,
+        7,
+        4,
+        6,
+        2,
+        0,
+        7,
+        5,
+        7,
+        0,
+        7,
+        0,
+        4,
+        1,
+        7,
+        2,
+        4,
+        3,
+        4
+      ],
+      "sampled_log_probability_sum": -44.77933871746063,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 110.66764599992894,
+        "planner_seconds": 108.68216779991053,
+        "candidate_seconds": 1.9799545999267139,
+        "probe_seconds": 3.214683199999854,
+        "issue_seconds": 0.33977230021264404,
+        "submit_seconds": 4.730998400016688,
+        "episode_seconds": 119.62074440001743,
+        "native_solver_wall_seconds": 108.18490695953369,
+        "native_solver_cuda_event_seconds": 108.2096735534668,
+        "response_other_seconds": 0.00552360009169206,
+        "unallocated_episode_seconds": 0.667644499859307
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 8,
+      "repeat": 2,
+      "seed": 110130,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "physical_candidate_target_blocks": 500,
+      "factual_mse": 0.0992340536987675,
+      "sampled_candidate_indices": [
+        7,
+        2,
+        5,
+        7,
+        3,
+        6,
+        5,
+        6,
+        5,
+        3,
+        6,
+        6,
+        0,
+        2,
+        0,
+        7,
+        0,
+        7,
+        5,
+        2,
+        3,
+        2
+      ],
+      "sampled_log_probability_sum": -46.50009322166443,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 118.99781429994619,
+        "planner_seconds": 116.91900250001345,
+        "candidate_seconds": 2.0731224999180995,
+        "probe_seconds": 3.5637181001366116,
+        "issue_seconds": 0.35440199996810406,
+        "submit_seconds": 4.8425027001067065,
+        "episode_seconds": 128.45231249998324,
+        "native_solver_wall_seconds": 116.39504027366638,
+        "native_solver_cuda_event_seconds": 116.41784558105469,
+        "response_other_seconds": 0.005689300014637411,
+        "unallocated_episode_seconds": 0.6938753998256288
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 8,
+      "repeat": 3,
+      "seed": 110131,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "physical_candidate_target_blocks": 430,
+      "factual_mse": 0.14133067249453493,
+      "sampled_candidate_indices": [
+        7,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        7,
+        2,
+        0,
+        3,
+        2,
+        4,
+        2,
+        1,
+        2,
+        2,
+        7,
+        1,
+        2,
+        5,
+        6
+      ],
+      "sampled_log_probability_sum": -44.62108623981476,
+      "maximum_probability_error": 5.960464477539063e-08,
+      "seconds": {
+        "response_seconds": 104.92452639999101,
+        "planner_seconds": 102.9048530998407,
+        "candidate_seconds": 2.014061399793718,
+        "probe_seconds": 3.069702100066934,
+        "issue_seconds": 0.34934369986876845,
+        "submit_seconds": 4.729321899998467,
+        "episode_seconds": 113.733612800017,
+        "native_solver_wall_seconds": 102.39468312263489,
+        "native_solver_cuda_event_seconds": 102.41877258300781,
+        "response_other_seconds": 0.005611900356598198,
+        "unallocated_episode_seconds": 0.6607187000918202
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": 0.0
+    },
+    {
+      "source": 11,
+      "repeat": 0,
+      "seed": 110176,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "physical_candidate_target_blocks": 451,
+      "factual_mse": 0.13114211808091827,
+      "sampled_candidate_indices": [
+        4,
+        0,
+        3,
+        5,
+        3,
+        0,
+        2,
+        2,
+        6,
+        0,
+        7,
+        1,
+        1,
+        4,
+        0,
+        0,
+        2,
+        5,
+        0,
+        7,
+        5,
+        7
+      ],
+      "sampled_log_probability_sum": -44.135743618011475,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 104.55296850000741,
+        "planner_seconds": 102.52127800008748,
+        "candidate_seconds": 2.0257354999776,
+        "probe_seconds": 3.1883837999776006,
+        "issue_seconds": 0.34785929979989305,
+        "submit_seconds": 4.901443000184372,
+        "episode_seconds": 113.66487949999282,
+        "native_solver_wall_seconds": 101.99423050880432,
+        "native_solver_cuda_event_seconds": 102.01695706176758,
+        "response_other_seconds": 0.005954999942332506,
+        "unallocated_episode_seconds": 0.6742249000235461
+      },
+      "leave_one_out_cost": 0.6666666666666666,
+      "signed_advantage": 0.33333333333333337
+    },
+    {
+      "source": 11,
+      "repeat": 1,
+      "seed": 110177,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "physical_candidate_target_blocks": 484,
+      "factual_mse": 0.14539880853235013,
+      "sampled_candidate_indices": [
+        1,
+        0,
+        1,
+        1,
+        5,
+        2,
+        0,
+        4,
+        6,
+        2,
+        3,
+        1,
+        5,
+        2,
+        2,
+        1,
+        1,
+        1,
+        5,
+        7,
+        0,
+        6
+      ],
+      "sampled_log_probability_sum": -47.40327453613281,
+      "maximum_probability_error": 5.960464477539063e-08,
+      "seconds": {
+        "response_seconds": 133.24789130006684,
+        "planner_seconds": 131.1432106003631,
+        "candidate_seconds": 2.0984524001250975,
+        "probe_seconds": 3.7191409999504685,
+        "issue_seconds": 0.35024650004925206,
+        "submit_seconds": 4.915801699855365,
+        "episode_seconds": 142.95360950002214,
+        "native_solver_wall_seconds": 130.62866926193237,
+        "native_solver_cuda_event_seconds": 130.65615118408203,
+        "response_other_seconds": 0.006228299578651786,
+        "unallocated_episode_seconds": 0.720529000100214
+      },
+      "leave_one_out_cost": 0.6666666666666666,
+      "signed_advantage": 0.33333333333333337
+    },
+    {
+      "source": 11,
+      "repeat": 2,
+      "seed": 110178,
+      "cost": 1.0,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          190,
+          4
+        ],
+        [
+          190,
+          200,
+          3
+        ],
+        [
+          200,
+          205,
+          1
+        ],
+        [
+          205,
+          210,
+          1
+        ]
+      ],
+      "completed_receipts": 42,
+      "terminal_partial_blocks": 0,
+      "probe_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "physical_candidate_target_blocks": 497,
+      "factual_mse": 0.1571564785027433,
+      "sampled_candidate_indices": [
+        2,
+        6,
+        6,
+        5,
+        2,
+        6,
+        1,
+        0,
+        1,
+        2,
+        4,
+        7,
+        5,
+        2,
+        5,
+        1,
+        0,
+        0,
+        5,
+        2,
+        4,
+        1
+      ],
+      "sampled_log_probability_sum": -47.40569257736206,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 121.67258760001278,
+        "planner_seconds": 119.72693469986552,
+        "candidate_seconds": 1.9400550000136718,
+        "probe_seconds": 3.407380999997258,
+        "issue_seconds": 0.33427429996663705,
+        "submit_seconds": 4.481436499860138,
+        "episode_seconds": 130.54105820000404,
+        "native_solver_wall_seconds": 119.23164796829224,
+        "native_solver_cuda_event_seconds": 119.25100527954102,
+        "response_other_seconds": 0.005597900133579969,
+        "unallocated_episode_seconds": 0.6453788001672365
+      },
+      "leave_one_out_cost": 0.6666666666666666,
+      "signed_advantage": 0.33333333333333337
+    },
+    {
+      "source": 11,
+      "repeat": 3,
+      "seed": 110179,
+      "cost": 0.0,
+      "first_hit_raw": 183,
+      "raw_steps": 183,
+      "decisions": 19,
+      "raw_decision_spans_and_horizons": [
+        [
+          0,
+          10,
+          23
+        ],
+        [
+          10,
+          20,
+          22
+        ],
+        [
+          20,
+          30,
+          21
+        ],
+        [
+          30,
+          40,
+          20
+        ],
+        [
+          40,
+          50,
+          19
+        ],
+        [
+          50,
+          60,
+          18
+        ],
+        [
+          60,
+          70,
+          17
+        ],
+        [
+          70,
+          80,
+          16
+        ],
+        [
+          80,
+          90,
+          15
+        ],
+        [
+          90,
+          100,
+          14
+        ],
+        [
+          100,
+          110,
+          12
+        ],
+        [
+          110,
+          120,
+          11
+        ],
+        [
+          120,
+          130,
+          10
+        ],
+        [
+          130,
+          140,
+          9
+        ],
+        [
+          140,
+          150,
+          8
+        ],
+        [
+          150,
+          160,
+          7
+        ],
+        [
+          160,
+          170,
+          6
+        ],
+        [
+          170,
+          180,
+          5
+        ],
+        [
+          180,
+          183,
+          4
+        ]
+      ],
+      "completed_receipts": 36,
+      "terminal_partial_blocks": 1,
+      "probe_counts": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "physical_candidate_target_blocks": 398,
+      "factual_mse": 0.06635489270815419,
+      "sampled_candidate_indices": [
+        3,
+        0,
+        2,
+        0,
+        6,
+        4,
+        0,
+        2,
+        0,
+        2,
+        7,
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        4,
+        0
+      ],
+      "sampled_log_probability_sum": -33.26323688030243,
+      "maximum_probability_error": 2.9802322387695312e-08,
+      "seconds": {
+        "response_seconds": 85.34965590003412,
+        "planner_seconds": 83.5084979000967,
+        "candidate_seconds": 1.8351002998533659,
+        "probe_seconds": 2.658552600129042,
+        "issue_seconds": 0.2794859000132419,
+        "submit_seconds": 3.8044667000649497,
+        "episode_seconds": 92.64593749999767,
+        "native_solver_wall_seconds": 83.08178162574768,
+        "native_solver_cuda_event_seconds": 83.10399401855469,
+        "response_other_seconds": 0.006057700084056705,
+        "unallocated_episode_seconds": 0.5537763997563161
+      },
+      "leave_one_out_cost": 1.0,
+      "signed_advantage": -1.0
+    }
+  ]
+}

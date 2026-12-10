@@ -1,0 +1,55 @@
+{
+  "models": {
+    "initial": {
+      "surrogate": -0.9587843649917179,
+      "receipt_mse": 0.13340125425230623,
+      "probe_mse": 0.5549734869191941,
+      "receipt_count": 996,
+      "probe_block_count": 10907,
+      "episode_count": 24,
+      "decision_count": 522,
+      "seconds": 277.0581328999833
+    },
+    "joint": {
+      "surrogate": -0.9760517891910346,
+      "receipt_mse": 0.13346314194133452,
+      "probe_mse": 0.5530257824307304,
+      "receipt_count": 996,
+      "probe_block_count": 10907,
+      "episode_count": 24,
+      "decision_count": 522,
+      "seconds": 201.43838539998978
+    },
+    "physical": {
+      "surrogate": -0.9620763990614142,
+      "receipt_mse": 0.13293743381804102,
+      "probe_mse": 0.5449506272482011,
+      "receipt_count": 996,
+      "probe_block_count": 10907,
+      "episode_count": 24,
+      "decision_count": 522,
+      "seconds": 200.4677295999718
+    }
+  },
+  "comparisons": {
+    "joint_vs_initial": {
+      "rms_centered_score_change": 6.002061230479463,
+      "changed_hard_choices": 6,
+      "decisions": 522,
+      "mean_archived_choice_probability_change": 6.551904268420062e-05
+    },
+    "physical_vs_initial": {
+      "rms_centered_score_change": 6.350310018668773,
+      "changed_hard_choices": 15,
+      "decisions": 522,
+      "mean_archived_choice_probability_change": 1.9088765727605856e-05
+    },
+    "joint_vs_physical": {
+      "rms_centered_score_change": 5.834705425618073,
+      "changed_hard_choices": 13,
+      "decisions": 522,
+      "mean_archived_choice_probability_change": 4.6430276956594764e-05
+    }
+  },
+  "scope": "Same recorded behavior batch; no performance estimate for the new policies."
+}

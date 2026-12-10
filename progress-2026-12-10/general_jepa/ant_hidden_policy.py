@@ -11,12 +11,13 @@ def preparation_goal(state, goal, timing):
 
 
 class AntHiddenPolicy:
-    def __init__(self, model, timing="early"):
+    def __init__(self, model, timing="early", *, checkpoint_forecast=False):
         if timing not in {"early", "late"}:
             raise ValueError("Expected early or late activity-goal access")
         self.model = model
         self.level = model.host.model.level
         self.timing = timing
+        self.checkpoint_forecast = checkpoint_forecast
         self.public = None
         self.goal = None
         self.pending = None
@@ -49,7 +50,8 @@ class AntHiddenPolicy:
     def rollout(self, info_dict, action_candidates):
         if self.public is None or self.pending is not None:
             raise RuntimeError("Planning needs a committed public root")
-        predicted = self.model.rollout(self.public, action_candidates, self.goal)
+        forecast_options = {"checkpoint_forecast": True} if self.checkpoint_forecast else {}
+        predicted = self.model.rollout(self.public, action_candidates, self.goal, **forecast_options)
         root = self.public.anchor[:, None, None].expand(-1, predicted.shape[1], 1, -1)
         return dict(info_dict, predicted_embed_0=torch.cat((root, predicted), dim=2),
                     goal_embed_0=self.goal[:, None, None])

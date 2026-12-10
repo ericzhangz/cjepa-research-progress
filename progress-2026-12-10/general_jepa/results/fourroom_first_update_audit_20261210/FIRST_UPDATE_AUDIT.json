@@ -1,0 +1,180 @@
+{
+  "status": "matched_full_batch",
+  "archived_update": "../fourroom_full_activity_20261210/incremental_task_early/round_1/checkpoint.pt",
+  "original_batch": 24,
+  "replayed_activity_episodes": 8,
+  "omitted_zero_activity_episodes": 16,
+  "activity_loss": -0.9587843474000692,
+  "observed_checks": {
+    "activity": {
+      "recovered": 0.5516313184644811,
+      "recorded": 0.5516313195800947,
+      "absolute_error": 1.1156136014989215e-09
+    },
+    "grounding": {
+      "recovered": 0.3034134701474,
+      "recorded": 0.3034134509658007,
+      "absolute_error": 1.9181599308915054e-08
+    },
+    "combined": {
+      "recovered": 0.5571133133144685,
+      "recorded": 0.557113307050449,
+      "absolute_error": 6.264019414281563e-09
+    }
+  },
+  "first_step_replay": {
+    "max_abs": 1.862645149230957e-09,
+    "unequal": 3947,
+    "by_parameter": {
+      "roles": {
+        "max_abs": 1.862645149230957e-09,
+        "unequal": 8
+      },
+      "host.model.predictor.predictor.transformer.layers.0.attn.to_qkv.down": {
+        "max_abs": 0.0,
+        "unequal": 0
+      },
+      "host.model.predictor.predictor.transformer.layers.0.attn.to_qkv.up": {
+        "max_abs": 8.731149137020111e-11,
+        "unequal": 598
+      },
+      "host.model.predictor.predictor.transformer.layers.0.adaLN_modulation.1.down": {
+        "max_abs": 0.0,
+        "unequal": 0
+      },
+      "host.model.predictor.predictor.transformer.layers.0.adaLN_modulation.1.up": {
+        "max_abs": 8.731149137020111e-11,
+        "unequal": 408
+      },
+      "host.model.predictor.predictor.transformer.layers.1.attn.to_qkv.down": {
+        "max_abs": 0.0,
+        "unequal": 0
+      },
+      "host.model.predictor.predictor.transformer.layers.1.attn.to_qkv.up": {
+        "max_abs": 8.731149137020111e-11,
+        "unequal": 560
+      },
+      "host.model.predictor.predictor.transformer.layers.1.adaLN_modulation.1.down": {
+        "max_abs": 0.0,
+        "unequal": 0
+      },
+      "host.model.predictor.predictor.transformer.layers.1.adaLN_modulation.1.up": {
+        "max_abs": 8.731149137020111e-11,
+        "unequal": 448
+      },
+      "host.model.predictor.predictor.transformer.layers.2.attn.to_qkv.down": {
+        "max_abs": 0.0,
+        "unequal": 0
+      },
+      "host.model.predictor.predictor.transformer.layers.2.attn.to_qkv.up": {
+        "max_abs": 8.731149137020111e-11,
+        "unequal": 541
+      },
+      "host.model.predictor.predictor.transformer.layers.2.adaLN_modulation.1.down": {
+        "max_abs": 0.0,
+        "unequal": 0
+      },
+      "host.model.predictor.predictor.transformer.layers.2.adaLN_modulation.1.up": {
+        "max_abs": 8.731149137020111e-11,
+        "unequal": 390
+      },
+      "host.model.predictor.predictor.transformer.layers.3.attn.to_qkv.down": {
+        "max_abs": 0.0,
+        "unequal": 0
+      },
+      "host.model.predictor.predictor.transformer.layers.3.attn.to_qkv.up": {
+        "max_abs": 8.731149137020111e-11,
+        "unequal": 532
+      },
+      "host.model.predictor.predictor.transformer.layers.3.adaLN_modulation.1.down": {
+        "max_abs": 0.0,
+        "unequal": 0
+      },
+      "host.model.predictor.predictor.transformer.layers.3.adaLN_modulation.1.up": {
+        "max_abs": 8.731149137020111e-11,
+        "unequal": 462
+      }
+    },
+    "max_absolute_moment_error": {
+      "exp_avg": 0.0,
+      "exp_avg_sq": 4.547473508864641e-13,
+      "step": 0.0
+    }
+  },
+  "activity_vs_grounding": {
+    "dot": 0.025787675086944427,
+    "cosine": 0.15407366633961944
+  },
+  "activity_vs_weighted_grounding": {
+    "dot": 0.0025787675076666713,
+    "cosine": 0.15407366562020935
+  },
+  "optimizer_update_arms_l2_distance": 0.08179942237082716,
+  "physical_update_preclip_norm": 0.03034134767949581,
+  "nonzero_source_activity": {
+    "11": {
+      "norm": 0.29311204712949274,
+      "activity_loss": -0.543819441460073,
+      "grounding": {
+        "dot": -0.00848568416914977,
+        "cosine": -0.09541536971521343
+      },
+      "combined": {
+        "dot": 0.07843389505486201,
+        "cosine": 0.4803154728757043
+      }
+    },
+    "7": {
+      "norm": 0.4812970566394463,
+      "activity_loss": -0.41496490593999624,
+      "grounding": {
+        "dot": 0.034273359262396066,
+        "cosine": 0.2346975791996489
+      },
+      "combined": {
+        "dot": 0.2284419838782468,
+        "cosine": 0.8519599520259031
+      }
+    }
+  },
+  "seconds": 763.4665433000191,
+  "rounding": "FP32 first moment inversion and subtractive recovery are numerical. Combined replay was checked against every archived parameter and optimizer moment. The paired grounding gradient inherits first-moment and replay rounding.",
+  "fit_by_source": {
+    "0": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "1": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "3": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "7": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "8": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "11": [
+      false,
+      false,
+      false,
+      true
+    ]
+  }
+}

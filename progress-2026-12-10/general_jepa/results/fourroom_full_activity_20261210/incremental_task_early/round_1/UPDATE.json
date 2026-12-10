@@ -1,0 +1,153 @@
+{
+  "condition": "incremental_task_early",
+  "round": 1,
+  "committed_updates": 1,
+  "fit_by_source": {
+    "0": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "1": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "3": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "7": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "8": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "11": [
+      false,
+      false,
+      false,
+      true
+    ]
+  },
+  "optimization_seconds": 3200.419166399981,
+  "gradient_preclip_l2": 0.5571132898330688,
+  "activity_gradient_applied": true,
+  "rollout_directory": "general_jepa/results/fourroom_full_activity_20261210/incremental_task_early/round_1",
+  "metrics": {
+    "activity_loss": -0.9587843474000692,
+    "grounding_loss": 0.5196978510632071,
+    "total_loss": -0.9068145622937486,
+    "activity_grad_norm": 0.5516313195800947,
+    "grounding_grad_norm": 0.3034134509658007,
+    "combined_grad_norm": 0.557113307050449,
+    "activity_credit_nonzero": true,
+    "signed_advantages": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.33333333333333337,
+      -1.0,
+      0.33333333333333337,
+      0.33333333333333337,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.33333333333333337,
+      0.33333333333333337,
+      0.33333333333333337,
+      -1.0
+    ],
+    "episodes": 24,
+    "decisions": 522,
+    "factual_receipts": 996,
+    "candidate_target_blocks": 10907,
+    "factual_mse": 0.13340125425230623,
+    "candidate_mse": 0.5549734915164626,
+    "parameter_activity_grad_norm": {
+      "roles": 0.0889597262034325,
+      "host.model.predictor.predictor.transformer.layers.0.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.0.attn.to_qkv.up": 0.09382052721798605,
+      "host.model.predictor.predictor.transformer.layers.0.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.0.adaLN_modulation.1.up": 0.311854837972963,
+      "host.model.predictor.predictor.transformer.layers.1.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.1.attn.to_qkv.up": 0.06736399990293801,
+      "host.model.predictor.predictor.transformer.layers.1.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.1.adaLN_modulation.1.up": 0.2695106331600922,
+      "host.model.predictor.predictor.transformer.layers.2.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.2.attn.to_qkv.up": 0.050058943208127094,
+      "host.model.predictor.predictor.transformer.layers.2.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.2.adaLN_modulation.1.up": 0.23723537276956455,
+      "host.model.predictor.predictor.transformer.layers.3.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.3.attn.to_qkv.up": 0.05946337964271148,
+      "host.model.predictor.predictor.transformer.layers.3.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.3.adaLN_modulation.1.up": 0.22545785700401794
+    },
+    "parameter_grounding_grad_norm": {
+      "roles": 0.0223049910477489,
+      "host.model.predictor.predictor.transformer.layers.0.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.0.attn.to_qkv.up": 0.07263149998279833,
+      "host.model.predictor.predictor.transformer.layers.0.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.0.adaLN_modulation.1.up": 0.15325246429736014,
+      "host.model.predictor.predictor.transformer.layers.1.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.1.attn.to_qkv.up": 0.031204568779933318,
+      "host.model.predictor.predictor.transformer.layers.1.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.1.adaLN_modulation.1.up": 0.15058151378226156,
+      "host.model.predictor.predictor.transformer.layers.2.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.2.attn.to_qkv.up": 0.022455628824303416,
+      "host.model.predictor.predictor.transformer.layers.2.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.2.adaLN_modulation.1.up": 0.12769997927726898,
+      "host.model.predictor.predictor.transformer.layers.3.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.3.attn.to_qkv.up": 0.036520604164927334,
+      "host.model.predictor.predictor.transformer.layers.3.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.3.adaLN_modulation.1.up": 0.14493703836766902
+    },
+    "parameter_combined_grad_norm": {
+      "roles": 0.08921507307567055,
+      "host.model.predictor.predictor.transformer.layers.0.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.0.attn.to_qkv.up": 0.09533253589875862,
+      "host.model.predictor.predictor.transformer.layers.0.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.0.adaLN_modulation.1.up": 0.31670918124289443,
+      "host.model.predictor.predictor.transformer.layers.1.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.1.attn.to_qkv.up": 0.06840064004429547,
+      "host.model.predictor.predictor.transformer.layers.1.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.1.adaLN_modulation.1.up": 0.2706335937493461,
+      "host.model.predictor.predictor.transformer.layers.2.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.2.attn.to_qkv.up": 0.050505034539294606,
+      "host.model.predictor.predictor.transformer.layers.2.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.2.adaLN_modulation.1.up": 0.239660768291847,
+      "host.model.predictor.predictor.transformer.layers.3.attn.to_qkv.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.3.attn.to_qkv.up": 0.06018478073229421,
+      "host.model.predictor.predictor.transformer.layers.3.adaLN_modulation.1.down": 0.0,
+      "host.model.predictor.predictor.transformer.layers.3.adaLN_modulation.1.up": 0.2269173195601309
+    },
+    "source_failures": {
+      "0": 4,
+      "1": 4,
+      "3": 4,
+      "7": 3,
+      "8": 4,
+      "11": 3
+    }
+  }
+}

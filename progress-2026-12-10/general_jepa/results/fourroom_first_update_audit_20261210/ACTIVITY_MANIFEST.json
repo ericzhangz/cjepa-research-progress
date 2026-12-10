@@ -1,0 +1,31 @@
+{
+  "schema": "fourroom_full_activity_public_receipts_v1",
+  "run_status": "complete",
+  "episode_summary": "EPISODE_SUMMARY.json",
+  "recorded_activities": 4,
+  "groups": {
+    "closed_loop/joint": {
+      "recorded": 2,
+      "successes": 0,
+      "details": [
+        "activity_details/closed_loop/joint/source25.jsonl",
+        "activity_details/closed_loop/joint/source30.jsonl"
+      ],
+      "expected": 2
+    },
+    "closed_loop/physical": {
+      "recorded": 2,
+      "successes": 0,
+      "details": [
+        "activity_details/closed_loop/physical/source25.jsonl",
+        "activity_details/closed_loop/physical/source30.jsonl"
+      ],
+      "expected": 2
+    }
+  },
+  "paired_physical_data": "Reconstruct the original first-step combined gradient from the saved AdamW first moment if combined clipping was inactive. Replay the complete activity component, subtract it to recover the weighted grounding component, verify both archived norms and the replayed update, and use the same initialized model and AdamW state for the physical-only step.",
+  "round_scope": "Training round identifies the batch collected before that update. Evaluation round identifies the sampling seed schedule.",
+  "data_scope": "Snapshot of committed activity receipts. Each local_receipt_ref is relative to the original run, where complete archives, candidate tensors, RNG state and raw latents live.",
+  "probe_scope": "True probe scores summarize physically executed fixed candidates over the local planning horizon. Complete activity outcomes come from the actual policy trajectory.",
+  "score_scope": "In direct_native evaluation, native scores and rank-zero index belong to the native optimizer using cJEPA as its prediction model."
+}
