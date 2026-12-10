@@ -1,0 +1,351 @@
+{
+  "status": "PASSED",
+  "roots": 3,
+  "leaves": 12,
+  "source_split": {
+    "fit": [
+      50,
+      51
+    ],
+    "dev": [
+      62
+    ]
+  },
+  "by_source": [
+    {
+      "source": 50,
+      "split": "fit",
+      "goal_id": 10,
+      "success_by_first_second": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "successes": 0,
+      "prefix_hit": false,
+      "mixed_terminal": false
+    },
+    {
+      "source": 51,
+      "split": "fit",
+      "goal_id": 11,
+      "success_by_first_second": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "successes": 0,
+      "prefix_hit": false,
+      "mixed_terminal": false
+    },
+    {
+      "source": 62,
+      "split": "dev",
+      "goal_id": 22,
+      "success_by_first_second": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "successes": 0,
+      "prefix_hit": false,
+      "mixed_terminal": false
+    }
+  ],
+  "mixed_roots": 0,
+  "observed_candidate_blocks_per_root": 72,
+  "seconds": 51.13582409999799,
+  "gpu_used": false,
+  "optimizer_steps": 0,
+  "exact_snapshot_restores": true,
+  "repeat_checks": [
+    {
+      "prefix_max_xy_error": 3.6905523389740094e-15,
+      "prefix_max_rgb_mae": 0.24698893229166666,
+      "full300_control_repeat_xy_exact": true,
+      "full300_control_repeat_proprio_exact": true,
+      "repeat_rgb_max_ulp": 0,
+      "repeat_rgb_different": 0,
+      "native_solver_records": [
+        [
+          {
+            "level": 1,
+            "horizon": 18,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.46327948570251465,
+            "wall_clock_per_env": [
+              0.37258481979370117
+            ]
+          },
+          {
+            "level": 1,
+            "horizon": 18,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.3087334632873535,
+            "wall_clock_per_env": [
+              0.24410152435302734
+            ]
+          }
+        ],
+        [
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.31458163261413574,
+            "wall_clock_per_env": [
+              0.2683725357055664
+            ]
+          },
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.2928445339202881,
+            "wall_clock_per_env": [
+              0.23678278923034668
+            ]
+          }
+        ],
+        [
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.31314921379089355,
+            "wall_clock_per_env": [
+              0.25364017486572266
+            ]
+          },
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.3229703903198242,
+            "wall_clock_per_env": [
+              0.26920652389526367
+            ]
+          }
+        ]
+      ],
+      "source": 50,
+      "split": "fit",
+      "raw_file": "general_jepa/results/ant_incremental_20261210/real_tree/raw/source50.npz"
+    },
+    {
+      "prefix_max_xy_error": 7.478157701545434e-15,
+      "prefix_max_rgb_mae": 0.22412109375,
+      "full300_control_repeat_xy_exact": true,
+      "full300_control_repeat_proprio_exact": true,
+      "repeat_rgb_max_ulp": 0,
+      "repeat_rgb_different": 0,
+      "native_solver_records": [
+        [
+          {
+            "level": 1,
+            "horizon": 18,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.26602983474731445,
+            "wall_clock_per_env": [
+              0.21848583221435547
+            ]
+          },
+          {
+            "level": 1,
+            "horizon": 18,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.2644388675689697,
+            "wall_clock_per_env": [
+              0.21460938453674316
+            ]
+          }
+        ],
+        [
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.2550065517425537,
+            "wall_clock_per_env": [
+              0.21147894859313965
+            ]
+          },
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.238114595413208,
+            "wall_clock_per_env": [
+              0.19376420974731445
+            ]
+          }
+        ],
+        [
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.2935171127319336,
+            "wall_clock_per_env": [
+              0.24761676788330078
+            ]
+          },
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.24363017082214355,
+            "wall_clock_per_env": [
+              0.19861197471618652
+            ]
+          }
+        ]
+      ],
+      "source": 51,
+      "split": "fit",
+      "raw_file": "general_jepa/results/ant_incremental_20261210/real_tree/raw/source51.npz"
+    },
+    {
+      "prefix_max_xy_error": 9.057678187205881e-15,
+      "prefix_max_rgb_mae": 0.2556966145833333,
+      "full300_control_repeat_xy_exact": true,
+      "full300_control_repeat_proprio_exact": true,
+      "repeat_rgb_max_ulp": 0,
+      "repeat_rgb_different": 0,
+      "native_solver_records": [
+        [
+          {
+            "level": 1,
+            "horizon": 18,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.26191258430480957,
+            "wall_clock_per_env": [
+              0.21284699440002441
+            ]
+          },
+          {
+            "level": 1,
+            "horizon": 18,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.25824856758117676,
+            "wall_clock_per_env": [
+              0.21068716049194336
+            ]
+          }
+        ],
+        [
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.24484610557556152,
+            "wall_clock_per_env": [
+              0.1992027759552002
+            ]
+          },
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.25883054733276367,
+            "wall_clock_per_env": [
+              0.2135298252105713
+            ]
+          }
+        ],
+        [
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.250469446182251,
+            "wall_clock_per_env": [
+              0.2046506404876709
+            ]
+          },
+          {
+            "level": 1,
+            "horizon": 17,
+            "num_samples": 2,
+            "n_iters": [
+              1
+            ],
+            "wall_clock": 0.24632644653320312,
+            "wall_clock_per_env": [
+              0.2015986442565918
+            ]
+          }
+        ]
+      ],
+      "source": 62,
+      "split": "dev",
+      "raw_file": "general_jepa/results/ant_incremental_20261210/real_tree/raw/source62.npz"
+    }
+  ]
+}

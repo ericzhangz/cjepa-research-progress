@@ -1,0 +1,13 @@
+# Real AntMaze two-decision hybrid collection
+
+Collected 3 source-disjoint roots and 12 actual raw350 outcomes. Source split {'fit': [50, 52], 'dev': [64]} and goal rule same source fixed raw350 endpoint; hindsight goal were fixed before collection. Full384D goal facts and released adaptive-H23/last2 scoring are preserved. Candidate definition: candidate0 offline reference tape, candidate1 native seed42; both exact scheduled horizons. Search uses2 samples and1 iteration per native call.
+
+At raw50 choose a candidate and execute two5-control blocks, receiving actual RGB/proprio at raw55/60. At each actual raw60 root generate a new native adaptive-horizon menu and make the second choice. Finish that selected plan, then execute the same source frozen tape through raw350. Every leaf is a real physical trajectory. The final controller is an explicit offline frozen hybrid; this collection is not a full closed-loop or official50-task benchmark result.
+
+Mixed roots: 2/3. All assigned roots and leaves are retained, including constant outcome menus. Terminal costs use actual post-control success through raw350. No weights were updated. Snapshot restores include the complete MuJoCo integration state, and one full300-control path per root was independently repeated with exact XY and proprio.
+
+The reference control tapes exactly match their archived source tapes. Initial reconstruction uses archived qpos/qvel, which does not recover every original integration variable. Source50's full-source replay has maximum XY error 0.873950m and endpoint goal distance 0.819976m. Source52 and source64 maximum XY errors are 0.000125288m and 0.00000964306m; their endpoint distances are 0.000103761m and 0.00000855046m. All targets and success labels use the newly executed trajectories. Source50 remains included with its actual success and measured mismatch.
+
+An independent saved-array audit checked 1,230 post-control positions per source against the 1m goal rule, matched every full selected second plan to its actual command prefix, and checked the shared frozen suffix. All saved terminal labels matched the training packet. The trainer's strict tree-shape and target-mask validator also passed for all three roots. See `RAW_LABEL_AUDIT.json` and `SOURCE_*.json` for raw checks.
+
+Command: `runs/prbd_lewm_tension_20261130/benchmark_runtime/ant_preflight_venv/Scripts/python.exe -m general_jepa.ant_activity_tree_data --reference-coverage --output general_jepa/results/ant_incremental_20261210/reference_tree`. Runtime 46.83s, CPU only, model optimizer steps zero. A preflight metadata assertion failed before any candidate execution and was repaired without changing the frozen protocol or discarding acquired outcomes.

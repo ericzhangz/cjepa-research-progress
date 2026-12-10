@@ -1,0 +1,71 @@
+{
+  "schema": "ant_real_activity_tree_v1",
+  "task": "ant",
+  "source_split": {
+    "fit": [
+      50,
+      51
+    ],
+    "dev": [
+      62
+    ]
+  },
+  "source_file": "runs/prbd_lewm_tension_20261130/ant_activity/ant_activity_assignment.h5",
+  "goal_file": "runs/prbd_lewm_tension_20261130/ant_activity/ant_activity_extension.h5",
+  "goal_rule": "goal_id=10+source-50",
+  "raw_query": 50,
+  "raw_deadline": 350,
+  "stride_raw": 5,
+  "commit_raw": 10,
+  "horizon_blocks": 23,
+  "cost_last_n": 2,
+  "query_raw": 50,
+  "deadline_raw": 350,
+  "stride": 5,
+  "horizon": 23,
+  "decisions": 2,
+  "menu_size": 2,
+  "fit_sources": [
+    50,
+    51
+  ],
+  "dev_sources": [
+    62
+  ],
+  "actual_horizon_by_raw": {
+    "50": 18,
+    "60": 17
+  },
+  "native_history_frames": 1,
+  "decision_raw": [
+    50,
+    60
+  ],
+  "branching": [
+    2,
+    2
+  ],
+  "goal": "actual archived RGB and native27D proprio encoded jointly into384D",
+  "score": "released JEPA.criterion: squared error SUM over final2 blocks and384 coordinates",
+  "menus": "two independently seeded original GradientSolver selected adaptive-H23 plans at each actual node",
+  "candidate_definition": "two native planner calls using current actual RGB/proprio and declared full goal only",
+  "planner": {
+    "seeds": [
+      42,
+      43
+    ],
+    "samples_per_call": 2,
+    "action_gradient_iterations": 1,
+    "optimizer": "AdamW",
+    "learning_rate": 0.3,
+    "model_device": "cpu"
+  },
+  "command_semantics": "original inverse-normalized command passed to AntEnv.step; native XML actuator limits",
+  "post_second_policy": "finish selected second adaptive plan, then same source frozen tape to raw350",
+  "fixed_leaf_continuation": "finish selected second native plan, then source frozen tape to raw350",
+  "tape_information": "recorded future controls are an offline frozen controller, never an online perception input",
+  "success": "any real post-control XY within1m of declared goal during raw1..350; raw0 excluded",
+  "after_success": "continue real diagnostic trajectory to raw350; cumulative success retained",
+  "source_selection": "first2 prior fit sources and first prior dev source, fixed before new outcomes",
+  "scope": "real source-disjoint two-decision hybrid diagnostic; reduced search, not official50-task evaluation"
+}

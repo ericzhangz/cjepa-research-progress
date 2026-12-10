@@ -1,0 +1,91 @@
+{
+  "prefix_max_xy_error": 3.6905523389740094e-15,
+  "prefix_max_rgb_mae": 0.24698893229166666,
+  "full300_control_repeat_xy_exact": true,
+  "full300_control_repeat_proprio_exact": true,
+  "repeat_rgb_max_ulp": 0,
+  "repeat_rgb_different": 0,
+  "native_solver_records": [
+    [
+      {
+        "level": 1,
+        "horizon": 18,
+        "num_samples": 2,
+        "n_iters": [
+          1
+        ],
+        "wall_clock": 0.46327948570251465,
+        "wall_clock_per_env": [
+          0.37258481979370117
+        ]
+      },
+      {
+        "level": 1,
+        "horizon": 18,
+        "num_samples": 2,
+        "n_iters": [
+          1
+        ],
+        "wall_clock": 0.3087334632873535,
+        "wall_clock_per_env": [
+          0.24410152435302734
+        ]
+      }
+    ],
+    [
+      {
+        "level": 1,
+        "horizon": 17,
+        "num_samples": 2,
+        "n_iters": [
+          1
+        ],
+        "wall_clock": 0.31458163261413574,
+        "wall_clock_per_env": [
+          0.2683725357055664
+        ]
+      },
+      {
+        "level": 1,
+        "horizon": 17,
+        "num_samples": 2,
+        "n_iters": [
+          1
+        ],
+        "wall_clock": 0.2928445339202881,
+        "wall_clock_per_env": [
+          0.23678278923034668
+        ]
+      }
+    ],
+    [
+      {
+        "level": 1,
+        "horizon": 17,
+        "num_samples": 2,
+        "n_iters": [
+          1
+        ],
+        "wall_clock": 0.31314921379089355,
+        "wall_clock_per_env": [
+          0.25364017486572266
+        ]
+      },
+      {
+        "level": 1,
+        "horizon": 17,
+        "num_samples": 2,
+        "n_iters": [
+          1
+        ],
+        "wall_clock": 0.3229703903198242,
+        "wall_clock_per_env": [
+          0.26920652389526367
+        ]
+      }
+    ]
+  ],
+  "source": 50,
+  "split": "fit",
+  "raw_file": "general_jepa/results/ant_incremental_20261210/real_tree/raw/source50.npz"
+}

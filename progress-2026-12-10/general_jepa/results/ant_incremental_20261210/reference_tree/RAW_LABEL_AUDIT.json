@@ -1,0 +1,112 @@
+{
+  "status": "PASSED",
+  "raw_checks": [
+    {
+      "source": 50,
+      "success": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "checked_post_control_positions": 1230,
+      "second_plan_prefix_matches": true,
+      "common_frozen_suffix_matches": true
+    },
+    {
+      "source": 52,
+      "success": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "checked_post_control_positions": 1230,
+      "second_plan_prefix_matches": true,
+      "common_frozen_suffix_matches": true
+    },
+    {
+      "source": 64,
+      "success": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "checked_post_control_positions": 1230,
+      "second_plan_prefix_matches": true,
+      "common_frozen_suffix_matches": true
+    }
+  ],
+  "tree_coverage": [
+    {
+      "source": 50,
+      "split": "fit",
+      "decision_nodes": 3,
+      "leaves": 4,
+      "real_edges": 6,
+      "receipt_blocks": 22,
+      "candidate_blocks": 104,
+      "candidate_target_blocks": 72,
+      "mixed_leaf_menus": 0,
+      "leaf_costs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "has_choice_contrast": false,
+      "physical_target_blocks": 94
+    },
+    {
+      "source": 52,
+      "split": "fit",
+      "decision_nodes": 3,
+      "leaves": 4,
+      "real_edges": 6,
+      "receipt_blocks": 22,
+      "candidate_blocks": 104,
+      "candidate_target_blocks": 72,
+      "mixed_leaf_menus": 2,
+      "leaf_costs": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "has_choice_contrast": true,
+      "physical_target_blocks": 94
+    },
+    {
+      "source": 64,
+      "split": "dev",
+      "decision_nodes": 3,
+      "leaves": 4,
+      "real_edges": 6,
+      "receipt_blocks": 22,
+      "candidate_blocks": 104,
+      "candidate_target_blocks": 72,
+      "mixed_leaf_menus": 3,
+      "leaf_costs": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "has_choice_contrast": true,
+      "physical_target_blocks": 94
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "ant_real_activity_tree_v1",
+  "task": "ant",
+  "source_split": {
+    "fit": [
+      50,
+      52
+    ],
+    "dev": [
+      64
+    ]
+  },
+  "source_file": "runs/prbd_lewm_tension_20261130/ant_activity/ant_activity_assignment.h5",
+  "goal_file": "runs/prbd_lewm_tension_20261130/ant_activity/ant_activity_assignment.h5",
+  "goal_rule": "same source fixed raw350 endpoint; hindsight goal",
+  "raw_query": 50,
+  "raw_deadline": 350,
+  "stride_raw": 5,
+  "commit_raw": 10,
+  "horizon_blocks": 23,
+  "cost_last_n": 2,
+  "query_raw": 50,
+  "deadline_raw": 350,
+  "stride": 5,
+  "horizon": 23,
+  "decisions": 2,
+  "menu_size": 2,
+  "fit_sources": [
+    50,
+    52
+  ],
+  "dev_sources": [
+    64
+  ],
+  "actual_horizon_by_raw": {
+    "50": 18,
+    "60": 17
+  },
+  "native_history_frames": 1,
+  "decision_raw": [
+    50,
+    60
+  ],
+  "branching": [
+    2,
+    2
+  ],
+  "goal": "actual same-frame archived raw350 RGB and native27D proprio jointly encoded384D",
+  "score": "released JEPA.criterion: squared error SUM over final2 blocks and384 coordinates",
+  "menus": "recorded source reference tape plus one original seed42 GradientSolver selected plan",
+  "candidate_definition": "candidate0 offline reference tape, candidate1 native seed42; both exact scheduled horizons",
+  "planner": {
+    "seeds": [
+      42
+    ],
+    "samples_per_call": 2,
+    "action_gradient_iterations": 1,
+    "optimizer": "AdamW",
+    "learning_rate": 0.3,
+    "model_device": "cpu"
+  },
+  "command_semantics": "original inverse-normalized command passed to AntEnv.step; native XML actuator limits",
+  "post_second_policy": "finish selected second adaptive plan, then same source frozen tape to raw350",
+  "fixed_leaf_continuation": "finish selected second native plan, then source frozen tape to raw350",
+  "tape_information": "recorded future controls are an offline frozen controller, never an online perception input",
+  "success": "any real post-control XY within1m of declared goal during raw1..350; raw0 excluded",
+  "after_success": "continue real diagnostic trajectory to raw350; cumulative success retained",
+  "source_selection": "first2 prior fit and first prior dev source with archived raw350 endpoint more than1m from every raw1..50 position",
+  "scope": "real source-disjoint two-decision hybrid diagnostic; reduced search, not official50-task evaluation",
+  "hindsight_goal": true,
+  "reference_eligibility": {
+    "50": 2.144385816417119,
+    "52": 2.686876844460074,
+    "64": 3.3533038931310672
+  }
+}
