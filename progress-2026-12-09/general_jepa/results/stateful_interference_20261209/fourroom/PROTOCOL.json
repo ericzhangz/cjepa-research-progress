@@ -1,0 +1,44 @@
+{
+  "task": "fourroom",
+  "source": "D:\\cjepa\\runs\\prbd_fourroom_preflight_20261202\\assets\\fourroom_tp35_cross2_goal75_n50_d1.pt",
+  "environment_config": "D:\\cjepa\\runs\\prbd_lewm_tension_20261130\\benchmark_runtime\\H-JEPA\\h_jepa\\config\\eval\\fourroom_flat.yaml",
+  "source_split": {
+    "fit": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "heldout": [
+      25,
+      29,
+      30,
+      34
+    ]
+  },
+  "historical_nominal_first_hits": {
+    "25": 186,
+    "29": 154,
+    "30": 145,
+    "34": 163
+  },
+  "roots_raw": [
+    50
+  ],
+  "deadline_raw": 210,
+  "stride_raw": 5,
+  "conditions": [
+    "nominal",
+    "gain_0p8",
+    "axis_swap_0p8",
+    "distractor_speed_1p5"
+  ],
+  "nominal": "Original released moving distractor and unmodified executed controls",
+  "gain_0p8": "Hidden execution gain 0.8 on both axes from query minus ten steps onward",
+  "axis_swap_0p8": "Hidden x gain 0.8 from query minus ten steps, then y gain 0.8 after five steps",
+  "distractor_speed_1p5": "Original controller and RNG with distractor speed \u00d71.5 after query minus ten steps",
+  "menu": "Eight archived main tapes with rotated first five controls, released suffix until raw75, then zeros",
+  "timing": "Each lookup uses the prefix and goal image from the official task. Future RGB starts at query+5.",
+  "label": "Actual environment terminated flags after query through raw210. Continue to record after first hit.",
+  "replay": "Fresh official task; copied Gym root and RNG within each condition; identical nominal tapes across conditions"
+}

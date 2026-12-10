@@ -1,5 +1,7 @@
 # CJepa 研究进展与代码交接
 
+**2026-12-09 · 分段联合预测、真实同化与活动信用**　[本版索引](progress-2026-12-09/) · [核心推导](progress-2026-12-09/research/PRBD_CURRENT_METHOD_20261203.md) · [AntMaze 回放](progress-2026-12-09/general_jepa/results/ant_joint_predictive_20261209/REPORT.md)。56 个有成败差的菜单中，完整同化 16/56，单次写入 21/56，无新证据 Jacobian 对照 20/56。归档同时收录训练前梯度核验、PushT 蒸馏和两个环境的真实候选结局。
+
 **2026-12-07 · 持续张力、真实反馈与闭环对照**　[本版索引](progress-2026-12-07/) · [理论与张量流](progress-2026-12-07/TENSOR_FLOW_AND_EVIDENCE.md) · [实测结果](progress-2026-12-07/general_jepa/results/tension_standard_20261207/REPORT.md)。归档包含 PushT 的 768 条闭环、FourRoom 的 28 条本地小测与 6 条暂停前发布预算记录。工作态影响了规划和动作，PushT 的完成率相对同权重错配没有一致优势。另保留 [12 月 6–7 日实验探索](progress-2026-12-07/EXPLORATION_12-06_TO_12-07.md) 和 [12 月 3–5 日方向收束](progress-2026-12-07/HISTORY_12-03_TO_12-05.md)。
 
 **2026-12-01 · LeWM 原生视觉接收**　[本版代码与数据](progress-2026-12-01/) · [事实报告](progress-2026-12-01/RESULTS.md) · [12 月 1 日研究日志](progress-2026-12-01/research/PRBD_RESEARCH_LOG_20261201.md)。新增两笔真实接收的冻结回放与早读／晚读持出对照。16 条未参与拟合的 Ant 轨迹上，原目标 NLL 为早读 0.60637、晚读 0.60634、零写入 0.60151。此前的逐笔接收数据和原生 last2 闭环记录保留在同一目录。

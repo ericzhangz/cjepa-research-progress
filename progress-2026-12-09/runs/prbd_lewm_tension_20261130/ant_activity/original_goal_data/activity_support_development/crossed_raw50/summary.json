@@ -1,0 +1,65 @@
+{
+  "roots": 4,
+  "crossed_paths": 256,
+  "deadline_raw": 350,
+  "roots_with_interaction": 4,
+  "roots_with_strict_history_reversal": 4,
+  "rows": [
+    {
+      "episode": 1571,
+      "original_goal_successes": 4,
+      "original_goal_mixed_histories": 4,
+      "archived_diagonal_successes": 4,
+      "unsettled_history_goals": 31,
+      "mixed_history_goals": 13,
+      "eligible_history_goal_pairs": 147,
+      "eligible_interactions": 4116,
+      "nonzero_interactions": 1345,
+      "strong_interactions": 198,
+      "strict_history_preference_reversals": 26,
+      "goal_pairs_with_interaction": 6
+    },
+    {
+      "episode": 1572,
+      "original_goal_successes": 4,
+      "original_goal_mixed_histories": 4,
+      "archived_diagonal_successes": 4,
+      "unsettled_history_goals": 32,
+      "mixed_history_goals": 4,
+      "eligible_history_goal_pairs": 168,
+      "eligible_interactions": 4704,
+      "nonzero_interactions": 570,
+      "strong_interactions": 18,
+      "strict_history_preference_reversals": 6,
+      "goal_pairs_with_interaction": 3
+    },
+    {
+      "episode": 1573,
+      "original_goal_successes": 12,
+      "original_goal_mixed_histories": 7,
+      "archived_diagonal_successes": 5,
+      "unsettled_history_goals": 31,
+      "mixed_history_goals": 20,
+      "eligible_history_goal_pairs": 147,
+      "eligible_interactions": 4116,
+      "nonzero_interactions": 2077,
+      "strong_interactions": 432,
+      "strict_history_preference_reversals": 143,
+      "goal_pairs_with_interaction": 6
+    },
+    {
+      "episode": 1574,
+      "original_goal_successes": 6,
+      "original_goal_mixed_histories": 6,
+      "archived_diagonal_successes": 5,
+      "unsettled_history_goals": 28,
+      "mixed_history_goals": 19,
+      "eligible_history_goal_pairs": 102,
+      "eligible_interactions": 2856,
+      "nonzero_interactions": 1186,
+      "strong_interactions": 201,
+      "strict_history_preference_reversals": 69,
+      "goal_pairs_with_interaction": 6
+    }
+  ]
+}

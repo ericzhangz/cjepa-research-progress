@@ -1,0 +1,34 @@
+{
+  "status": "PASSED",
+  "source": 3,
+  "condition": "nominal",
+  "history": [
+    1,
+    192
+  ],
+  "actions": [
+    8,
+    10,
+    10
+  ],
+  "actual": [
+    8,
+    10,
+    192
+  ],
+  "goal": [
+    192
+  ],
+  "cost": [
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0
+  ],
+  "seconds": 5.020453399978578,
+  "host": "Existing published PushT frozen encoder on CPU; no predictor, training, or environment run"
+}

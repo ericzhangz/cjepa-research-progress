@@ -1,0 +1,8 @@
+{
+  "status": "PASSED",
+  "rows": 36,
+  "same_outcome_menus_retained": 3,
+  "fit_only_error_checked": true,
+  "seconds": 0.9451124000479467,
+  "scope": "Reader alignment and normalization contract using a deterministic lightweight supplied host; not a model accuracy measurement"
+}

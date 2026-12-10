@@ -1,0 +1,23 @@
+{
+  "status": "PASSED",
+  "menus": 36,
+  "complete_branches": 288,
+  "dense_rgb_frames": 12204,
+  "deadline_raw": 50,
+  "sources": [
+    3,
+    7,
+    9,
+    10
+  ],
+  "source_overlap_with_reserved": [],
+  "checks": [
+    "all declared source/root/condition combinations retained",
+    "dense RGB sampled native RGB alignment",
+    "same-root current image identity",
+    "task outcomes recomputed from every real state",
+    "applied gains and absolute control targets recomputed",
+    "all raw50 endpoints retained"
+  ],
+  "training": false
+}

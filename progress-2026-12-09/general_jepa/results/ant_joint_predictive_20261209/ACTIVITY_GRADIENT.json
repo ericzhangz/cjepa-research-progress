@@ -1,0 +1,572 @@
+{
+  "source": 1559,
+  "history": 0,
+  "goal_id": 1559,
+  "factual_blocks": 10,
+  "candidates": 8,
+  "candidate_blocks": 60,
+  "observed_target_blocks": 67,
+  "raw_query": 50,
+  "raw_deadline": 350,
+  "optimizer_steps": 0,
+  "temperature": 1.0,
+  "grounding_weight": 0.1,
+  "step_size": 0.05,
+  "true_cost": [
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "native_scores": [
+    0.4884068965911865,
+    2.044424057006836,
+    2.442653179168701,
+    2.0000436305999756,
+    2.4876770973205566,
+    1.8217742443084717,
+    2.601902723312378,
+    2.6503546237945557
+  ],
+  "native_score_block_end_raw": [
+    295,
+    305,
+    245,
+    350,
+    80,
+    130,
+    320,
+    85
+  ],
+  "activity": 0.5471286177635193,
+  "grounding": 0.824650228023529,
+  "combined": 0.6295936107635498,
+  "score_gradient_max_abs_error": 0.0,
+  "local_transfer": {
+    "raw": 5,
+    "evaluate_at": "u_minus",
+    "cotangent_of": "first clamped work state",
+    "fixed_innovation_l2": 2.292447917477361,
+    "activity_cotangent_l2": 31867.53894592286,
+    "jvp_product": -1561.6496036634408,
+    "vjp_product": -1561.649908105222,
+    "absolute_error": 0.0003044417812816391,
+    "relative_error": 1.949488036348837e-07
+  },
+  "gradient": {
+    "native_scores": {
+      "activity": {
+        "connected": true,
+        "l2": 0.2664997033461244,
+        "rms": 0.09422187371012389
+      },
+      "combined": {
+        "connected": true,
+        "l2": 0.2664997033461244,
+        "rms": 0.09422187371012389
+      }
+    },
+    "raw5_free1_work": {
+      "activity": {
+        "connected": true,
+        "l2": 29908.798428135466,
+        "rms": 1079.2408014763917
+      },
+      "combined": {
+        "connected": true,
+        "l2": 29731.40503462638,
+        "rms": 1072.8396687579584
+      }
+    },
+    "raw5_free1_sensors": {
+      "activity": {
+        "connected": true,
+        "l2": 1106.7879114047762,
+        "rms": 56.480534092133674
+      },
+      "combined": {
+        "connected": true,
+        "l2": 1104.2220909337204,
+        "rms": 56.34959761451546
+      }
+    },
+    "raw5_free2_work": {
+      "activity": {
+        "connected": true,
+        "l2": 31127.015026440495,
+        "rms": 1123.199406536559
+      },
+      "combined": {
+        "connected": true,
+        "l2": 30926.607956466414,
+        "rms": 1115.9678392992441
+      }
+    },
+    "raw5_free2_sensors": {
+      "activity": {
+        "connected": false,
+        "l2": 0.0,
+        "rms": 0.0
+      },
+      "combined": {
+        "connected": false,
+        "l2": 0.0,
+        "rms": 0.0
+      }
+    },
+    "raw5_clamped1_work": {
+      "activity": {
+        "connected": true,
+        "l2": 31867.53894592286,
+        "rms": 1149.9207618024654
+      },
+      "combined": {
+        "connected": true,
+        "l2": 31651.477776048803,
+        "rms": 1142.1243258907023
+      }
+    },
+    "raw5_clamped2_work": {
+      "activity": {
+        "connected": true,
+        "l2": 41214.049808508484,
+        "rms": 1487.1839219585636
+      },
+      "combined": {
+        "connected": true,
+        "l2": 40935.637233237925,
+        "rms": 1477.137573503674
+      }
+    },
+    "raw5_actual_commit": {
+      "activity": {
+        "connected": true,
+        "l2": 45877.5995661041,
+        "rms": 1351.6817399063843
+      },
+      "combined": {
+        "connected": true,
+        "l2": 45485.908175782504,
+        "rms": 1340.1414216468515
+      }
+    },
+    "raw25_free1_work": {
+      "activity": {
+        "connected": true,
+        "l2": 3996.5304512080584,
+        "rms": 144.21237073934432
+      },
+      "combined": {
+        "connected": true,
+        "l2": 4007.0975510821872,
+        "rms": 144.59367811164944
+      }
+    },
+    "raw25_free1_sensors": {
+      "activity": {
+        "connected": true,
+        "l2": 34.01478975090838,
+        "rms": 1.7358099707870094
+      },
+      "combined": {
+        "connected": true,
+        "l2": 34.101374574621914,
+        "rms": 1.7402284840696551
+      }
+    },
+    "raw25_free2_work": {
+      "activity": {
+        "connected": true,
+        "l2": 3684.6228398529647,
+        "rms": 132.95737427820953
+      },
+      "combined": {
+        "connected": true,
+        "l2": 3694.9634679933647,
+        "rms": 133.33050955573765
+      }
+    },
+    "raw25_free2_sensors": {
+      "activity": {
+        "connected": false,
+        "l2": 0.0,
+        "rms": 0.0
+      },
+      "combined": {
+        "connected": false,
+        "l2": 0.0,
+        "rms": 0.0
+      }
+    },
+    "raw25_clamped1_work": {
+      "activity": {
+        "connected": true,
+        "l2": 3229.0651826932635,
+        "rms": 116.51885327867524
+      },
+      "combined": {
+        "connected": true,
+        "l2": 3239.1008361214367,
+        "rms": 116.88098372919085
+      }
+    },
+    "raw25_clamped2_work": {
+      "activity": {
+        "connected": true,
+        "l2": 3784.188425855628,
+        "rms": 136.55013789575082
+      },
+      "combined": {
+        "connected": true,
+        "l2": 3796.313786876299,
+        "rms": 136.98767417383243
+      }
+    },
+    "raw25_actual_commit": {
+      "activity": {
+        "connected": true,
+        "l2": 4807.234204211742,
+        "rms": 141.6344960229183
+      },
+      "combined": {
+        "connected": true,
+        "l2": 4819.06840802293,
+        "rms": 141.9831645964531
+      }
+    },
+    "raw50_free1_work": {
+      "activity": {
+        "connected": true,
+        "l2": 1105.2912983650376,
+        "rms": 39.88376429025034
+      },
+      "combined": {
+        "connected": true,
+        "l2": 1106.444791883924,
+        "rms": 39.92538740235268
+      }
+    },
+    "raw50_free1_sensors": {
+      "activity": {
+        "connected": true,
+        "l2": 7.466694813747724,
+        "rms": 0.3810331741409876
+      },
+      "combined": {
+        "connected": true,
+        "l2": 7.457741268527839,
+        "rms": 0.38057626544978645
+      }
+    },
+    "raw50_free2_work": {
+      "activity": {
+        "connected": true,
+        "l2": 825.491361771587,
+        "rms": 29.787353745783534
+      },
+      "combined": {
+        "connected": true,
+        "l2": 826.9694767437118,
+        "rms": 29.840690625599123
+      }
+    },
+    "raw50_free2_sensors": {
+      "activity": {
+        "connected": false,
+        "l2": 0.0,
+        "rms": 0.0
+      },
+      "combined": {
+        "connected": false,
+        "l2": 0.0,
+        "rms": 0.0
+      }
+    },
+    "raw50_clamped1_work": {
+      "activity": {
+        "connected": true,
+        "l2": 778.6299654169458,
+        "rms": 28.096388758286416
+      },
+      "combined": {
+        "connected": true,
+        "l2": 780.1563707939804,
+        "rms": 28.151468167994132
+      }
+    },
+    "raw50_clamped2_work": {
+      "activity": {
+        "connected": true,
+        "l2": 944.5243876875792,
+        "rms": 34.0825880929744
+      },
+      "combined": {
+        "connected": true,
+        "l2": 946.5240921552268,
+        "rms": 34.1547462125179
+      }
+    },
+    "raw50_actual_commit": {
+      "activity": {
+        "connected": true,
+        "l2": 945.1100914189809,
+        "rms": 27.845573108758305
+      },
+      "combined": {
+        "connected": true,
+        "l2": 947.1114410553071,
+        "rms": 27.904538437898783
+      }
+    },
+    "raw55_private_state": {
+      "activity": {
+        "connected": true,
+        "l2": 477.04514326125206,
+        "rms": 4.969220242304709
+      },
+      "combined": {
+        "connected": true,
+        "l2": 478.92356558770183,
+        "rms": 4.988787141538561
+      }
+    },
+    "raw200_private_state": {
+      "activity": {
+        "connected": true,
+        "l2": 18.94746520161792,
+        "rms": 0.19736942918352
+      },
+      "combined": {
+        "connected": true,
+        "l2": 20.102380483537715,
+        "rms": 0.20939979670351785
+      }
+    },
+    "raw350_private_state": {
+      "activity": {
+        "connected": true,
+        "l2": 0.007996206284798999,
+        "rms": 8.329381546665624e-05
+      },
+      "combined": {
+        "connected": true,
+        "l2": 0.007999053263925483,
+        "rms": 8.332347149922378e-05
+      }
+    },
+    "roles": {
+      "activity": {
+        "connected": true,
+        "l2": 73436.78949758319,
+        "rms": 1675.9577566076994
+      },
+      "combined": {
+        "connected": true,
+        "l2": 72825.80853147908,
+        "rms": 1662.0140875518027
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.0.attn.to_qkv.down": {
+      "activity": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      },
+      "combined": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.0.attn.to_qkv.up": {
+      "activity": {
+        "connected": true,
+        "l2": 1834.7308230379558,
+        "rms": 23.407053811456308
+      },
+      "combined": {
+        "connected": true,
+        "l2": 1824.5276262716757,
+        "rms": 23.276883885296925
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.0.adaLN_modulation.1.down": {
+      "activity": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      },
+      "combined": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.0.adaLN_modulation.1.up": {
+      "activity": {
+        "connected": true,
+        "l2": 22197.277150735186,
+        "rms": 326.9967749408762
+      },
+      "combined": {
+        "connected": true,
+        "l2": 22059.7254334633,
+        "rms": 324.9704467732344
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.1.attn.to_qkv.down": {
+      "activity": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      },
+      "combined": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.1.attn.to_qkv.up": {
+      "activity": {
+        "connected": true,
+        "l2": 2593.860819885726,
+        "rms": 33.09185141936068
+      },
+      "combined": {
+        "connected": true,
+        "l2": 2581.7488794159576,
+        "rms": 32.93733020089246
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.1.adaLN_modulation.1.down": {
+      "activity": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      },
+      "combined": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.1.adaLN_modulation.1.up": {
+      "activity": {
+        "connected": true,
+        "l2": 16722.598079557843,
+        "rms": 246.34713543984353
+      },
+      "combined": {
+        "connected": true,
+        "l2": 16656.36254100909,
+        "rms": 245.37139380519005
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.2.attn.to_qkv.down": {
+      "activity": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      },
+      "combined": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.2.attn.to_qkv.up": {
+      "activity": {
+        "connected": true,
+        "l2": 1894.2275242219334,
+        "rms": 24.1660983910375
+      },
+      "combined": {
+        "connected": true,
+        "l2": 1886.6425176825373,
+        "rms": 24.06933070501045
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.2.adaLN_modulation.1.down": {
+      "activity": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      },
+      "combined": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.2.adaLN_modulation.1.up": {
+      "activity": {
+        "connected": true,
+        "l2": 18814.831500982655,
+        "rms": 277.16864460889803
+      },
+      "combined": {
+        "connected": true,
+        "l2": 18742.948270406672,
+        "rms": 276.1097046131923
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.3.attn.to_qkv.down": {
+      "activity": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      },
+      "combined": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.3.attn.to_qkv.up": {
+      "activity": {
+        "connected": true,
+        "l2": 2890.1626719287856,
+        "rms": 36.871999061793666
+      },
+      "combined": {
+        "connected": true,
+        "l2": 2877.6058553598414,
+        "rms": 36.71180222123305
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.3.adaLN_modulation.1.down": {
+      "activity": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      },
+      "combined": {
+        "connected": true,
+        "l2": 0.0,
+        "rms": 0.0
+      }
+    },
+    "host.model.predictor.predictor.transformer.layers.3.adaLN_modulation.1.up": {
+      "activity": {
+        "connected": true,
+        "l2": 7577.503108061073,
+        "rms": 111.62716317025262
+      },
+      "combined": {
+        "connected": true,
+        "l2": 7555.160266142884,
+        "rms": 111.29802202376656
+      }
+    }
+  },
+  "device": "cuda:0",
+  "dtype": "torch.float32",
+  "seed": 0,
+  "forecast_checkpointed": false,
+  "seconds": 17.280652499990538,
+  "cuda_peak_bytes": 1399839232
+}

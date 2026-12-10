@@ -1,0 +1,11 @@
+{
+  "source": 1559,
+  "history": 0,
+  "goal_id": 1559,
+  "optimizer_steps": 0,
+  "native_scores_max_abs_vs_trace": 0.0,
+  "activity_parameter_l2_max_abs_vs_trace": 0.0,
+  "activity": 0.5471286177635193,
+  "grounding": 0.824650228023529,
+  "combined": 0.6295936107635498
+}

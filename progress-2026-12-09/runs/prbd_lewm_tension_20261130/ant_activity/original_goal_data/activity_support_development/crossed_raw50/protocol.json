@@ -1,0 +1,43 @@
+{
+  "source_episodes": [
+    1571,
+    1572,
+    1573,
+    1574
+  ],
+  "query_raw": 50,
+  "deadline_raw": 350,
+  "histories": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "candidates": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "goals": [
+    1571,
+    1572,
+    1573,
+    1574
+  ],
+  "input_archive": "parent public.h5, episode/repeat",
+  "primary": "original source goal at true raw350 deadline",
+  "alternative": "same-split original goals, scoring-only relabel of actually executed fixed controls",
+  "settled": "any hit after raw0 through raw50 inclusive",
+  "future_success": "1m first hit in raw51..350",
+  "renderer": "no new renders; recorded real RGB available for every real history through raw50",
+  "exact_checks": "actual prefix, on-diagonal suffix, restored states, and changed goal on one tape per episode"
+}

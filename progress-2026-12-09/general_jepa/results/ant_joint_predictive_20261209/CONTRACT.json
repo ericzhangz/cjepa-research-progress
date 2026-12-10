@@ -1,0 +1,48 @@
+{
+  "seed": 0,
+  "step_size": 0.05,
+  "status": "passed",
+  "observations": [
+    45,
+    50
+  ],
+  "atol": 1e-06,
+  "rows": [
+    {
+      "source": 1571,
+      "history": 0,
+      "physical_max": 0.0,
+      "m_max": 0.022297531366348267,
+      "first_net_swap_max": 2.9802322387695312e-08,
+      "evidence_rms": 0.0038914624601602554,
+      "first_net_id_max": 2.8405338525772095e-08
+    },
+    {
+      "source": 1572,
+      "history": 0,
+      "physical_max": 0.0,
+      "m_max": 0.013688982464373112,
+      "first_net_swap_max": 2.9802322387695312e-08,
+      "evidence_rms": 0.005219606216996908,
+      "first_net_id_max": 2.444721758365631e-08
+    },
+    {
+      "source": 1573,
+      "history": 0,
+      "physical_max": 0.0,
+      "m_max": 0.02088196575641632,
+      "first_net_swap_max": 2.9802322387695312e-08,
+      "evidence_rms": 0.006385559681802988,
+      "first_net_id_max": 2.468004822731018e-08
+    },
+    {
+      "source": 1574,
+      "history": 0,
+      "physical_max": 0.0,
+      "m_max": 0.0117935910820961,
+      "first_net_swap_max": 2.9802322387695312e-08,
+      "evidence_rms": 0.0004000026674475521,
+      "first_net_id_max": 2.7561327442526817e-08
+    }
+  ]
+}

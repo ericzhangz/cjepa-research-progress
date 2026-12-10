@@ -1,0 +1,121 @@
+{
+  "status": "STARTED",
+  "launched_utc": "2026-12-10T04:40:52.675544+00:00",
+  "command": [
+    "D:\\cjepa\\general_jepa\\collect_pusht_activity_branches.py",
+    "--source-limit",
+    "4"
+  ],
+  "python": "C:\\Users\\ASUS\\anaconda3\\envs\\camera\\python.exe",
+  "source_selection": {
+    "source_archive": "runs\\prbd_current_frame_read_20261124\\official_pusht_train_shard_00.tar",
+    "source_index_scope": "PhysiCalWorld shard_00 episode IDs",
+    "original_fit_sources": [
+      3,
+      7,
+      8,
+      9,
+      10,
+      12,
+      19,
+      20,
+      26,
+      27,
+      30,
+      35,
+      37,
+      38,
+      41,
+      44
+    ],
+    "eligible_fit_sources": [
+      3,
+      7,
+      9,
+      10,
+      12,
+      19,
+      26,
+      27,
+      30,
+      35,
+      38,
+      41,
+      44
+    ],
+    "selected_fit_sources": [
+      3,
+      7,
+      9,
+      10
+    ],
+    "excluded_same_asset_sources": [
+      8,
+      20,
+      37,
+      45,
+      46,
+      51,
+      56,
+      59,
+      64,
+      67,
+      71,
+      86,
+      132,
+      151,
+      251,
+      252,
+      304,
+      312,
+      325,
+      368,
+      406,
+      417,
+      457,
+      489
+    ],
+    "excluded_stage0_manifest": "general_jepa\\results\\stage0\\pusht_development_sources.npz",
+    "excluded_directional_manifest": "general_jepa\\results\\zero_drift_additive_potential_20261208\\pusht\\DIRECTIONAL_EXECUTION_BRANCHES.npz",
+    "original_check_sources": [
+      45,
+      46,
+      51,
+      56,
+      59,
+      64,
+      67,
+      71
+    ],
+    "overlap_with_excluded": [],
+    "other_evaluation_asset": "general_jepa/assets/pusht_expert_val.h5 (H-JEPA released validation)",
+    "other_asset_separation": "Distinct source assets; unqualified numeric episode IDs are not compared across assets.",
+    "scope": "Previously used fit sources, not fresh evaluation; no claim of pretraining independence or no near duplicates."
+  },
+  "anchors_raw": [
+    0,
+    10,
+    20
+  ],
+  "deadline_raw": 50,
+  "conditions": [
+    "nominal",
+    "persistent_08",
+    "axis_switch_30"
+  ],
+  "candidates": 8,
+  "branch_count": 288,
+  "conditions_definition": {
+    "nominal": "(1,1) throughout",
+    "persistent_08": "(1,1) raw0..9, then (0.8,0.8) raw10..49",
+    "axis_switch_30": "(1,1) raw0..9, (0.8,1) raw10..29, (1,0.8) raw30..49"
+  },
+  "candidate_rule": "Keep every archived 25-control candidate unchanged, append that source's audited nominal raw-relative controls until global raw50; no selection by outcomes.",
+  "goal_rule": "Keep existing fit menu's predeclared raw25 source pose and goal RGB; it is a historical hindsight local task, not a new claim about the release's full original activity.",
+  "actual_execution": "Clip(command * execution_gain, -1,1); absolute target is actual current cursor + 100 * applied relative command.",
+  "observation_rule": "Dense actual RGB retained, plus native every-five-step RGB; no model or predicted images.",
+  "model_inputs": "Nominal issued controls, actual RGB and predeclared goal. Gains, physical states, CoG and task labels are metadata/supervision, never hidden online inputs.",
+  "causal_limit": "The raw30 switch is hidden until its effects are observed. Pre-switch forecasts must not be trained as if that future switch were known.",
+  "termination": "Execute all controls through raw50 even after success; report prefix success, future first hit, final success and raw-step occupancy separately.",
+  "training": false
+}
