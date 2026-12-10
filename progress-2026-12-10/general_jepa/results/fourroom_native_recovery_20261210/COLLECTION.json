@@ -1,0 +1,146 @@
+{
+  "status": "fit_gate_failed",
+  "stage": "fit",
+  "by_source": [
+    {
+      "source": 0,
+      "split": "fit",
+      "query_raw": 160,
+      "tree_collected": true,
+      "prefix_hit": false,
+      "branch_reason": null,
+      "leaf_costs": [
+        0.0,
+        0.0
+      ],
+      "mixed_terminal": false,
+      "seconds": 11.849566999997478,
+      "solves": 11,
+      "source_event_first_hit": 167,
+      "resource": {
+        "rss_bytes": 1570418688,
+        "available_ram_bytes": 805990400,
+        "cuda_allocated_bytes": 75976704,
+        "cuda_reserved_bytes": 285212672
+      }
+    },
+    {
+      "source": 1,
+      "split": "fit",
+      "query_raw": 170,
+      "tree_collected": true,
+      "prefix_hit": false,
+      "branch_reason": null,
+      "leaf_costs": [
+        0.0,
+        0.0
+      ],
+      "mixed_terminal": false,
+      "seconds": 7.718449000036344,
+      "solves": 9,
+      "source_event_first_hit": 175,
+      "resource": {
+        "rss_bytes": 1631690752,
+        "available_ram_bytes": 610566144,
+        "cuda_allocated_bytes": 75976704,
+        "cuda_reserved_bytes": 285212672
+      }
+    },
+    {
+      "source": 3,
+      "split": "fit",
+      "query_raw": 180,
+      "tree_collected": true,
+      "prefix_hit": false,
+      "branch_reason": null,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "seconds": 6.970459099975415,
+      "solves": 11,
+      "source_event_first_hit": null,
+      "resource": {
+        "rss_bytes": 1650954240,
+        "available_ram_bytes": 573116416,
+        "cuda_allocated_bytes": 75976704,
+        "cuda_reserved_bytes": 285212672
+      }
+    },
+    {
+      "source": 7,
+      "split": "fit",
+      "query_raw": 150,
+      "tree_collected": true,
+      "prefix_hit": false,
+      "branch_reason": null,
+      "leaf_costs": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_terminal": false,
+      "seconds": 16.4226622999995,
+      "solves": 18,
+      "source_event_first_hit": 160,
+      "resource": {
+        "rss_bytes": 1659404288,
+        "available_ram_bytes": 776015872,
+        "cuda_allocated_bytes": 75976704,
+        "cuda_reserved_bytes": 304087040
+      }
+    },
+    {
+      "source": 8,
+      "split": "fit",
+      "query_raw": 180,
+      "tree_collected": true,
+      "prefix_hit": false,
+      "branch_reason": null,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "seconds": 7.800099999993108,
+      "solves": 11,
+      "source_event_first_hit": null,
+      "resource": {
+        "rss_bytes": 1657663488,
+        "available_ram_bytes": 773046272,
+        "cuda_allocated_bytes": 75976704,
+        "cuda_reserved_bytes": 304087040
+      }
+    },
+    {
+      "source": 11,
+      "split": "fit",
+      "query_raw": 180,
+      "tree_collected": true,
+      "prefix_hit": false,
+      "branch_reason": null,
+      "leaf_costs": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_terminal": false,
+      "seconds": 4.9557165000005625,
+      "solves": 9,
+      "source_event_first_hit": 181,
+      "resource": {
+        "rss_bytes": 1658040320,
+        "available_ram_bytes": 825954304,
+        "cuda_allocated_bytes": 75976704,
+        "cuda_reserved_bytes": 304087040
+      }
+    }
+  ],
+  "dev_stage": "unrun",
+  "seconds": 55.74160209996626
+}

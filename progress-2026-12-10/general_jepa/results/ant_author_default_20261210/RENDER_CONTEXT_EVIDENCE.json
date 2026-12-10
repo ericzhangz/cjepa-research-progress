@@ -1,0 +1,42 @@
+[
+  {
+    "source": 0,
+    "facts": 70,
+    "black_facts": 0,
+    "plans": 37,
+    "spatially_constant_planning_inputs": 0,
+    "initial_pixel_dtype": "float32",
+    "initial_pixel_span": 4.201680660247803,
+    "goal_pixel_span": 4.201680660247803
+  },
+  {
+    "source": 1,
+    "facts": 70,
+    "black_facts": 70,
+    "plans": 37,
+    "spatially_constant_planning_inputs": 37,
+    "initial_pixel_dtype": "float32",
+    "initial_pixel_span": 0.0,
+    "goal_pixel_span": 0.0
+  },
+  {
+    "source": 2,
+    "facts": 70,
+    "black_facts": 70,
+    "plans": 37,
+    "spatially_constant_planning_inputs": 37,
+    "initial_pixel_dtype": "float32",
+    "initial_pixel_span": 0.0,
+    "goal_pixel_span": 0.0
+  },
+  {
+    "source": 3,
+    "facts": 70,
+    "black_facts": 70,
+    "plans": 37,
+    "spatially_constant_planning_inputs": 37,
+    "initial_pixel_dtype": "float32",
+    "initial_pixel_span": 0.0,
+    "goal_pixel_span": 0.0
+  }
+]

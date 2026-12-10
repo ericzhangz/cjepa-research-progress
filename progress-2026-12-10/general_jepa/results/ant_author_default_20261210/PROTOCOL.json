@@ -1,0 +1,43 @@
+{
+  "schema": "ant_author_default_feasibility_v1",
+  "tasks": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "entry": "unchanged planning_eval.run_planning_eval, defaultchunk1",
+  "task_pack": "runs/prbd_lewm_tension_20261130/benchmark_runtime/H-JEPA/h_jepa/assets/eval_trajs/ant/expert_grid_d3_n50.pt",
+  "author_config": "runs/prbd_lewm_tension_20261130/benchmark_runtime/H-JEPA/h_jepa/config/eval/ant_flat.yaml",
+  "planner": {
+    "budget": "author_default",
+    "num_samples": 100,
+    "n_steps": 90,
+    "optimizer": "AdamW",
+    "lr": 0.3,
+    "var_scale": 1.0,
+    "action_noise": 0.0,
+    "seed": 42,
+    "native_history": 1,
+    "device": "cuda",
+    "visual_layout": "native_contiguous",
+    "attention": "math",
+    "min_its": 30,
+    "early_stop_patience": 5,
+    "early_stop_rel_delta": 0.01
+  },
+  "solver_seed_by_task": {
+    "0": 42,
+    "1": 43,
+    "2": 44,
+    "3": 45
+  },
+  "environment_seed": "original task seed when present; no seed field in supplied taskpack means reset(None)",
+  "environment_action_sampler_seed": "unchanged author behavior: not additionally seeded",
+  "setup": "author World.evaluate_from_dataset xy_neutral start andgoal, all original variations/callables",
+  "activity": "raw0..350 original World, cumulative terminated/1m post-control success; keep after firsthit",
+  "physics": "unchanged published Ant medium/stitch64x64, original terminate_at_goalTrue",
+  "windows_runtime": "MUJOCO_GL=glfw before imports; original MATH attention",
+  "phase": "four normal activities only; no branches or parameter training",
+  "progress": "actual original optimizer iteration, per-solve GPU/wall timing, per-step physical trace"
+}

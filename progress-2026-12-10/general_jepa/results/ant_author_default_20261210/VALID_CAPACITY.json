@@ -1,0 +1,83 @@
+{
+  "schema": "ant_author_default_valid_capacity_v1",
+  "tasks": [
+    {
+      "source": 0,
+      "success": false,
+      "first_hit_raw": -1,
+      "minimum_goal_distance": 2.1278344105021354,
+      "final_goal_distance": 3.1489552733390904,
+      "seconds": 233.89456060004886,
+      "solver_seed": 42,
+      "valid_planning_rgb": 37,
+      "valid_actual_rgb": 70,
+      "raw_controls": 350,
+      "exact_recorded_initial_state_and_goal": true,
+      "goal_proprio_max_abs_difference": 0.0,
+      "independently_checked_success": true,
+      "summary": "general_jepa/results/ant_author_default_20261210/tasks/task0.json",
+      "trace": "general_jepa/results/ant_author_default_20261210/tasks/task0.pt"
+    },
+    {
+      "source": 1,
+      "success": true,
+      "first_hit_raw": 247,
+      "minimum_goal_distance": 0.030017385583442677,
+      "final_goal_distance": 0.5216420612475721,
+      "seconds": 206.01495789998444,
+      "solver_seed": 43,
+      "valid_planning_rgb": 37,
+      "valid_actual_rgb": 70,
+      "raw_controls": 350,
+      "exact_recorded_initial_state_and_goal": true,
+      "goal_proprio_max_abs_difference": 0.0,
+      "independently_checked_success": true,
+      "summary": "general_jepa/results/ant_author_default_20261210/isolated_repairs/task1/tasks/task1.json",
+      "trace": "general_jepa/results/ant_author_default_20261210/isolated_repairs/task1/tasks/task1.pt"
+    },
+    {
+      "source": 2,
+      "success": false,
+      "first_hit_raw": -1,
+      "minimum_goal_distance": 6.86453934470757,
+      "final_goal_distance": 7.505417971505525,
+      "seconds": 188.67016600002535,
+      "solver_seed": 44,
+      "valid_planning_rgb": 37,
+      "valid_actual_rgb": 70,
+      "raw_controls": 350,
+      "exact_recorded_initial_state_and_goal": true,
+      "goal_proprio_max_abs_difference": 0.0,
+      "independently_checked_success": true,
+      "summary": "general_jepa/results/ant_author_default_20261210/isolated_repairs/task2/tasks/task2.json",
+      "trace": "general_jepa/results/ant_author_default_20261210/isolated_repairs/task2/tasks/task2.pt"
+    },
+    {
+      "source": 3,
+      "success": false,
+      "first_hit_raw": -1,
+      "minimum_goal_distance": 7.763258422962783,
+      "final_goal_distance": 9.763372490675009,
+      "seconds": 199.8602632000111,
+      "solver_seed": 45,
+      "valid_planning_rgb": 37,
+      "valid_actual_rgb": 70,
+      "raw_controls": 350,
+      "exact_recorded_initial_state_and_goal": true,
+      "goal_proprio_max_abs_difference": 0.0,
+      "independently_checked_success": true,
+      "summary": "general_jepa/results/ant_author_default_20261210/isolated_repairs/task3/tasks/task3.json",
+      "trace": "general_jepa/results/ant_author_default_20261210/isolated_repairs/task3/tasks/task3.pt"
+    }
+  ],
+  "successes": 1,
+  "total": 4,
+  "source_rule": "original validID0 plus same-ID isolated visual repairs1,2,3",
+  "excluded_original_records": {
+    "1": "all-zero actual RGB and normalized-black planning frames",
+    "2": "all-zero actual RGB and normalized-black planning frames",
+    "3": "all-zero actual RGB and normalized-black planning frames"
+  },
+  "branches_started": false,
+  "model_parameter_updates": 0
+}

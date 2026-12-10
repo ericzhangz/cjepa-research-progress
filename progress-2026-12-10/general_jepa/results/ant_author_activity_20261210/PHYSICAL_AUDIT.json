@@ -1,0 +1,366 @@
+{
+  "status": "PASSED",
+  "sources": [
+    {
+      "source": 0,
+      "split": "fit",
+      "paths": [
+        {
+          "choices": [
+            0,
+            0
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 2.1278344105021354
+        },
+        {
+          "choices": [
+            0,
+            1
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 2.1278344105021354
+        },
+        {
+          "choices": [
+            1,
+            0
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 2.1278344105021354
+        },
+        {
+          "choices": [
+            1,
+            1
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 2.1278344105021354
+        }
+      ],
+      "probe_checks": [
+        {
+          "raw": 230,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 230,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        }
+      ],
+      "nominal00_original_actions_exact": true,
+      "nominal00_original_xy_exact": true,
+      "native350_repeat_xy_proprio_success_exact": true,
+      "repeat_rgb_max_ulp": 0
+    },
+    {
+      "source": 1,
+      "split": "fit",
+      "paths": [
+        {
+          "choices": [
+            0,
+            0
+          ],
+          "success": true,
+          "first_hit_raw": 247,
+          "minimum_goal_distance": 0.030017385583442677
+        },
+        {
+          "choices": [
+            0,
+            1
+          ],
+          "success": true,
+          "first_hit_raw": 291,
+          "minimum_goal_distance": 0.12536886120222862
+        },
+        {
+          "choices": [
+            1,
+            0
+          ],
+          "success": true,
+          "first_hit_raw": 257,
+          "minimum_goal_distance": 0.041045732234658606
+        },
+        {
+          "choices": [
+            1,
+            1
+          ],
+          "success": true,
+          "first_hit_raw": 247,
+          "minimum_goal_distance": 0.03339349466703608
+        }
+      ],
+      "probe_checks": [
+        {
+          "raw": 230,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 230,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        }
+      ],
+      "nominal00_original_actions_exact": true,
+      "nominal00_original_xy_exact": true,
+      "native350_repeat_xy_proprio_success_exact": true,
+      "repeat_rgb_max_ulp": 0
+    },
+    {
+      "source": 2,
+      "split": "fit",
+      "paths": [
+        {
+          "choices": [
+            0,
+            0
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 6.86453934470757
+        },
+        {
+          "choices": [
+            0,
+            1
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 6.86453934470757
+        },
+        {
+          "choices": [
+            1,
+            0
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 6.86453934470757
+        },
+        {
+          "choices": [
+            1,
+            1
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 6.86453934470757
+        }
+      ],
+      "probe_checks": [
+        {
+          "raw": 230,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 230,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        }
+      ],
+      "nominal00_original_actions_exact": true,
+      "nominal00_original_xy_exact": true,
+      "native350_repeat_xy_proprio_success_exact": true,
+      "repeat_rgb_max_ulp": 0
+    },
+    {
+      "source": 3,
+      "split": "fit",
+      "paths": [
+        {
+          "choices": [
+            0,
+            0
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 7.763258422962783
+        },
+        {
+          "choices": [
+            0,
+            1
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 7.763258422962783
+        },
+        {
+          "choices": [
+            1,
+            0
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 7.763258422962783
+        },
+        {
+          "choices": [
+            1,
+            1
+          ],
+          "success": false,
+          "first_hit_raw": -1,
+          "minimum_goal_distance": 7.763258422962783
+        }
+      ],
+      "probe_checks": [
+        {
+          "raw": 230,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 230,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 0,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        },
+        {
+          "raw": 240,
+          "rank": 1,
+          "controls": 30,
+          "exact_commit_xy": true,
+          "exact_commit_body": true
+        }
+      ],
+      "nominal00_original_actions_exact": true,
+      "nominal00_original_xy_exact": true,
+      "native350_repeat_xy_proprio_success_exact": true,
+      "repeat_rgb_max_ulp": 0
+    }
+  ],
+  "collection_status": "fit_gate_failed"
+}

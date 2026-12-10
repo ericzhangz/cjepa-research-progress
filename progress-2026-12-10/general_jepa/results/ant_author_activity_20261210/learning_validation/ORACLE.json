@@ -1,0 +1,642 @@
+{
+  "rule": "Formal/default training retains every activity-score gradient regardless of native consumer agreement. Feasibility requires independent genuinely mixed fitting sources and mixed held-out coverage. Oracle conflicts are reporting labels and optional diagnostic_withhold_conflicts only.",
+  "actual_child_continuation_definition": "Take the current candidate, then the frozen recorded native hard policy at later recorded decisions and the actual closed-loop leaf continuation.",
+  "regret_definition": "p=argmin predicted native cost; t=argmin exact-probe native cost; signed prediction-induced actual regret=Q[p]-Q[t]; nonnegative scoring regret=Q[t]-min(Q); the sum is fixed-menu actual regret.",
+  "beyond_menu_global_optimum": "unidentifiable",
+  "fit_mixed_sources": [],
+  "dev_mixed_sources": [],
+  "aligned_mixed_fit_sources": [],
+  "task_learning_allowed": false,
+  "gate_reasons": [
+    "Fewer than two independent fitting sources contain a real recorded choice contrast",
+    "No held-out source has a real recorded choice contrast",
+    "The full predeclared cohort has not completed its auditable collection"
+  ],
+  "rows": [
+    {
+      "source": 0,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 230,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            5.0896501541137695,
+            9.174985885620117
+          ],
+          "candidate_true_scores": [
+            1791.80712890625,
+            1840.3367919921875
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              1.0,
+              1.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 0,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 240,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            17.393184661865234,
+            17.716501235961914
+          ],
+          "candidate_true_scores": [
+            1747.8026123046875,
+            1816.803466796875
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              1.0,
+              1.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 0,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 240,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            4.4779815673828125,
+            6.917749404907227
+          ],
+          "candidate_true_scores": [
+            1814.1927490234375,
+            1813.860595703125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 0.3321533203125,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              1.0,
+              1.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 1,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 1,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 230,
+          "outcome_bounds": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1.942762851715088,
+            2.074488401412964
+          ],
+          "candidate_true_scores": [
+            203.79872131347656,
+            794.4068603515625
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              0.0,
+              0.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 0,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            true,
+            true
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 240,
+          "outcome_bounds": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            2.167463779449463,
+            2.169045925140381
+          ],
+          "candidate_true_scores": [
+            731.47998046875,
+            1242.8162841796875
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              0.0,
+              0.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 0,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            true,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 240,
+          "outcome_bounds": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1.5069211721420288,
+            1.7509739398956299
+          ],
+          "candidate_true_scores": [
+            1140.193115234375,
+            644.6292724609375
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 495.5638427734375,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              0.0,
+              0.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 1,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            false,
+            true
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 0.0,
+      "observed_horizon_oracle_policy_actual_cost": 0.0,
+      "fixed_rank_costs": [
+        0.0,
+        0.0
+      ],
+      "best_recorded_leaf_cost": 0.0,
+      "worst_recorded_leaf_cost": 0.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 2,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 230,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            95.2876205444336,
+            104.16292572021484
+          ],
+          "candidate_true_scores": [
+            1619.3173828125,
+            1561.599609375
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 57.7177734375,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              1.0,
+              1.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 1,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 240,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            127.56603240966797,
+            216.34033203125
+          ],
+          "candidate_true_scores": [
+            1700.7762451171875,
+            1667.014892578125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 33.7613525390625,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              1.0,
+              1.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 1,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 240,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            156.90496826171875,
+            198.8192138671875
+          ],
+          "candidate_true_scores": [
+            1584.181640625,
+            1687.393798828125
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              1.0,
+              1.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 0,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 3,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 230,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            59.95477294921875,
+            85.09664154052734
+          ],
+          "candidate_true_scores": [
+            964.0193481445312,
+            1048.950927734375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              1.0,
+              1.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 0,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 240,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            153.0521240234375,
+            157.52496337890625
+          ],
+          "candidate_true_scores": [
+            1344.5087890625,
+            1320.45068359375
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 24.05810546875,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              1.0,
+              1.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 1,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 240,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            328.9625244140625,
+            371.53521728515625
+          ],
+          "candidate_true_scores": [
+            1272.95068359375,
+            997.0951538085938
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 275.85552978515625,
+          "default_activity_score_gradient": true,
+          "diagnostic_activity_score_gradient": true,
+          "fixed_native_continuation_regret": {
+            "actual_child_continuation_costs": [
+              1.0,
+              1.0
+            ],
+            "predicted_native_pick": 0,
+            "true_native_pick": 1,
+            "signed_prediction_induced_actual_regret": 0.0,
+            "nonnegative_scoring_regret": 0.0,
+            "total_fixed_menu_actual_regret": 0.0,
+            "beyond_menu_global_optimum": "unidentifiable"
+          },
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    }
+  ],
+  "node_counts": {
+    "aligned": 0,
+    "conflict": 0,
+    "oracle_tie": 0,
+    "flat_or_overlapping_outcomes": 12
+  },
+  "nominal_true_rank_inversions": 6,
+  "native_baseline_mistakes_with_recorded_room": 0,
+  "limitations": [
+    "Exact frozen-candidate probes and closed-loop replan outcomes are distinct physical interventions.",
+    "This audit tests the fixed native consumer; it does not replace held-out closed-loop activity evaluation.",
+    "Fixed candidate rank is a baseline diagnostic and never an exclusion criterion."
+  ]
+}

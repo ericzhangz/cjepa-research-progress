@@ -27,6 +27,7 @@ TEMPERATURE = 2 * 384.0
 GROUNDING_WEIGHT = 0.1
 LEARNING_RATE = 3e-4
 CLIP_NORM = 1.0
+ACTIVITY_GRADIENT_MODES = ("full", "diagnostic_withhold_conflicts")
 
 
 def native_planner_cost(predicted, goal):
@@ -35,6 +36,26 @@ def native_planner_cost(predicted, goal):
             or predicted.shape[-1] != goal.shape[-1] or predicted.shape[2] < 2):
         raise ValueError("Expected full native predictions [B,C,H>=2,D] and fused goals [B,D]")
     return (predicted[:, :, -2:] - goal.detach()[:, None, None]).square().sum((-1, -2))
+
+
+def fixed_menu_regret(predicted_scores, true_scores, actual_child_costs):
+    """Separate prediction and scoring effects at one fixed real finite menu."""
+    if (predicted_scores.ndim != 1 or true_scores.shape != predicted_scores.shape
+            or actual_child_costs.shape != predicted_scores.shape
+            or not all(bool(value.isfinite().all()) for value in
+                       (predicted_scores, true_scores, actual_child_costs))):
+        raise ValueError("Expected finite aligned predicted scores, true native scores and actual child costs")
+    predicted = int(predicted_scores.argmin())
+    true = int(true_scores.argmin())
+    actual = actual_child_costs.detach()
+    prediction_regret = float(actual[predicted] - actual[true])
+    scoring_regret = float(actual[true] - actual.min())
+    return dict(actual_child_continuation_costs=actual.cpu().tolist(),
+                predicted_native_pick=predicted, true_native_pick=true,
+                signed_prediction_induced_actual_regret=prediction_regret,
+                nonnegative_scoring_regret=scoring_regret,
+                total_fixed_menu_actual_regret=prediction_regret + scoring_regret,
+                beyond_menu_global_optimum="unidentifiable")
 
 
 def _device_tree(value, device):
@@ -145,10 +166,19 @@ def load_archive(path):
 
 
 def objective(model, row, *, temperature=TEMPERATURE, grounding_weight=GROUNDING_WEIGHT,
-              checkpoint_forecast=False, checkpoint_receipts=False):
-    """Recompute every real prefix and decision with one uninterrupted graph."""
-    if not math.isfinite(temperature) or temperature <= 0 or not math.isfinite(grounding_weight) or grounding_weight <= 0:
-        raise ValueError("Temperature and grounding weight must be finite and positive")
+              checkpoint_forecast=False, checkpoint_receipts=False,
+              activity_weight=1.0, credit_prefix_blocks=None, goal_timing="early",
+              activity_gradient_mode="full"):
+    """Recompute real history and decisions, optionally truncating receipt credit."""
+    if (not math.isfinite(temperature) or temperature <= 0
+            or not math.isfinite(grounding_weight) or grounding_weight <= 0
+            or not math.isfinite(activity_weight) or activity_weight < 0):
+        raise ValueError("Temperature and grounding weight must be positive; activity weight must be nonnegative and finite")
+    if credit_prefix_blocks is not None and (not isinstance(credit_prefix_blocks, int) or credit_prefix_blocks < 1):
+        raise ValueError("The attached causal prefix must contain at least one real block")
+    if activity_gradient_mode not in ACTIVITY_GRADIENT_MODES:
+        raise ValueError("Expected full activity gradients or the explicitly named conflict-withholding diagnostic")
+    from general_jepa.ant_hidden_policy import preparation_goal
     goal = row["goal"][None]
     state = model.initial(row["history_latents"][:1])
     grounding_terms, traces, decisions = [], {}, {}
@@ -157,9 +187,20 @@ def objective(model, row, *, temperature=TEMPERATURE, grounding_weight=GROUNDING
     def ground(prediction, target):
         grounding_terms.extend((prediction - target).square().mean(-1).flatten().unbind())
 
-    def commit(current, actions, observations, label, counter):
-        for block, (action, observation) in enumerate(zip(actions, observations, strict=True), 1):
-            if checkpoint_receipts and torch.is_grad_enabled():
+    def commit(current, actions, observations, label, counter, start=0, detach_receipts=False):
+        for block, (action, observation) in enumerate(zip(actions, observations, strict=True), start + 1):
+            if detach_receipts:
+                current = type(current)(current.hidden.detach(), current.anchor)
+            active_goal = preparation_goal(current, goal, goal_timing)
+            if detach_receipts:
+                # The physical prediction gets a local parameter gradient;
+                # its true receipt reconstructs current state without carrying
+                # activity credit or cross-receipt derivatives across the cut.
+                pending = model.prior(current, action[None], active_goal)
+                prediction = pending.prediction
+                with torch.no_grad():
+                    current = model.receive(pending, observation[None])
+            elif checkpoint_receipts and torch.is_grad_enabled():
                 from torch.utils.checkpoint import checkpoint
 
                 state_type = type(current)
@@ -169,11 +210,11 @@ def objective(model, row, *, temperature=TEMPERATURE, grounding_weight=GROUNDING
                     updated = model.receive(pending, observed)
                     return updated.hidden, pending.prediction
 
-                hidden, prediction = checkpoint(received, current.hidden, current.anchor, action[None], goal,
+                hidden, prediction = checkpoint(received, current.hidden, current.anchor, action[None], active_goal,
                                                 observation[None], use_reentrant=False)
                 current = state_type(hidden, observation[None])
             else:
-                pending = model.prior(current, action[None], goal)
+                pending = model.prior(current, action[None], active_goal)
                 prediction = pending.prediction
                 current = model.receive(pending, observation[None])
             ground(prediction, observation[None])
@@ -183,7 +224,16 @@ def objective(model, row, *, temperature=TEMPERATURE, grounding_weight=GROUNDING
             counts[counter] += 1
         return current
 
-    state = commit(state, row["history_actions"], row["history_latents"][1:], "prefix", "prefix_receipts")
+    prefix_blocks = len(row["history_actions"])
+    detached_blocks = 0 if credit_prefix_blocks is None else max(0, prefix_blocks - credit_prefix_blocks)
+    if detached_blocks:
+        # Replay all legal history with current weights and local physical
+        # supervision. Only the receipt-state/activity credit is truncated.
+        state = commit(state, row["history_actions"][:detached_blocks],
+                       row["history_latents"][1:detached_blocks + 1], "prefix", "prefix_receipts",
+                       detach_receipts=True)
+    state = commit(state, row["history_actions"][detached_blocks:],
+                   row["history_latents"][detached_blocks + 1:], "prefix", "prefix_receipts", detached_blocks)
 
     def visit(node, current, label):
         if "terminal_cost" in node:
@@ -192,6 +242,9 @@ def objective(model, row, *, temperature=TEMPERATURE, grounding_weight=GROUNDING
         predicted = model.rollout(current, candidates[None], goal, checkpoint_forecast=checkpoint_forecast)
         scores = native_planner_cost(predicted, goal)[0]
         probability = torch.softmax(-(scores - scores.min()) / temperature, dim=-1)
+        score_gradient_enabled = (activity_gradient_mode == "full" or not node.get("oracle_conflict", False))
+        if not score_gradient_enabled:
+            probability = probability.detach()
         observed = node["candidate_observed"]
         ground(predicted[0][observed], node["candidate_actual"][observed])
         counts["candidate_blocks"] += candidates.shape[0] * candidates.shape[1]
@@ -204,14 +257,21 @@ def objective(model, row, *, temperature=TEMPERATURE, grounding_weight=GROUNDING
             values.append(visit(child, received, child_label))
         child_values = torch.stack(values)
         value = (probability * child_values).sum()
-        decisions[label] = dict(scores=scores, probability=probability, child_values=child_values, value=value)
+        decisions[label] = dict(scores=scores, probability=probability, child_values=child_values, value=value,
+                                score_gradient_enabled=score_gradient_enabled,
+                                true_native_scores=node.get("candidate_true_scores"),
+                                fixed_native_child_costs=node.get("fixed_native_child_costs"))
         return value
 
     activity = visit(row["root"], state, "root")
     grounding = torch.stack(grounding_terms).mean()
-    loss = activity + grounding_weight * grounding
+    loss = activity_weight * activity + grounding_weight * grounding
     details = dict(traces=traces, decisions=decisions, counts=counts,
-                   physical_target_blocks=len(grounding_terms), hidden_shape=list(state.hidden.shape))
+                   physical_target_blocks=len(grounding_terms), hidden_shape=list(state.hidden.shape),
+                   detached_prefix_blocks=detached_blocks, attached_prefix_blocks=prefix_blocks - detached_blocks,
+                   activity_weight=activity_weight, goal_timing=goal_timing,
+                   activity_gradient_mode=activity_gradient_mode,
+                   terminal_actual_cost=float(row["root"]["terminal_cost"]) if not decisions else None)
     return loss, activity, grounding, details
 
 
@@ -231,6 +291,9 @@ def gradient_diagnostics(activity, details):
     """Separate later-decision credit from the root's own score derivative."""
     trace = details["traces"]
     eligible = {name: hidden for name, hidden in trace.items() if hidden.requires_grad}
+    if not activity.requires_grad:
+        return dict(full_activity={name: dict(connected=False, l2=0.0) for name in eligible},
+                    later_decisions_at_first_edge_receipts={})
     gradients = torch.autograd.grad(activity, tuple(eligible.values()), retain_graph=True, allow_unused=True)
     full = {name: _gradient_summary(gradient) for name, gradient in zip(eligible, gradients, strict=True)}
     root = details["decisions"]["root"]
@@ -247,6 +310,8 @@ def gradient_diagnostics(activity, details):
 
 def _decision_record(details):
     rows = {}
+    if not details["decisions"]:
+        return dict(nodes=rows, hard_policy_actual_cost=details["terminal_actual_cost"])
 
     def chosen_cost(label):
         decision = details["decisions"][label]
@@ -260,7 +325,11 @@ def _decision_record(details):
                            probabilities=decision["probability"].detach().cpu().tolist(),
                            expected_true_continuation_costs=decision["child_values"].detach().cpu().tolist(),
                            expected_cost=_number(decision["value"]),
+                           score_gradient_enabled=decision["score_gradient_enabled"],
                            picked=int(decision["scores"].argmin()))
+        if decision["true_native_scores"] is not None and decision["fixed_native_child_costs"] is not None:
+            rows[label]["fixed_native_continuation_regret"] = fixed_menu_regret(
+                decision["scores"], decision["true_native_scores"], decision["fixed_native_child_costs"])
     return dict(nodes=rows, hard_policy_actual_cost=chosen_cost("root"))
 
 

@@ -1,0 +1,13 @@
+# Standard AntMaze reserve collection
+
+The single predeclared reserve completed all20 original task-pack IDs:12–25 fit and26–31 development, seed42, roots raw130/140, deadline raw350. Collection took702.94seconds (11.72minutes); individual sources took32.90–38.40seconds. There were2080 native planner calls, using the same16-sample5-iteration local search and full384D task goal. The original global decreasing schedule gives horizon11 at both branch roots. No further cohort was run.
+
+The20 retained trees contain60 decision nodes,120 independently restored full55-control candidate probes, and80 actual closed-loop deadline leaves. All80 leaves failed the original1m post-control success test, so every tree is flat. Neither the primary cohort nor this reserve supplies a positive-vs-negative activity choice. An activity learning comparison cannot be supported by these terminal labels; this is a coverage result for the fixed local native policy.
+
+Every actual leaf commits only2 five-control blocks before using the same frozen native planner again, repeatedly through raw350. Full candidate probes supply separate score-horizon grounding and never replace the later replanned observations. The dataset keeps these two kinds of evidence distinct. All assigned sources, all flat menus, raw observations/actions/XY, integration snapshots, optimized candidate choices and solve telemetry are preserved.
+
+The final CPU physical audit independently reconstructed all80 leaf labels from post-control XY and repeated the rank0→rank0 serial350-control path for every source. All20 repeats matched XY, proprio and success exactly; RGB differed by at most one8-bit level. All120 probe/commit position and proprio checks were exact. The minimum distance to goal among individual actual paths ranged3.238–9.331m (median7.285m), with no omitted1m success. See [physical audit](PHYSICAL_AUDIT.json).
+
+The collector reads the original solver's optimized sample bank and captures its already-computed final costs, without changing author source. At the first reserve solve, independently evaluating the same16 optimized samples produced exactly equal costs (maximum difference0.0). Peak PyTorch CUDA reserved memory was176MiB. The process exited successfully and released the GPU before downstream validation.
+
+This bounded collection is not the author's official50-task evaluation, whose default search uses100 samples and90 iterations. The original task semantics, goals, score, clock, action grouping and replanning remain in use. The existing AntHost memory-layout rounding difference from the original formatter is measured separately in the [primary interface check](../NATIVE_INTERFACE.json); neither acquired cohort was changed after outcomes.

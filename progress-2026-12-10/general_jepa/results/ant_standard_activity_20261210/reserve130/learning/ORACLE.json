@@ -1,0 +1,2306 @@
+{
+  "rule": "Retain all physical targets. Detach only a node's activity-score softmax when exact full-horizon native cost orders universally ordered real child outcomes oppositely; retain unresolved and descendant credit.",
+  "fit_mixed_sources": [],
+  "dev_mixed_sources": [],
+  "aligned_mixed_fit_sources": [],
+  "task_learning_allowed": false,
+  "gate_reasons": [
+    "Fewer than two independent fitting sources contain an aligned real outcome contrast",
+    "No held-out source has a real recorded choice contrast"
+  ],
+  "rows": [
+    {
+      "source": 12,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1251.335205078125,
+            1255.68603515625
+          ],
+          "candidate_true_scores": [
+            1497.6357421875,
+            1291.501220703125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 206.134521484375,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1254.0732421875,
+            1254.55078125
+          ],
+          "candidate_true_scores": [
+            1289.7071533203125,
+            1675.6402587890625
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1237.616455078125,
+            1245.100830078125
+          ],
+          "candidate_true_scores": [
+            1292.3697509765625,
+            1991.0042724609375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 13,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1452.1827392578125,
+            1453.346435546875
+          ],
+          "candidate_true_scores": [
+            1643.6439208984375,
+            1883.754638671875
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1422.923095703125,
+            1423.129150390625
+          ],
+          "candidate_true_scores": [
+            1500.12646484375,
+            1919.2142333984375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1426.064208984375,
+            1429.9793701171875
+          ],
+          "candidate_true_scores": [
+            1802.971435546875,
+            1540.126953125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 262.844482421875,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 14,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1308.1348876953125,
+            1324.42822265625
+          ],
+          "candidate_true_scores": [
+            1386.474365234375,
+            1376.357666015625
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 10.11669921875,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1312.6890869140625,
+            1317.3001708984375
+          ],
+          "candidate_true_scores": [
+            1436.0350341796875,
+            1502.0816650390625
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1317.5899658203125,
+            1327.428466796875
+          ],
+          "candidate_true_scores": [
+            1371.470703125,
+            1400.7796630859375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 15,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1477.7830810546875,
+            1478.7369384765625
+          ],
+          "candidate_true_scores": [
+            1703.8001708984375,
+            1770.2767333984375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1465.86865234375,
+            1471.11572265625
+          ],
+          "candidate_true_scores": [
+            1622.093994140625,
+            1712.9864501953125
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1466.959716796875,
+            1471.279296875
+          ],
+          "candidate_true_scores": [
+            1914.909423828125,
+            1794.9580078125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 119.951416015625,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 16,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1565.259765625,
+            1573.843994140625
+          ],
+          "candidate_true_scores": [
+            1877.08544921875,
+            1921.073974609375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1490.832763671875,
+            1509.91162109375
+          ],
+          "candidate_true_scores": [
+            1836.618896484375,
+            1927.221923828125
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1425.1337890625,
+            1438.147705078125
+          ],
+          "candidate_true_scores": [
+            1732.7860107421875,
+            2004.6673583984375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 17,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1506.62890625,
+            1506.8822021484375
+          ],
+          "candidate_true_scores": [
+            1685.9830322265625,
+            1626.27001953125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 59.7130126953125,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1480.47314453125,
+            1491.113037109375
+          ],
+          "candidate_true_scores": [
+            1732.1383056640625,
+            1657.058837890625
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 75.0794677734375,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1470.016357421875,
+            1480.2530517578125
+          ],
+          "candidate_true_scores": [
+            1614.3221435546875,
+            1551.5931396484375
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 62.72900390625,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 18,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1513.411865234375,
+            1515.6361083984375
+          ],
+          "candidate_true_scores": [
+            1744.168701171875,
+            1816.8250732421875
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1510.6942138671875,
+            1517.72314453125
+          ],
+          "candidate_true_scores": [
+            1699.380859375,
+            1730.23046875
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1509.564208984375,
+            1510.0048828125
+          ],
+          "candidate_true_scores": [
+            1689.309814453125,
+            1680.0142822265625
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 9.2955322265625,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 19,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1410.843017578125,
+            1422.0518798828125
+          ],
+          "candidate_true_scores": [
+            1675.4168701171875,
+            1796.6807861328125
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1390.3868408203125,
+            1418.2467041015625
+          ],
+          "candidate_true_scores": [
+            1769.986572265625,
+            1571.632568359375
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 198.35400390625,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1395.601806640625,
+            1411.38818359375
+          ],
+          "candidate_true_scores": [
+            1662.220703125,
+            1666.837890625
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 20,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1543.3038330078125,
+            1547.53955078125
+          ],
+          "candidate_true_scores": [
+            1732.1458740234375,
+            1675.5516357421875
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 56.59423828125,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1554.43896484375,
+            1562.4598388671875
+          ],
+          "candidate_true_scores": [
+            1739.791259765625,
+            1752.720458984375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1532.18798828125,
+            1533.241455078125
+          ],
+          "candidate_true_scores": [
+            1677.523193359375,
+            1663.8465576171875
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 13.6766357421875,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 21,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1001.8526611328125,
+            1004.2327270507812
+          ],
+          "candidate_true_scores": [
+            1162.2052001953125,
+            1037.8843994140625
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 124.32080078125,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1006.768310546875,
+            1011.10595703125
+          ],
+          "candidate_true_scores": [
+            1283.1173095703125,
+            1228.6715087890625
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 54.44580078125,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            997.9556274414062,
+            999.2647094726562
+          ],
+          "candidate_true_scores": [
+            1392.8795166015625,
+            1131.4132080078125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 261.46630859375,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 22,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1454.32275390625,
+            1462.865234375
+          ],
+          "candidate_true_scores": [
+            1794.9581298828125,
+            1728.9501953125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 66.0079345703125,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1453.13818359375,
+            1459.728759765625
+          ],
+          "candidate_true_scores": [
+            1549.2449951171875,
+            1658.087890625
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1449.4415283203125,
+            1449.952880859375
+          ],
+          "candidate_true_scores": [
+            1822.7117919921875,
+            1654.18896484375
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 168.5228271484375,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 23,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1021.9508666992188,
+            1022.2846069335938
+          ],
+          "candidate_true_scores": [
+            1134.2921142578125,
+            1364.6646728515625
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1007.8134765625,
+            1018.0192260742188
+          ],
+          "candidate_true_scores": [
+            1157.1605224609375,
+            1311.478515625
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1018.5075073242188,
+            1019.8755493164062
+          ],
+          "candidate_true_scores": [
+            1110.01806640625,
+            1172.540283203125
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 24,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1233.96435546875,
+            1240.762451171875
+          ],
+          "candidate_true_scores": [
+            1435.1287841796875,
+            1364.4217529296875
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 70.70703125,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1242.422607421875,
+            1248.620361328125
+          ],
+          "candidate_true_scores": [
+            1338.1031494140625,
+            1406.1212158203125
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1225.9085693359375,
+            1237.3511962890625
+          ],
+          "candidate_true_scores": [
+            1386.4129638671875,
+            1313.381103515625
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 73.0318603515625,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 25,
+      "split": "fit",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1278.4644775390625,
+            1292.1845703125
+          ],
+          "candidate_true_scores": [
+            1612.2542724609375,
+            1507.0755615234375
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 105.1787109375,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1279.0255126953125,
+            1280.94189453125
+          ],
+          "candidate_true_scores": [
+            1471.6776123046875,
+            1408.4462890625
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 63.2313232421875,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1282.9139404296875,
+            1286.5966796875
+          ],
+          "candidate_true_scores": [
+            1558.4261474609375,
+            1451.0252685546875
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 107.40087890625,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 26,
+      "split": "dev",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1357.818115234375,
+            1417.656494140625
+          ],
+          "candidate_true_scores": [
+            1672.3558349609375,
+            1693.6651611328125
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1425.328369140625,
+            1437.565673828125
+          ],
+          "candidate_true_scores": [
+            1662.8115234375,
+            1628.188720703125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 34.622802734375,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1425.0518798828125,
+            1437.0455322265625
+          ],
+          "candidate_true_scores": [
+            1688.025146484375,
+            1528.5257568359375
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 159.4993896484375,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 27,
+      "split": "dev",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1166.50830078125,
+            1170.9654541015625
+          ],
+          "candidate_true_scores": [
+            1288.8636474609375,
+            1575.4510498046875
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1168.2193603515625,
+            1172.05224609375
+          ],
+          "candidate_true_scores": [
+            1437.38623046875,
+            1290.9581298828125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 146.4281005859375,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1161.9100341796875,
+            1173.3980712890625
+          ],
+          "candidate_true_scores": [
+            1580.400390625,
+            1304.4368896484375
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 275.9635009765625,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 28,
+      "split": "dev",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1272.2177734375,
+            1276.355712890625
+          ],
+          "candidate_true_scores": [
+            1519.044677734375,
+            1590.025390625
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1272.475830078125,
+            1276.2421875
+          ],
+          "candidate_true_scores": [
+            1666.9053955078125,
+            1813.2646484375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1271.0701904296875,
+            1278.7410888671875
+          ],
+          "candidate_true_scores": [
+            1369.4501953125,
+            1446.0208740234375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 29,
+      "split": "dev",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1412.3270263671875,
+            1427.892822265625
+          ],
+          "candidate_true_scores": [
+            1696.473876953125,
+            1811.239990234375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1415.82373046875,
+            1418.70556640625
+          ],
+          "candidate_true_scores": [
+            1760.7578125,
+            1703.389892578125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 57.367919921875,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1417.4962158203125,
+            1424.74853515625
+          ],
+          "candidate_true_scores": [
+            1752.060302734375,
+            1720.9327392578125
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 31.1275634765625,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 30,
+      "split": "dev",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1522.668212890625,
+            1527.4639892578125
+          ],
+          "candidate_true_scores": [
+            1561.451171875,
+            1627.40625
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1518.491943359375,
+            1522.4716796875
+          ],
+          "candidate_true_scores": [
+            1655.458984375,
+            1597.4564208984375
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 58.0025634765625,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1528.851806640625,
+            1530.184814453125
+          ],
+          "candidate_true_scores": [
+            1545.3564453125,
+            1574.9876708984375
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    },
+    {
+      "source": 31,
+      "split": "dev",
+      "nodes": [
+        {
+          "node": "root",
+          "raw_time": 130,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1196.294677734375,
+            1209.3616943359375
+          ],
+          "candidate_true_scores": [
+            1394.000732421875,
+            1373.69873046875
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 20.302001953125,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/0",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1189.39453125,
+            1204.384033203125
+          ],
+          "candidate_true_scores": [
+            1439.597900390625,
+            1325.654296875
+          ],
+          "true_better": null,
+          "oracle_preferred": 1,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": true,
+          "nominal_regret_in_true_native_cost": 113.943603515625,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        },
+        {
+          "node": "root/1",
+          "raw_time": 140,
+          "outcome_bounds": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "candidate_nominal_scores": [
+            1184.455810546875,
+            1208.456787109375
+          ],
+          "candidate_true_scores": [
+            1441.0819091796875,
+            1479.1734619140625
+          ],
+          "true_better": null,
+          "oracle_preferred": 0,
+          "status": "flat_or_overlapping_outcomes",
+          "nominal_preferred": 0,
+          "nominal_true_rank_inversion": false,
+          "nominal_regret_in_true_native_cost": 0.0,
+          "activity_score_gradient": true,
+          "candidate_full_success": [
+            false,
+            false
+          ]
+        }
+      ],
+      "native_hard_policy_actual_cost": 1.0,
+      "observed_horizon_oracle_policy_actual_cost": 1.0,
+      "fixed_rank_costs": [
+        1.0,
+        1.0
+      ],
+      "best_recorded_leaf_cost": 1.0,
+      "worst_recorded_leaf_cost": 1.0,
+      "native_baseline_mistake_with_recorded_room": false
+    }
+  ],
+  "node_counts": {
+    "aligned": 0,
+    "conflict": 0,
+    "oracle_tie": 0,
+    "flat_or_overlapping_outcomes": 60
+  },
+  "nominal_true_rank_inversions": 30,
+  "native_baseline_mistakes_with_recorded_room": 0,
+  "limitations": [
+    "Exact frozen-candidate probes and closed-loop replan outcomes are distinct physical interventions.",
+    "This audit tests the fixed native consumer; it does not replace held-out closed-loop activity evaluation.",
+    "Fixed candidate rank is a baseline diagnostic and never an exclusion criterion."
+  ]
+}

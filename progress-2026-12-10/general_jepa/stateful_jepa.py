@@ -272,8 +272,8 @@ class HiddenContinuationJEPA(StatefulJEPA):
 
     def __init__(self, host: nn.Module, visual_dim: int, memory_tokens: int = 2, lora_rank: int = 4,
                  mechanism: str = "incremental"):
-        if mechanism not in {"incremental", "joint"}:
-            raise ValueError("Expected incremental continuation or the matched hidden-space joint control")
+        if mechanism not in {"incremental", "joint", "recurrent"}:
+            raise ValueError("Expected incremental, joint or recurrent continuation")
         super().__init__(host, visual_dim, memory_tokens, lora_rank)
         self.mechanism = mechanism
         self.hidden_dim = self.native.transformer.norm.normalized_shape[-1]
@@ -311,7 +311,7 @@ class HiddenContinuationJEPA(StatefulJEPA):
                 or action.shape != (batch, self.action_dim)):
             raise ValueError("Expected hidden slots, full native anchor and goal, and one packed action")
         condition = self.host.action_embedding(action.contiguous()[:, None])
-        if self.mechanism == "incremental":
+        if self.mechanism != "joint":
             return self._hidden_proposal(state.hidden, state.anchor, condition, goal), condition
         # The control shares width, tokens and proposal/readout budget. Its free
         # step starts at zero physical residual and follows the square energy.
@@ -361,6 +361,8 @@ class HiddenContinuationJEPA(StatefulJEPA):
         if observed.shape != pending.prediction.shape:
             raise ValueError("Expected the measured terminal sensors of the issued transition")
         track = torch.is_grad_enabled()
+        if self.mechanism == "recurrent":
+            return HiddenState(pending.hidden if track else pending.hidden.detach(), observed)
         innovation = observed - pending.prediction
         if self.mechanism == "incremental":
             jacobian = self.observation_jacobian(pending)

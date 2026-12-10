@@ -1,0 +1,62 @@
+[
+  {
+    "source": 0,
+    "frames": 46,
+    "black_frames": 0,
+    "goal_black": false
+  },
+  {
+    "source": 1,
+    "frames": 46,
+    "black_frames": 0,
+    "goal_black": false
+  },
+  {
+    "source": 7,
+    "frames": 46,
+    "black_frames": 0,
+    "goal_black": false
+  },
+  {
+    "source": 8,
+    "frames": 46,
+    "black_frames": 0,
+    "goal_black": false
+  },
+  {
+    "source": 11,
+    "frames": 46,
+    "black_frames": 0,
+    "goal_black": false
+  },
+  {
+    "source": 12,
+    "frames": 26,
+    "black_frames": 0,
+    "goal_black": false
+  },
+  {
+    "source": 13,
+    "frames": 26,
+    "black_frames": 0,
+    "goal_black": false
+  },
+  {
+    "source": 25,
+    "frames": 26,
+    "black_frames": 0,
+    "goal_black": false
+  },
+  {
+    "source": 26,
+    "frames": 26,
+    "black_frames": 0,
+    "goal_black": false
+  },
+  {
+    "source": 31,
+    "frames": 26,
+    "black_frames": 0,
+    "goal_black": false
+  }
+]

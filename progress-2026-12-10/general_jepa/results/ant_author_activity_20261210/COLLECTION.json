@@ -1,0 +1,96 @@
+{
+  "status": "fit_gate_failed",
+  "stage": "fit",
+  "by_source": [
+    {
+      "source": 0,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "seconds": 66.61379749997286,
+      "reused_native_banks": 2,
+      "new_native_solves": 37,
+      "resource": {
+        "rss_bytes": 1576775680,
+        "available_ram_bytes": 1066598400,
+        "cuda_allocated_bytes": 66525696,
+        "cuda_reserved_bytes": 222298112
+      }
+    },
+    {
+      "source": 1,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_terminal": false,
+      "seconds": 63.63921700004721,
+      "reused_native_banks": 2,
+      "new_native_solves": 37,
+      "resource": {
+        "rss_bytes": 1592004608,
+        "available_ram_bytes": 888295424,
+        "cuda_allocated_bytes": 66525696,
+        "cuda_reserved_bytes": 222298112
+      }
+    },
+    {
+      "source": 2,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "seconds": 64.34255870000925,
+      "reused_native_banks": 2,
+      "new_native_solves": 37,
+      "resource": {
+        "rss_bytes": 1591894016,
+        "available_ram_bytes": 887521280,
+        "cuda_allocated_bytes": 66525696,
+        "cuda_reserved_bytes": 222298112
+      }
+    },
+    {
+      "source": 3,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "seconds": 59.76708140003029,
+      "reused_native_banks": 2,
+      "new_native_solves": 37,
+      "resource": {
+        "rss_bytes": 1600053248,
+        "available_ram_bytes": 701480960,
+        "cuda_allocated_bytes": 66525696,
+        "cuda_reserved_bytes": 222298112
+      }
+    }
+  ],
+  "dev_stage": "unrun",
+  "seconds": 254.39344130002428
+}

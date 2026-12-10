@@ -1,0 +1,66 @@
+{
+  "status": "PHYSICAL_PASSED_RENDER_MISMATCH",
+  "completed_tasks": 4,
+  "tasks": [
+    {
+      "source": 0,
+      "success": false,
+      "first_hit_raw": -1,
+      "minimum_goal_distance": 2.1278344105021354,
+      "final_goal_distance": 3.1489552733390904,
+      "solver_seed": 42,
+      "exact_action_inverse_and_selection": true,
+      "exact_physical_xy": true,
+      "exact_proprio": true,
+      "exact_success": true,
+      "rgb_max_ulp": 0,
+      "rgb_mae": 0.0,
+      "rgb_within_one_ulp": true
+    },
+    {
+      "source": 1,
+      "success": false,
+      "first_hit_raw": -1,
+      "minimum_goal_distance": 7.171728595501887,
+      "final_goal_distance": 8.337704466840208,
+      "solver_seed": 43,
+      "exact_action_inverse_and_selection": true,
+      "exact_physical_xy": true,
+      "exact_proprio": true,
+      "exact_success": true,
+      "rgb_max_ulp": 255,
+      "rgb_mae": 149.0249058314732,
+      "rgb_within_one_ulp": false
+    },
+    {
+      "source": 2,
+      "success": false,
+      "first_hit_raw": -1,
+      "minimum_goal_distance": 7.509339053934811,
+      "final_goal_distance": 8.118797632225986,
+      "solver_seed": 44,
+      "exact_action_inverse_and_selection": true,
+      "exact_physical_xy": true,
+      "exact_proprio": true,
+      "exact_success": true,
+      "rgb_max_ulp": 255,
+      "rgb_mae": 94.01948474702381,
+      "rgb_within_one_ulp": false
+    },
+    {
+      "source": 3,
+      "success": false,
+      "first_hit_raw": -1,
+      "minimum_goal_distance": 8.082322250298205,
+      "final_goal_distance": 9.521215687644524,
+      "solver_seed": 45,
+      "exact_action_inverse_and_selection": true,
+      "exact_physical_xy": true,
+      "exact_proprio": true,
+      "exact_success": true,
+      "rgb_max_ulp": 255,
+      "rgb_mae": 141.74716680617558,
+      "rgb_within_one_ulp": false
+    }
+  ]
+}

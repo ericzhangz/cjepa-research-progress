@@ -15,7 +15,6 @@ from pathlib import Path
 import sys
 import time
 
-import h5py
 import numpy as np
 import torch
 
@@ -374,6 +373,8 @@ def validate(rows):
 
 
 def collect(output, reference=False):
+    import h5py
+
     os.environ.setdefault("MUJOCO_GL", "glfw")
     sys.path.insert(0, str(RUNTIME))
     from ant_host import AntHost

@@ -1,0 +1,97 @@
+{
+  "schema": "ant_standard_closedloop_tree_v1",
+  "task": "ant",
+  "cohort": "ant_author230",
+  "protocol_case": "ant_author230",
+  "source_split": {
+    "fit": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "dev": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "fit_sources": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "dev_sources": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "task_pack": "runs/prbd_lewm_tension_20261130/benchmark_runtime/H-JEPA/h_jepa/assets/eval_trajs/ant/expert_grid_d3_n50.pt",
+  "seed": 42,
+  "solver_seed_by_task": {
+    "0": 42,
+    "1": 43,
+    "2": 44,
+    "3": 45,
+    "4": 46,
+    "5": 47,
+    "6": 48,
+    "7": 49
+  },
+  "env_reset_seed": null,
+  "sensor_dim": 384,
+  "visual_dim": 256,
+  "latent_dim": 384,
+  "action_dim": 40,
+  "planner": {
+    "budget": "author_default",
+    "num_samples": 100,
+    "n_steps": 90,
+    "optimizer": "AdamW",
+    "lr": 0.3,
+    "var_scale": 1.0,
+    "action_noise": 0.0,
+    "seed": 42,
+    "native_history": 1,
+    "device": "cuda",
+    "visual_layout": "native_contiguous",
+    "attention": "math",
+    "min_its": 30,
+    "early_stop_patience": 5,
+    "early_stop_rel_delta": 0.01
+  },
+  "query_raw": 230,
+  "decision_raw": [
+    230,
+    240
+  ],
+  "deadline_raw": 350,
+  "stride": 5,
+  "commit_raw": 10,
+  "horizon": 23,
+  "cost_last_n": 2,
+  "decisions": 2,
+  "menu_size": 2,
+  "actual_horizon_by_raw": {
+    "230": 6,
+    "240": 6
+  },
+  "hindsight_goal": false,
+  "stage_order": "all fit0..3 first; dev4..7 only if at least2 independent fit sources have mixed actual leaves",
+  "dev_gate": {
+    "minimum_independent_mixed_fit_sources": 2,
+    "otherwise": "dev unrun; no Ant expansion"
+  },
+  "source_rule": "entire fixed valid pilot0..3 fit; original independent official4..7 dev; no replacements",
+  "candidate_definition": "first2 native final-bank ranks whose actuator-clamped first10 controls differ",
+  "grounding": "full original candidate commands on exact physical root; separate actual commit/replan path",
+  "continuation": "unchanged native100sample/max90 replan policy through350; no fixed-control tail",
+  "reuse": "visual-valid nominal facts/banks/sampler; nominal branch reused only at exact state and RNG equality",
+  "goal": "same originally declared full384 fused goal from original prepared RGB/proprio; no hindsight",
+  "visual_validation": "nonblack raw RGB and original CPU per-image formatting before GPU",
+  "success": "any actual post-control XY<=1m raw1..350; raw0 excluded; cumulative hit retained",
+  "all_assigned_results_retained": true
+}

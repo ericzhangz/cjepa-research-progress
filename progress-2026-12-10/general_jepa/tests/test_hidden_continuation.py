@@ -5,6 +5,7 @@ import pytest
 import torch
 from torch.nn.attention import SDPBackend, sdpa_kernel
 
+from general_jepa.ant_hidden_policy import AntHiddenPolicy
 from general_jepa.stateful_jepa import HiddenContinuationJEPA, PendingTransition
 from general_jepa.tests.test_stateful_jepa import Host
 
@@ -110,3 +111,36 @@ def test_feedback_and_later_native_score_backpropagate_to_preparation(mechanism)
         assert all(p.grad is not None and p.grad.isfinite().all()
                    for p in model.parameters() if p.requires_grad)
         assert model.native.transformer.layers[0].attn.to_qkv.up.grad.norm() > 0
+
+
+def test_paired_goal_access_uses_same_facts_and_keeps_planner_action_gradients():
+    model = _model("recurrent")
+    host_model = model.host.model
+    host_model.level = 0
+    host_model.criterion = lambda info: (
+        info["predicted_embed_0"][..., -2:, :] - info["goal_embed_0"]
+    ).square().sum((-1, -2))
+    early, late = AntHiddenPolicy(model), AntHiddenPolicy(model, timing="late")
+    anchor, goal, observed = (torch.randn(1, 6, dtype=torch.double) for _ in range(3))
+    issued = torch.randn(1, 2, dtype=torch.double)
+    actions = torch.randn(1, 2, 1, 2, dtype=torch.double, requires_grad=True)
+    with sdpa_kernel(SDPBackend.MATH):
+        for policy in (early, late):
+            policy.reset(anchor, goal)
+            policy.issue(issued)
+        assert early.pending.hidden.shape == late.pending.hidden.shape
+        assert torch.equal(early.pending.goal, goal)
+        assert torch.equal(late.pending.goal, anchor)
+        with patch.object(model, "observation_jacobian", side_effect=AssertionError("unneeded Jacobian")):
+            for policy in (early, late):
+                prepared = policy.pending.hidden
+                policy.submit(observed)
+                assert torch.equal(policy.public.hidden, prepared)
+                assert torch.equal(policy.public.anchor, observed)
+                original = policy.public.hidden.clone()
+                info = {}
+                scores = policy.get_cost(info, actions)
+                assert torch.equal(info["goal_embed_0"].flatten(0, 2), goal)
+                gradient, = torch.autograd.grad(scores.sum(), actions)
+                assert gradient.isfinite().all() and gradient.norm() > 0
+                assert torch.equal(policy.public.hidden, original)

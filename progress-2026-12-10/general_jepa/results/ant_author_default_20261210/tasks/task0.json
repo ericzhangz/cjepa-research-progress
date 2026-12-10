@@ -1,0 +1,32 @@
+{
+  "source": 0,
+  "success": false,
+  "first_hit_raw": -1,
+  "raw_controls": 350,
+  "solves": 37,
+  "seconds": 233.89456060004886,
+  "original_metrics": {
+    "success_rate": 0.0,
+    "episode_successes": [
+      false
+    ],
+    "seeds": null,
+    "wall_clock_to_success": [
+      null
+    ],
+    "steps_to_success": [
+      null
+    ],
+    "loaded_eval_original_lengths": [
+      68
+    ],
+    "steps_to_success_success_only": null
+  },
+  "resource": {
+    "rss_bytes": 1701945344,
+    "available_ram_bytes": 1473486848,
+    "cuda_allocated_bytes": 66525696,
+    "cuda_reserved_bytes": 633339904
+  },
+  "peak_cuda_reserved": 633339904
+}

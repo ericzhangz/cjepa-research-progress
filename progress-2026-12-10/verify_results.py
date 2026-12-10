@@ -1,14 +1,61 @@
-"""Recount published AntMaze results without a model or simulator."""
+"""Recount published activity results without a model or simulator."""
 
 import json
 from pathlib import Path
 
 
-RUN = Path(__file__).resolve().parent / "general_jepa/results/ant_incremental_20261210"
+RESULTS = Path(__file__).resolve().parent / "general_jepa/results"
+RUN = RESULTS / "ant_incremental_20261210"
 
 
 def load(path):
     return json.loads((RUN / path).read_text(encoding="utf-8"))
+
+
+def verify_current_activity():
+    def read(path):
+        return json.loads((RESULTS / path).read_text(encoding="utf-8"))
+
+    ant = "ant_author_default_20261210"
+    valid = read(f"{ant}/VALID_CAPACITY.json")
+    assert (valid["successes"], valid["total"]) == (1, 4)
+    assert [row["source"] for row in valid["tasks"]] == [0, 1, 2, 3]
+    for row in valid["tasks"]:
+        source = row["source"]
+        folder = RESULTS / ant
+        if source:
+            folder = folder / "isolated_repairs" / f"task{source}"
+        logs = folder / "tasks"
+        steps = [json.loads(line) for line in (logs / f"task{source}_steps.jsonl").read_text().splitlines()]
+        solves = [json.loads(line) for line in (logs / f"task{source}_solves.jsonl").read_text().splitlines()]
+        assert [event["raw"] for event in steps] == list(range(1, 351))
+        assert len(solves) == row["valid_planning_rgb"] == 37
+        assert row["valid_actual_rgb"] == 70 and row["solver_seed"] == 42 + source
+        assert all(solve["native_record"]["num_samples"] == 100 for solve in solves)
+        hit = next((event["raw"] for event in steps if event["success"]), -1)
+        assert hit == row["first_hit_raw"] == (247 if source == 1 else -1)
+    print("AntMaze author budget: 1/4 valid successes, first hit raw247")
+
+    for name, sources, leaves, hits, stage in (
+        ("ant_author_activity_20261210", 4, 16, 4, "fit_gate_failed"),
+        ("fourroom_native_activity_20261210", 10, 40, 24, "complete"),
+        ("fourroom_native_recovery_20261210", 6, 18, 10, "fit_gate_failed"),
+    ):
+        collection = read(f"{name}/COLLECTION.json")
+        rows = collection["by_source"]
+        costs = [cost for row in rows for cost in row["leaf_costs"]]
+        assert collection["status"] == stage
+        assert (len(rows), len(costs), costs.count(0)) == (sources, leaves, hits)
+        assert all(len(set(row["leaf_costs"])) == 1 and not row["mixed_terminal"] for row in rows)
+        if stage == "fit_gate_failed":
+            assert collection["dev_stage"] == "unrun"
+        print(f"{name}: {hits}/{leaves} successful leaves, no mixed roots")
+
+    training = read("fourroom_native_recovery_20261210/learning/REPORT.json")
+    assert training["status"] == "activity_learning_blocked_by_coverage"
+    assert training["activity_gradient_mode"] == "full"
+    assert not training["training_started"] and training["optimizer_updates"] == 0
+    print("Formal full-gradient entry: stopped before model loading, 0 optimizer updates")
 
 
 def main():
@@ -41,6 +88,7 @@ def main():
                    for key in ("root/1/arrival1", "root/1/arrival2"))
         print(f"{case['mechanism']}: dev expected failure {before['activity']:.6f} -> "
               f"{after['activity']:.6f}; hard failures both times")
+    verify_current_activity()
 
 
 if __name__ == "__main__":

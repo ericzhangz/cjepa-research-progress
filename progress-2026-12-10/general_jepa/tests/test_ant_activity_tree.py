@@ -4,7 +4,9 @@ import pytest
 import torch
 from torch import nn
 
-from general_jepa.train_ant_activity_tree import gradient_diagnostics, native_planner_cost, objective, validate_row
+from general_jepa.train_ant_activity_tree import (
+    _decision_record, fixed_menu_regret, gradient_diagnostics, native_planner_cost, objective, validate_row,
+)
 
 
 @dataclass(frozen=True)
@@ -85,6 +87,19 @@ def test_native_score_sums_full_goal_and_last_two_without_temporal_minimum():
         native_planner_cost(predicted[:, :, :1], goal)
 
 
+def test_fixed_menu_regret_keeps_signed_prediction_term_and_nonnegative_scoring_term():
+    actual = torch.tensor([0., 1.])
+    fortunate_error = fixed_menu_regret(torch.tensor([0., 1.]), torch.tensor([1., 0.]), actual)
+    assert fortunate_error["signed_prediction_induced_actual_regret"] == -1.
+    assert fortunate_error["nonnegative_scoring_regret"] == 1.
+    assert fortunate_error["total_fixed_menu_actual_regret"] == 0.
+    harmful_error = fixed_menu_regret(torch.tensor([1., 0.]), torch.tensor([0., 1.]), actual)
+    assert harmful_error["signed_prediction_induced_actual_regret"] == 1.
+    assert harmful_error["nonnegative_scoring_regret"] == 0.
+    assert harmful_error["total_fixed_menu_actual_regret"] == 1.
+    assert harmful_error["beyond_menu_global_optimum"] == "unidentifiable"
+
+
 def test_tree_exact_leaf_expectation_and_credit_cross_both_actual_arrivals():
     model = TinyContinuation()
     row = row_fixture()
@@ -126,6 +141,109 @@ def test_receipt_checkpoint_preserves_the_entire_tree_gradient():
     recomputed_gradient, = torch.autograd.grad(recomputed, model.weight)
     torch.testing.assert_close(recomputed, direct, rtol=1e-12, atol=1e-13)
     torch.testing.assert_close(recomputed_gradient, direct_gradient, rtol=1e-12, atol=1e-13)
+
+
+def test_truncated_credit_replays_same_facts_and_cuts_only_earlier_receipt_graph():
+    class PredictionRecorder(TinyContinuation):
+        def __init__(self):
+            super().__init__()
+            self.predictions = []
+
+        def prior(self, *args):
+            pending = super().prior(*args)
+            self.predictions.append(pending.prediction)
+            return pending
+
+    row = row_fixture()
+    model = PredictionRecorder()
+    complete = objective(model, row)
+    model.predictions.clear()
+    truncated = objective(model, row, credit_prefix_blocks=1)
+    for original, cut in zip(complete[:3], truncated[:3], strict=True):
+        torch.testing.assert_close(original, cut)
+    details = truncated[3]
+    assert details["detached_prefix_blocks"] == details["attached_prefix_blocks"] == 1
+    assert not details["traces"]["prefix/arrival1"].requires_grad
+    assert details["traces"]["prefix/arrival2"].requires_grad
+    older_ground, = torch.autograd.grad(truncated[2], model.predictions[0], retain_graph=True)
+    assert older_ground.norm() > 0
+    older_activity, = torch.autograd.grad(truncated[1], model.predictions[0], retain_graph=True, allow_unused=True)
+    assert older_activity is None
+    later = gradient_diagnostics(truncated[1], details)["later_decisions_at_first_edge_receipts"]
+    assert all(value["connected"] and value["l2"] > 0 for value in later.values())
+
+
+def test_physical_only_and_conflicting_node_keep_grounding_and_later_credit():
+    row = row_fixture()
+    row["root"]["oracle_conflict"] = True
+    model = TinyContinuation()
+    loss, activity, grounding, details = objective(
+        model, row, activity_weight=0., activity_gradient_mode="diagnostic_withhold_conflicts")
+    torch.testing.assert_close(loss, .1 * grounding)
+    assert details["decisions"]["root"]["probability"].requires_grad is False
+    assert details["decisions"]["root/0"]["probability"].requires_grad is True
+    later = gradient_diagnostics(activity, details)["later_decisions_at_first_edge_receipts"]
+    assert all(value["connected"] and value["l2"] > 0 for value in later.values())
+    gradient, = torch.autograd.grad(loss, model.weight)
+    assert torch.isfinite(gradient) and abs(gradient) > 0
+
+
+def test_default_full_credit_ignores_oracle_flags_and_preserves_forward_and_main_gradient():
+    model = TinyContinuation()
+    row = row_fixture()
+    reference = objective(model, row)
+    reference_gradient, = torch.autograd.grad(reference[0], model.weight)
+    row["root"]["oracle_conflict"] = True
+    row["root"]["activity_score_gradient"] = False  # Historical metadata cannot filter formal credit.
+    full = objective(model, row)
+    full_gradient, = torch.autograd.grad(full[0], model.weight)
+    torch.testing.assert_close(full_gradient, reference_gradient, rtol=0, atol=0)
+    for actual, expected in zip(full[:3], reference[:3], strict=True):
+        torch.testing.assert_close(actual, expected, rtol=0, atol=0)
+    assert full[3]["decisions"]["root"]["probability"].requires_grad
+    diagnostic = objective(model, row, activity_gradient_mode="diagnostic_withhold_conflicts")
+    for actual, expected in zip(diagnostic[:3], full[:3], strict=True):
+        torch.testing.assert_close(actual, expected, rtol=0, atol=0)
+    assert not diagnostic[3]["decisions"]["root"]["probability"].requires_grad
+
+
+def test_real_terminal_root_keeps_local_grounding_without_inventing_task_choices():
+    model, row = TinyContinuation(), row_fixture()
+    row["root"] = dict(terminal_cost=1.)
+    loss, activity, grounding, details = objective(model, row)
+    torch.testing.assert_close(loss, 1. + .1 * grounding)
+    assert not activity.requires_grad and not details["decisions"]
+    assert _decision_record(details) == dict(nodes={}, hard_policy_actual_cost=1.)
+    assert all(not value["connected"] for value in gradient_diagnostics(activity, details)["full_activity"].values())
+    gradient, = torch.autograd.grad(loss, model.weight)
+    assert torch.isfinite(gradient) and gradient.norm() > 0
+
+
+def test_late_training_uses_same_anchor_neutral_preparation_and_true_goal_forecasts():
+    class GoalRecorder(TinyContinuation):
+        def __init__(self):
+            super().__init__()
+            self.receipt_goals, self.forecast_goals = [], []
+
+        def prior(self, state, action, goal):
+            self.last_goal = goal
+            return super().prior(state, action, goal)
+
+        def receive(self, pending, observed):
+            self.receipt_goals.append(self.last_goal)
+            return super().receive(pending, observed)
+
+        def rollout(self, state, actions, goal, **kwargs):
+            self.forecast_goals.append(goal)
+            return super().rollout(state, actions, goal, **kwargs)
+
+    row, model = row_fixture(), GoalRecorder()
+    objective(model, row, goal_timing="late")
+    torch.testing.assert_close(model.receipt_goals[0], row["history_latents"][:1])
+    torch.testing.assert_close(model.receipt_goals[1], row["history_latents"][1:2])
+    assert len(model.receipt_goals) == 14 and len(model.forecast_goals) == 3
+    for goal in model.forecast_goals:
+        torch.testing.assert_close(goal, row["goal"][None])
 
 
 def native_row_fixture():

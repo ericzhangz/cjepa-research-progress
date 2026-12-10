@@ -1,0 +1,38 @@
+{
+  "status": "MEASURED_FLOAT32_LAYOUT_DIFFERENCE",
+  "task": 0,
+  "raw": 230,
+  "device": "cpu",
+  "full_latent_dim": 384,
+  "pixel_preprocess_max_abs": 0.0,
+  "proprio_normalization_max_abs": 0.0,
+  "original_pixel_stride": [
+    12288,
+    4096,
+    64,
+    1
+  ],
+  "host_pixel_stride": [
+    12288,
+    1,
+    192,
+    3
+  ],
+  "layout_matched_native_encoding_max_abs": 0.0,
+  "native_current_encoding_max_abs": 5.364418029785156e-07,
+  "native_goal_encoding_max_abs": 7.152557373046875e-07,
+  "uncached_vs_cached_native_cost_max_abs": 0.000244140625,
+  "native_costs": [
+    [
+      1182.4501953125,
+      1183.80615234375
+    ]
+  ],
+  "cached_costs": [
+    [
+      1182.449951171875,
+      1183.80615234375
+    ]
+  ],
+  "same_candidate_rank": true
+}

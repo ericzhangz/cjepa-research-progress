@@ -1,0 +1,446 @@
+{
+  "status": "complete",
+  "by_source": [
+    {
+      "source": 12,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 38.044369500014,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1586028544,
+        "available_ram_bytes": 1115435008,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 13,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 36.36494189995574,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1598488576,
+        "available_ram_bytes": 1919594496,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 14,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 38.40477079997072,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1599832064,
+        "available_ram_bytes": 1218195456,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 15,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 36.55471140000736,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1604374528,
+        "available_ram_bytes": 1671778304,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 16,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 36.474276299995836,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1606041600,
+        "available_ram_bytes": 1443909632,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 17,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 33.216118399985135,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1611427840,
+        "available_ram_bytes": 1658384384,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 18,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 33.03093330003321,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1612705792,
+        "available_ram_bytes": 1727750144,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 19,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 33.236069899983704,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1616650240,
+        "available_ram_bytes": 1684942848,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 20,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 34.78466180001851,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1586405376,
+        "available_ram_bytes": 796762112,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 21,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 35.8307313999976,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1587384320,
+        "available_ram_bytes": 1247875072,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 22,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 34.4762510000146,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1238216704,
+        "available_ram_bytes": 2143064064,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 23,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 33.96484130003955,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1239097344,
+        "available_ram_bytes": 2391257088,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 24,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 33.47184950002702,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1239543808,
+        "available_ram_bytes": 2376761344,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 25,
+      "split": "fit",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 32.90125719999196,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1240080384,
+        "available_ram_bytes": 2370478080,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 26,
+      "split": "dev",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 33.44616600003792,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1242050560,
+        "available_ram_bytes": 1842774016,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 27,
+      "split": "dev",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 34.836360300017986,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1242521600,
+        "available_ram_bytes": 2024882176,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 28,
+      "split": "dev",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 37.76515250001103,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1108975616,
+        "available_ram_bytes": 2117857280,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 29,
+      "split": "dev",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 36.311548099969514,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1111162880,
+        "available_ram_bytes": 1935822848,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 30,
+      "split": "dev",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 33.76216840004781,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 1112829952,
+        "available_ram_bytes": 2017214464,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    },
+    {
+      "source": 31,
+      "split": "dev",
+      "prefix_hit": false,
+      "tree_collected": true,
+      "leaf_costs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed_terminal": false,
+      "solves": 104,
+      "seconds": 33.633828399993945,
+      "peak_cuda_reserved_bytes": 184549376,
+      "resource": {
+        "rss_bytes": 810389504,
+        "available_ram_bytes": 2314747904,
+        "cuda_allocated_bytes": 66511872,
+        "cuda_reserved_bytes": 184549376
+      }
+    }
+  ],
+  "seconds": 702.9392259999877
+}

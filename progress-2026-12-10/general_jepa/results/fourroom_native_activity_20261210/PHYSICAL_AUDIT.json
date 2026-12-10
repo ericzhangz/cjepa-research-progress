@@ -1,0 +1,56 @@
+{
+  "status": "PASSED",
+  "sources": [
+    {
+      "source": 0,
+      "split": "fit",
+      "paths": [
+        {
+          "choices": [
+            0,
+            0
+          ],
+          "success": true,
+          "first_hit_raw": 167,
+          "minimum_distance": 0.2667645514011383,
+          "final_distance": 0.8910005688667297
+        },
+        {
+          "choices": [
+            0,
+            1
+          ],
+          "success": true,
+          "first_hit_raw": 168,
+          "minimum_distance": 0.2523723542690277,
+          "final_distance": 0.9117859601974487
+        },
+        {
+          "choices": [
+            1,
+            0
+          ],
+          "success": true,
+          "first_hit_raw": 173,
+          "minimum_distance": 0.8743371367454529,
+          "final_distance": 0.8743371367454529
+        },
+        {
+          "choices": [
+            1,
+            1
+          ],
+          "success": true,
+          "first_hit_raw": 163,
+          "minimum_distance": 0.10149537026882172,
+          "final_distance": 0.9142532348632812
+        }
+      ],
+      "serial_rank0_raw210_repeat_exact": true,
+      "rgb_repeat_exact": true,
+      "distractor_repeat_exact": true,
+      "labels_rederived_from_actual_xy": true
+    }
+  ],
+  "collection_status": "running"
+}

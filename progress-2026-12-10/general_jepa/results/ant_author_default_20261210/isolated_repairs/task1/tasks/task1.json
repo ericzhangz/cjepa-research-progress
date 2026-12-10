@@ -1,0 +1,37 @@
+{
+  "source": 1,
+  "success": true,
+  "first_hit_raw": 247,
+  "raw_controls": 350,
+  "solves": 37,
+  "seconds": 206.01495789998444,
+  "original_metrics": {
+    "success_rate": 100.0,
+    "episode_successes": [
+      true
+    ],
+    "seeds": null,
+    "wall_clock_to_success": [
+      185.8954950000043
+    ],
+    "steps_to_success": [
+      247.0
+    ],
+    "loaded_eval_original_lengths": [
+      116
+    ],
+    "steps_to_success_success_only": 247.0
+  },
+  "resource": {
+    "rss_bytes": 1667629056,
+    "available_ram_bytes": 1323589632,
+    "cuda_allocated_bytes": 66525696,
+    "cuda_reserved_bytes": 633339904
+  },
+  "peak_cuda_reserved": 633339904,
+  "visual_valid": true,
+  "validated_solves": 37,
+  "minimum_goal_distance": 0.030017385583442677,
+  "final_goal_distance": 0.5216420612475721,
+  "independent_goal_distance_flags_exact": true
+}

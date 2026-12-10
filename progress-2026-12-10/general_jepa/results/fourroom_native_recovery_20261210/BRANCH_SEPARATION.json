@@ -1,0 +1,467 @@
+{
+  "task": "fourroom",
+  "position_units": "px",
+  "collection_status": "fit_gate_failed",
+  "sources": 6,
+  "decision_nodes": 12,
+  "commit_xy_separation": {
+    "minimum": 0.0,
+    "median": 13.98504176781411,
+    "maximum": 33.601322329311486
+  },
+  "branch_displacement": {
+    "minimum": 1.5423011779785156,
+    "median": 11.377159749513824,
+    "maximum": 23.033552918087466
+  },
+  "branch_path_length": {
+    "minimum": 8.811021653343683,
+    "median": 22.23341379479375,
+    "maximum": 30.137968525761337
+  },
+  "clipped_command_rms": {
+    "minimum": 0.520821984830854,
+    "median": 0.7576405545721419,
+    "maximum": 0.9621410674087599
+  },
+  "clipped_command_difference_rms": {
+    "minimum": 0.6850037984351119,
+    "median": 0.9361534232494255,
+    "maximum": 1.5313325116448715
+  },
+  "nodes": [
+    {
+      "source": 0,
+      "split": "fit",
+      "raw": 160,
+      "ancestry": [],
+      "root_xy": [
+        76.66307830810547,
+        167.8037567138672
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            66.28836059570312,
+            166.28497314453125
+          ],
+          "displacement": 10.485297856642879,
+          "path_length": 17.203367350340386,
+          "clipped_command_rms": 0.520821984830854
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            73.78250885009766,
+            178.77255249023438
+          ],
+          "displacement": 11.340730187516943,
+          "path_length": 20.339438282905483,
+          "clipped_command_rms": 0.621932587284326
+        }
+      ],
+      "commit_xy_separation": 14.563718480322114,
+      "clipped_command_difference_rms": 0.7946050167923572,
+      "clipped_commands_exactly_distinct": true
+    },
+    {
+      "source": 1,
+      "split": "fit",
+      "raw": 170,
+      "ancestry": [],
+      "root_xy": [
+        143.0312042236328,
+        164.8011016845703
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            146.28329467773438,
+            175.7643585205078
+          ],
+          "displacement": 11.43543146419884,
+          "path_length": 20.847456273603534,
+          "clipped_command_rms": 0.6127463852914937
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            162.11204528808594,
+            163.88253784179688
+          ],
+          "displacement": 19.102938393351202,
+          "path_length": 25.20441619041257,
+          "clipped_command_rms": 0.7406710719656728
+        }
+      ],
+      "commit_xy_separation": 19.79209459672593,
+      "clipped_command_difference_rms": 0.9661350348791639,
+      "clipped_commands_exactly_distinct": true
+    },
+    {
+      "source": 3,
+      "split": "fit",
+      "raw": 180,
+      "ancestry": [],
+      "root_xy": [
+        125.36233520507812,
+        103.0
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            129.29176330566406,
+            103.12874603271484
+          ],
+          "displacement": 3.931536689211258,
+          "path_length": 23.762648938397856,
+          "clipped_command_rms": 0.9229512494020254
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            133.2057342529297,
+            91.3900375366211
+          ],
+          "displacement": 14.011071944177077,
+          "path_length": 26.34513997906296,
+          "clipped_command_rms": 0.8091056063418729
+        }
+      ],
+      "commit_xy_separation": 12.374023021325884,
+      "clipped_command_difference_rms": 1.5313325116448715,
+      "clipped_commands_exactly_distinct": true
+    },
+    {
+      "source": 3,
+      "split": "fit",
+      "raw": 190,
+      "ancestry": [
+        0
+      ],
+      "root_xy": [
+        129.29176330566406,
+        103.12874603271484
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            121.0,
+            103.0
+          ],
+          "displacement": 8.292762763886161,
+          "path_length": 29.078115488202624,
+          "clipped_command_rms": 0.9621410674087599
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            121.0,
+            103.0
+          ],
+          "displacement": 8.292762763886161,
+          "path_length": 8.811021653343683,
+          "clipped_command_rms": 0.9171025252591951
+        }
+      ],
+      "commit_xy_separation": 0.0,
+      "clipped_command_difference_rms": 1.1351168103854938,
+      "clipped_commands_exactly_distinct": true
+    },
+    {
+      "source": 3,
+      "split": "fit",
+      "raw": 190,
+      "ancestry": [
+        1
+      ],
+      "root_xy": [
+        133.2057342529297,
+        91.3900375366211
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            121.0,
+            103.0
+          ],
+          "displacement": 16.84550910641196,
+          "path_length": 21.0480133925792,
+          "clipped_command_rms": 0.8647698965984454
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            121.0,
+            100.92256164550781
+          ],
+          "displacement": 15.487057969144674,
+          "path_length": 25.762129143842735,
+          "clipped_command_rms": 0.8835524479255057
+        }
+      ],
+      "commit_xy_separation": 2.0774383544921875,
+      "clipped_command_difference_rms": 0.7683561653359199,
+      "clipped_commands_exactly_distinct": true
+    },
+    {
+      "source": 7,
+      "split": "fit",
+      "raw": 150,
+      "ancestry": [],
+      "root_xy": [
+        131.43812561035156,
+        66.06745910644531
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            140.5188446044922,
+            64.71328735351562
+          ],
+          "displacement": 9.181134929134796,
+          "path_length": 18.48515505317167,
+          "clipped_command_rms": 0.552417082046202
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            130.09494018554688,
+            67.5052719116211
+          ],
+          "displacement": 1.9676007593348803,
+          "path_length": 18.71674602665529,
+          "clipped_command_rms": 0.5662858351226046
+        }
+      ],
+      "commit_xy_separation": 10.791337317867837,
+      "clipped_command_difference_rms": 0.6850037984351119,
+      "clipped_commands_exactly_distinct": true
+    },
+    {
+      "source": 7,
+      "split": "fit",
+      "raw": 160,
+      "ancestry": [
+        1
+      ],
+      "root_xy": [
+        130.09494018554688,
+        67.5052719116211
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            144.07069396972656,
+            63.051605224609375
+          ],
+          "displacement": 14.668225550318306,
+          "path_length": 23.418814197008302,
+          "clipped_command_rms": 0.702005067396206
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            127.88700866699219,
+            66.64171600341797
+          ],
+          "displacement": 2.3707995269992215,
+          "path_length": 17.17011955404417,
+          "clipped_command_rms": 0.5386405487267164
+        }
+      ],
+      "commit_xy_separation": 16.57710968118563,
+      "clipped_command_difference_rms": 0.8870177807027759,
+      "clipped_commands_exactly_distinct": true
+    },
+    {
+      "source": 8,
+      "split": "fit",
+      "raw": 180,
+      "ancestry": [],
+      "root_xy": [
+        63.346588134765625,
+        102.4874267578125
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            60.52476501464844,
+            103.0
+          ],
+          "displacement": 2.8679987883251457,
+          "path_length": 24.600501334093053,
+          "clipped_command_rms": 0.8807462575960626
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            80.69404602050781,
+            90.4486312866211
+          ],
+          "displacement": 21.11556041157273,
+          "path_length": 26.047166782804485,
+          "clipped_command_rms": 0.7652959865706662
+        }
+      ],
+      "commit_xy_separation": 23.7557730430417,
+      "clipped_command_difference_rms": 1.2825534406818782,
+      "clipped_commands_exactly_distinct": true
+    },
+    {
+      "source": 8,
+      "split": "fit",
+      "raw": 190,
+      "ancestry": [
+        0
+      ],
+      "root_xy": [
+        60.52476501464844,
+        103.0
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            62.06706619262695,
+            103.0
+          ],
+          "displacement": 1.5423011779785156,
+          "path_length": 29.36186318829777,
+          "clipped_command_rms": 0.8862639842360521
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            72.86585235595703,
+            103.0
+          ],
+          "displacement": 12.341087341308594,
+          "path_length": 16.32775115966797,
+          "clipped_command_rms": 0.867784386547072
+        }
+      ],
+      "commit_xy_separation": 10.798786163330078,
+      "clipped_command_difference_rms": 1.2740640852851206,
+      "clipped_commands_exactly_distinct": true
+    },
+    {
+      "source": 8,
+      "split": "fit",
+      "raw": 190,
+      "ancestry": [
+        1
+      ],
+      "root_xy": [
+        80.69404602050781,
+        90.4486312866211
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            82.18789672851562,
+            101.7640380859375
+          ],
+          "displacement": 11.413589311510705,
+          "path_length": 30.137968525761337,
+          "clipped_command_rms": 0.8684829797853528
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            88.39759826660156,
+            68.74149322509766
+          ],
+          "displacement": 23.033552918087466,
+          "path_length": 26.68141455694476,
+          "clipped_command_rms": 0.7844490294623421
+        }
+      ],
+      "commit_xy_separation": 33.601322329311486,
+      "clipped_command_difference_rms": 1.4309814587518057,
+      "clipped_commands_exactly_distinct": true
+    },
+    {
+      "source": 11,
+      "split": "fit",
+      "raw": 180,
+      "ancestry": [],
+      "root_xy": [
+        55.086795806884766,
+        121.8609619140625
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            50.429351806640625,
+            134.0913543701172
+          ],
+          "displacement": 13.087180148700083,
+          "path_length": 17.559980644348904,
+          "clipped_command_rms": 0.552077223994297
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            49.519412994384766,
+            113.86932373046875
+          ],
+          "displacement": 9.739714176421915,
+          "path_length": 18.230397795373253,
+          "clipped_command_rms": 0.5917679906259351
+        }
+      ],
+      "commit_xy_separation": 20.24249272774798,
+      "clipped_command_difference_rms": 0.9061718116196871,
+      "clipped_commands_exactly_distinct": true
+    },
+    {
+      "source": 11,
+      "split": "fit",
+      "raw": 190,
+      "ancestry": [
+        1
+      ],
+      "root_xy": [
+        49.519412994384766,
+        113.86932373046875
+      ],
+      "branches": [
+        {
+          "rank": 0,
+          "committed_xy": [
+            45.255550384521484,
+            131.7428741455078
+          ],
+          "displacement": 18.375100783253767,
+          "path_length": 25.419993557998048,
+          "clipped_command_rms": 0.7499851225736175
+        },
+        {
+          "rank": 1,
+          "committed_xy": [
+            46.801292419433594,
+            118.42591857910156
+          ],
+          "displacement": 5.305726724451606,
+          "path_length": 17.006829236361952,
+          "clipped_command_rms": 0.5573990473322908
+        }
+      ],
+      "commit_xy_separation": 13.406365055306104,
+      "clipped_command_difference_rms": 0.8989564564589912,
+      "clipped_commands_exactly_distinct": true
+    }
+  ],
+  "scope": "saved real10-control commitments only; no candidate selection or new activity"
+}
