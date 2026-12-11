@@ -140,7 +140,8 @@ def _physical_probes(copies, indices, selected, commands, host, actual_blocks, a
 
 @torch.no_grad()
 def collect_episode(model, frozen_host, payload, source, repeat, sampling_seed, *, timing="early",
-                    setup_snapshot=None, selection="sample", collect_probes=True):
+                    setup_snapshot=None, selection="sample", collect_probes=True, initial_hidden_delta=None,
+                    intervention_raw=0):
     """Collect actual behavior under fixed parameters. The direct optimizer is evaluation-only."""
     from runs.prbd_fourroom_preflight_20261202.collect import rng_record
 
@@ -162,7 +163,8 @@ def collect_episode(model, frozen_host, payload, source, repeat, sampling_seed, 
             for parameter in trainable:
                 parameter.requires_grad_(False)
             return _run_episode(model, frozen_host, env, setup, source, repeat, sampling_seed,
-                                timing, selection, collect_probes, rng_record)
+                                timing, selection, collect_probes, rng_record, initial_hidden_delta,
+                                intervention_raw)
         finally:
             for parameter in trainable:
                 parameter.requires_grad_(True)
@@ -170,7 +172,7 @@ def collect_episode(model, frozen_host, payload, source, repeat, sampling_seed, 
 
 
 def _run_episode(model, host, env, setup, source, repeat, sampling_seed, timing, selection,
-                 collect_probes, rng_record):
+                 collect_probes, rng_record, initial_hidden_delta=None, intervention_raw=0):
     started = time.perf_counter()
     pixels = setup["pixels"].numpy()
     goal = dict(pixels=setup["goal_pixels"].numpy(), xy=setup["goal_xy"].numpy())
@@ -185,6 +187,15 @@ def _run_episode(model, host, env, setup, source, repeat, sampling_seed, timing,
               AntHiddenPolicy(model.eval(), timing=timing, checkpoint_forecast=selection == "direct_native"))
     if policy is not None:
         policy.reset(anchor.to(host.device), target_device)
+        if initial_hidden_delta is not None and intervention_raw == 0:
+            from dataclasses import replace
+
+            delta = initial_hidden_delta.to(policy.public.hidden)
+            if delta.shape != policy.public.hidden.shape or not bool(delta.isfinite().all()):
+                raise ValueError("Expected a finite initial hidden intervention matching the public state")
+            policy.public = replace(policy.public, hidden=policy.public.hidden + delta)
+    elif initial_hidden_delta is not None:
+        raise ValueError("An initial hidden intervention requires a model")
     planner = NativePlanner(host, model=policy if selection == "direct_native" else None,
                             seed=42 + source, budget="fourroom_author_default")
     generator = torch.Generator(device="cpu").manual_seed(sampling_seed)
@@ -247,6 +258,13 @@ def _run_episode(model, host, env, setup, source, repeat, sampling_seed, timing,
                     anchor = block["observed"][None]
                 raw = block["raw_end"]
                 success = bool(block["success"][-1])
+                if initial_hidden_delta is not None and raw == intervention_raw and block["observed"] is not None:
+                    from dataclasses import replace
+
+                    delta = initial_hidden_delta.to(policy.public.hidden)
+                    if delta.shape != policy.public.hidden.shape or not bool(delta.isfinite().all()):
+                        raise ValueError("Expected a finite hidden intervention matching the public state")
+                    policy.public = replace(policy.public, hidden=policy.public.hidden + delta)
                 if success:
                     break
             probe_started = time.perf_counter()

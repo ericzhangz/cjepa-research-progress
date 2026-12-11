@@ -1,0 +1,206 @@
+{
+  "scope": "Locked factual archives, no training or environment collection",
+  "arms": {
+    "dual": {
+      "fit7": {
+        "replay": {
+          "complete_blocks": 42,
+          "final_ticks": 85,
+          "seconds": 0.4792160000652075,
+          "issue_mse": 0.10830498495627017,
+          "max_hidden_l2": 3348.88427734375,
+          "final_hidden_l2": 3348.88427734375
+        },
+        "first_transition": {
+          "issue_seconds": 0.00605830003041774,
+          "receive_seconds": 0.0029221000149846077,
+          "menu_seconds": 0.25414229999296367,
+          "horizon": 22,
+          "candidates": 8,
+          "public_ticks": 3,
+          "first_issued_mse": 0.016847392544150352,
+          "query_order_isolated": true,
+          "private_factual_equal_on_same_outcome": true,
+          "hidden_reset_centered_score_rms": 6.72011661529541,
+          "actual_menu_choice": 1,
+          "reset_menu_choice": 1,
+          "released_input": "same full 192D visual anchor and normalized packed action; native history=1",
+          "released_single_step_rms": 0.06217847391963005,
+          "released_sequence_rms": 0.44306090474128723,
+          "released_sequence_horizon": 22
+        },
+        "late_replay": {
+          "checks": [
+            {
+              "blocks": 2,
+              "ticks": 5,
+              "max_hidden_difference": 0.0,
+              "max_score_difference": 0.0
+            },
+            {
+              "blocks": 22,
+              "ticks": 45,
+              "max_hidden_difference": 0.0,
+              "max_score_difference": 0.0
+            }
+          ],
+          "final_ticks": 85,
+          "terminal_max_hidden_difference": 0.0,
+          "scope": "Identical deterministic boundary/tick replay; no wall deadline measured"
+        }
+      },
+      "dev30": {
+        "replay": {
+          "complete_blocks": 42,
+          "final_ticks": 85,
+          "seconds": 0.5237779000308365,
+          "issue_mse": 0.1131824050763888,
+          "max_hidden_l2": 3403.029541015625,
+          "final_hidden_l2": 3403.029541015625
+        },
+        "first_transition": {
+          "issue_seconds": 0.006537600071169436,
+          "receive_seconds": 0.003127700067125261,
+          "menu_seconds": 0.2614843000192195,
+          "horizon": 22,
+          "candidates": 8,
+          "public_ticks": 3,
+          "first_issued_mse": 0.04814958572387695,
+          "query_order_isolated": true,
+          "private_factual_equal_on_same_outcome": true,
+          "hidden_reset_centered_score_rms": 3.9168570041656494,
+          "actual_menu_choice": 3,
+          "reset_menu_choice": 3,
+          "released_input": "same full 192D visual anchor and normalized packed action; native history=1",
+          "released_single_step_rms": 0.08634672313928604,
+          "released_sequence_rms": 0.3350033760070801,
+          "released_sequence_horizon": 22
+        },
+        "late_replay": {
+          "checks": [
+            {
+              "blocks": 2,
+              "ticks": 5,
+              "max_hidden_difference": 0.0,
+              "max_score_difference": 0.0
+            },
+            {
+              "blocks": 22,
+              "ticks": 45,
+              "max_hidden_difference": 0.0,
+              "max_score_difference": 0.0
+            }
+          ],
+          "final_ticks": 85,
+          "terminal_max_hidden_difference": 0.0,
+          "scope": "Identical deterministic boundary/tick replay; no wall deadline measured"
+        }
+      }
+    },
+    "event": {
+      "fit7": {
+        "replay": {
+          "complete_blocks": 42,
+          "final_ticks": 85,
+          "seconds": 0.4536707999650389,
+          "issue_mse": 0.1083131399160872,
+          "max_hidden_l2": 3352.86767578125,
+          "final_hidden_l2": 3352.86767578125
+        },
+        "first_transition": {
+          "issue_seconds": 0.003659200039692223,
+          "receive_seconds": 0.009460299974307418,
+          "menu_seconds": 0.24993389996234328,
+          "horizon": 22,
+          "candidates": 8,
+          "public_ticks": 3,
+          "first_issued_mse": 0.016847392544150352,
+          "query_order_isolated": true,
+          "private_factual_equal_on_same_outcome": true,
+          "hidden_reset_centered_score_rms": 6.856464385986328,
+          "actual_menu_choice": 1,
+          "reset_menu_choice": 1,
+          "released_input": "same full 192D visual anchor and normalized packed action; native history=1",
+          "released_single_step_rms": 0.062480028718709946,
+          "released_sequence_rms": 0.4421800971031189,
+          "released_sequence_horizon": 22
+        },
+        "late_replay": {
+          "checks": [
+            {
+              "blocks": 2,
+              "ticks": 5,
+              "max_hidden_difference": 0.0,
+              "max_score_difference": 0.0
+            },
+            {
+              "blocks": 22,
+              "ticks": 45,
+              "max_hidden_difference": 0.0,
+              "max_score_difference": 0.0
+            }
+          ],
+          "final_ticks": 85,
+          "terminal_max_hidden_difference": 0.0,
+          "scope": "Identical deterministic boundary/tick replay; no wall deadline measured"
+        }
+      },
+      "dev30": {
+        "replay": {
+          "complete_blocks": 42,
+          "final_ticks": 85,
+          "seconds": 0.46975729998666793,
+          "issue_mse": 0.1131227351503358,
+          "max_hidden_l2": 3405.07373046875,
+          "final_hidden_l2": 3405.07373046875
+        },
+        "first_transition": {
+          "issue_seconds": 0.0033526000333949924,
+          "receive_seconds": 0.00602269999217242,
+          "menu_seconds": 0.24800250004045665,
+          "horizon": 22,
+          "candidates": 8,
+          "public_ticks": 3,
+          "first_issued_mse": 0.04814958572387695,
+          "query_order_isolated": true,
+          "private_factual_equal_on_same_outcome": true,
+          "hidden_reset_centered_score_rms": 4.157594680786133,
+          "actual_menu_choice": 3,
+          "reset_menu_choice": 3,
+          "released_input": "same full 192D visual anchor and normalized packed action; native history=1",
+          "released_single_step_rms": 0.08673121780157089,
+          "released_sequence_rms": 0.3336126506328583,
+          "released_sequence_horizon": 22
+        },
+        "late_replay": {
+          "checks": [
+            {
+              "blocks": 2,
+              "ticks": 5,
+              "max_hidden_difference": 0.0,
+              "max_score_difference": 0.0
+            },
+            {
+              "blocks": 22,
+              "ticks": 45,
+              "max_hidden_difference": 0.0,
+              "max_score_difference": 0.0
+            }
+          ],
+          "final_ticks": 85,
+          "terminal_max_hidden_difference": 0.0,
+          "scope": "Identical deterministic boundary/tick replay; no wall deadline measured"
+        }
+      }
+    }
+  },
+  "gradient_check": {
+    "loss": 0.139332577586174,
+    "full_seconds": 0.6929035000503063,
+    "checkpoint_seconds": 1.2711312000174075,
+    "max_absolute_parameter_gradient_difference": 0.0,
+    "checked_parameters": 17,
+    "factual_blocks": 2,
+    "candidate_horizon": 22
+  }
+}

@@ -402,3 +402,93 @@ class HiddenContinuationJEPA(StatefulJEPA):
             hidden, anchor = step(hidden, anchor, action, goals)
             predictions.append(anchor)
         return torch.stack(predictions, 1).reshape(batch, candidates, horizon, self.sensor_dim)
+
+
+@dataclass(frozen=True)
+class DualClockState:
+    hidden: Tensor
+    anchor: Tensor
+    ticks: int
+
+
+@dataclass(frozen=True)
+class DualClockPending:
+    hidden: Tensor
+    prediction: Tensor
+    anchor: Tensor
+    condition: Tensor
+    goal: Tensor
+    ticks: int
+
+
+class DualClockJEPA(HiddenContinuationJEPA):
+    """Native residual work driven by an interaction boundary and its own clock.
+
+    The factual boundary contains only the current transition. Missing fields are
+    omitted from attention entirely. A learned no-action token distinguishes the
+    initial boundary from any action-conditioned transition.
+    """
+
+    def __init__(self, host: nn.Module, visual_dim: int, memory_tokens: int = 2,
+                 lora_rank: int = 4, mechanism: str = "dual"):
+        if mechanism not in {"dual", "event"}:
+            raise ValueError("Expected dual or event clock")
+        super().__init__(host, visual_dim, memory_tokens, lora_rank, mechanism="recurrent")
+        self.mechanism = mechanism
+        self.roles = nn.Parameter(self.roles.new_empty(memory_tokens + 5, self.hidden_dim))
+        nn.init.normal_(self.roles, std=0.02)
+
+    def tick(self, hidden: Tensor, anchor: Tensor, goal: Tensor, condition: Tensor | None = None,
+             prediction: Tensor | None = None, observed: Tensor | None = None) -> Tensor:
+        if hidden.shape != (len(anchor), self.memory_tokens, self.hidden_dim):
+            raise ValueError("Expected native hidden slots")
+        if anchor.shape != goal.shape or anchor.shape != (len(hidden), self.sensor_dim):
+            raise ValueError("Expected complete native anchor and goal")
+        if (prediction is None) != (condition is None):
+            raise ValueError("A transition boundary needs both action condition and prediction")
+        if observed is not None and (prediction is None or observed.shape != anchor.shape):
+            raise ValueError("A complete boundary needs its issued prediction and full observation")
+        inputs = [hidden, self._embed_sensors(anchor[:, None]) + self.roles[self.memory_tokens],
+                  self._embed_sensors(goal[:, None]) + self.roles[self.memory_tokens + 1]]
+        if condition is None:
+            # This is an explicit no-action boundary, not action_embedding(0).
+            inputs.append(self.roles[self.memory_tokens + 4].expand(len(hidden), 1, -1))
+            condition = hidden.new_zeros(len(hidden), 1, self.condition_dim)
+        else:
+            inputs.append(self._embed_sensors(prediction[:, None]) + self.roles[self.memory_tokens + 2])
+            if observed is not None:
+                inputs.append(self._embed_sensors(observed[:, None]) + self.roles[self.memory_tokens + 3])
+        return self._run_blocks(torch.cat(inputs, dim=1), condition)[:, :self.memory_tokens]
+
+    def initial(self, observed: Tensor, goal: Tensor) -> DualClockState:
+        if observed.ndim != 2 or observed.shape[-1] != self.sensor_dim or goal.shape != observed.shape:
+            raise ValueError("Expected full native initial sensors and goal")
+        hidden = self.roles[:self.memory_tokens].expand(len(observed), -1, -1)
+        return DualClockState(self.tick(hidden, observed, goal), observed, 1)
+
+    def prior(self, state: DualClockState, action: Tensor, goal: Tensor) -> DualClockPending:
+        if action.shape != (len(state.anchor), self.action_dim):
+            raise ValueError("Expected native packed action [B,A]")
+        condition = self.host.action_embedding(action.contiguous()[:, None])
+        prediction = self._physical(state.hidden, state.anchor, condition)
+        hidden = state.hidden
+        ticks = state.ticks
+        if self.mechanism == "dual":
+            hidden = self.tick(hidden, state.anchor, goal, condition, prediction)
+            ticks += 1
+        return DualClockPending(hidden, prediction, state.anchor, condition, goal, ticks)
+
+    def receive(self, pending: DualClockPending, observed: Tensor) -> DualClockState:
+        if observed.shape != pending.anchor.shape:
+            raise ValueError("Expected the full observation for the issued action")
+        hidden = pending.hidden
+        steps = 1 if self.mechanism == "dual" else 2
+        for _ in range(steps):
+            hidden = self.tick(hidden, pending.anchor, pending.goal, pending.condition,
+                               pending.prediction, observed)
+        return DualClockState(hidden, observed, pending.ticks + steps)
+
+    def _private_block(self, hidden: Tensor, anchor: Tensor, action: Tensor, goal: Tensor) -> tuple[Tensor, Tensor]:
+        pending = self.prior(DualClockState(hidden, anchor, 0), action, goal)
+        state = self.receive(pending, pending.prediction)
+        return state.hidden, state.anchor

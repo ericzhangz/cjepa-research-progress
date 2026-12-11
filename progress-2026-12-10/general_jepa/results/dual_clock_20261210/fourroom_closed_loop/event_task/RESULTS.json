@@ -1,0 +1,32 @@
+{
+  "task": "fourroom",
+  "mechanism": "event",
+  "checkpoint": "general_jepa\\results\\dual_clock_20261210\\fourroom_event_task_checkpoint.pt",
+  "selection": "hard",
+  "planner": "frozen released FourRoom 200 samples, max 90 iterations",
+  "deadline_raw": 210,
+  "matched_sources": [
+    25,
+    30
+  ],
+  "rows": [
+    {
+      "source": 25,
+      "success": true,
+      "first_hit_raw": 160,
+      "raw_steps": 160,
+      "decisions": 16,
+      "seconds": 82.11630170000717,
+      "trace": "general_jepa\\results\\dual_clock_20261210\\fourroom_closed_loop\\event_task\\source25.pt"
+    },
+    {
+      "source": 30,
+      "success": false,
+      "first_hit_raw": -1,
+      "raw_steps": 210,
+      "decisions": 22,
+      "seconds": 95.46377249993384,
+      "trace": "general_jepa\\results\\dual_clock_20261210\\fourroom_closed_loop\\event_task\\source30.pt"
+    }
+  ]
+}

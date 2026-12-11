@@ -1,5 +1,7 @@
 # cJEPA · 2026 年 12 月 10 日研究进展
 
+**2026-12-11 更新**　新增共享原生残差块的双时钟实现、真实前缀重放、Ant 与 FourRoom 的三臂小规模学习、配对真实闭环及可复算训练数据视图。FourRoom 学后 A/B/C 在开发来源25分别 raw160/171/160 首达，来源30均失败。A与事件对照 C 的两源控制逐值相同。固定菜单与一根离策略信用都不能代表全程 on-policy 活动学习。 [本轮完整报告](general_jepa/results/dual_clock_20261210/REPORT.md) · [闭环与逐轨迹](general_jepa/results/dual_clock_20261210/CLOSED_LOOP.md) · [数据视图](general_jepa/results/dual_clock_20261210/DATA_VIEWS.md)
+
 **研究主线**　正常长程活动是中枢调控的首要检验。给定固定活动目标，原生 hidden 推进接续已经形成的计算，真实事实通过精确 Jacobian 约束这次推进。在零创新时，原生推进与真实锚点提交仍然发生。持续计算的活动价值由真实选择和整项活动完成检验。 [正常活动中的计算组织](research/PRBD_CURRENT_METHOD_20261203.md#正常活动中的计算组织) · [完整活动信用](research/PRBD_CURRENT_METHOD_20261203.md#2026-12-10--完整真实活动信用)
 
 ## 最新结果 · FourRoom 首轮低成本验证

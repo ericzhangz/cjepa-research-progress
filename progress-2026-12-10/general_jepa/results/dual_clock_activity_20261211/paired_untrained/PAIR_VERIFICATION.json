@@ -1,0 +1,28 @@
+[
+  {
+    "source": 25,
+    "positive_success": false,
+    "negative_success": false,
+    "equal_action_blocks": 42,
+    "total_blocks": 42,
+    "equal_observation_blocks": 42,
+    "equal_selected_indices": 22,
+    "total_decisions": 22,
+    "first_control_difference_raw": null,
+    "max_mixed_probability_difference": 1.7002224922180176e-05,
+    "paired_cost_difference": 0.0
+  },
+  {
+    "source": 30,
+    "positive_success": false,
+    "negative_success": false,
+    "equal_action_blocks": 42,
+    "total_blocks": 42,
+    "equal_observation_blocks": 42,
+    "equal_selected_indices": 22,
+    "total_decisions": 22,
+    "first_control_difference_raw": null,
+    "max_mixed_probability_difference": 4.947185516357422e-06,
+    "paired_cost_difference": 0.0
+  }
+]

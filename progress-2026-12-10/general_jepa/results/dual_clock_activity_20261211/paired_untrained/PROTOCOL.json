@@ -1,0 +1,16 @@
+{
+  "task": "fourroom",
+  "weight_status": "untrained published backbone, zero LoRA, random roles",
+  "initialization_seed": 1024,
+  "sources": [
+    25,
+    30
+  ],
+  "intervention_raw": 5,
+  "perturbation": "plus/minus a seeded unit direction, per-coordinate RMS 5% of initial hidden RMS",
+  "original_planning": "released frozen generator, 200 samples, max 90 iterations",
+  "activity": "sample actual mixture, original 210-step deadline, real first-hit success",
+  "planner_seed": "42 + source",
+  "sampling_seed": "140000 + 16 * source",
+  "direction_seed": "260000 + source"
+}

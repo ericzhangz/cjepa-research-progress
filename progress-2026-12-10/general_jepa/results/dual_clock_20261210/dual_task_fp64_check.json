@@ -1,0 +1,129 @@
+{
+  "arm": "dual_task",
+  "seed": 0,
+  "temperature": 256.0,
+  "initial_goal": "visual 256; remaining 128 goal coordinates zero placeholders",
+  "factual_history": "raw0 to raw50, 10 actual 5-control blocks",
+  "objective": "real raw350 outcome, original goal, fixed archived 60-block control tapes",
+  "selected": {
+    "fit": [
+      {
+        "source": 1559,
+        "history": 0
+      },
+      {
+        "source": 1559,
+        "history": 1
+      },
+      {
+        "source": 1560,
+        "history": 1
+      },
+      {
+        "source": 1560,
+        "history": 2
+      },
+      {
+        "source": 1561,
+        "history": 0
+      },
+      {
+        "source": 1561,
+        "history": 2
+      },
+      {
+        "source": 1562,
+        "history": 0
+      },
+      {
+        "source": 1562,
+        "history": 2
+      }
+    ],
+    "dev": [
+      {
+        "source": 1571,
+        "history": 0
+      },
+      {
+        "source": 1571,
+        "history": 2
+      },
+      {
+        "source": 1572,
+        "history": 0
+      },
+      {
+        "source": 1572,
+        "history": 1
+      }
+    ]
+  },
+  "steps": [],
+  "final_eval": {},
+  "trainable_precision_conversion_max_abs": 0.0,
+  "true_visual_score_conflicts": {
+    "fit": "full crossed visual paths unavailable",
+    "dev": [
+      {
+        "source": 1571,
+        "history": 0,
+        "selected": 0,
+        "selected_success": true,
+        "score": -1.7458791508867313
+      },
+      {
+        "source": 1571,
+        "history": 2,
+        "selected": 2,
+        "selected_success": true,
+        "score": -67.5511361006525
+      },
+      {
+        "source": 1572,
+        "history": 0,
+        "selected": 0,
+        "selected_success": true,
+        "score": -0.49174076221913204
+      },
+      {
+        "source": 1572,
+        "history": 1,
+        "selected": 1,
+        "selected_success": true,
+        "score": -40.52568755107666
+      }
+    ]
+  },
+  "directional": {
+    "direction_seed": 90210,
+    "sigma": 0.01,
+    "analytic": -0.002170282113353439,
+    "finite_difference": -0.0021699854649392947,
+    "dtype": "torch.float64",
+    "absolute_error": 2.966484141443161e-07,
+    "relative_error": 0.00013668656822036194,
+    "scores": [
+      84.69069996096535,
+      516.0400224023729,
+      564.6092592563889,
+      469.8522255364433,
+      629.5406724922728,
+      439.20632936862876,
+      634.209736207262,
+      683.26643759077
+    ],
+    "nearest_blocks": [
+      48,
+      16,
+      53,
+      48,
+      15,
+      13,
+      58,
+      7
+    ],
+    "note": "One original-goal real-outcome menu; fixed factual replay"
+  },
+  "seconds": 13.636724399984814
+}

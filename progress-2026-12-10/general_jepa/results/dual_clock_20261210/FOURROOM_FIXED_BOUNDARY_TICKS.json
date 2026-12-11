@@ -1,0 +1,78 @@
+{
+  "checkpoint": "fourroom_dual_task_checkpoint.pt",
+  "source": 7,
+  "repeat": 0,
+  "raw_boundary": 110,
+  "factual_prefix_blocks": 22,
+  "expected_public_ticks": 45,
+  "actual_public_ticks": 45,
+  "mechanism": "dual",
+  "boundary": "same signed prior, prior anchor, action condition, goal and actual outcome",
+  "true_anchor_equal": true,
+  "repeated_first_exact": true,
+  "hidden_norm": [
+    1750.0279541015625,
+    1787.4595947265625,
+    1825.087646484375
+  ],
+  "hidden_delta_norm": [
+    40.17483139038086,
+    40.22490310668945
+  ],
+  "prediction_delta_rms": [
+    0.0005816431366838515,
+    0.0005557563854381442
+  ],
+  "candidate_centered_score_delta_rms": [
+    0.017798474058508873,
+    0.016379686072468758
+  ],
+  "candidate_first_block_scores": [
+    [
+      359.643310546875,
+      381.78857421875,
+      311.2757873535156,
+      380.1290283203125,
+      375.31292724609375,
+      337.61590576171875,
+      336.258544921875,
+      378.80419921875
+    ],
+    [
+      359.6513977050781,
+      381.78509521484375,
+      311.32598876953125,
+      380.1263427734375,
+      375.3116149902344,
+      337.619873046875,
+      336.25927734375,
+      378.7920837402344
+    ],
+    [
+      359.65899658203125,
+      381.7821350097656,
+      311.37213134765625,
+      380.1240539550781,
+      375.3105773925781,
+      337.623291015625,
+      336.25958251953125,
+      378.7806701660156
+    ]
+  ],
+  "candidate_first_block_picks": [
+    2,
+    2,
+    2
+  ],
+  "probed_candidate_indices": [
+    0,
+    5
+  ],
+  "probe_first_block_mse": [
+    0.02867286652326584,
+    0.028667481616139412,
+    0.028661755844950676
+  ],
+  "finite": true,
+  "scope": "Three readouts of first-block candidates at one fixed real boundary; counterfactual ticks do not submit new facts or execute actions"
+}

@@ -26,7 +26,10 @@ class AntHiddenPolicy:
     def reset(self, anchor, goal):
         if anchor.shape != goal.shape:
             raise ValueError("AntMaze requires the same full native shape for fact and goal")
-        self.public = self.model.initial(anchor)
+        if self.model.mechanism in {"dual", "event"}:
+            self.public = self.model.initial(anchor, goal)
+        else:
+            self.public = self.model.initial(anchor)
         self.goal = goal
         self.pending = None
 

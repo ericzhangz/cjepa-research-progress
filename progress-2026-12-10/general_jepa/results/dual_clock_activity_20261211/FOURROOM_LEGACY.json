@@ -1,0 +1,17 @@
+{
+  "scope": "Locked factual archives, no training or environment collection",
+  "arms": {
+    "incremental": {
+      "issue_seconds": 0.05409620003774762,
+      "receive_seconds": 0.19419940002262592,
+      "issue_mse": 0.015130085870623589,
+      "hidden_l2": 23.200441360473633
+    },
+    "recurrent": {
+      "issue_seconds": 0.010997700039297342,
+      "receive_seconds": 3.0800001695752144e-05,
+      "issue_mse": 0.015130085870623589,
+      "hidden_l2": 23.198701858520508
+    }
+  }
+}

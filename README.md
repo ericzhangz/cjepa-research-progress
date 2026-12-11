@@ -1,5 +1,7 @@
 # CJepa 研究进展与代码交接
 
+**2026-12-11 · 双时钟原生计算与真实活动**　新增原生实现、三臂小规模学习、十条真实闭环和结果数据。FourRoom 25上三臂均首达，30上均失败，双时钟活动臂与事件对照的实际控制一致。 [本轮完整报告](progress-2026-12-10/general_jepa/results/dual_clock_20261210/REPORT.md) · [本版索引](progress-2026-12-10/)
+
 **2026-12-10 · 原生 hidden 增量接续与真实再决策学习**　两臂各完成两次受控更新，真实终局信用均从第二次选择回传到前一段两次事实接收。唯一独立开发根的硬选择在训练前后均失败。 [本版索引](progress-2026-12-10/) · [方法推导](progress-2026-12-10/research/PRBD_CURRENT_METHOD_20261203.md) · [完整报告](progress-2026-12-10/general_jepa/results/ant_incremental_20261210/REPORT.md)
 
 **2026-12-09 · 联合预测动力学的首轮活动训练**　AntMaze 完成 12 个拟合来源的 383 次更新。独立固定菜单中，完整持续态与根态重置均为 17/56，置换早期准备目标为 22/56。早期目标确实改变了后续证据写入，本轮尚未获得持续接续的任务收益。 [本版索引](progress-2026-12-09/) · [核心推导](progress-2026-12-09/research/PRBD_CURRENT_METHOD_20261203.md) · [训练与独立复盘](progress-2026-12-09/general_jepa/results/ant_joint_predictive_20261209/fit_full_pass/REPORT.md)
