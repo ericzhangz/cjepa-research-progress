@@ -1,5 +1,7 @@
 # CJepa 研究进展与代码交接
 
+**2026-12-12 · 原生持续计算与完整活动学习**　[本版索引](progress-2026-12-12/) · [机制推导](progress-2026-12-12/general_jepa/results/native_activity_response_20261212/DERIVATION.md) · [学习与闭环报告](progress-2026-12-12/general_jepa/results/native_activity_response_20261212/learning/REPORT.md) · [40 条实走记录](progress-2026-12-12/EPISODES.csv) · [20 次更新](progress-2026-12-12/UPDATES.csv)。在四个 FourRoom 开发来源上，共享与仅查询两组的实际控制逐值一致，本轮未见共享运算带来独立活动收益。
+
 **2026-12-11 · 双时钟原生计算与真实活动**　新增原生实现、三臂小规模学习、十条真实闭环和结果数据。FourRoom 25上三臂均首达，30上均失败，双时钟活动臂与事件对照的实际控制一致。 [本轮完整报告](progress-2026-12-10/general_jepa/results/dual_clock_20261210/REPORT.md) · [本版索引](progress-2026-12-10/)
 
 **2026-12-10 · 原生 hidden 增量接续与真实再决策学习**　两臂各完成两次受控更新，真实终局信用均从第二次选择回传到前一段两次事实接收。唯一独立开发根的硬选择在训练前后均失败。 [本版索引](progress-2026-12-10/) · [方法推导](progress-2026-12-10/research/PRBD_CURRENT_METHOD_20261203.md) · [完整报告](progress-2026-12-10/general_jepa/results/ant_incremental_20261210/REPORT.md)
